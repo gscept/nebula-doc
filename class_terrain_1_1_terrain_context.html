@@ -162,6 +162,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:abec977c273b56b50dafa203a557c9db7"><td class="mdescLeft">&#160;</td><td class="mdescRight">render IMGUI  <br /></td></tr>
 <tr class="memitem:ae11a98fa0d465618e24dff796f26ec58" id="r_ae11a98fa0d465618e24dff796f26ec58"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae11a98fa0d465618e24dff796f26ec58">ClearCache</a> ()</td></tr>
 <tr class="memdesc:ae11a98fa0d465618e24dff796f26ec58"><td class="mdescLeft">&#160;</td><td class="mdescRight">clear the tile cache (use when we need to force update the terrain)  <br /></td></tr>
+<tr class="memitem:a9785080ca126a9064bbf1abf8bd08c50" id="r_a9785080ca126a9064bbf1abf8bd08c50"><td class="memItemLeft">static <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9785080ca126a9064bbf1abf8bd08c50">GetHeightMap</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> entity)</td></tr>
+<tr class="memdesc:a9785080ca126a9064bbf1abf8bd08c50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get height map.  <br /></td></tr>
+<tr class="memitem:ac4c482a734d250db7c7b6f1061e55b4d" id="r_ac4c482a734d250db7c7b6f1061e55b4d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ac4c482a734d250db7c7b6f1061e55b4d">GetHeightBounds</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> entity, float &amp;min, float &amp;max)</td></tr>
+<tr class="memdesc:ac4c482a734d250db7c7b6f1061e55b4d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the min-max height values.  <br /></td></tr>
+<tr class="memitem:a71a71860c093bd74cb014b5936d52ed6" id="r_a71a71860c093bd74cb014b5936d52ed6"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a71a71860c093bd74cb014b5936d52ed6">GetWorldSize</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> entity, float &amp;sizeX, float &amp;sizeZ)</td></tr>
+<tr class="memdesc:a71a71860c093bd74cb014b5936d52ed6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the world size.  <br /></td></tr>
 <tr class="memitem:a7c22e1d151d62118fce51816290f4274" id="r_a7c22e1d151d62118fce51816290f4274"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7c22e1d151d62118fce51816290f4274">SetVisible</a> (bool visible)</td></tr>
 <tr class="memitem:a9fc8f0bdc956adc0a2e710a9bec3472a" id="r_a9fc8f0bdc956adc0a2e710a9bec3472a"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a9fc8f0bdc956adc0a2e710a9bec3472a">GetVisible</a> ()</td></tr>
 <tr class="memitem:a91e8a0c02cf39407ef128789ace76705" id="r_a91e8a0c02cf39407ef128789ace76705"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a91e8a0c02cf39407ef128789ace76705">OnRenderDebug</a> (uint32_t flags)</td></tr>
@@ -612,6 +618,69 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="ac4c482a734d250db7c7b6f1061e55b4d" name="ac4c482a734d250db7c7b6f1061e55b4d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4c482a734d250db7c7b6f1061e55b4d">&#9670;&#160;</a></span>GetHeightBounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Terrain::TerrainContext::GetHeightBounds </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;</td>          <td class="paramname"><span class="paramname"><em>min</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;</td>          <td class="paramname"><span class="paramname"><em>max</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the min-max height values. </p>
+
+</div>
+</div>
+<a id="a9785080ca126a9064bbf1abf8bd08c50" name="a9785080ca126a9064bbf1abf8bd08c50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9785080ca126a9064bbf1abf8bd08c50">&#9670;&#160;</a></span>GetHeightMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> Terrain::TerrainContext::GetHeightMap </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get height map. </p>
+
+</div>
+</div>
 <a id="a9fc8f0bdc956adc0a2e710a9bec3472a" name="a9fc8f0bdc956adc0a2e710a9bec3472a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9fc8f0bdc956adc0a2e710a9bec3472a">&#9670;&#160;</a></span>GetVisible()</h2>
 
@@ -634,6 +703,42 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a71a71860c093bd74cb014b5936d52ed6" name="a71a71860c093bd74cb014b5936d52ed6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71a71860c093bd74cb014b5936d52ed6">&#9670;&#160;</a></span>GetWorldSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Terrain::TerrainContext::GetWorldSize </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;</td>          <td class="paramname"><span class="paramname"><em>sizeX</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float &amp;</td>          <td class="paramname"><span class="paramname"><em>sizeZ</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the world size. </p>
 
 </div>
 </div>

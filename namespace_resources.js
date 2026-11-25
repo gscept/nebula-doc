@@ -1,5 +1,6 @@
 var namespace_resources =
 [
+    [ "CreateResourceOptions", "struct_resources_1_1_create_resource_options.html", "struct_resources_1_1_create_resource_options" ],
     [ "Resource", "class_resources_1_1_resource.html", "class_resources_1_1_resource" ],
     [ "ResourceLoader", "class_resources_1_1_resource_loader.html", "class_resources_1_1_resource_loader" ],
     [ "ResourceLoaderThread", "class_resources_1_1_resource_loader_thread.html", "class_resources_1_1_resource_loader_thread" ],
@@ -21,9 +22,9 @@ var namespace_resources =
     [ "__ImplementInterfaceSingleton", "namespace_resources.html#ab004bd1df5940b1b5cbc80eefa0f6db3", null ],
     [ "_LoadInternal", "namespace_resources.html#a78883854e56bf8fbe800f435a0a88ef7", null ],
     [ "ApplyLoadOutput", "namespace_resources.html#a7a106a0a530a8777590a24a81758777f", null ],
-    [ "CreateResource", "namespace_resources.html#a7b0723495f2b723395a4cb1434961049", null ],
-    [ "CreateResource", "namespace_resources.html#a567df1d20a8e2a34ca067ce0cb52bb65", null ],
-    [ "CreateResource", "namespace_resources.html#a06149171c66844225680ba6cdadbd323", null ],
+    [ "CreateResource", "namespace_resources.html#a5ada48372c0f5582e3392ab82349e5db", null ],
+    [ "CreateResource", "namespace_resources.html#a531cc425a5e1575b1431cf3ecd93a605", null ],
+    [ "CreateResource", "namespace_resources.html#ae0616af66d00e6310a0e73ea0d9886cd", null ],
     [ "CreateResourceListener", "namespace_resources.html#ac6bbb528dfb2faf5a59ab5ad623cb667", null ],
     [ "DiscardResource", "namespace_resources.html#a2d3a81bbde504d7a472e9a6eae66e10e", null ],
     [ "DispatchJob", "namespace_resources.html#ad9a4b62b7590ac530cb7d9dc0891c5dd", null ],

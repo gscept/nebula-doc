@@ -164,7 +164,7 @@ var searchData=
   ['intvalue_161',['IntValue',['../class_ti_xml_attribute.html#ac8501370b065df31a35003c81d87cef2',1,'TiXmlAttribute']]],
   ['inunitsphere_162',['InUnitSphere',['../class_util_1_1_random.html#a58dcf8c85db4ff4d7f12bbc74b940355',1,'Util::Random']]],
   ['invalid_163',['Invalid',['../struct_game_1_1_entity.html#a4b7112bc0fdf8f15441fc62147d13995',1,'Game::Entity']]],
-  ['invalidate_164',['Invalidate',['../class_threading_1_1_object_ref.html#a2dfd028374ed6ccc01a07f7016eacfc4',1,'Threading::ObjectRef::Invalidate()'],['../namespace_vulkan.html#aa76704e9ec01dd66fb18531c671d95b7',1,'Vulkan::Invalidate()']]],
+  ['invalidate_164',['Invalidate',['../class_threading_1_1_object_ref.html#a2dfd028374ed6ccc01a07f7016eacfc4',1,'Threading::ObjectRef::Invalidate()'],['../class_vegetation_1_1_vegetation_context.html#ad0fe5f85c613a7d25c25542e3c288d38',1,'Vegetation::VegetationContext::Invalidate()'],['../namespace_vulkan.html#aa76704e9ec01dd66fb18531c671d95b7',1,'Vulkan::Invalidate()']]],
   ['invalidateblas_165',['InvalidateBLAS',['../class_raytracing_1_1_raytracing_context.html#a14106743c6beb85a4dd80471e098f4ce',1,'Raytracing::RaytracingContext']]],
   ['invalidategraphicspipelinecache_166',['InvalidateGraphicsPipelineCache',['../namespace_core_graphics.html#afc6887fb12c55c7a0cda15eff50966bc',1,'CoreGraphics']]],
   ['invalidatepipeline_167',['InvalidatePipeline',['../class_vulkan_1_1_vk_pipeline_database.html#a6265c40d622192eaa01838a2bec332c5',1,'Vulkan::VkPipelineDatabase::InvalidatePipeline()'],['../namespace_vulkan.html#a18143254e5579b5aaceb859a818b2206',1,'Vulkan::InvalidatePipeline()']]],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX59 =
 {
+"class_models_1_1_primitive_node.html#afc44cdb463891f6e6382a07b0bcbca08":[8,0,50,11,15],
+"class_models_1_1_primitive_node.html#afc44cdb463891f6e6382a07b0bcbca08":[9,0,46,11,15],
 "class_models_1_1_shader_state_node.html":[8,0,50,12],
 "class_models_1_1_shader_state_node.html":[9,0,46,12],
 "class_models_1_1_shader_state_node.html#a077216bda479757f274322f9dcdd0e1e":[8,0,50,12,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX59 =
 "class_multiplayer_1_1_multiplayer_feature_unit.html#ab5f10d3a39c578002857bd5d7e64dbb8":[8,0,52,4,13],
 "class_multiplayer_1_1_multiplayer_feature_unit.html#ab5f10d3a39c578002857bd5d7e64dbb8":[9,0,47,4,13],
 "class_multiplayer_1_1_multiplayer_feature_unit.html#acb0789a367a50e1547a528c704aaaaf0":[8,0,52,4,8],
-"class_multiplayer_1_1_multiplayer_feature_unit.html#acb0789a367a50e1547a528c704aaaaf0":[9,0,47,4,8],
-"class_multiplayer_1_1_multiplayer_feature_unit.html#acc28d982838a0ecd44ef2a89159227c8":[8,0,52,4,7],
-"class_multiplayer_1_1_multiplayer_feature_unit.html#acc28d982838a0ecd44ef2a89159227c8":[9,0,47,4,7]
+"class_multiplayer_1_1_multiplayer_feature_unit.html#acb0789a367a50e1547a528c704aaaaf0":[9,0,47,4,8]
 };

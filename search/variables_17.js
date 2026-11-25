@@ -61,12 +61,11 @@ var searchData=
   ['worldheight_58',['worldHeight',['../struct_terrain_1_1_terrain_context_1_1_terrain_runtime_info.html#abbeae896089a2a108f6f7efa202e491a',1,'Terrain::TerrainContext::TerrainRuntimeInfo']]],
   ['worldid_59',['worldId',['../class_game_1_1_world.html#aa948c0fc78ac6950a4c297bb50df8355',1,'Game::World']]],
   ['worlds_60',['worlds',['../class_nebula_1_1_game_1_1_world.html#a548c63ed5d486964992e5d5044c56c85',1,'Nebula.Game.World.worlds'],['../struct_game_1_1_game_server_1_1_state.html#aa41d29e103e4522fc274ca5a22116630',1,'Game::GameServer::State::worlds']]],
-  ['worldsize_61',['worldSize',['../struct_vegetation_1_1_vegetation_setup_settings.html#a9f3f1ef453f7aa2a503eead241f0e9b5',1,'Vegetation::VegetationSetupSettings::worldSize'],['../struct_vegetation_1_1_0fstruct_0e_8vegetation_state.html#a2b65fbfcfeaa02e5f0a8c5ae8512042d',1,'Vegetation::[struct].vegetationState::worldSize']]],
-  ['worldsizex_62',['worldSizeX',['../struct_terrain_1_1_terrain_setup_settings.html#a9c639696d58e8d333e97b642900bdb76',1,'Terrain::TerrainSetupSettings']]],
-  ['worldsizez_63',['worldSizeZ',['../struct_terrain_1_1_terrain_setup_settings.html#aa7fcc989fb5d5f9ba872b1fb3c372b3e',1,'Terrain::TerrainSetupSettings']]],
-  ['worldtable_64',['worldTable',['../struct_game_1_1_game_server_1_1_state.html#aa1e618cf9308de88ade9e95244f72ac0',1,'Game::GameServer::State']]],
-  ['worldwidth_65',['worldWidth',['../struct_terrain_1_1_terrain_context_1_1_terrain_runtime_info.html#ab10cbbe587ad9e51a561effee7237102',1,'Terrain::TerrainContext::TerrainRuntimeInfo']]],
-  ['write_66',['write',['../struct_vulkan_1_1_write_info.html#ae998ad8f4ebc897f7acaa6a67f2c9a60',1,'Vulkan::WriteInfo']]],
-  ['writecounter_67',['writeCounter',['../class_posix_1_1_posix_read_write_lock.html#a10cb8f98101db8a2bd2f550c63a506e3',1,'Posix::PosixReadWriteLock::writeCounter'],['../win32readwritelock_8cc.html#a3d39217420284698269f8a4f04567704',1,'writeCounter:&#160;win32readwritelock.cc']]],
-  ['writeroptions_68',['writerOptions',['../class_nebula_1_1_property_level_format.html#ac965d285924d82e738e850c30ec42b0d',1,'Nebula::PropertyLevelFormat']]]
+  ['worldsizex_61',['worldSizeX',['../struct_terrain_1_1_terrain_setup_settings.html#a9c639696d58e8d333e97b642900bdb76',1,'Terrain::TerrainSetupSettings::worldSizeX'],['../struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#ad178e0f81e9800c4bcde3aff5da953b3',1,'Vegetation::VegetationContext::VegetationInstanceInfo::worldSizeX']]],
+  ['worldsizez_62',['worldSizeZ',['../struct_terrain_1_1_terrain_setup_settings.html#aa7fcc989fb5d5f9ba872b1fb3c372b3e',1,'Terrain::TerrainSetupSettings::worldSizeZ'],['../struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#ab321a6b955bd1b7abd13d82d20f7d388',1,'Vegetation::VegetationContext::VegetationInstanceInfo::worldSizeZ']]],
+  ['worldtable_63',['worldTable',['../struct_game_1_1_game_server_1_1_state.html#aa1e618cf9308de88ade9e95244f72ac0',1,'Game::GameServer::State']]],
+  ['worldwidth_64',['worldWidth',['../struct_terrain_1_1_terrain_context_1_1_terrain_runtime_info.html#ab10cbbe587ad9e51a561effee7237102',1,'Terrain::TerrainContext::TerrainRuntimeInfo']]],
+  ['write_65',['write',['../struct_vulkan_1_1_write_info.html#ae998ad8f4ebc897f7acaa6a67f2c9a60',1,'Vulkan::WriteInfo']]],
+  ['writecounter_66',['writeCounter',['../class_posix_1_1_posix_read_write_lock.html#a10cb8f98101db8a2bd2f550c63a506e3',1,'Posix::PosixReadWriteLock::writeCounter'],['../win32readwritelock_8cc.html#a3d39217420284698269f8a4f04567704',1,'writeCounter:&#160;win32readwritelock.cc']]],
+  ['writeroptions_67',['writerOptions',['../class_nebula_1_1_property_level_format.html#ac965d285924d82e738e850c30ec42b0d',1,'Nebula::PropertyLevelFormat']]]
 ];

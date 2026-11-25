@@ -28,6 +28,7 @@ var class_win32_1_1_win32_f_s_wrapper =
     [ "ListDirectories", "class_win32_1_1_win32_f_s_wrapper.html#a8bfeb54f3d5b2fe11b118716098baa9e", null ],
     [ "ListFiles", "class_win32_1_1_win32_f_s_wrapper.html#a62eb05d50f8d88b1c9cbf0028ac56769", null ],
     [ "Map", "class_win32_1_1_win32_f_s_wrapper.html#a66f8d9e7066b6b5b914c76d717e5ba59", null ],
+    [ "MoveFile", "class_win32_1_1_win32_f_s_wrapper.html#aac933514a16a4b4cfe57859f90f423e1", null ],
     [ "OpenFile", "class_win32_1_1_win32_f_s_wrapper.html#a7b3b23ff4c5c438ace31d96977bfbf29", null ],
     [ "Read", "class_win32_1_1_win32_f_s_wrapper.html#a0b442a86d7a3f4d3f7b3d5ba7826a781", null ],
     [ "RenameFile", "class_win32_1_1_win32_f_s_wrapper.html#ad2e94cccbb0734db02f6b9ac8ca7d509", null ],

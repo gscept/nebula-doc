@@ -203,6 +203,7 @@ var namespace_i_o =
     [ "MountArchive", "namespace_i_o.html#a7806a1dd917862a71dd67831ad19cb7c", null ],
     [ "MountEmbeddedArchive", "namespace_i_o.html#ad7bea6fe57ac6e1aa28a368970fe5bec", null ],
     [ "MountStandardArchives", "namespace_i_o.html#a6a7e8f3dc663ce477973d68ddea101d1", null ],
+    [ "MoveFile", "namespace_i_o.html#a5bb2c257d60fed4dbe517bfe0596403f", null ],
     [ "NativePath", "namespace_i_o.html#aff279981e94cf658dfefb280fe6b2c77", null ],
     [ "ReadFile", "namespace_i_o.html#ad4ab749ac622928cf8dd539afd705a1f", null ],
     [ "RenameFile", "namespace_i_o.html#a9f3cfd3aaefb30fe8bdaa83adc818e64", null ],

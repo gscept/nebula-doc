@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"class_multiplayer_1_1_multiplayer_feature_unit.html#acc28d982838a0ecd44ef2a89159227c8":[8,0,52,4,7],
+"class_multiplayer_1_1_multiplayer_feature_unit.html#acc28d982838a0ecd44ef2a89159227c8":[9,0,47,4,7],
 "class_multiplayer_1_1_multiplayer_feature_unit.html#ad720cbd710d1b8d85650d81b2a726a97":[8,0,52,4,0],
 "class_multiplayer_1_1_multiplayer_feature_unit.html#ad720cbd710d1b8d85650d81b2a726a97":[9,0,47,4,0],
 "class_multiplayer_1_1_standard_multiplayer_client.html":[8,0,52,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "class_nebula_1_1_bounding_frustum.html#a5364f288e503231aa8849d9c33267a07":[8,0,55,2,35],
 "class_nebula_1_1_bounding_frustum.html#a5364f288e503231aa8849d9c33267a07":[9,0,50,2,35],
 "class_nebula_1_1_bounding_frustum.html#a54d7244a5edea69a15d2ab6bb583837a":[8,0,55,2,21],
-"class_nebula_1_1_bounding_frustum.html#a54d7244a5edea69a15d2ab6bb583837a":[9,0,50,2,21],
-"class_nebula_1_1_bounding_frustum.html#a600be1c88dc806114727793b8939cabe":[8,0,55,2,20],
-"class_nebula_1_1_bounding_frustum.html#a600be1c88dc806114727793b8939cabe":[9,0,50,2,20]
+"class_nebula_1_1_bounding_frustum.html#a54d7244a5edea69a15d2ab6bb583837a":[9,0,50,2,21]
 };

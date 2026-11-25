@@ -1,5 +1,15 @@
 var NAVTREEINDEX86 =
 {
+"class_util_1_1_color.html":[9,0,72,16],
+"class_util_1_1_color.html#a0085e2b6e6f57cbb94e1b733b40cb2af":[8,0,83,16,3],
+"class_util_1_1_color.html#a0085e2b6e6f57cbb94e1b733b40cb2af":[9,0,72,16,3],
+"class_util_1_1_color.html#a0086c46bf6c19fad28f1c50eb6165dd3":[8,0,83,16,5],
+"class_util_1_1_color.html#a0086c46bf6c19fad28f1c50eb6165dd3":[9,0,72,16,5],
+"class_util_1_1_color.html#a04db0f860a4e17b7309f10399045fc47":[8,0,83,16,0],
+"class_util_1_1_color.html#a04db0f860a4e17b7309f10399045fc47":[9,0,72,16,0],
+"class_util_1_1_color.html#a1250af40bba9583dd3ea2576e14f3473":[8,0,83,16,6],
+"class_util_1_1_color.html#a1250af40bba9583dd3ea2576e14f3473":[9,0,72,16,6],
+"class_util_1_1_color.html#a37777b7940839c7197f46d9dea8f3088":[8,0,83,16,10],
 "class_util_1_1_color.html#a37777b7940839c7197f46d9dea8f3088":[9,0,72,16,10],
 "class_util_1_1_color.html#a4079295df8ba364ce1bdcec3327d009b":[8,0,83,16,12],
 "class_util_1_1_color.html#a4079295df8ba364ce1bdcec3327d009b":[9,0,72,16,12],
@@ -239,15 +249,5 @@ var NAVTREEINDEX86 =
 "class_util_1_1_dictionary.html#a9c734b101b61e74b0a94327f78fa8ae6":[9,0,72,21,39],
 "class_util_1_1_dictionary.html#aa3bdb861a33a85b65e99d1cf9e166d37":[8,0,83,21,3],
 "class_util_1_1_dictionary.html#aa3bdb861a33a85b65e99d1cf9e166d37":[9,0,72,21,3],
-"class_util_1_1_dictionary.html#aa3fcda1041ea2c43939966e1bd9a9a3c":[8,0,83,21,27],
-"class_util_1_1_dictionary.html#aa3fcda1041ea2c43939966e1bd9a9a3c":[9,0,72,21,27],
-"class_util_1_1_dictionary.html#aa4388a6a01892c6526f5ed36239089ec":[8,0,83,21,26],
-"class_util_1_1_dictionary.html#aa4388a6a01892c6526f5ed36239089ec":[9,0,72,21,26],
-"class_util_1_1_dictionary.html#aa48989a168f3b5e763342da0b1aa9336":[8,0,83,21,25],
-"class_util_1_1_dictionary.html#aa48989a168f3b5e763342da0b1aa9336":[9,0,72,21,25],
-"class_util_1_1_dictionary.html#aafc7211bf6c872e12048dc1aec018d6a":[8,0,83,21,4],
-"class_util_1_1_dictionary.html#aafc7211bf6c872e12048dc1aec018d6a":[9,0,72,21,4],
-"class_util_1_1_dictionary.html#ab093a3bcfab6637de2a886307711840e":[8,0,83,21,8],
-"class_util_1_1_dictionary.html#ab093a3bcfab6637de2a886307711840e":[9,0,72,21,8],
-"class_util_1_1_dictionary.html#ab4d023d41920b80e6399fabf87eb9157":[8,0,83,21,17]
+"class_util_1_1_dictionary.html#aa3fcda1041ea2c43939966e1bd9a9a3c":[8,0,83,21,27]
 };

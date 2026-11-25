@@ -337,6 +337,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a6e9e3b4b6e0972c5e7ceb2004abe8c13"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if file exists  <br /></td></tr>
 <tr class="memitem:a617e394a1133f7cc44a38b62321cab17" id="r_a617e394a1133f7cc44a38b62321cab17"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a617e394a1133f7cc44a38b62321cab17">DirectoryExists</a> (const <a class="el" href="class_i_o_1_1_u_r_i.html">URI</a> &amp;path)</td></tr>
 <tr class="memdesc:a617e394a1133f7cc44a38b62321cab17"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if directory exists  <br /></td></tr>
+<tr class="memitem:a5bb2c257d60fed4dbe517bfe0596403f" id="r_a5bb2c257d60fed4dbe517bfe0596403f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5bb2c257d60fed4dbe517bfe0596403f">MoveFile</a> (const <a class="el" href="class_i_o_1_1_u_r_i.html">URI</a> &amp;oldPath, const <a class="el" href="class_i_o_1_1_u_r_i.html">URI</a> &amp;newPath)</td></tr>
+<tr class="memdesc:a5bb2c257d60fed4dbe517bfe0596403f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move file to new path.  <br /></td></tr>
 <tr class="memitem:a10d9b399d96bed27d4f2d8f0a34ce550" id="r_a10d9b399d96bed27d4f2d8f0a34ce550"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a10d9b399d96bed27d4f2d8f0a34ce550">SetReadOnly</a> (const <a class="el" href="class_i_o_1_1_u_r_i.html">URI</a> &amp;path, bool b)</td></tr>
 <tr class="memdesc:a10d9b399d96bed27d4f2d8f0a34ce550"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the readonly status of a file  <br /></td></tr>
 <tr class="memitem:a5b5f7c15fc69e1a2aeea6d7260e7924a" id="r_a5b5f7c15fc69e1a2aeea6d7260e7924a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5b5f7c15fc69e1a2aeea6d7260e7924a">IsReadOnly</a> (const <a class="el" href="class_i_o_1_1_u_r_i.html">URI</a> &amp;path)</td></tr>
@@ -3629,6 +3631,29 @@ template&lt;&gt; </div>
 </div><div class="memdoc">
 
 <p>mount standard archives (e.g. home:export.zip and home:export_$(platform).zip) </p>
+
+</div>
+</div>
+<a id="a5bb2c257d60fed4dbe517bfe0596403f" name="a5bb2c257d60fed4dbe517bfe0596403f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bb2c257d60fed4dbe517bfe0596403f">&#9670;&#160;</a></span>MoveFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool IO::MoveFile </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_i_o_1_1_u_r_i.html">URI</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>oldPath</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_i_o_1_1_u_r_i.html">URI</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>newPath</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Move file to new path. </p>
 
 </div>
 </div>

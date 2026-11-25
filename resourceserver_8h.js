@@ -1,9 +1,10 @@
 var resourceserver_8h =
 [
+    [ "Resources::CreateResourceOptions", "struct_resources_1_1_create_resource_options.html", "struct_resources_1_1_create_resource_options" ],
     [ "Resources::ResourceServer", "class_resources_1_1_resource_server.html", "class_resources_1_1_resource_server" ],
-    [ "Resources::CreateResource", "namespace_resources.html#a7b0723495f2b723395a4cb1434961049", null ],
-    [ "Resources::CreateResource", "namespace_resources.html#a567df1d20a8e2a34ca067ce0cb52bb65", null ],
-    [ "Resources::CreateResource", "namespace_resources.html#a06149171c66844225680ba6cdadbd323", null ],
+    [ "Resources::CreateResource", "namespace_resources.html#a5ada48372c0f5582e3392ab82349e5db", null ],
+    [ "Resources::CreateResource", "namespace_resources.html#a531cc425a5e1575b1431cf3ecd93a605", null ],
+    [ "Resources::CreateResource", "namespace_resources.html#ae0616af66d00e6310a0e73ea0d9886cd", null ],
     [ "Resources::CreateResourceListener", "namespace_resources.html#ac6bbb528dfb2faf5a59ab5ad623cb667", null ],
     [ "Resources::DiscardResource", "namespace_resources.html#a2d3a81bbde504d7a472e9a6eae66e10e", null ],
     [ "Resources::GetStreamLoader", "namespace_resources.html#a22c3d9a469ed6333b4faecbd1bfbe3ac", null ],

@@ -164,6 +164,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa06f0307d49181a8b80f3700efe773d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">rename a file or a directory (the target must not exist)  <br /></td></tr>
 <tr class="memitem:a9f7be09d92d0e6a5fc0007a267b67ad4" id="r_a9f7be09d92d0e6a5fc0007a267b67ad4"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a9f7be09d92d0e6a5fc0007a267b67ad4">ReplaceFile</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;source, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;target)</td></tr>
 <tr class="memdesc:a9f7be09d92d0e6a5fc0007a267b67ad4"><td class="mdescLeft">&#160;</td><td class="mdescRight">rename a file  <br /></td></tr>
+<tr class="memitem:ab98b6eb098aa0a7a3f6318161c8a3f3e" id="r_ab98b6eb098aa0a7a3f6318161c8a3f3e"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ab98b6eb098aa0a7a3f6318161c8a3f3e">MoveFile</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;source, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;target)</td></tr>
+<tr class="memdesc:ab98b6eb098aa0a7a3f6318161c8a3f3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move a file.  <br /></td></tr>
 <tr class="memitem:ac8da11edee96d449be62328e3474f954" id="r_ac8da11edee96d449be62328e3474f954"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ac8da11edee96d449be62328e3474f954">DeleteDirectory</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;path)</td></tr>
 <tr class="memdesc:ac8da11edee96d449be62328e3474f954"><td class="mdescLeft">&#160;</td><td class="mdescRight">delete an empty directory  <br /></td></tr>
 <tr class="memitem:ab9c0705427743bf777870cbea2cde871" id="r_ab9c0705427743bf777870cbea2cde871"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ab9c0705427743bf777870cbea2cde871">FileExists</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;path)</td></tr>
@@ -903,6 +905,37 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>map file to virtual memory </p>
+
+</div>
+</div>
+<a id="ab98b6eb098aa0a7a3f6318161c8a3f3e" name="ab98b6eb098aa0a7a3f6318161c8a3f3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab98b6eb098aa0a7a3f6318161c8a3f3e">&#9670;&#160;</a></span>MoveFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Posix::PosixFSWrapper::MoveFile </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>source</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>target</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Move a file. </p>
 
 </div>
 </div>

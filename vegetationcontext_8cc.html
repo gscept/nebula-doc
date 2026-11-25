@@ -125,18 +125,32 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('vegetationcont
 <code>#include &quot;<a class="el" href="modelnode_8h_source.html">models/nodes/modelnode.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="transformnode_8h_source.html">models/nodes/transformnode.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="primitivenode_8h_source.html">models/nodes/primitivenode.h</a>&quot;</code><br />
-<code>#include &quot;gpulang/render/system_shaders/vegetation.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="terraincontext_8h_source.html">terrain/terraincontext.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="materialloader_8h_source.html">materials/materialloader.h</a>&quot;</code><br />
 <code>#include &quot;frame/default.h&quot;</code><br />
 </div><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
-Classes</h2></td></tr>
-<tr class="memitem:Vegetation_3A_3AGrassVertex" id="r_Vegetation_3A_3AGrassVertex"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_vegetation_1_1_grass_vertex.html">Vegetation::GrassVertex</a></td></tr>
-<tr class="memitem:Vegetation_3A_3ACombinedMeshVertex" id="r_Vegetation_3A_3ACombinedMeshVertex"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_vegetation_1_1_combined_mesh_vertex.html">Vegetation::CombinedMeshVertex</a></td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:Vegetation" id="r_Vegetation"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_vegetation.html">Vegetation</a></td></tr>
 <tr class="memdesc:namespace_vegetation"><td class="mdescLeft">&#160;</td><td class="mdescRight">The vegetation context handles rendering of grass, trees and other types of vegetation. <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a0b10100e6dc49a5ebfa3768156c4f806" id="r_a0b10100e6dc49a5ebfa3768156c4f806"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespace_vegetation.html#a0b10100e6dc49a5ebfa3768156c4f806">Vegetation::MaterialInterfaceType</a> { <a class="el" href="namespace_vegetation.html#a0b10100e6dc49a5ebfa3768156c4f806abbafaad76d0f1c6800cf085b24116c4d">Vegetation::BRDF</a>
+, <a class="el" href="namespace_vegetation.html#a0b10100e6dc49a5ebfa3768156c4f806ad1ee0b1d2dc65e1b41719c6099e7620a">Vegetation::GLTF</a>
+, <a class="el" href="namespace_vegetation.html#a0b10100e6dc49a5ebfa3768156c4f806a4276e476339a3a25d6862f2b14576bac">Vegetation::NumMaterialInterfaceTypes</a>
+, <a class="el" href="namespace_vegetation.html#a0b10100e6dc49a5ebfa3768156c4f806a080f8285641bedb326f978b833095dba">Vegetation::InvalidMaterialInterfaceType</a>
+ }</td></tr>
+<tr class="memitem:a5dcb18431a9204794d7c3f1342695131" id="r_a5dcb18431a9204794d7c3f1342695131"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespace_vegetation.html#a5dcb18431a9204794d7c3f1342695131">Vegetation::VertexInterfaceType</a> { <a class="el" href="namespace_vegetation.html#a5dcb18431a9204794d7c3f1342695131a23ac1473ff387f5c1ba62830f0c61b90">Vegetation::Weighted</a>
+, <a class="el" href="namespace_vegetation.html#a5dcb18431a9204794d7c3f1342695131af1fce670a529b36b785d55370713b555">Vegetation::NonWeighted</a>
+, <a class="el" href="namespace_vegetation.html#a5dcb18431a9204794d7c3f1342695131a46daa763892e320a54130938fb3e4175">Vegetation::NumVertexInterfaceTypes</a>
+, <a class="el" href="namespace_vegetation.html#a5dcb18431a9204794d7c3f1342695131adb5c5be4ff278ac7d97dada3e0e50641">Vegetation::InvalidVertexInterfaceType</a>
+ }</td></tr>
+<tr class="memitem:a629e31dcd9762a7f6a3597e1f20f30a9" id="r_a629e31dcd9762a7f6a3597e1f20f30a9"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespace_vegetation.html#a629e31dcd9762a7f6a3597e1f20f30a9">Vegetation::ShaderPassTypes</a> { <a class="el" href="namespace_vegetation.html#a629e31dcd9762a7f6a3597e1f20f30a9a9291d8f4c644a83d4d8bc897b860ecda">Vegetation::Depth</a>
+, <a class="el" href="namespace_vegetation.html#a629e31dcd9762a7f6a3597e1f20f30a9a4447953d2aa1c43f23b7d065c83cdd34">Vegetation::Main</a>
+, <a class="el" href="namespace_vegetation.html#a629e31dcd9762a7f6a3597e1f20f30a9aaea2a110a4b180e4c4a113a1f171a1fa">Vegetation::NumShaderPassTypes</a>
+, <a class="el" href="namespace_vegetation.html#a629e31dcd9762a7f6a3597e1f20f30a9a594807f35a613a0b5c8374556b24c61d">Vegetation::InvalidShaderPassType</a>
+ }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -145,8 +159,8 @@ Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_vegetation_1_1_0fstruct_0e_8vegetation_state.html">struct </a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_vegetation.html#afd52740a29a7bf5943e1be0fe98aa231">Vegetation::vegetationState</a></td></tr>
+<tr class="memitem:a5288725bc71574551910807c3d8b79b9" id="r_a5288725bc71574551910807c3d8b79b9"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_vegetation.html#a5288725bc71574551910807c3d8b79b9">Vegetation::VegetationGridSize</a> = 32</td></tr>
 <tr class="memitem:acc15ca09787528df1556b3a8601305f3" id="r_acc15ca09787528df1556b3a8601305f3"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_vegetation.html#acc15ca09787528df1556b3a8601305f3">Vegetation::VegetationDistributionRadius</a> = 128</td></tr>
-<tr class="memitem:a8824912bb77b1e824b9479441f34c171" id="r_a8824912bb77b1e824b9479441f34c171"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_vegetation.html#a8824912bb77b1e824b9479441f34c171">Vegetation::MaxNumIndirectDraws</a> = 8192</td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

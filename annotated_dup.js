@@ -1059,6 +1059,7 @@ var annotated_dup =
       [ "NodeLookupUtil", "class_render_util_1_1_node_lookup_util.html", "class_render_util_1_1_node_lookup_util" ]
     ] ],
     [ "Resources", "namespace_resources.html", [
+      [ "CreateResourceOptions", "struct_resources_1_1_create_resource_options.html", "struct_resources_1_1_create_resource_options" ],
       [ "Resource", "class_resources_1_1_resource.html", "class_resources_1_1_resource" ],
       [ "ResourceLoader", "class_resources_1_1_resource_loader.html", "class_resources_1_1_resource_loader" ],
       [ "ResourceLoaderThread", "class_resources_1_1_resource_loader_thread.html", "class_resources_1_1_resource_loader_thread" ],
@@ -1234,13 +1235,10 @@ var annotated_dup =
     ] ],
     [ "Vegetation", "namespace_vegetation.html", [
       [ "[struct].vegetationState", "struct_vegetation_1_1_0fstruct_0e_8vegetation_state.html", "struct_vegetation_1_1_0fstruct_0e_8vegetation_state" ],
-      [ "CombinedMeshVertex", "struct_vegetation_1_1_combined_mesh_vertex.html", "struct_vegetation_1_1_combined_mesh_vertex" ],
-      [ "GrassVertex", "struct_vegetation_1_1_grass_vertex.html", "struct_vegetation_1_1_grass_vertex" ],
+      [ "ShaderSet", "struct_vegetation_1_1_shader_set.html", "struct_vegetation_1_1_shader_set" ],
       [ "VegetationBiomeId", "struct_vegetation_1_1_vegetation_biome_id.html", null ],
       [ "VegetationContext", "class_vegetation_1_1_vegetation_context.html", "class_vegetation_1_1_vegetation_context" ],
-      [ "VegetationGrassSetup", "struct_vegetation_1_1_vegetation_grass_setup.html", "struct_vegetation_1_1_vegetation_grass_setup" ],
-      [ "VegetationMeshSetup", "struct_vegetation_1_1_vegetation_mesh_setup.html", "struct_vegetation_1_1_vegetation_mesh_setup" ],
-      [ "VegetationSetupSettings", "struct_vegetation_1_1_vegetation_setup_settings.html", "struct_vegetation_1_1_vegetation_setup_settings" ]
+      [ "VegetationMeshSetup", "struct_vegetation_1_1_vegetation_mesh_setup.html", "struct_vegetation_1_1_vegetation_mesh_setup" ]
     ] ],
     [ "Visibility", "namespace_visibility.html", [
       [ "BoxSystem", "class_visibility_1_1_box_system.html", "class_visibility_1_1_box_system" ],

@@ -4,6 +4,7 @@ var struct_material_templates_g_p_u_lang_1_1_entry =
     [ "HashCode", "struct_material_templates_g_p_u_lang_1_1_entry.html#a18dece111594b97f99093b364dffd558", null ],
     [ "bufferName", "struct_material_templates_g_p_u_lang_1_1_entry.html#a7ad2e2da89949af26434561a4f47053d", null ],
     [ "bufferSize", "struct_material_templates_g_p_u_lang_1_1_entry.html#a468a5015f75396b2c0a73932c7f2c060", null ],
+    [ "interfaceName", "struct_material_templates_g_p_u_lang_1_1_entry.html#a49e785705aa851179a05db0e060409f2", null ],
     [ "name", "struct_material_templates_g_p_u_lang_1_1_entry.html#a7e348b16fb53a510a17a5fe50a7521f7", null ],
     [ "numTextures", "struct_material_templates_g_p_u_lang_1_1_entry.html#af5d8c323f109351be60dffcdee9a7e75", null ],
     [ "passes", "struct_material_templates_g_p_u_lang_1_1_entry.html#a93ca0565fc4c0d942b6d92bbda65b86f", null ],

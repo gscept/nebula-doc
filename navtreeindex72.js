@@ -1,10 +1,14 @@
 var NAVTREEINDEX72 =
 {
-"class_posix_1_1_posix_f_s_wrapper.html#aa06f0307d49181a8b80f3700efe773d2":[9,0,58,7,27],
+"class_posix_1_1_posix_f_s_wrapper.html#a9f7be09d92d0e6a5fc0007a267b67ad4":[9,0,58,7,29],
+"class_posix_1_1_posix_f_s_wrapper.html#aa06f0307d49181a8b80f3700efe773d2":[8,0,65,7,28],
+"class_posix_1_1_posix_f_s_wrapper.html#aa06f0307d49181a8b80f3700efe773d2":[9,0,58,7,28],
 "class_posix_1_1_posix_f_s_wrapper.html#aa1eaf566ddac74ecc36db0cc41f0990d":[8,0,65,7,16],
 "class_posix_1_1_posix_f_s_wrapper.html#aa1eaf566ddac74ecc36db0cc41f0990d":[9,0,58,7,16],
-"class_posix_1_1_posix_f_s_wrapper.html#ab80376dc468db9a665b5ff8a9264ecf2":[8,0,65,7,33],
-"class_posix_1_1_posix_f_s_wrapper.html#ab80376dc468db9a665b5ff8a9264ecf2":[9,0,58,7,33],
+"class_posix_1_1_posix_f_s_wrapper.html#ab80376dc468db9a665b5ff8a9264ecf2":[8,0,65,7,34],
+"class_posix_1_1_posix_f_s_wrapper.html#ab80376dc468db9a665b5ff8a9264ecf2":[9,0,58,7,34],
+"class_posix_1_1_posix_f_s_wrapper.html#ab98b6eb098aa0a7a3f6318161c8a3f3e":[8,0,65,7,25],
+"class_posix_1_1_posix_f_s_wrapper.html#ab98b6eb098aa0a7a3f6318161c8a3f3e":[9,0,58,7,25],
 "class_posix_1_1_posix_f_s_wrapper.html#ab9c0705427743bf777870cbea2cde871":[8,0,65,7,8],
 "class_posix_1_1_posix_f_s_wrapper.html#ab9c0705427743bf777870cbea2cde871":[9,0,58,7,8],
 "class_posix_1_1_posix_f_s_wrapper.html#abee31d7ba2bbbb49d4d5744ae9f5de51":[8,0,65,7,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "class_posix_1_1_posix_socket.html#a0d2a286027dfe86557a9418541a78fb5":[9,0,58,16,6],
 "class_posix_1_1_posix_socket.html#a0e5bb17f0c1f4fbbe0cd8fc9228d4a42":[8,0,65,16,30],
 "class_posix_1_1_posix_socket.html#a0e5bb17f0c1f4fbbe0cd8fc9228d4a42":[9,0,58,16,30],
-"class_posix_1_1_posix_socket.html#a13ebc4e9e2cfc1392d5d0849cd29da7a":[8,0,65,16,56],
-"class_posix_1_1_posix_socket.html#a13ebc4e9e2cfc1392d5d0849cd29da7a":[9,0,58,16,56],
-"class_posix_1_1_posix_socket.html#a175d4bb0b719f8f4411bff75bbbcd758":[8,0,65,16,7],
-"class_posix_1_1_posix_socket.html#a175d4bb0b719f8f4411bff75bbbcd758":[9,0,58,16,7],
-"class_posix_1_1_posix_socket.html#a1899bed9c3ad88b1a06c8330e4c3f0e7":[8,0,65,16,48]
+"class_posix_1_1_posix_socket.html#a13ebc4e9e2cfc1392d5d0849cd29da7a":[8,0,65,16,56]
 };

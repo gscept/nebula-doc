@@ -1,5 +1,7 @@
 var NAVTREEINDEX53 =
 {
+"class_math_1_1bbox.html#a0064d0562fc376c41e5c7650917673dc":[9,0,42,1,9],
+"class_math_1_1bbox.html#a0505e6063691d9c194d2f6c42789c3a2":[8,0,46,1,15],
 "class_math_1_1bbox.html#a0505e6063691d9c194d2f6c42789c3a2":[9,0,42,1,15],
 "class_math_1_1bbox.html#a09a25dc48db8cd4b6ef33b15fc145614":[8,0,46,1,24],
 "class_math_1_1bbox.html#a09a25dc48db8cd4b6ef33b15fc145614":[9,0,42,1,24],
@@ -247,7 +249,5 @@ var NAVTREEINDEX53 =
 "class_math_1_1rectangle.html":[9,0,42,25],
 "class_math_1_1rectangle.html#a12d5f5b188ac86f8217c6aa3f14d16f5":[8,0,46,25,4],
 "class_math_1_1rectangle.html#a12d5f5b188ac86f8217c6aa3f14d16f5":[9,0,42,25,4],
-"class_math_1_1rectangle.html#a1593ffe71281049aa38bf67bf85d54a9":[8,0,46,25,0],
-"class_math_1_1rectangle.html#a1593ffe71281049aa38bf67bf85d54a9":[9,0,42,25,0],
-"class_math_1_1rectangle.html#a43cba7697af9632cdf5702cfda80dca7":[8,0,46,25,7]
+"class_math_1_1rectangle.html#a1593ffe71281049aa38bf67bf85d54a9":[8,0,46,25,0]
 };

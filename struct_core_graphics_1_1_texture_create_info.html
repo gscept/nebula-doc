@@ -130,6 +130,7 @@ Public Member Functions</h2></td></tr>
 Public Attributes</h2></td></tr>
 <tr class="memitem:ab9b94c66ec1ab9caafaeb279df28dd41" id="r_ab9b94c66ec1ab9caafaeb279df28dd41"><td class="memItemLeft"><a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab9b94c66ec1ab9caafaeb279df28dd41">name</a></td></tr>
 <tr class="memitem:a8cc4419808550f578095f4c39ecc176d" id="r_a8cc4419808550f578095f4c39ecc176d"><td class="memItemLeft"><a class="el" href="namespace_core_graphics.html#a65f17fdc4f0fe0d1e874946cf6c153f1">CoreGraphics::TextureUsage</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8cc4419808550f578095f4c39ecc176d">usage</a></td></tr>
+<tr class="memitem:aa9e5d7117dade659d84f8ebef474a1a5" id="r_aa9e5d7117dade659d84f8ebef474a1a5"><td class="memItemLeft"><a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0">CoreGraphics::PixelFormat::Code</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa9e5d7117dade659d84f8ebef474a1a5">castFormats</a></td></tr>
 <tr class="memitem:a08b6d3528f6637e38cb521e58cd9c95d" id="r_a08b6d3528f6637e38cb521e58cd9c95d"><td class="memItemLeft"><a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a>&#160;</td><td class="memItemRight"><a class="el" href="#a08b6d3528f6637e38cb521e58cd9c95d">tag</a></td></tr>
 <tr class="memitem:a3ee273f4ff1232d29d2efb916bfe3c86" id="r_a3ee273f4ff1232d29d2efb916bfe3c86"><td class="memItemLeft">const void *&#160;</td><td class="memItemRight"><a class="el" href="#a3ee273f4ff1232d29d2efb916bfe3c86">data</a></td></tr>
 <tr class="memitem:ac2c7dfd689bda7d421b7f31d5d20a880" id="r_ac2c7dfd689bda7d421b7f31d5d20a880"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac2c7dfd689bda7d421b7f31d5d20a880">dataSize</a></td></tr>
@@ -146,7 +147,6 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft"><a class="el" href="union_core_graphics_1_1_texture_create_info_1_1_0funion_0e_8____unnamed0____.html">union </a>&#160;</td><td class="memItemRight"></td></tr>
 <tr class="memitem:a78e58b07c181b16d2462f6ac420f129b" id="r_a78e58b07c181b16d2462f6ac420f129b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a78e58b07c181b16d2462f6ac420f129b">bindless</a>: 1</td></tr>
 <tr class="memitem:a5873a66bbc9b7ddb4621601fe5fe2a62" id="r_a5873a66bbc9b7ddb4621601fe5fe2a62"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5873a66bbc9b7ddb4621601fe5fe2a62">sparse</a>: 1</td></tr>
-<tr class="memitem:a6ef0bd9214c2efb335b4df6bc116546b" id="r_a6ef0bd9214c2efb335b4df6bc116546b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6ef0bd9214c2efb335b4df6bc116546b">allowCast</a>: 1</td></tr>
 <tr class="memitem:af7cc923b3f4c3ca767d64f2386d016e6" id="r_af7cc923b3f4c3ca767d64f2386d016e6"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a>&#160;</td><td class="memItemRight"><a class="el" href="#af7cc923b3f4c3ca767d64f2386d016e6">alias</a></td></tr>
 <tr class="memitem:a8cfdb013e2d92f59b3ce72849b99cd25" id="r_a8cfdb013e2d92f59b3ce72849b99cd25"><td class="memItemLeft"><a class="el" href="namespace_core_graphics.html#a04d8601e946dc91033eabcbd74df3ff3">CoreGraphics::ImageLayout</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8cfdb013e2d92f59b3ce72849b99cd25">defaultLayout</a></td></tr>
 <tr class="memitem:a6a13bced788dbd571fdf94b0d7a5f482" id="r_a6a13bced788dbd571fdf94b0d7a5f482"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_texture_swizzle.html">CoreGraphics::TextureSwizzle</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6a13bced788dbd571fdf94b0d7a5f482">swizzle</a></td></tr>
@@ -206,20 +206,6 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a6ef0bd9214c2efb335b4df6bc116546b" name="a6ef0bd9214c2efb335b4df6bc116546b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6ef0bd9214c2efb335b4df6bc116546b">&#9670;&#160;</a></span>allowCast</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool CoreGraphics::TextureCreateInfo::allowCast</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="a78e58b07c181b16d2462f6ac420f129b" name="a78e58b07c181b16d2462f6ac420f129b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a78e58b07c181b16d2462f6ac420f129b">&#9670;&#160;</a></span>bindless</h2>
 
@@ -228,6 +214,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">bool CoreGraphics::TextureCreateInfo::bindless</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa9e5d7117dade659d84f8ebef474a1a5" name="aa9e5d7117dade659d84f8ebef474a1a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9e5d7117dade659d84f8ebef474a1a5">&#9670;&#160;</a></span>castFormats</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0">CoreGraphics::PixelFormat::Code</a>&gt; CoreGraphics::TextureCreateInfo::castFormats</td>
         </tr>
       </table>
 </div><div class="memdoc">

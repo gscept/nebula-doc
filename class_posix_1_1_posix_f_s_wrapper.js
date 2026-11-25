@@ -25,6 +25,7 @@ var class_posix_1_1_posix_f_s_wrapper =
     [ "ListDirectories", "class_posix_1_1_posix_f_s_wrapper.html#a4ab0c6d2a1873f35c5d8b16a5053132c", null ],
     [ "ListFiles", "class_posix_1_1_posix_f_s_wrapper.html#acf8fa1a22b55cc36ca0b4022bbfa4d19", null ],
     [ "Map", "class_posix_1_1_posix_f_s_wrapper.html#a133c80813fb3a9c684ba00a85dab1dda", null ],
+    [ "MoveFile", "class_posix_1_1_posix_f_s_wrapper.html#ab98b6eb098aa0a7a3f6318161c8a3f3e", null ],
     [ "OpenFile", "class_posix_1_1_posix_f_s_wrapper.html#a5b6b4836b2ab83807a1f99215ed39032", null ],
     [ "Read", "class_posix_1_1_posix_f_s_wrapper.html#a3ac055a9208641cef13a02cebd171032", null ],
     [ "RenameFile", "class_posix_1_1_posix_f_s_wrapper.html#aa06f0307d49181a8b80f3700efe773d2", null ],

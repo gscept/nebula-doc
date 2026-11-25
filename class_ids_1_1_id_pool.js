@@ -4,6 +4,7 @@ var class_ids_1_1_id_pool =
     [ "IdPool", "class_ids_1_1_id_pool.html#ad88a32c577da0d116c1443ce190ec491", null ],
     [ "~IdPool", "class_ids_1_1_id_pool.html#a05f2e1df8c9cbe8f646a0e7cc299d01d", null ],
     [ "Alloc", "class_ids_1_1_id_pool.html#a97c4c74246db590ff89a4aaa7f5007e4", null ],
+    [ "Clear", "class_ids_1_1_id_pool.html#aee532dd189d65e238d5d2d4f8800e6c6", null ],
     [ "Dealloc", "class_ids_1_1_id_pool.html#ad0732a79f346aeebf15995e54b7dd3dd", null ],
     [ "ForEachFree", "class_ids_1_1_id_pool.html#a79eff9553ca78eed4b06cef8b0d98a00", null ],
     [ "GetGrow", "class_ids_1_1_id_pool.html#a4d306d7d43bccefbb92e0eb32abd5635", null ],

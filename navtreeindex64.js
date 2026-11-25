@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"class_nebula_1_1_hot_reload_state.html#a473501cd2e25355d414a36fde26d2223":[8,0,55,12,70],
+"class_nebula_1_1_hot_reload_state.html#a473501cd2e25355d414a36fde26d2223":[9,0,50,12,70],
 "class_nebula_1_1_hot_reload_state.html#a492132114c90af2e8518de8b22f1a186":[8,0,55,12,74],
 "class_nebula_1_1_hot_reload_state.html#a492132114c90af2e8518de8b22f1a186":[9,0,50,12,74],
 "class_nebula_1_1_hot_reload_state.html#a4a3b42a82b512a57f1e2ae6f50f6c28a":[8,0,55,12,49],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "class_nebula_1_1_property_level_format.html#a876c7ddd3c244c26c572c8d8910a29b5":[8,0,55,22,10],
 "class_nebula_1_1_property_level_format.html#a876c7ddd3c244c26c572c8d8910a29b5":[9,0,50,22,10],
 "class_nebula_1_1_property_level_format.html#a87c264bdcb6381d44a63891d882722db":[8,0,55,22,17],
-"class_nebula_1_1_property_level_format.html#a87c264bdcb6381d44a63891d882722db":[9,0,50,22,17],
-"class_nebula_1_1_property_level_format.html#a87c348a26b80275ded1efc77d8527b97":[8,0,55,22,58],
-"class_nebula_1_1_property_level_format.html#a87c348a26b80275ded1efc77d8527b97":[9,0,50,22,58]
+"class_nebula_1_1_property_level_format.html#a87c264bdcb6381d44a63891d882722db":[9,0,50,22,17]
 };

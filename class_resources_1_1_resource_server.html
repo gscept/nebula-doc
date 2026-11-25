@@ -130,26 +130,26 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a205e52a6e48e3589bd7079335631540b"><td class="mdescLeft">&#160;</td><td class="mdescRight">close manager  <br /></td></tr>
 <tr class="memitem:afb9e7b92a49469d46cc6d42f241b4ee9" id="r_afb9e7b92a49469d46cc6d42f241b4ee9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afb9e7b92a49469d46cc6d42f241b4ee9">Update</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> frameIndex)</td></tr>
 <tr class="memdesc:afb9e7b92a49469d46cc6d42f241b4ee9"><td class="mdescLeft">&#160;</td><td class="mdescRight">update resource manager, call each frame  <br /></td></tr>
-<tr class="memitem:a32d3748ad720fb329401ae9fa4fe4142" id="r_a32d3748ad720fb329401ae9fa4fe4142"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#a32d3748ad720fb329401ae9fa4fe4142">CreateResource</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">ResourceName</a> &amp;res, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, bool immediate=false, bool stream=true)</td></tr>
-<tr class="memdesc:a32d3748ad720fb329401ae9fa4fe4142"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a new resource (stream-managed), which will be loaded at some later point, if not already loaded  <br /></td></tr>
-<tr class="memitem:a56c66138ad94b38de0f017d4cef94c71" id="r_a56c66138ad94b38de0f017d4cef94c71"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#a56c66138ad94b38de0f017d4cef94c71">CreateResource</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">ResourceName</a> &amp;res, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, bool immediate=false, bool stream=true)</td></tr>
-<tr class="memdesc:a56c66138ad94b38de0f017d4cef94c71"><td class="mdescLeft">&#160;</td><td class="mdescRight">overload which also takes an identifying tag, which is used to group-discard resources  <br /></td></tr>
-<tr class="memitem:aeda512f8750bbf25d98b385d255f0eff" id="r_aeda512f8750bbf25d98b385d255f0eff"><td class="memTemplParams" colspan="2">template&lt;class METADATA&gt; </td></tr>
-<tr class="memitem:aeda512f8750bbf25d98b385d255f0eff template"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#aeda512f8750bbf25d98b385d255f0eff">CreateResource</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">ResourceName</a> &amp;res, const METADATA &amp;metaData, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, bool immediate=false, bool stream=true)</td></tr>
-<tr class="memdesc:aeda512f8750bbf25d98b385d255f0eff"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a new resource (stream-managed), which will be loaded at some later point, if not already loaded  <br /></td></tr>
-<tr class="memitem:abf35fad8b3fc502eb3dc85c37e53eeb1" id="r_abf35fad8b3fc502eb3dc85c37e53eeb1"><td class="memTemplParams" colspan="2">template&lt;class METADATA&gt; </td></tr>
-<tr class="memitem:abf35fad8b3fc502eb3dc85c37e53eeb1 template"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#abf35fad8b3fc502eb3dc85c37e53eeb1">CreateResource</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">ResourceName</a> &amp;res, const METADATA &amp;metaData, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, bool immediate=false, bool stream=true)</td></tr>
-<tr class="memdesc:abf35fad8b3fc502eb3dc85c37e53eeb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">overload which also takes an identifying tag, which is used to group-discard resources  <br /></td></tr>
-<tr class="memitem:ae72a3230402e40de8f8f4192fe9b5c78" id="r_ae72a3230402e40de8f8f4192fe9b5c78"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#ae72a3230402e40de8f8f4192fe9b5c78">CreateResource</a> (const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;res, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, bool immediate=false, bool stream=true)</td></tr>
-<tr class="memdesc:ae72a3230402e40de8f8f4192fe9b5c78"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a new resource (stream-managed), which will be loaded at some later point, if not already loaded  <br /></td></tr>
-<tr class="memitem:ac28c4ba2cc5c0ae88fc1f3e07b33c389" id="r_ac28c4ba2cc5c0ae88fc1f3e07b33c389"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#ac28c4ba2cc5c0ae88fc1f3e07b33c389">CreateResource</a> (const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;res, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, bool immediate=false, bool stream=true)</td></tr>
-<tr class="memdesc:ac28c4ba2cc5c0ae88fc1f3e07b33c389"><td class="mdescLeft">&#160;</td><td class="mdescRight">overload which also takes an identifying tag, which is used to group-discard resources  <br /></td></tr>
-<tr class="memitem:aa07a5822c6a446ee246cf78b64e0f3ce" id="r_aa07a5822c6a446ee246cf78b64e0f3ce"><td class="memTemplParams" colspan="2">template&lt;class METADATA&gt; </td></tr>
-<tr class="memitem:aa07a5822c6a446ee246cf78b64e0f3ce template"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#aa07a5822c6a446ee246cf78b64e0f3ce">CreateResource</a> (const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;res, const METADATA &amp;metaData, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, bool immediate=false, bool stream=true)</td></tr>
-<tr class="memdesc:aa07a5822c6a446ee246cf78b64e0f3ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a new resource (stream-managed), which will be loaded at some later point, if not already loaded  <br /></td></tr>
-<tr class="memitem:a6b5feb005fd14f1e8ee30bf2959ff6aa" id="r_a6b5feb005fd14f1e8ee30bf2959ff6aa"><td class="memTemplParams" colspan="2">template&lt;class METADATA&gt; </td></tr>
-<tr class="memitem:a6b5feb005fd14f1e8ee30bf2959ff6aa template"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#a6b5feb005fd14f1e8ee30bf2959ff6aa">CreateResource</a> (const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;res, const METADATA &amp;metaData, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, bool immediate=false, bool stream=true)</td></tr>
-<tr class="memdesc:a6b5feb005fd14f1e8ee30bf2959ff6aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">overload which also takes an identifying tag, which is used to group-discard resources  <br /></td></tr>
+<tr class="memitem:a77596f85b5b310a7d8dfc1122f63e361" id="r_a77596f85b5b310a7d8dfc1122f63e361"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#a77596f85b5b310a7d8dfc1122f63e361">CreateResource</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">ResourceName</a> &amp;res, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a> options={})</td></tr>
+<tr class="memdesc:a77596f85b5b310a7d8dfc1122f63e361"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a new resource (stream-managed), which will be loaded at some later point, if not already loaded  <br /></td></tr>
+<tr class="memitem:ab1dc341f58ba534aa081289d77a55f7b" id="r_ab1dc341f58ba534aa081289d77a55f7b"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#ab1dc341f58ba534aa081289d77a55f7b">CreateResource</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">ResourceName</a> &amp;res, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a> options={})</td></tr>
+<tr class="memdesc:ab1dc341f58ba534aa081289d77a55f7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">overload which also takes an identifying tag, which is used to group-discard resources  <br /></td></tr>
+<tr class="memitem:ac3e90c98369dd669394f45c0cf94295e" id="r_ac3e90c98369dd669394f45c0cf94295e"><td class="memTemplParams" colspan="2">template&lt;class METADATA&gt; </td></tr>
+<tr class="memitem:ac3e90c98369dd669394f45c0cf94295e template"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#ac3e90c98369dd669394f45c0cf94295e">CreateResource</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">ResourceName</a> &amp;res, const METADATA &amp;metaData, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a> options={})</td></tr>
+<tr class="memdesc:ac3e90c98369dd669394f45c0cf94295e"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a new resource (stream-managed), which will be loaded at some later point, if not already loaded  <br /></td></tr>
+<tr class="memitem:aca02225dae788e2d834eebd720527dd1" id="r_aca02225dae788e2d834eebd720527dd1"><td class="memTemplParams" colspan="2">template&lt;class METADATA&gt; </td></tr>
+<tr class="memitem:aca02225dae788e2d834eebd720527dd1 template"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#aca02225dae788e2d834eebd720527dd1">CreateResource</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">ResourceName</a> &amp;res, const METADATA &amp;metaData, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a> options={})</td></tr>
+<tr class="memdesc:aca02225dae788e2d834eebd720527dd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">overload which also takes an identifying tag, which is used to group-discard resources  <br /></td></tr>
+<tr class="memitem:aecf37357617076766847443a4f88e829" id="r_aecf37357617076766847443a4f88e829"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#aecf37357617076766847443a4f88e829">CreateResource</a> (const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;res, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a> options={})</td></tr>
+<tr class="memdesc:aecf37357617076766847443a4f88e829"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a new resource (stream-managed), which will be loaded at some later point, if not already loaded  <br /></td></tr>
+<tr class="memitem:adc04791d842b7b7752823e7385769c77" id="r_adc04791d842b7b7752823e7385769c77"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#adc04791d842b7b7752823e7385769c77">CreateResource</a> (const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;res, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a> options={})</td></tr>
+<tr class="memdesc:adc04791d842b7b7752823e7385769c77"><td class="mdescLeft">&#160;</td><td class="mdescRight">overload which also takes an identifying tag, which is used to group-discard resources  <br /></td></tr>
+<tr class="memitem:a6921277f8e86e418ed915df039593e5c" id="r_a6921277f8e86e418ed915df039593e5c"><td class="memTemplParams" colspan="2">template&lt;class METADATA&gt; </td></tr>
+<tr class="memitem:a6921277f8e86e418ed915df039593e5c template"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#a6921277f8e86e418ed915df039593e5c">CreateResource</a> (const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;res, const METADATA &amp;metaData, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a> options={})</td></tr>
+<tr class="memdesc:a6921277f8e86e418ed915df039593e5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a new resource (stream-managed), which will be loaded at some later point, if not already loaded  <br /></td></tr>
+<tr class="memitem:a2b8ff5251905927241b2f6c91802145b" id="r_a2b8ff5251905927241b2f6c91802145b"><td class="memTemplParams" colspan="2">template&lt;class METADATA&gt; </td></tr>
+<tr class="memitem:a2b8ff5251905927241b2f6c91802145b template"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#a2b8ff5251905927241b2f6c91802145b">CreateResource</a> (const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;res, const METADATA &amp;metaData, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a> options={})</td></tr>
+<tr class="memdesc:a2b8ff5251905927241b2f6c91802145b"><td class="mdescLeft">&#160;</td><td class="mdescRight">overload which also takes an identifying tag, which is used to group-discard resources  <br /></td></tr>
 <tr class="memitem:a6ebde5020db380e4a9afeca17ec18372" id="r_a6ebde5020db380e4a9afeca17ec18372"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6ebde5020db380e4a9afeca17ec18372">DiscardResource</a> (const Resources::ResourceId res)</td></tr>
 <tr class="memdesc:a6ebde5020db380e4a9afeca17ec18372"><td class="mdescLeft">&#160;</td><td class="mdescRight">discard resource (stream-managed)  <br /></td></tr>
 <tr class="memitem:a68ac471998d8cf1531823d48f0af8900" id="r_a68ac471998d8cf1531823d48f0af8900"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a68ac471998d8cf1531823d48f0af8900">DiscardResources</a> (const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag)</td></tr>
@@ -362,13 +362,16 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a6b5feb005fd14f1e8ee30bf2959ff6aa" name="a6b5feb005fd14f1e8ee30bf2959ff6aa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6b5feb005fd14f1e8ee30bf2959ff6aa">&#9670;&#160;</a></span>CreateResource() <span class="overload">[1/8]</span></h2>
+<a id="a2b8ff5251905927241b2f6c91802145b" name="a2b8ff5251905927241b2f6c91802145b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b8ff5251905927241b2f6c91802145b">&#9670;&#160;</a></span>CreateResource() <span class="overload">[1/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
 template&lt;class METADATA&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">Resources::ResourceId Resources::ResourceServer::CreateResource </td>
@@ -398,27 +401,30 @@ template&lt;class METADATA&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>immediate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a></td>          <td class="paramname"><span class="paramname"><em>options</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>overload which also takes an identifying tag, which is used to group-discard resources </p>
 
 </div>
 </div>
-<a id="aa07a5822c6a446ee246cf78b64e0f3ce" name="aa07a5822c6a446ee246cf78b64e0f3ce"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa07a5822c6a446ee246cf78b64e0f3ce">&#9670;&#160;</a></span>CreateResource() <span class="overload">[2/8]</span></h2>
+<a id="a6921277f8e86e418ed915df039593e5c" name="a6921277f8e86e418ed915df039593e5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6921277f8e86e418ed915df039593e5c">&#9670;&#160;</a></span>CreateResource() <span class="overload">[2/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
 template&lt;class METADATA&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">Resources::ResourceId Resources::ResourceServer::CreateResource </td>
@@ -443,22 +449,22 @@ template&lt;class METADATA&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>immediate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a></td>          <td class="paramname"><span class="paramname"><em>options</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>create a new resource (stream-managed), which will be loaded at some later point, if not already loaded </p>
 
 </div>
 </div>
-<a id="ac28c4ba2cc5c0ae88fc1f3e07b33c389" name="ac28c4ba2cc5c0ae88fc1f3e07b33c389"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac28c4ba2cc5c0ae88fc1f3e07b33c389">&#9670;&#160;</a></span>CreateResource() <span class="overload">[3/8]</span></h2>
+<a id="adc04791d842b7b7752823e7385769c77" name="adc04791d842b7b7752823e7385769c77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc04791d842b7b7752823e7385769c77">&#9670;&#160;</a></span>CreateResource() <span class="overload">[3/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -489,12 +495,7 @@ template&lt;class METADATA&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>immediate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a></td>          <td class="paramname"><span class="paramname"><em>options</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -508,8 +509,8 @@ template&lt;class METADATA&gt; </div>
 
 </div>
 </div>
-<a id="ae72a3230402e40de8f8f4192fe9b5c78" name="ae72a3230402e40de8f8f4192fe9b5c78"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae72a3230402e40de8f8f4192fe9b5c78">&#9670;&#160;</a></span>CreateResource() <span class="overload">[4/8]</span></h2>
+<a id="aecf37357617076766847443a4f88e829" name="aecf37357617076766847443a4f88e829"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecf37357617076766847443a4f88e829">&#9670;&#160;</a></span>CreateResource() <span class="overload">[4/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -535,12 +536,7 @@ template&lt;class METADATA&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>immediate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a></td>          <td class="paramname"><span class="paramname"><em>options</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -554,8 +550,8 @@ template&lt;class METADATA&gt; </div>
 
 </div>
 </div>
-<a id="abf35fad8b3fc502eb3dc85c37e53eeb1" name="abf35fad8b3fc502eb3dc85c37e53eeb1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abf35fad8b3fc502eb3dc85c37e53eeb1">&#9670;&#160;</a></span>CreateResource() <span class="overload">[5/8]</span></h2>
+<a id="aca02225dae788e2d834eebd720527dd1" name="aca02225dae788e2d834eebd720527dd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca02225dae788e2d834eebd720527dd1">&#9670;&#160;</a></span>CreateResource() <span class="overload">[5/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -593,12 +589,7 @@ template&lt;class METADATA&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>immediate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a></td>          <td class="paramname"><span class="paramname"><em>options</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -612,8 +603,8 @@ template&lt;class METADATA&gt; </div>
 
 </div>
 </div>
-<a id="aeda512f8750bbf25d98b385d255f0eff" name="aeda512f8750bbf25d98b385d255f0eff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeda512f8750bbf25d98b385d255f0eff">&#9670;&#160;</a></span>CreateResource() <span class="overload">[6/8]</span></h2>
+<a id="ac3e90c98369dd669394f45c0cf94295e" name="ac3e90c98369dd669394f45c0cf94295e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3e90c98369dd669394f45c0cf94295e">&#9670;&#160;</a></span>CreateResource() <span class="overload">[6/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -646,12 +637,7 @@ template&lt;class METADATA&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>immediate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a></td>          <td class="paramname"><span class="paramname"><em>options</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -665,8 +651,8 @@ template&lt;class METADATA&gt; </div>
 
 </div>
 </div>
-<a id="a56c66138ad94b38de0f017d4cef94c71" name="a56c66138ad94b38de0f017d4cef94c71"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a56c66138ad94b38de0f017d4cef94c71">&#9670;&#160;</a></span>CreateResource() <span class="overload">[7/8]</span></h2>
+<a id="ab1dc341f58ba534aa081289d77a55f7b" name="ab1dc341f58ba534aa081289d77a55f7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1dc341f58ba534aa081289d77a55f7b">&#9670;&#160;</a></span>CreateResource() <span class="overload">[7/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -697,12 +683,7 @@ template&lt;class METADATA&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>immediate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a></td>          <td class="paramname"><span class="paramname"><em>options</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -717,8 +698,8 @@ template&lt;class METADATA&gt; </div>
 
 </div>
 </div>
-<a id="a32d3748ad720fb329401ae9fa4fe4142" name="a32d3748ad720fb329401ae9fa4fe4142"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a32d3748ad720fb329401ae9fa4fe4142">&#9670;&#160;</a></span>CreateResource() <span class="overload">[8/8]</span></h2>
+<a id="a77596f85b5b310a7d8dfc1122f63e361" name="a77596f85b5b310a7d8dfc1122f63e361"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77596f85b5b310a7d8dfc1122f63e361">&#9670;&#160;</a></span>CreateResource() <span class="overload">[8/8]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -744,12 +725,7 @@ template&lt;class METADATA&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>immediate</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a></td>          <td class="paramname"><span class="paramname"><em>options</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
