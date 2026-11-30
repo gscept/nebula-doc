@@ -29,5 +29,6 @@ var class_nebula_1_1_mathf =
     [ "Pi", "class_nebula_1_1_mathf.html#a50bede05b8a7bd4e89f62b0b51a452e5", null ],
     [ "PiOver2", "class_nebula_1_1_mathf.html#abea1a9dafd07a9d465ec23683f8ab8e3", null ],
     [ "PiOver4", "class_nebula_1_1_mathf.html#aff76c01910108e753b9c275e1adf364e", null ],
+    [ "Tiny", "class_nebula_1_1_mathf.html#a2e9c7a40df754226409632585fda307d", null ],
     [ "TwoPi", "class_nebula_1_1_mathf.html#abe743304451002b225b45e53149d1124", null ]
 ];

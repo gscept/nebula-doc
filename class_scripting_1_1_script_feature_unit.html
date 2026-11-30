@@ -127,6 +127,8 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:aa16089cc306618dc7fc8c0422deb5a0d" id="r_aa16089cc306618dc7fc8c0422deb5a0d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa16089cc306618dc7fc8c0422deb5a0d">SetScriptAssembly</a> (<a class="el" href="class_i_o_1_1_u_r_i.html">IO::URI</a> const &amp;path)</td></tr>
 <tr class="memdesc:aa16089cc306618dc7fc8c0422deb5a0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">call this before attaching the feature unit  <br /></td></tr>
 <tr class="memitem:ab7b1a9c462fa08f169e97a3e87be94e3" id="r_ab7b1a9c462fa08f169e97a3e87be94e3"><td class="memItemLeft"><a class="el" href="struct_scripting_1_1_assembly_id.html">Scripting::AssemblyId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab7b1a9c462fa08f169e97a3e87be94e3">GetAssemblyId</a> () const</td></tr>
+<tr class="memitem:a7fd1b77f476fa5776d4a45d6dacb98d1" id="r_a7fd1b77f476fa5776d4a45d6dacb98d1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7fd1b77f476fa5776d4a45d6dacb98d1">OnAttach</a> () override</td></tr>
+<tr class="memdesc:a7fd1b77f476fa5776d4a45d6dacb98d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">called from GameServer::AttachGameFeature()  <br /></td></tr>
 <tr class="memitem:aaf2483af29e81f8c1829807c0786d2cf" id="r_aaf2483af29e81f8c1829807c0786d2cf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf2483af29e81f8c1829807c0786d2cf">OnActivate</a> () override</td></tr>
 <tr class="memdesc:aaf2483af29e81f8c1829807c0786d2cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">called after GameServer::AttachGameFeature()  <br /></td></tr>
 <tr class="memitem:acace73780d608cac55bd3ad27009816c" id="r_acace73780d608cac55bd3ad27009816c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acace73780d608cac55bd3ad27009816c">OnDeactivate</a> () override</td></tr>
@@ -147,6 +149,7 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:a9b48a5c07eab72962ccb32cdb910394f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entity deletion is deferred, and the game server runs ManageEntities() before <a class="el" href="#a9b48a5c07eab72962ccb32cdb910394f" title="Entity deletion is deferred, and the game server runs ManageEntities() before OnDecay(),...">OnDecay()</a>, so this is the point where the managed side can drop entities that no longer exist natively.  <br /></td></tr>
 <tr class="memitem:ac46e11768acaa3102905992fde9521ca" id="r_ac46e11768acaa3102905992fde9521ca"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ac46e11768acaa3102905992fde9521ca">OnRenderDebug</a> ()</td></tr>
 <tr class="memdesc:ac46e11768acaa3102905992fde9521ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">called when game debug visualization is on  <br /></td></tr>
+<tr class="memitem:ac217c327b9515b7425591fc45340a89d" id="r_ac217c327b9515b7425591fc45340a89d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac217c327b9515b7425591fc45340a89d">OnPhysicsFrame</a> ()</td></tr>
 <tr class="memitem:a5b7663de74b960367ea2280cda7a02e1" id="r_a5b7663de74b960367ea2280cda7a02e1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5b7663de74b960367ea2280cda7a02e1">RegisterWorld</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world)</td></tr>
 <tr class="memdesc:a5b7663de74b960367ea2280cda7a02e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a world with the managed mirror.  <br /></td></tr>
 <tr class="memitem:af825ab0a4605592536a20bdb3e15c647" id="r_af825ab0a4605592536a20bdb3e15c647"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af825ab0a4605592536a20bdb3e15c647">OnEntityCreated</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
@@ -172,6 +175,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a1b59494cfa944b0d0d8122f4bcf6dd2c" id="r_a1b59494cfa944b0d0d8122f4bcf6dd2c"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1b59494cfa944b0d0d8122f4bcf6dd2c">exitEntry</a></td></tr>
 <tr class="memitem:a6f8193d7b782112d7c9fff8e637af04e" id="r_a6f8193d7b782112d7c9fff8e637af04e"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6f8193d7b782112d7c9fff8e637af04e">beginFrameEntry</a></td></tr>
 <tr class="memitem:afb60dca3e3112e1a52602ecddcc13fce" id="r_afb60dca3e3112e1a52602ecddcc13fce"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#afb60dca3e3112e1a52602ecddcc13fce">frameEntry</a></td></tr>
+<tr class="memitem:a670ff8338a10a0879047481fb6275299" id="r_a670ff8338a10a0879047481fb6275299"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a670ff8338a10a0879047481fb6275299">physicsFrameEntry</a></td></tr>
 <tr class="memitem:adcec3eb6366e0b1f4c6248539db100f8" id="r_adcec3eb6366e0b1f4c6248539db100f8"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#adcec3eb6366e0b1f4c6248539db100f8">endFrameEntry</a></td></tr>
 <tr class="memitem:acd0a7061cdfb991bad4dcab8b7a05535" id="r_acd0a7061cdfb991bad4dcab8b7a05535"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#acd0a7061cdfb991bad4dcab8b7a05535">reloadEntry</a></td></tr>
 <tr class="memitem:a3e867cacc936efab48e04619713c24bf" id="r_a3e867cacc936efab48e04619713c24bf"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3e867cacc936efab48e04619713c24bf">flushEntityCreateQueueEntry</a></td></tr>
@@ -299,6 +303,35 @@ Additional Inherited Members</h2></td></tr>
 <p>Use this method for one-time initializations of the FeatureUnit. </p>
 
 <p>Reimplemented from <a class="el" href="class_game_1_1_feature_unit.html#a803834c8e7c016ca70bcf047564ed8e1">Game::FeatureUnit</a>.</p>
+
+</div>
+</div>
+<a id="a7fd1b77f476fa5776d4a45d6dacb98d1" name="a7fd1b77f476fa5776d4a45d6dacb98d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fd1b77f476fa5776d4a45d6dacb98d1">&#9670;&#160;</a></span>OnAttach()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scripting::ScriptFeatureUnit::OnAttach </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>called from GameServer::AttachGameFeature() </p>
+
+<p>Reimplemented from <a class="el" href="class_game_1_1_feature_unit.html#a38c927dfe3c44d0c723829b5a81d9cff">Game::FeatureUnit</a>.</p>
 
 </div>
 </div>
@@ -485,6 +518,31 @@ Additional Inherited Members</h2></td></tr>
 <p>Override this method if your FeatureUnit has any work to do before the physics subsystem is triggered. </p>
 
 <p>Reimplemented from <a class="el" href="class_game_1_1_feature_unit.html#a42c706e0933cbf15e66f1fab53c5d5df">Game::FeatureUnit</a>.</p>
+
+</div>
+</div>
+<a id="ac217c327b9515b7425591fc45340a89d" name="ac217c327b9515b7425591fc45340a89d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac217c327b9515b7425591fc45340a89d">&#9670;&#160;</a></span>OnPhysicsFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scripting::ScriptFeatureUnit::OnPhysicsFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -989,6 +1047,28 @@ Additional Inherited Members</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_util_1_1_string.html">Util::String</a> Scripting::ScriptFeatureUnit::mainEntry</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a670ff8338a10a0879047481fb6275299" name="a670ff8338a10a0879047481fb6275299"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a670ff8338a10a0879047481fb6275299">&#9670;&#160;</a></span>physicsFrameEntry</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_string.html">Util::String</a> Scripting::ScriptFeatureUnit::physicsFrameEntry</td>
         </tr>
       </table>
   </td>

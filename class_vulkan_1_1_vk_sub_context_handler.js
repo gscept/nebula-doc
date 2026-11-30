@@ -11,7 +11,7 @@ var class_vulkan_1_1_vk_sub_context_handler =
     [ "AppendSparseBind", "class_vulkan_1_1_vk_sub_context_handler.html#a12c7a7a8a9a4aaa949fef911e9efb0c4", null ],
     [ "AppendSubmissionTimeline", "class_vulkan_1_1_vk_sub_context_handler.html#a2b2cd75274ab50831aa8e0a69347a31d", null ],
     [ "AppendSubmissionTimeline", "class_vulkan_1_1_vk_sub_context_handler.html#a9ae0eaded8ec2738e91960243f01c967", null ],
-    [ "AppendWaitSemaphore", "class_vulkan_1_1_vk_sub_context_handler.html#a0611e463493b803c3e1f2fc17ad43f03", null ],
+    [ "AppendWaitSemaphore", "class_vulkan_1_1_vk_sub_context_handler.html#a5a5e4c709140dc4726f722e1ca041148", null ],
     [ "Discard", "class_vulkan_1_1_vk_sub_context_handler.html#a45928051be690bbc2b29f22276e5d703", null ],
     [ "FlushSparseBinds", "class_vulkan_1_1_vk_sub_context_handler.html#ab08a607d6ff7d7efacedf999f739fed4", null ],
     [ "FlushSubmissions", "class_vulkan_1_1_vk_sub_context_handler.html#a4aea8ffb9de88cc9069aba4aab90a45c", null ],

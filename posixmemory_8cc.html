@@ -141,6 +141,16 @@ Functions</h2></td></tr>
 <tr class="memdesc:a110a5118acd3eee17e00fca299b0451a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replacement global delete[] operator.  <br /></td></tr>
 <tr class="memitem:a70b5e660aaf712baf06087c2dbad3cae" id="r_a70b5e660aaf712baf06087c2dbad3cae"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a70b5e660aaf712baf06087c2dbad3cae">operator delete[]</a> (void *p, size_t size) noexcept</td></tr>
 <tr class="memdesc:a70b5e660aaf712baf06087c2dbad3cae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sized global delete[] operator.  <br /></td></tr>
+<tr class="memitem:a82f7ccb45201371cc21068b36f1f6473" id="r_a82f7ccb45201371cc21068b36f1f6473"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a82f7ccb45201371cc21068b36f1f6473">operator delete</a> (void *p, std::align_val_t) noexcept</td></tr>
+<tr class="memdesc:a82f7ccb45201371cc21068b36f1f6473"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aligned and nothrow global delete operators.  <br /></td></tr>
+<tr class="memitem:a5ebff36bbd9eae1235570137bc8783fe" id="r_a5ebff36bbd9eae1235570137bc8783fe"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5ebff36bbd9eae1235570137bc8783fe">operator delete</a> (void *p, size_t, std::align_val_t) noexcept</td></tr>
+<tr class="memitem:a473db4d90615727c6651d3b010649da4" id="r_a473db4d90615727c6651d3b010649da4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a473db4d90615727c6651d3b010649da4">operator delete</a> (void *p, const std::nothrow_t &amp;) noexcept</td></tr>
+<tr class="memitem:a2e9053f2d18c0b4276c8b8c3a3fd3afc" id="r_a2e9053f2d18c0b4276c8b8c3a3fd3afc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2e9053f2d18c0b4276c8b8c3a3fd3afc">operator delete</a> (void *p, std::align_val_t, const std::nothrow_t &amp;) noexcept</td></tr>
+<tr class="memitem:a983aed92d1c540a8b88417916e628c6e" id="r_a983aed92d1c540a8b88417916e628c6e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a983aed92d1c540a8b88417916e628c6e">operator delete[]</a> (void *p, std::align_val_t) noexcept</td></tr>
+<tr class="memdesc:a983aed92d1c540a8b88417916e628c6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aligned and nothrow global delete[] operators, see above.  <br /></td></tr>
+<tr class="memitem:a51f90132a4f3a7f2a6693aa1efe73923" id="r_a51f90132a4f3a7f2a6693aa1efe73923"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a51f90132a4f3a7f2a6693aa1efe73923">operator delete[]</a> (void *p, size_t, std::align_val_t) noexcept</td></tr>
+<tr class="memitem:a683e9588d202e2b392682bd06edc7d65" id="r_a683e9588d202e2b392682bd06edc7d65"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a683e9588d202e2b392682bd06edc7d65">operator delete[]</a> (void *p, const std::nothrow_t &amp;) noexcept</td></tr>
+<tr class="memitem:ab96cd2b58336c3e7424603e388ff6491" id="r_ab96cd2b58336c3e7424603e388ff6491"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab96cd2b58336c3e7424603e388ff6491">operator delete[]</a> (void *p, std::align_val_t, const std::nothrow_t &amp;) noexcept</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -148,7 +158,7 @@ Variables</h2></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a7988d271b794871cc241b736a115251a" name="a7988d271b794871cc241b736a115251a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7988d271b794871cc241b736a115251a">&#9670;&#160;</a></span>operator delete() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7988d271b794871cc241b736a115251a">&#9670;&#160;</a></span>operator delete() <span class="overload">[1/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -174,8 +184,37 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a473db4d90615727c6651d3b010649da4" name="a473db4d90615727c6651d3b010649da4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a473db4d90615727c6651d3b010649da4">&#9670;&#160;</a></span>operator delete() <span class="overload">[2/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void operator delete </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::nothrow_t &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ab03107bb14ed6fadd7b70084c70138d4" name="ab03107bb14ed6fadd7b70084c70138d4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab03107bb14ed6fadd7b70084c70138d4">&#9670;&#160;</a></span>operator delete() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab03107bb14ed6fadd7b70084c70138d4">&#9670;&#160;</a></span>operator delete() <span class="overload">[3/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -206,8 +245,108 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a5ebff36bbd9eae1235570137bc8783fe" name="a5ebff36bbd9eae1235570137bc8783fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ebff36bbd9eae1235570137bc8783fe">&#9670;&#160;</a></span>operator delete() <span class="overload">[4/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void operator delete </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::align_val_t</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a82f7ccb45201371cc21068b36f1f6473" name="a82f7ccb45201371cc21068b36f1f6473"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82f7ccb45201371cc21068b36f1f6473">&#9670;&#160;</a></span>operator delete() <span class="overload">[5/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void operator delete </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::align_val_t</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Aligned and nothrow global delete operators. </p>
+<p>Every new operator above is replaced, so every delete operator has to be too. Otherwise memory from <a class="el" href="namespace_memory.html#a302b8099d0bbcc9bccfd578814e5b4f3" title="Allocate a block of memory from one of the global heaps.">Memory::Alloc</a> is released by the C++ runtime's own delete. </p>
+
+</div>
+</div>
+<a id="a2e9053f2d18c0b4276c8b8c3a3fd3afc" name="a2e9053f2d18c0b4276c8b8c3a3fd3afc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e9053f2d18c0b4276c8b8c3a3fd3afc">&#9670;&#160;</a></span>operator delete() <span class="overload">[6/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void operator delete </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::align_val_t</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::nothrow_t &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a110a5118acd3eee17e00fca299b0451a" name="a110a5118acd3eee17e00fca299b0451a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a110a5118acd3eee17e00fca299b0451a">&#9670;&#160;</a></span>operator delete[]() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a110a5118acd3eee17e00fca299b0451a">&#9670;&#160;</a></span>operator delete[]() <span class="overload">[1/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -233,8 +372,37 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a683e9588d202e2b392682bd06edc7d65" name="a683e9588d202e2b392682bd06edc7d65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a683e9588d202e2b392682bd06edc7d65">&#9670;&#160;</a></span>operator delete[]() <span class="overload">[2/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void operator delete[] </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::nothrow_t &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a70b5e660aaf712baf06087c2dbad3cae" name="a70b5e660aaf712baf06087c2dbad3cae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a70b5e660aaf712baf06087c2dbad3cae">&#9670;&#160;</a></span>operator delete[]() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a70b5e660aaf712baf06087c2dbad3cae">&#9670;&#160;</a></span>operator delete[]() <span class="overload">[3/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -262,6 +430,105 @@ Variables</h2></td></tr>
 
 <p>Sized global delete[] operator. </p>
 <p>See the sized delete operator above. </p>
+
+</div>
+</div>
+<a id="a51f90132a4f3a7f2a6693aa1efe73923" name="a51f90132a4f3a7f2a6693aa1efe73923"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51f90132a4f3a7f2a6693aa1efe73923">&#9670;&#160;</a></span>operator delete[]() <span class="overload">[4/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void operator delete[] </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::align_val_t</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a983aed92d1c540a8b88417916e628c6e" name="a983aed92d1c540a8b88417916e628c6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a983aed92d1c540a8b88417916e628c6e">&#9670;&#160;</a></span>operator delete[]() <span class="overload">[5/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void operator delete[] </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::align_val_t</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Aligned and nothrow global delete[] operators, see above. </p>
+
+</div>
+</div>
+<a id="ab96cd2b58336c3e7424603e388ff6491" name="ab96cd2b58336c3e7424603e388ff6491"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab96cd2b58336c3e7424603e388ff6491">&#9670;&#160;</a></span>operator delete[]() <span class="overload">[6/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void operator delete[] </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::align_val_t</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::nothrow_t &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>

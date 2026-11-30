@@ -123,12 +123,15 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('imguicontext_8
 <code>#include &quot;<a class="el" href="imguiinputhandler_8h_source.html">imguiinputhandler.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="arenaallocator_8h_source.html">memory/arenaallocator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="framecode_8h_source.html">frame/framecode.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="delegate_8h_source.html">util/delegate.h</a>&quot;</code><br />
 <code>#include &quot;imgui.h&quot;</code><br />
 </div>
 <p><a href="imguicontext_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:Dynui_3A_3AImGuiWindowHandle" id="r_Dynui_3A_3AImGuiWindowHandle"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_dynui_1_1_im_gui_window_handle.html">Dynui::ImGuiWindowHandle</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The platform side of a secondary ImGui viewport.  <a href="struct_dynui_1_1_im_gui_window_handle.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Dynui_3A_3AImguiTextureId" id="r_Dynui_3A_3AImguiTextureId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_dynui_1_1_imgui_texture_id.html">Dynui::ImguiTextureId</a></td></tr>
 <tr class="memitem:Dynui_3A_3AImguiContext" id="r_Dynui_3A_3AImguiContext"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_dynui_1_1_imgui_context.html">Dynui::ImguiContext</a></td></tr>
 </table><table class="memberdecls">
@@ -155,6 +158,11 @@ Functions</h2></td></tr>
 <tr class="memdesc:a907a2c62f5ed135270a642cece5b3e71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function for toggle buttons.  <br /></td></tr>
 <tr class="memitem:a71cd5265c6b094f64f39620d73cd8005" id="r_a71cd5265c6b094f64f39620d73cd8005"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_dynui.html#a71cd5265c6b094f64f39620d73cd8005">Dynui::ImGuiSpinner</a> (const char *label, float radius=10.0f, float thickness=3.0f)</td></tr>
 <tr class="memdesc:a71cd5265c6b094f64f39620d73cd8005"><td class="mdescLeft">&#160;</td><td class="mdescRight">Helper function to produce a spinner.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a2f2ff2d71ea768d7fb3bd618199d50f5" id="r_a2f2ff2d71ea768d7fb3bd618199d50f5"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="namespace_dynui.html#a2f2ff2d71ea768d7fb3bd618199d50f5">Dynui::ImGuiWindowEchoFrames</a> = 3</td></tr>
+<tr class="memdesc:a2f2ff2d71ea768d7fb3bd618199d50f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">how many frames after ImGui moved or resized a window its own change can still come back  <br /></td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Macro Definition Documentation</h2>
 <a id="adf4d73301961430d50d7edd96f92ce38" name="adf4d73301961430d50d7edd96f92ce38"></a>

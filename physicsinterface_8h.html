@@ -145,6 +145,8 @@ Classes</h2></td></tr>
 <tr class="memitem:Physics_3A_3AShapeId" id="r_Physics_3A_3AShapeId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_shape_id.html">Physics::ShapeId</a></td></tr>
 <tr class="memitem:Physics_3A_3AActor" id="r_Physics_3A_3AActor"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_actor.html">Physics::Actor</a></td></tr>
 <tr class="memitem:Physics_3A_3AShape" id="r_Physics_3A_3AShape"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_shape.html">Physics::Shape</a></td></tr>
+<tr class="memitem:Physics_3A_3ACharacterHitEvent" id="r_Physics_3A_3ACharacterHitEvent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_character_hit_event.html">Physics::CharacterHitEvent</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shape a character controller hit during its move.  <a href="struct_physics_1_1_character_hit_event.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Physics_3A_3ACharacter" id="r_Physics_3A_3ACharacter"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_character.html">Physics::Character</a></td></tr>
 <tr class="memitem:Physics_3A_3AConstraint" id="r_Physics_3A_3AConstraint"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_constraint.html">Physics::Constraint</a></td></tr>
 <tr class="memitem:Physics_3A_3AAggregate" id="r_Physics_3A_3AAggregate"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_aggregate.html">Physics::Aggregate</a></td></tr>
@@ -167,6 +169,8 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:a069b2bc96207046ed3fc8d45f7e7a912" id="r_a069b2bc96207046ed3fc8d45f7e7a912"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespace_physics.html#a069b2bc96207046ed3fc8d45f7e7a912">Physics::CharacterCollision</a> = <a class="el" href="class_util_1_1_bit_field.html">Util::BitField</a>&lt;<a class="el" href="namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1a91c47bab0930a83b7f984bd4f3117aee">CharacterCollisionBitsMax</a>&gt;</td></tr>
+<tr class="memitem:aa2a64234e062a608f68d7bc9a42c9afb" id="r_aa2a64234e062a608f68d7bc9a42c9afb"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespace_physics.html#aa2a64234e062a608f68d7bc9a42c9afb">Physics::AxisLock</a> = <a class="el" href="class_util_1_1_bit_field.html">Util::BitField</a>&lt;16&gt;</td></tr>
+<tr class="memitem:a2473d1dfc1ed953e54e46c790f190f46" id="r_a2473d1dfc1ed953e54e46c790f190f46"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespace_physics.html#a2473d1dfc1ed953e54e46c790f190f46">Physics::CharacterHitCallbackType</a> = void (*) (const <a class="el" href="struct_physics_1_1_character_hit_event.html">CharacterHitEvent</a>&amp;)</td></tr>
 <tr class="memitem:ac4be4935a750e3efb636ec09c8724869" id="r_ac4be4935a750e3efb636ec09c8724869"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespace_physics.html#ac4be4935a750e3efb636ec09c8724869">Physics::UpdateFunctionType</a> = void (*) (const <a class="el" href="struct_physics_1_1_actor.html">Actor</a>&amp;)</td></tr>
 <tr class="memitem:aec146a67924686f56d93c0b669414d1d" id="r_aec146a67924686f56d93c0b669414d1d"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespace_physics.html#aec146a67924686f56d93c0b669414d1d">Physics::EventCallbackType</a> = void (*) (const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_physics_1_1_contact_event.html">ContactEvent</a>&gt;&amp;)</td></tr>
 </table><table class="memberdecls">
@@ -180,6 +184,17 @@ Enumerations</h2></td></tr>
 , <a class="el" href="namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1a5df615c99dec2bc5ee65b93899df7b73">Physics::Up</a> = 1
 , <a class="el" href="namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1af5260d31d0a3d55a6a748b0af0fe1ff5">Physics::Down</a> = 2
 , <a class="el" href="namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1a91c47bab0930a83b7f984bd4f3117aee">Physics::CharacterCollisionBitsMax</a>
+ }</td></tr>
+<tr class="memitem:a8db8be7fdd39313ca20993c03a6429ba" id="r_a8db8be7fdd39313ca20993c03a6429ba"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespace_physics.html#a8db8be7fdd39313ca20993c03a6429ba">Physics::AxisLockBits</a> { <br />
+&#160;&#160;<a class="el" href="namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baab1635cb56ad8122a4dc5566f15d8292a">Physics::LockLinearX</a> = 0
+, <a class="el" href="namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baad680c87f9b7dfb7673b1ad671b8ed20a">Physics::LockLinearY</a> = 1
+, <a class="el" href="namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baa4983783903aedef670eeca3d69023c4a">Physics::LockLinearZ</a> = 2
+, <a class="el" href="namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baa52f066f5277ae09c55855ad48e659f7f">Physics::LockAngularX</a> = 3
+, <br />
+&#160;&#160;<a class="el" href="namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baa945a56234e438d8941f5412a06352423">Physics::LockAngularY</a> = 4
+, <a class="el" href="namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baafef7e8b1465b6c41a6292bd1645e22c2">Physics::LockAngularZ</a> = 5
+, <a class="el" href="namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baaec021cce27929791d148486ca7f4a576">Physics::AxisLockBitsMax</a>
+<br />
  }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>

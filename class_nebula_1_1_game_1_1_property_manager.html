@@ -113,7 +113,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_nebula_1
   <div class="headertitle"><div class="title">Nebula.Game.PropertyManager Class Reference<span class="mlabels"><span class="mlabel sealed">sealed</span></span></div></div>
 </div><!--header-->
 <div class="contents">
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>The property manager. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a19da68e82405c8e9a4e29dd3dc70ea84" id="r_a19da68e82405c8e9a4e29dd3dc70ea84"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a19da68e82405c8e9a4e29dd3dc70ea84">RegisterProperty</a> (<a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a> property)</td></tr>
@@ -125,6 +127,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a4589271ba8382b0fa10487e32ae0baed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls all eventlistener properties that has subscribed to the OnFixedFrame event, once for every fixed step their time source has available this frame.  <br /></td></tr>
 <tr class="memitem:a38186524571118564c171f567e1ec59f" id="r_a38186524571118564c171f567e1ec59f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a38186524571118564c171f567e1ec59f">OnFrame</a> ()</td></tr>
 <tr class="memdesc:a38186524571118564c171f567e1ec59f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls all eventlistener properties that has subscribed to the OnFrame event.  <br /></td></tr>
+<tr class="memitem:a8ff590bff50e5dfe98563e367148b44f" id="r_a8ff590bff50e5dfe98563e367148b44f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8ff590bff50e5dfe98563e367148b44f">OnPhysicsFrame</a> ()</td></tr>
+<tr class="memdesc:a8ff590bff50e5dfe98563e367148b44f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls all eventlistener properties that has subscribed to the OnPhysicsFrame event, once for every step the physics time source has available this frame.  <br /></td></tr>
 <tr class="memitem:ac85340bb5d157b6344608fac44b5c312" id="r_ac85340bb5d157b6344608fac44b5c312"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac85340bb5d157b6344608fac44b5c312">OnEndFrame</a> ()</td></tr>
 <tr class="memdesc:ac85340bb5d157b6344608fac44b5c312"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calls all eventlistener properties that has subscribed to the OnEndFrame event.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -147,7 +151,7 @@ Static Private Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a3fb6a4f70a3bb87f8d2ec837dacf5046" id="r_a3fb6a4f70a3bb87f8d2ec837dacf5046"><td class="memItemLeft">readonly List&lt; <a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a> &gt;[]&#160;</td><td class="memItemRight"><a class="el" href="#a3fb6a4f70a3bb87f8d2ec837dacf5046">eventListeners</a> = new List&lt;<a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a>&gt;[(int)<a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9faca38e2fb0fe2c043bc63beb75198b78e">Nebula.Game.FrameEvent.NumEvents</a>]</td></tr>
+<tr class="memitem:a3fb6a4f70a3bb87f8d2ec837dacf5046" id="r_a3fb6a4f70a3bb87f8d2ec837dacf5046"><td class="memItemLeft">readonly <a class="el" href="class_util_1_1_list.html">List</a>&lt; <a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a> &gt;[]&#160;</td><td class="memItemRight"><a class="el" href="#a3fb6a4f70a3bb87f8d2ec837dacf5046">eventListeners</a> = new <a class="el" href="class_util_1_1_list.html">List</a>&lt;<a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a>&gt;[(int)<a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9faca38e2fb0fe2c043bc63beb75198b78e">Nebula.Game.FrameEvent.NumEvents</a>]</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Static Private Attributes</h2></td></tr>
@@ -338,6 +342,34 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a8ff590bff50e5dfe98563e367148b44f" name="a8ff590bff50e5dfe98563e367148b44f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ff590bff50e5dfe98563e367148b44f">&#9670;&#160;</a></span>OnPhysicsFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Game.PropertyManager.OnPhysicsFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Calls all eventlistener properties that has subscribed to the OnPhysicsFrame event, once for every step the physics time source has available this frame. </p>
+<p>This is called from a callback inside the physics frame event, after the step has been fetched, which is the point where the physics engine allows a body to be read. The managed frame events run before the frame pipeline, so a property that reads a body from OnFrame sees the previous step, and a property that wants this frame's has to come through here. </p>
+
+</div>
+</div>
 <a id="a19da68e82405c8e9a4e29dd3dc70ea84" name="a19da68e82405c8e9a4e29dd3dc70ea84"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a19da68e82405c8e9a4e29dd3dc70ea84">&#9670;&#160;</a></span>RegisterProperty()</h2>
 
@@ -403,7 +435,7 @@ Static Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">readonly List&lt;<a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a>&gt; [] Nebula.Game.PropertyManager.eventListeners = new List&lt;<a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a>&gt;[(int)<a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9faca38e2fb0fe2c043bc63beb75198b78e">Nebula.Game.FrameEvent.NumEvents</a>]</td>
+          <td class="memname">readonly <a class="el" href="class_util_1_1_list.html">List</a>&lt;<a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a>&gt; [] Nebula.Game.PropertyManager.eventListeners = new <a class="el" href="class_util_1_1_list.html">List</a>&lt;<a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a>&gt;[(int)<a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9faca38e2fb0fe2c043bc63beb75198b78e">Nebula.Game.FrameEvent.NumEvents</a>]</td>
         </tr>
       </table>
   </td>

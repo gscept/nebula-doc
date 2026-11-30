@@ -275,6 +275,8 @@ Friends</h2></td></tr>
 <tr class="memdesc:a8fe35532d4a6959fac3f323b004695de"><td class="mdescLeft">&#160;</td><td class="mdescRight">window close func  <br /></td></tr>
 <tr class="memitem:a964ce8d3c343ebe4a6a40cf18e89ad49" id="r_a964ce8d3c343ebe4a6a40cf18e89ad49"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a964ce8d3c343ebe4a6a40cf18e89ad49">FocusFunc</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &amp;id, int focus)</td></tr>
 <tr class="memdesc:a964ce8d3c343ebe4a6a40cf18e89ad49"><td class="mdescLeft">&#160;</td><td class="mdescRight">window focus  <br /></td></tr>
+<tr class="memitem:af1d21d4cab2ed9ef1e050eca0f6a78bd" id="r_af1d21d4cab2ed9ef1e050eca0f6a78bd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af1d21d4cab2ed9ef1e050eca0f6a78bd">FlushFocusLoss</a> ()</td></tr>
+<tr class="memdesc:af1d21d4cab2ed9ef1e050eca0f6a78bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tell the focus loss that no other window of the app took back while polling.  <br /></td></tr>
 <tr class="memitem:afaf3698d197000af66660c4a7fc25e3a" id="r_afaf3698d197000af66660c4a7fc25e3a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afaf3698d197000af66660c4a7fc25e3a">ResizeFunc</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &amp;id, int width, int height)</td></tr>
 <tr class="memdesc:afaf3698d197000af66660c4a7fc25e3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">window resize  <br /></td></tr>
 <tr class="memitem:afcc62b022bdfbc28afa3c769cfe85353" id="r_afcc62b022bdfbc28afa3c769cfe85353"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afcc62b022bdfbc28afa3c769cfe85353">MoveFunc</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &amp;id, int x, int y)</td></tr>
@@ -775,6 +777,34 @@ Friends</h2></td></tr>
 </div><div class="memdoc">
 
 <p>File drop callback. </p>
+
+</div>
+</div>
+<a id="af1d21d4cab2ed9ef1e050eca0f6a78bd" name="af1d21d4cab2ed9ef1e050eca0f6a78bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1d21d4cab2ed9ef1e050eca0f6a78bd">&#9670;&#160;</a></span>FlushFocusLoss</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FlushFocusLoss </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tell the focus loss that no other window of the app took back while polling. </p>
+<p>tell a focus loss that happened while polling, unless another window of the app took the focus </p>
 
 </div>
 </div>

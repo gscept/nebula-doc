@@ -38,7 +38,7 @@ var searchData=
   ['querydirectorychanges_35',['QueryDirectoryChanges',['../win32filewatcher_8cc.html#a54fa88c54610c00205055e8dc679c575',1,'win32filewatcher.cc']]],
   ['querydoubleattribute_36',['QueryDoubleAttribute',['../class_ti_xml_element.html#ae04bad29ddb281a7e6c662b3882e9928',1,'TiXmlElement']]],
   ['querydoublevalue_37',['QueryDoubleValue',['../class_ti_xml_attribute.html#a6fa41b710c1b79de37a97004aa600c06',1,'TiXmlAttribute']]],
-  ['queryfilter_38',['QueryFilter',['../struct_navigation_feature_1_1_query_filter.html',1,'NavigationFeature']]],
+  ['queryfilter_38',['QueryFilter',['../struct_navigation_feature_1_1_query_filter.html',1,'NavigationFeature::QueryFilter'],['../struct_physics_1_1_query_filter.html',1,'Physics::QueryFilter']]],
   ['queryfloatattribute_39',['QueryFloatAttribute',['../class_ti_xml_element.html#a5591929834178699b4561ab6ab460068',1,'TiXmlElement']]],
   ['queryfreecount_40',['queryFreeCount',['../struct_vulkan_1_1_graphics_device_state_1_1_queries.html#ae2fe25a630479b6ea7189e9073697059',1,'Vulkan::GraphicsDeviceState::Queries']]],
   ['queryintattribute_41',['QueryIntAttribute',['../class_ti_xml_element.html#a5c0f739e0f6f5905a201364532e54a60',1,'TiXmlElement']]],

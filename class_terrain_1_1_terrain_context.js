@@ -15,6 +15,7 @@ var class_terrain_1_1_terrain_context =
     [ "CullPatches", "class_terrain_1_1_terrain_context.html#ab81f4dc07a2935adb91f07f8b87d9958", null ],
     [ "Dealloc", "class_terrain_1_1_terrain_context.html#a2538441cfad244dc8d661f4d55c898ac", null ],
     [ "DestroyBiome", "class_terrain_1_1_terrain_context.html#a12a21deb674f6b05043ab4cb55bbbe11", null ],
+    [ "DestroyTerrain", "class_terrain_1_1_terrain_context.html#a60c7635e68520bd20856c00948843c04", null ],
     [ "Discard", "class_terrain_1_1_terrain_context.html#a3a6523b8b6c523ad5392d47a2c048a12", null ],
     [ "GetHeightBounds", "class_terrain_1_1_terrain_context.html#ac4c482a734d250db7c7b6f1061e55b4d", null ],
     [ "GetHeightMap", "class_terrain_1_1_terrain_context.html#a9785080ca126a9064bbf1abf8bd08c50", null ],

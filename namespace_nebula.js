@@ -1,6 +1,7 @@
 var namespace_nebula =
 [
     [ "Game", "namespace_nebula_1_1_game.html", "namespace_nebula_1_1_game" ],
+    [ "Ui", "namespace_nebula_1_1_ui.html", "namespace_nebula_1_1_ui" ],
     [ "BoundingBox", "struct_nebula_1_1_bounding_box.html", "struct_nebula_1_1_bounding_box" ],
     [ "BoundingFrustum", "class_nebula_1_1_bounding_frustum.html", "class_nebula_1_1_bounding_frustum" ],
     [ "BoundingSphere", "struct_nebula_1_1_bounding_sphere.html", "struct_nebula_1_1_bounding_sphere" ],
@@ -8,6 +9,7 @@ var namespace_nebula =
     [ "Debug", "class_nebula_1_1_debug.html", "class_nebula_1_1_debug" ],
     [ "DrawSurface", "class_nebula_1_1_draw_surface.html", "class_nebula_1_1_draw_surface" ],
     [ "ExportTypeAttribute", "class_nebula_1_1_export_type_attribute.html", null ],
+    [ "FaultReporter", "class_nebula_1_1_fault_reporter.html", "class_nebula_1_1_fault_reporter" ],
     [ "GamePluginContext", "class_nebula_1_1_game_plugin_context.html", "class_nebula_1_1_game_plugin_context" ],
     [ "HotReload", "class_nebula_1_1_hot_reload.html", "class_nebula_1_1_hot_reload" ],
     [ "HotReloadFactoryAttribute", "class_nebula_1_1_hot_reload_factory_attribute.html", "class_nebula_1_1_hot_reload_factory_attribute" ],
@@ -17,6 +19,7 @@ var namespace_nebula =
     [ "IHotReloadManaged", "interface_nebula_1_1_i_hot_reload_managed.html", "interface_nebula_1_1_i_hot_reload_managed" ],
     [ "Mathf", "class_nebula_1_1_mathf.html", "class_nebula_1_1_mathf" ],
     [ "Matrix", "struct_nebula_1_1_matrix.html", "struct_nebula_1_1_matrix" ],
+    [ "MemoryProfile", "class_nebula_1_1_memory_profile.html", "class_nebula_1_1_memory_profile" ],
     [ "NebulaGamePluginAttribute", "class_nebula_1_1_nebula_game_plugin_attribute.html", "class_nebula_1_1_nebula_game_plugin_attribute" ],
     [ "NoHotReloadAttribute", "class_nebula_1_1_no_hot_reload_attribute.html", null ],
     [ "Plane", "struct_nebula_1_1_plane.html", "struct_nebula_1_1_plane" ],

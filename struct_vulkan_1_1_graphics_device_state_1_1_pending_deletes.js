@@ -9,7 +9,7 @@ var struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes =
     [ "pipelines", "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a83cac1e6b9690a412786242d01c76ffb", null ],
     [ "resourceTables", "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a7a8706b1c76c099c5a16b4372b7d6df2", null ],
     [ "semaphores", "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a44ef54924d8ff3fe79bc8d9f57400aa2", null ],
-    [ "swapchains", "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a93865656a67d77215e964c79cd05d94e", null ],
+    [ "swapchains", "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#ab1f4c1e59c273800809e4e665995e70e", null ],
     [ "textures", "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a03dd6b7f723ed1fafd527ada284dbcae", null ],
     [ "textureViews", "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a22239a4b6046f428d0bb76ef8c1ba59d", null ]
 ];

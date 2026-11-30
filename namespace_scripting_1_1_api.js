@@ -1,8 +1,15 @@
 var namespace_scripting_1_1_api =
 [
+    [ "ActionStateEntry", "struct_scripting_1_1_api_1_1_action_state_entry.html", "struct_scripting_1_1_api_1_1_action_state_entry" ],
     [ "InputSnapshot", "struct_scripting_1_1_api_1_1_input_snapshot.html", "struct_scripting_1_1_api_1_1_input_snapshot" ],
     [ "KeyWords", "struct_scripting_1_1_api_1_1_key_words.html", "struct_scripting_1_1_api_1_1_key_words" ],
     [ "TimeSourceSnapshot", "struct_scripting_1_1_api_1_1_time_source_snapshot.html", "struct_scripting_1_1_api_1_1_time_source_snapshot" ],
+    [ "ActionLoad", "namespace_scripting_1_1_api.html#a2dba2cf8924d8efd98d079885e842d8f", null ],
+    [ "ActionMaxActions", "namespace_scripting_1_1_api.html#a099c7305d692ebf5f6f170dd0d9581f5", null ],
+    [ "ActionMaxPlayers", "namespace_scripting_1_1_api.html#a08d4bac51dedceb783001d3c5e1bbf63", null ],
+    [ "ActionResolve", "namespace_scripting_1_1_api.html#aca7ff1efe52bf3e8a885d03100dffce1", null ],
+    [ "ActionSave", "namespace_scripting_1_1_api.html#a7406cf1f87934eb30835f4aca464e3b0", null ],
+    [ "ActionSync", "namespace_scripting_1_1_api.html#a3c4ddaddda5ad807e48f2c67c3c843e2", null ],
     [ "ComponentGetData", "namespace_scripting_1_1_api.html#a3016420c8e45f373f958f6c6be3ebbc5", null ],
     [ "ComponentGetId", "namespace_scripting_1_1_api.html#ad1c7a241f123fa83b81b69805f4e8b0d", null ],
     [ "ComponentGetIdUtf8", "namespace_scripting_1_1_api.html#a00b56f1f3a8d896cfb81773621d1c1fd", null ],

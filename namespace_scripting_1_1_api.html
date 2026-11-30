@@ -116,6 +116,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_scri
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:ActionStateEntry" id="r_ActionStateEntry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_scripting_1_1_api_1_1_action_state_entry.html">ActionStateEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The action state as C# reads it.  <a href="struct_scripting_1_1_api_1_1_action_state_entry.html#details">More...</a><br /></td></tr>
 <tr class="memitem:InputSnapshot" id="r_InputSnapshot"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_scripting_1_1_api_1_1_input_snapshot.html">InputSnapshot</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The layout the managed input mirror is built from.  <a href="struct_scripting_1_1_api_1_1_input_snapshot.html#details">More...</a><br /></td></tr>
 <tr class="memitem:KeyWords" id="r_KeyWords"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_scripting_1_1_api_1_1_key_words.html">KeyWords</a></td></tr>
@@ -156,8 +158,149 @@ Functions</h2></td></tr>
 <tr class="memdesc:a1137a4b25d3f867b1549ec09b4ff9f82"><td class="mdescLeft">&#160;</td><td class="mdescRight">The state is read as it stands when the call is made, which is why the managed side calls this at the beginning of its frame and not anywhere else.  <br /></td></tr>
 <tr class="memitem:a7d04ba43e356f0bca80114cbc4a56917" id="r_a7d04ba43e356f0bca80114cbc4a56917"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a7d04ba43e356f0bca80114cbc4a56917">InputCharInput</a> (char *outBuffer, int outLen)</td></tr>
 <tr class="memdesc:a7d04ba43e356f0bca80114cbc4a56917"><td class="mdescLeft">&#160;</td><td class="mdescRight">The text the keyboard produced during this frame, as utf8 into the buffer C# owns.  <br /></td></tr>
+<tr class="memitem:a3c4ddaddda5ad807e48f2c67c3c843e2" id="r_a3c4ddaddda5ad807e48f2c67c3c843e2"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a3c4ddaddda5ad807e48f2c67c3c843e2">ActionSync</a> (void *stateBuffer, int stateSize, void *lastPlayerBuffer, int lastPlayerSize)</td></tr>
+<tr class="memdesc:a3c4ddaddda5ad807e48f2c67c3c843e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy this frame's action state into the buffers C# owns.  <br /></td></tr>
+<tr class="memitem:aca7ff1efe52bf3e8a885d03100dffce1" id="r_aca7ff1efe52bf3e8a885d03100dffce1"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aca7ff1efe52bf3e8a885d03100dffce1">ActionResolve</a> (const char *name)</td></tr>
+<tr class="memdesc:aca7ff1efe52bf3e8a885d03100dffce1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The id a name refers to, or -1 when the map does not have it.  <br /></td></tr>
+<tr class="memitem:a099c7305d692ebf5f6f170dd0d9581f5" id="r_a099c7305d692ebf5f6f170dd0d9581f5"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a099c7305d692ebf5f6f170dd0d9581f5">ActionMaxActions</a> ()</td></tr>
+<tr class="memdesc:a099c7305d692ebf5f6f170dd0d9581f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The size of the mirror on both sides.  <br /></td></tr>
+<tr class="memitem:a08d4bac51dedceb783001d3c5e1bbf63" id="r_a08d4bac51dedceb783001d3c5e1bbf63"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a08d4bac51dedceb783001d3c5e1bbf63">ActionMaxPlayers</a> ()</td></tr>
+<tr class="memitem:a2dba2cf8924d8efd98d079885e842d8f" id="r_a2dba2cf8924d8efd98d079885e842d8f"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a2dba2cf8924d8efd98d079885e842d8f">ActionLoad</a> ()</td></tr>
+<tr class="memdesc:a2dba2cf8924d8efd98d079885e842d8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read the definitions and then the player's file over them.  <br /></td></tr>
+<tr class="memitem:a7406cf1f87934eb30835f4aca464e3b0" id="r_a7406cf1f87934eb30835f4aca464e3b0"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a7406cf1f87934eb30835f4aca464e3b0">ActionSave</a> ()</td></tr>
+<tr class="memdesc:a7406cf1f87934eb30835f4aca464e3b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write every action as it is now, to the player's file.  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a2dba2cf8924d8efd98d079885e842d8f" name="a2dba2cf8924d8efd98d079885e842d8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2dba2cf8924d8efd98d079885e842d8f">&#9670;&#160;</a></span>ActionLoad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::ActionLoad </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Read the definitions and then the player's file over them. </p>
+<p>Returns 1 when a file was read. An id C# kept is still the same action afterwards, because a reload only adds actions at the end </p>
+
+</div>
+</div>
+<a id="a099c7305d692ebf5f6f170dd0d9581f5" name="a099c7305d692ebf5f6f170dd0d9581f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a099c7305d692ebf5f6f170dd0d9581f5">&#9670;&#160;</a></span>ActionMaxActions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::ActionMaxActions </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The size of the mirror on both sides. </p>
+
+</div>
+</div>
+<a id="a08d4bac51dedceb783001d3c5e1bbf63" name="a08d4bac51dedceb783001d3c5e1bbf63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08d4bac51dedceb783001d3c5e1bbf63">&#9670;&#160;</a></span>ActionMaxPlayers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::ActionMaxPlayers </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aca7ff1efe52bf3e8a885d03100dffce1" name="aca7ff1efe52bf3e8a885d03100dffce1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca7ff1efe52bf3e8a885d03100dffce1">&#9670;&#160;</a></span>ActionResolve()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::ActionResolve </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The id a name refers to, or -1 when the map does not have it. </p>
+
+</div>
+</div>
+<a id="a7406cf1f87934eb30835f4aca464e3b0" name="a7406cf1f87934eb30835f4aca464e3b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7406cf1f87934eb30835f4aca464e3b0">&#9670;&#160;</a></span>ActionSave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::ActionSave </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Write every action as it is now, to the player's file. </p>
+<p>The definitions file is never written. Returns 1 when the file was written </p>
+
+</div>
+</div>
+<a id="a3c4ddaddda5ad807e48f2c67c3c843e2" name="a3c4ddaddda5ad807e48f2c67c3c843e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c4ddaddda5ad807e48f2c67c3c843e2">&#9670;&#160;</a></span>ActionSync()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::ActionSync </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>stateBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>stateSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>lastPlayerBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>lastPlayerSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copy this frame's action state into the buffers C# owns. </p>
+<p>Only the actions the map has are written, and the rest of the block stays cleared, which is what a read on an action the map does not have answers with.</p>
+<p>Write the entries in the same order the mirror indexes them: player block by player block. </p>
+
+</div>
+</div>
 <a id="a3016420c8e45f373f958f6c6be3ebbc5" name="a3016420c8e45f373f958f6c6be3ebbc5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3016420c8e45f373f958f6c6be3ebbc5">&#9670;&#160;</a></span>ComponentGetData()</h2>
 

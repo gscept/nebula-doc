@@ -46,6 +46,7 @@ var namespace_game =
     [ "ProcessorJobContext", "struct_game_1_1_processor_job_context.html", "struct_game_1_1_processor_job_context" ],
     [ "ProcessorJobInput", "struct_game_1_1_processor_job_input.html", "struct_game_1_1_processor_job_input" ],
     [ "Scale", "struct_game_1_1_scale.html", "struct_game_1_1_scale" ],
+    [ "TextRef", "struct_game_1_1_text_ref.html", "struct_game_1_1_text_ref" ],
     [ "TimeManager", "class_game_1_1_time_manager.html", "class_game_1_1_time_manager" ],
     [ "TimeSource", "struct_game_1_1_time_source.html", "struct_game_1_1_time_source" ],
     [ "TimeSourceCreateInfo", "struct_game_1_1_time_source_create_info.html", "struct_game_1_1_time_source_create_info" ],

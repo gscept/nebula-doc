@@ -5,6 +5,7 @@ var struct_nebula_1_1_game_1_1_input_1_1_snapshot =
     [ "keys0", "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#acec14b9890e5f710fc6c9ff15f131e51", null ],
     [ "keys1", "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a6e2b5917d2713d0db611e925e616613f", null ],
     [ "keys2", "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a685b0c08f71d88f73ae3237827c9f325", null ],
+    [ "mods", "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a328a4f000b4d03d65448045916146ff7", null ],
     [ "mouseCaptured", "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a7812dd903d247ff7da6b9212fbd33241", null ],
     [ "mouseDoubleClicked", "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a28591727f1e05bdffe31eb95d2ef831d", null ],
     [ "mouseDown", "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#afeab7ab1bc6bb6c2487788a4d8e64efc", null ],

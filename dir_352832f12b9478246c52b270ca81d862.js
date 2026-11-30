@@ -15,6 +15,8 @@ var dir_352832f12b9478246c52b270ca81d862 =
     [ "geometry.h", "geometry_8h.html", "geometry_8h" ],
     [ "physxstate.cc", "physxstate_8cc.html", "physxstate_8cc" ],
     [ "physxstate.h", "physxstate_8h.html", "physxstate_8h" ],
+    [ "scenequery.cc", "scenequery_8cc.html", "scenequery_8cc" ],
+    [ "scenequery.h", "scenequery_8h.html", "scenequery_8h" ],
     [ "streamactorpool.cc", "streamactorpool_8cc.html", "streamactorpool_8cc" ],
     [ "streamactorpool.h", "streamactorpool_8h.html", "streamactorpool_8h" ],
     [ "utils.h", "utils_8h.html", "utils_8h" ],

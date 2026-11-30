@@ -1,6 +1,7 @@
 var globalconstants_8cc =
 [
     [ "Graphics::AllocateGlobalConstants", "namespace_graphics.html#a8e63bcb086482ce918c6360ccc648fce", null ],
+    [ "Graphics::CommitPendingTickTables", "namespace_graphics.html#ac8e6ca9469d94bbebf1c94ea438c1c08", null ],
     [ "Graphics::CreateGlobalConstants", "namespace_graphics.html#ace4e8d13cd64bd3061d3fa3e3d45757c", null ],
     [ "Graphics::DestroyGlobalConstants", "namespace_graphics.html#abfaaf601521367e20816530a221653ed", null ],
     [ "Graphics::FlushUpdates", "namespace_graphics.html#ad1770ae0ad7fcee7974da629b13ed4e6", null ],

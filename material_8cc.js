@@ -11,9 +11,12 @@ var material_8cc =
     [ "Materials::MaterialGetName", "namespace_materials.html#ad80d347e4e720b28b740a252affdd4d0", null ],
     [ "Materials::MaterialGetSortCode", "namespace_materials.html#a4dfe854e4796687cc5a291a12868b5b3", null ],
     [ "Materials::MaterialGetTemplate", "namespace_materials.html#a2220fd4e7f564dd8662930bd99562e1a", null ],
+    [ "Materials::MaterialGetVersion", "namespace_materials.html#aa8b18e3563c1a91083f65f6c2c9845c7", null ],
     [ "Materials::MaterialInstanceAllocate", "namespace_materials.html#ad6f9588f549b15565214244d0f1b455a", null ],
     [ "Materials::MaterialInstanceApply", "namespace_materials.html#a2b6a746471186914c029e3ad70df1726", null ],
     [ "Materials::MaterialInstanceBufferSize", "namespace_materials.html#a782f97123eb6c0a452b3f9ad0c655415", null ],
+    [ "Materials::MaterialReleaseTemplate", "namespace_materials.html#a908863d5f75ddd9424bb265d00ae27ef", null ],
+    [ "Materials::MaterialReloadTemplate", "namespace_materials.html#a09573fb8403cc20a9f5e29e37b048743", null ],
     [ "Materials::MaterialSetBufferBinding", "namespace_materials.html#a96771b145c34f101920758f9f5b92d73", null ],
     [ "Materials::MaterialSetConstant", "namespace_materials.html#a28e84a54fa3a07c12ef721ffac6f8805", null ],
     [ "Materials::MaterialSetConstants", "namespace_materials.html#af963716452daacaac6a3fb6cec6ee350", null ],
@@ -22,7 +25,9 @@ var material_8cc =
     [ "Materials::MaterialSetTexture", "namespace_materials.html#ae0a8e570473e00b934a7a50afb5aa669", null ],
     [ "Materials::MaterialSetTexture", "namespace_materials.html#a41ee774b3eddbf0afba5c25f3a58b34f", null ],
     [ "Materials::MaterialSetTextureBindless", "namespace_materials.html#a5a744cfae975fcee6c91bfb2ad6f56b2", null ],
+    [ "Materials::MaterialSetupTemplate", "namespace_materials.html#a3f84b9522c1667a704441607ab1de9df", null ],
     [ "Materials::materialAllocator", "namespace_materials.html#a941d0277ca29f53a5d76edc5375112a1", null ],
     [ "Materials::materialInstanceAllocator", "namespace_materials.html#ab86483cfc9215ac57a30f8e352ff0a9c", null ],
-    [ "Materials::materialTextureLoadSection", "namespace_materials.html#a5b0fbbbe44634e36f8d3da6a2f12f7ac", null ]
+    [ "Materials::materialTextureLoadSection", "namespace_materials.html#a5b0fbbbe44634e36f8d3da6a2f12f7ac", null ],
+    [ "Materials::materialVersionCounter", "namespace_materials.html#a40abc4e1903fcea32298b088920f7aeb", null ]
 ];

@@ -118,13 +118,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_win32_1_
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a9c4d2f2d2960454ec93ac456b7fd9520" id="r_a9c4d2f2d2960454ec93ac456b7fd9520"><td class="memItemLeft">static const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9c4d2f2d2960454ec93ac456b7fd9520">GenerateStackTrace</a> ()</td></tr>
-<tr class="memdesc:a9c4d2f2d2960454ec93ac456b7fd9520"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a stack trace string  <br /></td></tr>
-<tr class="memitem:a32ae0fcb04b25e31795e72227f2ea685" id="r_a32ae0fcb04b25e31795e72227f2ea685"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a32ae0fcb04b25e31795e72227f2ea685">PrintStackTrace</a> (int skip=3)</td></tr>
+<tr class="memitem:ac7cc6835f63f829257005a0e7e44fcd2" id="r_ac7cc6835f63f829257005a0e7e44fcd2"><td class="memItemLeft">static const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac7cc6835f63f829257005a0e7e44fcd2">GenerateStackTrace</a> ()</td></tr>
+<tr class="memdesc:ac7cc6835f63f829257005a0e7e44fcd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a stack trace, one line per frame starting at the caller, also written straight to stderr  <br /></td></tr>
+<tr class="memitem:a6621089e85baf46fc57e7ed5f013aec1" id="r_a6621089e85baf46fc57e7ed5f013aec1"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6621089e85baf46fc57e7ed5f013aec1">PrintStackTrace</a> (int skip=0)</td></tr>
+<tr class="memdesc:a6621089e85baf46fc57e7ed5f013aec1"><td class="mdescLeft">&#160;</td><td class="mdescRight">print the stack trace with n_printf, leaving out the caller's first skip frames  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a9c4d2f2d2960454ec93ac456b7fd9520" name="a9c4d2f2d2960454ec93ac456b7fd9520"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9c4d2f2d2960454ec93ac456b7fd9520">&#9670;&#160;</a></span>GenerateStackTrace()</h2>
+<a id="ac7cc6835f63f829257005a0e7e44fcd2" name="ac7cc6835f63f829257005a0e7e44fcd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7cc6835f63f829257005a0e7e44fcd2">&#9670;&#160;</a></span>GenerateStackTrace()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146,12 +147,12 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>create a stack trace string </p>
+<p>create a stack trace, one line per frame starting at the caller, also written straight to stderr </p>
 
 </div>
 </div>
-<a id="a32ae0fcb04b25e31795e72227f2ea685" name="a32ae0fcb04b25e31795e72227f2ea685"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a32ae0fcb04b25e31795e72227f2ea685">&#9670;&#160;</a></span>PrintStackTrace()</h2>
+<a id="a6621089e85baf46fc57e7ed5f013aec1" name="a6621089e85baf46fc57e7ed5f013aec1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6621089e85baf46fc57e7ed5f013aec1">&#9670;&#160;</a></span>PrintStackTrace()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -162,7 +163,7 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Win32::Win32StackTrace::PrintStackTrace </td>
           <td>(</td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>skip</em></span><span class="paramdefsep"> = </span><span class="paramdefval">3</span></td><td>)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>skip</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -173,11 +174,12 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>print the stack trace with n_printf, leaving out the caller's first skip frames </p>
+
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following files:<ul>
+<hr/>The documentation for this class was generated from the following file:<ul>
 <li>/github/workspace/code/foundation/debug/win32/<a class="el" href="win32stacktrace_8h_source.html">win32stacktrace.h</a></li>
-<li>/github/workspace/code/foundation/debug/win32/<a class="el" href="win32stacktrace_8cc.html">win32stacktrace.cc</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

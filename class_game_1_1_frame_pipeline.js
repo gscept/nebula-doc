@@ -6,6 +6,7 @@ var class_game_1_1_frame_pipeline =
     [ "Begin", "class_game_1_1_frame_pipeline.html#a4ebed92cd910f3e549d48e5b067fd71e", null ],
     [ "CacheTable", "class_game_1_1_frame_pipeline.html#aa6a53107b91b61293fa8152289b042a1", null ],
     [ "End", "class_game_1_1_frame_pipeline.html#acc040926906a37ea7086b48f17e46cbc", null ],
+    [ "FindFrameEvent", "class_game_1_1_frame_pipeline.html#a4a226681fe6edc162682c3ed8bc505a9", null ],
     [ "GetFrameEvent", "class_game_1_1_frame_pipeline.html#aa78f1936cc89134d602a34388ae9cfd4", null ],
     [ "GetFrameEvents", "class_game_1_1_frame_pipeline.html#a36408fb47b2103b7b6ed7697eb73edd3", null ],
     [ "IsRunningAsync", "class_game_1_1_frame_pipeline.html#a8647e79ed72802c8794c74ed0e494906", null ],

@@ -136,6 +136,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:afccb087db69bdb4d77d00e7774feefe7" id="r_afccb087db69bdb4d77d00e7774feefe7"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#afccb087db69bdb4d77d00e7774feefe7">meshVertexAttributeOffsets</a> [MAX_MESH_INFOS]</td></tr>
 <tr class="memitem:ad4d450f7d6a893d287e299423b2adc92" id="r_ad4d450f7d6a893d287e299423b2adc92"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad4d450f7d6a893d287e299423b2adc92">meshIndexOffsets</a> [MAX_MESH_INFOS]</td></tr>
 <tr class="memitem:a6174ce97d836b2be352e9ef495ed5fab" id="r_a6174ce97d836b2be352e9ef495ed5fab"><td class="memItemLeft"><a class="el" href="struct_vegetation_1_1_shader_set.html">ShaderSet</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6174ce97d836b2be352e9ef495ed5fab">shaderSet</a> [MAX_MESH_INFOS]</td></tr>
+<tr class="memitem:aeafbdf0aa58f2ef4c9dc4bf6197c365c" id="r_aeafbdf0aa58f2ef4c9dc4bf6197c365c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aeafbdf0aa58f2ef4c9dc4bf6197c365c">live</a> = false</td></tr>
+<tr class="memdesc:aeafbdf0aa58f2ef4c9dc4bf6197c365c"><td class="mdescLeft">&#160;</td><td class="mdescRight">true from Setup until the entity is deregistered.  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a0e82f18ec6ec0e924c38651734c27afc" name="a0e82f18ec6ec0e924c38651734c27afc"></a>
@@ -177,6 +179,23 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="aeafbdf0aa58f2ef4c9dc4bf6197c365c" name="aeafbdf0aa58f2ef4c9dc4bf6197c365c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeafbdf0aa58f2ef4c9dc4bf6197c365c">&#9670;&#160;</a></span>live</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Vegetation::VegetationContext::VegetationInstanceInfo::live = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true from Setup until the entity is deregistered. </p>
+<p>A slot the allocator keeps for reuse is not live, and the frame's passes skip it </p>
 
 </div>
 </div>

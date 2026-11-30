@@ -3,6 +3,7 @@ var struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info =
     [ "argumentsTable", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#a0e82f18ec6ec0e924c38651734c27afc", null ],
     [ "drawCountBuffer", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#abfe760e2fdb444b724b92937ed2e9a7d", null ],
     [ "heightMap", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#a390a63f1daa9d3abae800c0d38af9a84", null ],
+    [ "live", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#aeafbdf0aa58f2ef4c9dc4bf6197c365c", null ],
     [ "maxHeight", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#ac94db4050fef124a8137b11e2ddff2ab", null ],
     [ "meshArgumentsBuffer", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#ab1be16d0ac9dd73bf0df95e1e543b419", null ],
     [ "meshDrawCallsBuffer", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#a574849ae9fec7bf2c552e3245a8ec355", null ],

@@ -11,7 +11,7 @@ var searchData=
   ['queries_8',['Queries',['../struct_vulkan_1_1_graphics_device_state_1_1_queries.html',1,'Vulkan::GraphicsDeviceState']]],
   ['querybundle_9',['QueryBundle',['../struct_vulkan_1_1_query_bundle.html',1,'Vulkan']]],
   ['querychunk_10',['QueryChunk',['../struct_vulkan_1_1_query_bundle_1_1_query_chunk.html',1,'Vulkan::QueryBundle']]],
-  ['queryfilter_11',['QueryFilter',['../struct_navigation_feature_1_1_query_filter.html',1,'NavigationFeature']]],
+  ['queryfilter_11',['QueryFilter',['../struct_navigation_feature_1_1_query_filter.html',1,'NavigationFeature::QueryFilter'],['../struct_physics_1_1_query_filter.html',1,'Physics::QueryFilter']]],
   ['querystate_12',['QueryState',['../struct_vulkan_1_1_query_bundle_1_1_query_state.html',1,'Vulkan::QueryBundle']]],
   ['queue_13',['Queue',['../class_util_1_1_queue.html',1,'Util']]],
   ['queue_3c_20coregraphics_3a_3adisplayevent_20_3e_14',['Queue&lt; CoreGraphics::DisplayEvent &gt;',['../class_util_1_1_queue.html',1,'Util']]],

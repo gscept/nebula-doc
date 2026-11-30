@@ -115,6 +115,38 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_game
 <div class="contents">
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p><a class="el" href="class_game_1_1_editor_state.html">Game::EditorState</a>. </p>
+<pre class="fragment">@file rmlui/rmluidatabinding.h
+
+Binds game components to RmlUi data models.
+
+A bound component shows up in the data model as a struct variable whose
+members are the component's fields, read from and written to the entity
+in place. With a binding named "stats" for a component with a float field
+"health":
+
+    &lt;div data-model="hud"&gt;{{ stats.health }}&lt;/div&gt;
+    &lt;input type="range" data-value="stats.health"/&gt;
+
+Supported field types: bool, the integer types, float, double, vec2/3/4,
+point, vector, quat (members x, y, z, w), int2 (x, y), color (r, g, b, a),
+string, stringatom, resource and entity (read only, the entity id).
+Other field types (arrays, enums, custom types) read as empty and log a
+warning when the component is first bound.
+
+The component is looked up through the world every time it is read, so the
+binding follows the entity when it moves between tables. Reading a binding
+whose entity is gone, or no longer has the component, asserts: point it at
+another entity with SetBindingEntity, or unbind the model, before that
+happens. Bound variables are marked dirty every frame, so views pick up
+changes the game makes. Writes from the UI go straight into the component.
+
+Usage:
+
+    Rml::DataModelConstructor model = RmlUi::RmlUiContext::GetContext()-&gt;CreateDataModel("hud");
+    RmlUi::BindComponent&lt;Game::PlayerStats&gt;("hud", "stats", world, player);
+</pre><p> bind everything before loading documents that use the model <a class="el" href="class_rml_ui_1_1_rml_ui_context.html#aac6077cbf858b89f5eac32f317c5d737" title="load a document (rml) into the context, it is hidden until Show() is called on it">RmlUi::RmlUiContext::LoadDocument</a>("data:ui/hud.rml")-&gt;Show();</p>
+<p>before removing the model <a class="el" href="namespace_rml_ui.html#a395458fcbb7eaad7ac4ec97555faccae" title="release the bindings of a data model, call before removing the model from the context">RmlUi::UnbindComponents</a>("hud"); <a class="el" href="class_rml_ui_1_1_rml_ui_context.html#a08301c625e1ac71bf2d9ab469f55f222" title="get the RmlUi context, for data models, events and direct element access">RmlUi::RmlUiContext::GetContext()</a>-&gt;RemoveDataModel("hud");</p>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file</dd></dl>
 <p>A state singleton that keeps track of the state of the level editor.</p>
 <dl class="section note"><dt>Note</dt><dd>Though the editor is an external library, we still need to keep track of the editors state from the game layer in some way, which is why this exists.</dd></dl>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2024 Individual contributors, see AUTHORS file </dd></dl>
@@ -177,6 +209,8 @@ Classes</h2></td></tr>
 <tr class="memitem:ProcessorJobInput" id="r_ProcessorJobInput"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_game_1_1_processor_job_input.html">ProcessorJobInput</a></td></tr>
 <tr class="memitem:Scale" id="r_Scale"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_game_1_1_scale.html">Scale</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A component that stores the scale of an entity.  <a href="struct_game_1_1_scale.html#details">More...</a><br /></td></tr>
+<tr class="memitem:TextRef" id="r_TextRef"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_game_1_1_text_ref.html">TextRef</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One entity reference a text names: the path the extension names its field by, and the guid the text carries for the target.  <a href="struct_game_1_1_text_ref.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TimeManager" id="r_TimeManager"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_game_1_1_time_manager.html">TimeManager</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_core_1_1_singleton.html" title="Implements a system specific Singleton.">Singleton</a> object which manages all <a class="el" href="struct_game_1_1_time_source.html" title="An object that keeps track of running time and frame time (delta time).">Game::TimeSource</a> objects.  <a href="class_game_1_1_time_manager.html#details">More...</a><br /></td></tr>
 <tr class="memitem:TimeSource" id="r_TimeSource"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_game_1_1_time_source.html">TimeSource</a></td></tr>

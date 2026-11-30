@@ -1,7 +1,7 @@
 var searchData=
 [
   ['editorstate_0',['EditorState',['../class_game_1_1_editor_state.html',1,'Game']]],
-  ['element_1',['Element',['../struct_util_1_1_priority_array_1_1_element.html',1,'Util::PriorityArray']]],
+  ['element_1',['Element',['../class_nebula_1_1_ui_1_1_element.html',1,'Nebula.Ui.Element'],['../struct_util_1_1_priority_array_1_1_element.html',1,'Util::PriorityArray&lt; TYPE &gt;::Element']]],
   ['embeddedmemorystream_2',['EmbeddedMemoryStream',['../class_i_o_1_1_embedded_memory_stream.html',1,'IO']]],
   ['emitterattrs_3',['EmitterAttrs',['../class_particles_1_1_emitter_attrs.html',1,'Particles']]],
   ['emittermesh_4',['EmitterMesh',['../class_particles_1_1_emitter_mesh.html',1,'Particles']]],
@@ -19,14 +19,16 @@ var searchData=
   ['envelopesamplebuffer_16',['EnvelopeSampleBuffer',['../class_particles_1_1_envelope_sample_buffer.html',1,'Particles']]],
   ['environment_17',['Environment',['../class_system_1_1_environment.html',1,'']]],
   ['environmentcontext_18',['EnvironmentContext',['../class_graphics_1_1_environment_context.html',1,'Graphics']]],
-  ['errorcallback_19',['ErrorCallback',['../class_physics_1_1_error_callback.html',1,'Physics']]],
-  ['event_20',['Event',['../struct_models_1_1_take_1_1_clip_1_1_event.html',1,'Models::Take::Clip::Event'],['../class_threading_1_1_event.html',1,'Event']]],
-  ['eventcreateinfo_21',['EventCreateInfo',['../struct_core_graphics_1_1_event_create_info.html',1,'CoreGraphics']]],
-  ['eventhandlerdata_22',['EventHandlerData',['../struct_i_o_1_1_event_handler_data.html',1,'IO']]],
-  ['eventid_23',['EventId',['../struct_core_graphics_1_1_event_id.html',1,'CoreGraphics']]],
-  ['eventwithmanualreset_24',['EventWithManualReset',['../class_threading_1_1_event_with_manual_reset.html',1,'Threading']]],
-  ['excelxmlreader_25',['ExcelXmlReader',['../class_i_o_1_1_excel_xml_reader.html',1,'IO']]],
-  ['exithandler_26',['ExitHandler',['../class_core_1_1_exit_handler.html',1,'Core']]],
-  ['exporttypeattribute_27',['ExportTypeAttribute',['../class_nebula_1_1_export_type_attribute.html',1,'Nebula']]],
-  ['extrapolator_28',['Extrapolator',['../class_math_1_1_extrapolator.html',1,'Math']]]
+  ['environmentpanel_19',['EnvironmentPanel',['../class_graphics_feature_1_1_environment_panel.html',1,'']]],
+  ['errorcallback_20',['ErrorCallback',['../class_physics_1_1_error_callback.html',1,'Physics']]],
+  ['event_21',['Event',['../struct_models_1_1_take_1_1_clip_1_1_event.html',1,'Models::Take::Clip::Event'],['../class_threading_1_1_event.html',1,'Event']]],
+  ['eventcreateinfo_22',['EventCreateInfo',['../struct_core_graphics_1_1_event_create_info.html',1,'CoreGraphics']]],
+  ['eventhandlerdata_23',['EventHandlerData',['../struct_i_o_1_1_event_handler_data.html',1,'IO']]],
+  ['eventid_24',['EventId',['../struct_core_graphics_1_1_event_id.html',1,'CoreGraphics']]],
+  ['eventlistener_25',['EventListener',['../class_nebula_1_1_ui_1_1_event_listener.html',1,'Nebula::Ui']]],
+  ['eventwithmanualreset_26',['EventWithManualReset',['../class_threading_1_1_event_with_manual_reset.html',1,'Threading']]],
+  ['excelxmlreader_27',['ExcelXmlReader',['../class_i_o_1_1_excel_xml_reader.html',1,'IO']]],
+  ['exithandler_28',['ExitHandler',['../class_core_1_1_exit_handler.html',1,'Core']]],
+  ['exporttypeattribute_29',['ExportTypeAttribute',['../class_nebula_1_1_export_type_attribute.html',1,'Nebula']]],
+  ['extrapolator_30',['Extrapolator',['../class_math_1_1_extrapolator.html',1,'Math']]]
 ];

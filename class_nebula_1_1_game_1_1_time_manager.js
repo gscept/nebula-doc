@@ -15,5 +15,6 @@ var class_nebula_1_1_game_1_1_time_manager =
     [ "GlobalTimeFactor", "class_nebula_1_1_game_1_1_time_manager.html#a24ff8186367ea7cefe2a63cf325ec638", null ],
     [ "Input", "class_nebula_1_1_game_1_1_time_manager.html#a70dae70953fb1de9cc3cbb12009c8612", null ],
     [ "Instance", "class_nebula_1_1_game_1_1_time_manager.html#ae2412f066c24ffe21b09209ac95c6e3e", null ],
+    [ "Physics", "class_nebula_1_1_game_1_1_time_manager.html#a255bda163027bc13883eecfd25282d30", null ],
     [ "System", "class_nebula_1_1_game_1_1_time_manager.html#aa739676f8577d402a48d708ab790d501", null ]
 ];

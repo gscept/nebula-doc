@@ -12,6 +12,9 @@ var class_dynui_1_1_imgui_context =
     [ "HandleInput", "class_dynui_1_1_imgui_context.html#ac792ccbe38687117c232e6f6aa5d2db6", null ],
     [ "NewFrame", "class_dynui_1_1_imgui_context.html#a7d72dd686573e48093c3d8ec1c9ce173", null ],
     [ "OnViewportResized", "class_dynui_1_1_imgui_context.html#a8f6a718a826cfd313ed067b4c1cd37be", null ],
+    [ "PresentWindow", "class_dynui_1_1_imgui_context.html#a4987dd878597e9fc4f75b14db81e3e2f", null ],
     [ "RecoverImGuiContextErrors", "class_dynui_1_1_imgui_context.html#af90a56be8d9abdd6365499d10c686f9b", null ],
-    [ "SetRectSize", "class_dynui_1_1_imgui_context.html#aa05aeab643f1f67519ff63f1734e8512", null ]
+    [ "SetKeyCallback", "class_dynui_1_1_imgui_context.html#a2a3c763ab4cad688ef6f58a16e7fd0b4", null ],
+    [ "SetRectSize", "class_dynui_1_1_imgui_context.html#aa05aeab643f1f67519ff63f1734e8512", null ],
+    [ "keyCallback", "class_dynui_1_1_imgui_context.html#af943985f89da613199043e7555e9d840", null ]
 ];

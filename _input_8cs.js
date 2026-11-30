@@ -3,6 +3,7 @@ var _input_8cs =
     [ "Nebula.Game.Input", "class_nebula_1_1_game_1_1_input.html", "class_nebula_1_1_game_1_1_input" ],
     [ "Nebula.Game.Input.KeyWords", "struct_nebula_1_1_game_1_1_input_1_1_key_words.html", "struct_nebula_1_1_game_1_1_input_1_1_key_words" ],
     [ "Nebula.Game.Input.Snapshot", "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html", "struct_nebula_1_1_game_1_1_input_1_1_snapshot" ],
+    [ "Nebula.Game.Input.ActionStateEntry", "struct_nebula_1_1_game_1_1_input_1_1_action_state_entry.html", "struct_nebula_1_1_game_1_1_input_1_1_action_state_entry" ],
     [ "Nebula.Game.Key", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80", [
       [ "Nebula.Game.Key.Back", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0557fa923dcee4d0f86b1409f5c2167f", null ],
       [ "Nebula.Game.Key.Tab", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a5c6ba25104401c9ee0650230fc6ba413", null ],
@@ -78,6 +79,7 @@ var _input_8cs =
       [ "Nebula.Game.Key.Comma", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a58be47db9455679e6a44df2eff9c9fa6", null ],
       [ "Nebula.Game.Key.Underbar", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a4a1660d5635a36c1b909d45d701aba54", null ],
       [ "Nebula.Game.Key.Period", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a1901606ea069a83dc7beea17881ef95a", null ],
+      [ "Nebula.Game.Key.Minus", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a453fb623e752c5993f65bc410fd74fe5", null ],
       [ "Nebula.Game.Key.Equality", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a890ebf2ce6beb154deb673b3af2d03d4", null ],
       [ "Nebula.Game.Key.LeftShift", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a982621712db76f723b7bb88b631dc64d", null ],
       [ "Nebula.Game.Key.RightShift", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a317d4a7487ee62605713987d4a037f83", null ],
@@ -141,6 +143,21 @@ var _input_8cs =
       [ "Nebula.Game.Key.Z", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a21c2e59531c8710156d34a3c30ac81d5", null ],
       [ "Nebula.Game.Key.NumKeyCodes", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a2e3ff85f1927526c8aed7debf8860cbb", null ],
       [ "Nebula.Game.Key.InvalidKey", "namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0011e5adf86cf2b7dbc981fa5124af1b", null ]
+    ] ],
+    [ "Nebula.Game.Modifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831", [
+      [ "Nebula.Game.Modifier.NoModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a03f9a356fcab7b6688a2fc698d71c41b", null ],
+      [ "Nebula.Game.Modifier.LeftControlModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a364489a13336aae16683cdd00e3b411a", null ],
+      [ "Nebula.Game.Modifier.RightControlModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a71fa3b18046dad92ca5f534714f2b7e7", null ],
+      [ "Nebula.Game.Modifier.LeftShiftModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a907796c377ec2a1fa06df20a3e58bd60", null ],
+      [ "Nebula.Game.Modifier.RightShiftModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831ae11f42d5a6a658c7b058b3613555b7d0", null ],
+      [ "Nebula.Game.Modifier.LeftAltModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831acdf044d670351bb19586c149b980b2ad", null ],
+      [ "Nebula.Game.Modifier.RightAltModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a1179463ede792e7dd9b7b75d340e1cd5", null ],
+      [ "Nebula.Game.Modifier.LeftSuperModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a46bd6abda159faeb97e5e5929affdbd8", null ],
+      [ "Nebula.Game.Modifier.RightSuperModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a91aa4786f6d79fdd0cb8c94e2b1f51d5", null ],
+      [ "Nebula.Game.Modifier.ControlModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831ac9a56b66fc6e5d13261b02ad173b9664", null ],
+      [ "Nebula.Game.Modifier.ShiftModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a5592f6f44f582301112b08ae0d9ae40f", null ],
+      [ "Nebula.Game.Modifier.AltModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a6a29caa75381017a69d54f7467dfa3fd", null ],
+      [ "Nebula.Game.Modifier.SuperModifier", "namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a34dad003b3cc1e66d99536f632d53132", null ]
     ] ],
     [ "Nebula.Game.MouseButton", "namespace_nebula_1_1_game.html#a89075f36fb2582c31b75419e288204cc", [
       [ "Nebula.Game.MouseButton.LeftButton", "namespace_nebula_1_1_game.html#a89075f36fb2582c31b75419e288204cca2a81c1ce439d7652d7a61d55229c8043", null ],

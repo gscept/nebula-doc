@@ -177,11 +177,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a3e83e020f823437dce656c7c2cbadfcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if entity has a specific component.  <br /></td></tr>
 <tr class="memitem:a4c9994087b0aeae9eb083e45d951208b" id="r_a4c9994087b0aeae9eb083e45d951208b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4c9994087b0aeae9eb083e45d951208b">HasComponent</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component) const</td></tr>
 <tr class="memdesc:a4c9994087b0aeae9eb083e45d951208b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if entity has a specific component. (SLOW!).  <br /></td></tr>
+<tr class="memitem:a1de9f2a7d3a4b770120fe16ee2b23033" id="r_a1de9f2a7d3a4b770120fe16ee2b23033"><td class="memItemLeft">byte *&#160;</td><td class="memItemRight"><a class="el" href="#a1de9f2a7d3a4b770120fe16ee2b23033">FindComponentData</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component) const</td></tr>
+<tr class="memdesc:a1de9f2a7d3a4b770120fe16ee2b23033"><td class="mdescLeft">&#160;</td><td class="mdescRight">The data of a component, read from the entity's table when it is there, otherwise from its chain of staged commands.  <br /></td></tr>
 <tr class="memitem:a8aefa118e0de36c4f980b7a254d4dfc9" id="r_a8aefa118e0de36c4f980b7a254d4dfc9"><td class="memTemplParams" colspan="2">template&lt;typename TYPE&gt; </td></tr>
 <tr class="memitem:a8aefa118e0de36c4f980b7a254d4dfc9 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8aefa118e0de36c4f980b7a254d4dfc9">RemoveComponent</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity)</td></tr>
 <tr class="memdesc:a8aefa118e0de36c4f980b7a254d4dfc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove a component from an entity.  <br /></td></tr>
 <tr class="memitem:a14bd60d163f5d1eb32d2c8d4cbf3cd94" id="r_a14bd60d163f5d1eb32d2c8d4cbf3cd94"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a14bd60d163f5d1eb32d2c8d4cbf3cd94">RemoveComponent</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component)</td></tr>
-<tr class="memdesc:a14bd60d163f5d1eb32d2c8d4cbf3cd94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove a component from an entity.  <br /></td></tr>
+<tr class="memdesc:a14bd60d163f5d1eb32d2c8d4cbf3cd94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove a component from an entity. Only a component which is in the entity's table.  <br /></td></tr>
 <tr class="memitem:afa0e98d578ff107a1b839b9de970cd3d" id="r_afa0e98d578ff107a1b839b9de970cd3d"><td class="memTemplParams" colspan="2">template&lt;typename TYPE&gt; </td></tr>
 <tr class="memitem:afa0e98d578ff107a1b839b9de970cd3d template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afa0e98d578ff107a1b839b9de970cd3d">SetComponent</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, TYPE const &amp;value)</td></tr>
 <tr class="memdesc:afa0e98d578ff107a1b839b9de970cd3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the value of an entitys component.  <br /></td></tr>
@@ -196,6 +198,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a1a2e1ad709816d3d420166d49f3d5c55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Query a subset of tables using a specified filter set.  <br /></td></tr>
 <tr class="memitem:a1abab5c37167d7f46afc75868d322630" id="r_a1abab5c37167d7f46afc75868d322630"><td class="memItemLeft"><a class="el" href="struct_game_1_1_component_decay_buffer.html">ComponentDecayBuffer</a> const&#160;</td><td class="memItemRight"><a class="el" href="#a1abab5c37167d7f46afc75868d322630">GetDecayBuffer</a> (<a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component)</td></tr>
 <tr class="memdesc:a1abab5c37167d7f46afc75868d322630"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a decay buffer for the given component.  <br /></td></tr>
+<tr class="memitem:a9c407bb2ffcf0f0841eb91f2a54b178d" id="r_a9c407bb2ffcf0f0841eb91f2a54b178d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9c407bb2ffcf0f0841eb91f2a54b178d">DecayComponentValue</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component)</td></tr>
+<tr class="memdesc:a9c407bb2ffcf0f0841eb91f2a54b178d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Put the value an entity's component holds into the component's decay buffer, the way removing it would, and leave the component on the entity.  <br /></td></tr>
 <tr class="memitem:a03b6a6a49a50942a9468a05bad7e4962" id="r_a03b6a6a49a50942a9468a05bad7e4962"><td class="memItemLeft"><a class="el" href="#a6ddc06be2bd9b06d55a5e06eff4e8b08">PackedLevel</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a03b6a6a49a50942a9468a05bad7e4962">PreloadLevel</a> (<a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;path)</td></tr>
 <tr class="memdesc:a03b6a6a49a50942a9468a05bad7e4962"><td class="mdescLeft">&#160;</td><td class="mdescRight">preload a level that can be instantiated  <br /></td></tr>
 <tr class="memitem:a5b69b76c704088f23364d5c2397d455b" id="r_a5b69b76c704088f23364d5c2397d455b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5b69b76c704088f23364d5c2397d455b">UnloadLevel</a> (<a class="el" href="#a6ddc06be2bd9b06d55a5e06eff4e8b08">PackedLevel</a> *level)</td></tr>
@@ -305,12 +309,20 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:a42835d6be4915c8469eb16f98cf9d4b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Migrate an array of entities within the same table to a different table.  <br /></td></tr>
 <tr class="memitem:aa7654eed4230cebbdf1e2eb87b3d289e" id="r_aa7654eed4230cebbdf1e2eb87b3d289e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa7654eed4230cebbdf1e2eb87b3d289e">DecayComponent</a> (<a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component, <a class="el" href="struct_mem_db_1_1_table_id.html">MemDb::TableId</a> tableId, <a class="el" href="struct_mem_db_1_1_column_index.html">MemDb::ColumnIndex</a> column, <a class="el" href="struct_mem_db_1_1_row_id.html">MemDb::RowId</a> instance, <a class="el" href="struct_game_1_1_entity.html">Entity</a> entity)</td></tr>
 <tr class="memdesc:aa7654eed4230cebbdf1e2eb87b3d289e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the component to the decay table and runs its decay callback.  <br /></td></tr>
+<tr class="memitem:a5280a80efb351e7d14f3f6b691c4e60e" id="r_a5280a80efb351e7d14f3f6b691c4e60e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5280a80efb351e7d14f3f6b691c4e60e">AppendToDecayBuffer</a> (<a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component, const void *value)</td></tr>
+<tr class="memdesc:a5280a80efb351e7d14f3f6b691c4e60e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies a component value to the component's decay buffer.  <br /></td></tr>
 <tr class="memitem:a0584145a147a7dd3093fcd7e489afdce" id="r_a0584145a147a7dd3093fcd7e489afdce"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0584145a147a7dd3093fcd7e489afdce">MoveInstance</a> (<a class="el" href="class_mem_db_1_1_table_1_1_partition.html">MemDb::Table::Partition</a> *partition, <a class="el" href="struct_mem_db_1_1_row_id.html">MemDb::RowId</a> from, <a class="el" href="struct_mem_db_1_1_row_id.html">MemDb::RowId</a> to)</td></tr>
 <tr class="memdesc:a0584145a147a7dd3093fcd7e489afdce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move a instance/row within a partition.  <br /></td></tr>
 <tr class="memitem:a068588c5f92f3f4d1cbbf05f39a37516" id="r_a068588c5f92f3f4d1cbbf05f39a37516"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a068588c5f92f3f4d1cbbf05f39a37516">AddStagedComponentsToEntity</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, <a class="el" href="struct_game_1_1_world_1_1_add_staged_component_command.html">AddStagedComponentCommand</a> *cmds, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> numCmds)</td></tr>
 <tr class="memdesc:a068588c5f92f3f4d1cbbf05f39a37516"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds all components in cmds to entity.  <br /></td></tr>
 <tr class="memitem:a8759f206c3af05bf2fbd597338dcb18b" id="r_a8759f206c3af05bf2fbd597338dcb18b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8759f206c3af05bf2fbd597338dcb18b">RemoveComponentsFromEntity</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, <a class="el" href="struct_game_1_1_world_1_1_remove_component_command.html">RemoveComponentCommand</a> *cmds, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> numCmds)</td></tr>
 <tr class="memdesc:a8759f206c3af05bf2fbd597338dcb18b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all components in cmds from entity.  <br /></td></tr>
+<tr class="memitem:a4c49258714fff8b5c014031d849ecda7" id="r_a4c49258714fff8b5c014031d849ecda7"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#a4c49258714fff8b5c014031d849ecda7">StageComponent</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component, const void *value, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> typeSize)</td></tr>
+<tr class="memdesc:a4c49258714fff8b5c014031d849ecda7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stage a component for an entity and put it on the entity's chain of staged commands.  <br /></td></tr>
+<tr class="memitem:a98df173174cda55342de7bb96f07f5e5" id="r_a98df173174cda55342de7bb96f07f5e5"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a98df173174cda55342de7bb96f07f5e5">StagedHead</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity) const</td></tr>
+<tr class="memdesc:a98df173174cda55342de7bb96f07f5e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The first command on the entity's chain of staged commands, or InvalidIndex.  <br /></td></tr>
+<tr class="memitem:a23739ef9dc4c9ebc7da94920e400f775" id="r_a23739ef9dc4c9ebc7da94920e400f775"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#a23739ef9dc4c9ebc7da94920e400f775">FindStagedComponent</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component) const</td></tr>
+<tr class="memdesc:a23739ef9dc4c9ebc7da94920e400f775"><td class="mdescLeft">&#160;</td><td class="mdescRight">A component on the entity's chain of staged commands, or nullptr.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -322,6 +334,8 @@ Private Attributes</h2></td></tr>
 <tr class="memdesc:adb5f513404794b90d15229c48e4f12a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback invoked for every entity instance allocated in this world.  <br /></td></tr>
 <tr class="memitem:a9a38806bb38787454757c258547332c1" id="r_a9a38806bb38787454757c258547332c1"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_game_1_1_entity_mapping.html">EntityMapping</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9a38806bb38787454757c258547332c1">entityMap</a></td></tr>
 <tr class="memdesc:a9a38806bb38787454757c258547332c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">maps entity index to table+row pair  <br /></td></tr>
+<tr class="memitem:aa2575716b1d0a601155b3618eb2973ef" id="r_aa2575716b1d0a601155b3618eb2973ef"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa2575716b1d0a601155b3618eb2973ef">stagedHeads</a></td></tr>
+<tr class="memdesc:aa2575716b1d0a601155b3618eb2973ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">the first staged command per entity index.  <br /></td></tr>
 <tr class="memitem:a1cfa2cf6d4b30b8aaed0e8d20e314446" id="r_a1cfa2cf6d4b30b8aaed0e8d20e314446"><td class="memItemLeft"><a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_mem_db_1_1_database.html">MemDb::Database</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1cfa2cf6d4b30b8aaed0e8d20e314446">db</a></td></tr>
 <tr class="memdesc:a1cfa2cf6d4b30b8aaed0e8d20e314446"><td class="mdescLeft">&#160;</td><td class="mdescRight">contains all entity instances  <br /></td></tr>
 <tr class="memitem:afa2d8d1ad9a92a5da96e2a86b4a8ced1" id="r_afa2d8d1ad9a92a5da96e2a86b4a8ced1"><td class="memItemLeft"><a class="el" href="struct_game_1_1_world_hash.html">WorldHash</a>&#160;</td><td class="memItemRight"><a class="el" href="#afa2d8d1ad9a92a5da96e2a86b4a8ced1">hash</a></td></tr>
@@ -610,6 +624,37 @@ template&lt;typename TYPE&gt; </div>
 
 </div>
 </div>
+<a id="a5280a80efb351e7d14f3f6b691c4e60e" name="a5280a80efb351e7d14f3f6b691c4e60e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5280a80efb351e7d14f3f6b691c4e60e">&#9670;&#160;</a></span>AppendToDecayBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Game::World::AppendToDecayBuffer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a></td>          <td class="paramname"><span class="paramname"><em>component</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Copies a component value to the component's decay buffer. </p>
+
+</div>
+</div>
 <a id="a9e81b3fcaa0697b02fa9b633059f4c1f" name="a9e81b3fcaa0697b02fa9b633059f4c1f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9e81b3fcaa0697b02fa9b633059f4c1f">&#9670;&#160;</a></span>BeginFrame()</h2>
 
@@ -813,6 +858,30 @@ template&lt;typename TYPE&gt; </div>
 
 </div>
 </div>
+<a id="a9c407bb2ffcf0f0841eb91f2a54b178d" name="a9c407bb2ffcf0f0841eb91f2a54b178d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c407bb2ffcf0f0841eb91f2a54b178d">&#9670;&#160;</a></span>DecayComponentValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Game::World::DecayComponentValue </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a></td>          <td class="paramname"><span class="paramname"><em>component</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Put the value an entity's component holds into the component's decay buffer, the way removing it would, and leave the component on the entity. </p>
+<p>Replacing the value of a live component and initializing it again leaves what the old value's init made, a graphics entity, with nothing pointing at it, and this is what lets its manager clean it up. Only components flagged to decay have a buffer, the decay callbacks are not run. </p>
+
+</div>
+</div>
 <a id="aba116b381db288074a37e51ca741227c" name="aba116b381db288074a37e51ca741227c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aba116b381db288074a37e51ca741227c">&#9670;&#160;</a></span>Defragment()</h2>
 
@@ -967,6 +1036,64 @@ template&lt;typename TYPE&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1de9f2a7d3a4b770120fe16ee2b23033" name="a1de9f2a7d3a4b770120fe16ee2b23033"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1de9f2a7d3a4b770120fe16ee2b23033">&#9670;&#160;</a></span>FindComponentData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">byte * Game::World::FindComponentData </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a></td>          <td class="paramname"><span class="paramname"><em>component</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The data of a component, read from the entity's table when it is there, otherwise from its chain of staged commands. </p>
+<p>Returns nullptr when the entity has neither. Returned pointer is not safe between frames!</p>
+<p>Returns nullptr when the entity has neither</p>
+<p>Assumes the entity is valid. </p>
+
+</div>
+</div>
+<a id="a23739ef9dc4c9ebc7da94920e400f775" name="a23739ef9dc4c9ebc7da94920e400f775"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23739ef9dc4c9ebc7da94920e400f775">&#9670;&#160;</a></span>FindStagedComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * Game::World::FindStagedComponent </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a></td>          <td class="paramname"><span class="paramname"><em>component</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A component on the entity's chain of staged commands, or nullptr. </p>
+<p>The component on the entity's chain of staged commands, or nullptr when the entity has no staged component with that id. </p>
 
 </div>
 </div>
@@ -1563,6 +1690,7 @@ template&lt;typename TYPE&gt; </div>
 </div><div class="memdoc">
 
 <p>Mark an entity as modified in its table. </p>
+<p>This needs a row, so a change made to a component which is only staged cannot be recorded, and a processor built with OnlyModified() does not see it </p>
 
 </div>
 </div>
@@ -1910,6 +2038,7 @@ template&lt;typename TYPE&gt; </div>
 </div><div class="memdoc">
 
 <p>Remove a component from an entity. </p>
+<p>Only a component which is in the entity's table can be removed, because decay runs through the decay record of the table column, and a staged component has none </p>
 
 </div>
 </div>
@@ -1932,7 +2061,7 @@ template&lt;typename TYPE&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Remove a component from an entity. </p>
+<p>Remove a component from an entity. Only a component which is in the entity's table. </p>
 
 </div>
 </div>
@@ -2308,6 +2437,75 @@ template&lt;typename TYPE&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4c49258714fff8b5c014031d849ecda7" name="a4c49258714fff8b5c014031d849ecda7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c49258714fff8b5c014031d849ecda7">&#9670;&#160;</a></span>StageComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * Game::World::StageComponent </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a></td>          <td class="paramname"><span class="paramname"><em>component</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>typeSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Stage a component for an entity and put it on the entity's chain of staged commands. </p>
+<p>A staged component is not in the entity's table, so the chain is what answers for it until the queue runs. It is what lets an Init read a component that was staged before it </p>
+
+</div>
+</div>
+<a id="a98df173174cda55342de7bb96f07f5e5" name="a98df173174cda55342de7bb96f07f5e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98df173174cda55342de7bb96f07f5e5">&#9670;&#160;</a></span>StagedHead()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> Game::World::StagedHead </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The first command on the entity's chain of staged commands, or InvalidIndex. </p>
 
 </div>
 </div>
@@ -2814,6 +3012,31 @@ template&lt;typename TYPE&gt; </div>
 </div><div class="memdoc">
 
 <p>Stores all deferred remove component commands. </p>
+
+</div>
+</div>
+<a id="aa2575716b1d0a601155b3618eb2973ef" name="aa2575716b1d0a601155b3618eb2973ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2575716b1d0a601155b3618eb2973ef">&#9670;&#160;</a></span>stagedHeads</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&gt; Game::World::stagedHeads</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the first staged command per entity index. </p>
+<p>Read by HasComponent and GetComponent for a component that is staged and therefore not in the entity's table yet </p>
 
 </div>
 </div>

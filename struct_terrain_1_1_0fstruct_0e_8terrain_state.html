@@ -133,6 +133,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7a7f31ec7325f1891feb8079f77820b4">layers</a></td></tr>
 <tr class="memitem:"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a902c0ddfabe0421d6e88792123e37672">debugRender</a></td></tr>
 <tr class="memitem:"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6650900c46cf6a91f1b2676bed7913d3">renderToggle</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a37d0bc31c300fca870b8e17f67d9a351">spareShadowMap</a></td></tr>
+<tr class="memdesc:a37d0bc31c300fca870b8e17f67d9a351"><td class="mdescLeft">&#160;</td><td class="mdescRight">the shadow map of a terrain that was torn down.  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="af9080bc9e4a117a64772fcae0fac1c76" name="af9080bc9e4a117a64772fcae0fac1c76"></a>
@@ -244,6 +246,23 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a37d0bc31c300fca870b8e17f67d9a351" name="a37d0bc31c300fca870b8e17f67d9a351"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37d0bc31c300fca870b8e17f67d9a351">&#9670;&#160;</a></span>spareShadowMap</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">CoreGraphics::TextureId <a class="el" href="struct_terrain_1_1_0fstruct_0e_8terrain_state.html">Terrain::[struct].terrainState</a> spareShadowMap</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the shadow map of a terrain that was torn down. </p>
+<p>The light context keeps the handle it was given, so the map is handed to the next terrain rather than destroyed </p>
 
 </div>
 </div>

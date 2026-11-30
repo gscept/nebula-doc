@@ -1,7 +1,8 @@
 var nsbindings_8h =
 [
-    [ "Scripting::N_Assert", "namespace_scripting.html#a871a293856d620e03914d6791ccfeff8", null ],
+    [ "Scripting::N_AssertEx", "namespace_scripting.html#a28afd102bf57070d9345cc34d64e331a", null ],
     [ "Scripting::N_Error", "namespace_scripting.html#a10e569060d03931835e5292c88733821", null ],
+    [ "Scripting::N_FaultReport", "namespace_scripting.html#accb0486bbe35568d2ebc132ad2a2da96", null ],
     [ "Scripting::N_Log", "namespace_scripting.html#aeb1c667fa51350103b1418746b4552d1", null ],
     [ "Scripting::N_Print", "namespace_scripting.html#abe9b94f2da4e39311781e7f13b2f6858", null ],
     [ "Scripting::PropertyExtension_AddName", "namespace_scripting.html#adbbd43b8cdc0bb4f440387ffd3c748f8", null ],

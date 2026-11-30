@@ -121,6 +121,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ac75848c7d22d5ee14aeabd6954de7ae6" id="r_ac75848c7d22d5ee14aeabd6954de7ae6"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#ac75848c7d22d5ee14aeabd6954de7ae6">RequestReload</a> (IntPtr pluginPath, int pluginPathLength)</td></tr>
 <tr class="memitem:a6095a2eb74f544742071226e1999ffa6" id="r_a6095a2eb74f544742071226e1999ffa6"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6095a2eb74f544742071226e1999ffa6">OnBeginFrame</a> ()</td></tr>
 <tr class="memitem:ab086702e4a1317a5c7ac2c95614d2e38" id="r_ab086702e4a1317a5c7ac2c95614d2e38"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab086702e4a1317a5c7ac2c95614d2e38">OnFrame</a> ()</td></tr>
+<tr class="memitem:ab9a6f94f23c40d4533be8382a49bd77a" id="r_ab9a6f94f23c40d4533be8382a49bd77a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab9a6f94f23c40d4533be8382a49bd77a">OnPhysicsFrame</a> ()</td></tr>
 <tr class="memitem:ab4cc5b1ef1141a2455f5269b8c16904a" id="r_ab4cc5b1ef1141a2455f5269b8c16904a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab4cc5b1ef1141a2455f5269b8c16904a">OnEndFrame</a> ()</td></tr>
 <tr class="memitem:aef566cf81a4103ac393992fbcd66a8f3" id="r_aef566cf81a4103ac393992fbcd66a8f3"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#aef566cf81a4103ac393992fbcd66a8f3">FlushEntityCreateQueue</a> (IntPtr ids, int count)</td></tr>
 <tr class="memdesc:aef566cf81a4103ac393992fbcd66a8f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the script feature unit at the beginning of the frame with the entities created since the last flush.  <br /></td></tr>
@@ -128,6 +129,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:af6eedeb34e52b5e724f28efd75061d61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the script feature unit after the game server has managed its entities, for every world whose entity count changed since the last sweep.  <br /></td></tr>
 <tr class="memitem:af0f153affc3cc941eedf768935e509e3" id="r_af0f153affc3cc941eedf768935e509e3"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#af0f153affc3cc941eedf768935e509e3">ClearWorld</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId)</td></tr>
 <tr class="memdesc:af0f153affc3cc941eedf768935e509e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the script feature unit when a world is destroyed.  <br /></td></tr>
+<tr class="memitem:a5ec61547dbae1a47d6d71ab24570bb57" id="r_a5ec61547dbae1a47d6d71ab24570bb57"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a5ec61547dbae1a47d6d71ab24570bb57">ClearWorldMirror</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId)</td></tr>
+<tr class="memdesc:a5ec61547dbae1a47d6d71ab24570bb57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by a level extension when a world it mirrors is emptied and refilled.  <br /></td></tr>
 <tr class="memitem:a54c4859b70de1a770f14bba3f360c259" id="r_a54c4859b70de1a770f14bba3f360c259"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a54c4859b70de1a770f14bba3f360c259">SerializeProperties</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entityId, IntPtr outBuffer, int maxLen)</td></tr>
 <tr class="memdesc:a54c4859b70de1a770f14bba3f360c259"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the level format for every entity it writes.  <br /></td></tr>
 <tr class="memitem:af3624a9f54ed02ed4f6b0ee3a4b5a688" id="r_af3624a9f54ed02ed4f6b0ee3a4b5a688"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#af3624a9f54ed02ed4f6b0ee3a4b5a688">ApplyProperties</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entityId, IntPtr jsonUtf8, int length)</td></tr>
@@ -146,8 +149,16 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:ac1c22e36e7a9cd5bcb1ad50d185df0a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">What one text gives when the keys another text carries are put over it.  <br /></td></tr>
 <tr class="memitem:a78e6193066983482a80036253638ad29" id="r_a78e6193066983482a80036253638ad29"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a78e6193066983482a80036253638ad29">SetRefContext</a> (IntPtr pairsUtf8, int length)</td></tr>
 <tr class="memdesc:a78e6193066983482a80036253638ad29"><td class="mdescLeft">&#160;</td><td class="mdescRight">The file's guid map, as "guid:entityId" pairs, for the duration of the call that needs it.  <br /></td></tr>
+<tr class="memitem:aa92c89eac9eee3980ff0c45fb0762184" id="r_aa92c89eac9eee3980ff0c45fb0762184"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#aa92c89eac9eee3980ff0c45fb0762184">TextRefs</a> (IntPtr textUtf8, int length, IntPtr outBuffer, int maxLen)</td></tr>
+<tr class="memdesc:aa92c89eac9eee3980ff0c45fb0762184"><td class="mdescLeft">&#160;</td><td class="mdescRight">The entity references one text carries, as "path\tguid" lines.  <br /></td></tr>
+<tr class="memitem:a80ca110be2651e15da69ad958ca146f4" id="r_a80ca110be2651e15da69ad958ca146f4"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a80ca110be2651e15da69ad958ca146f4">RemapRefs</a> (IntPtr textUtf8, int textLen, IntPtr pairsUtf8, int pairsLen, IntPtr outBuffer, int maxLen)</td></tr>
+<tr class="memdesc:a80ca110be2651e15da69ad958ca146f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The text with the named paths' references put as the given guids.  <br /></td></tr>
 <tr class="memitem:a12940f658642af487b6738b130fb0a44" id="r_a12940f658642af487b6738b130fb0a44"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a12940f658642af487b6738b130fb0a44">ResolveJson</a> (IntPtr baseJsonUtf8, int baseLen, IntPtr keysUtf8, int keysLen, IntPtr outBuffer, int maxLen)</td></tr>
 <tr class="memdesc:a12940f658642af487b6738b130fb0a44"><td class="mdescLeft">&#160;</td><td class="mdescRight">The text for the named keys, each value read from the base text, or the field's default when the base has nothing.  <br /></td></tr>
+<tr class="memitem:a3348c98170e6b9d7b59a9a83da0b750a" id="r_a3348c98170e6b9d7b59a9a83da0b750a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3348c98170e6b9d7b59a9a83da0b750a">ReadMemorySample</a> (IntPtr outBuffer)</td></tr>
+<tr class="memdesc:a3348c98170e6b9d7b59a9a83da0b750a"><td class="mdescLeft">&#160;</td><td class="mdescRight">One read of the managed heap, written into a buffer the engine owns.  <br /></td></tr>
+<tr class="memitem:aec523f7d89993e7336a890bfc69ac437" id="r_aec523f7d89993e7336a890bfc69ac437"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aec523f7d89993e7336a890bfc69ac437">CollectManagedGarbage</a> ()</td></tr>
+<tr class="memdesc:aec523f7d89993e7336a890bfc69ac437"><td class="mdescLeft">&#160;</td><td class="mdescRight">Run a full collection.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pac-static-methods" class="groupheader"><a id="pac-static-methods" name="pac-static-methods"></a>
 Static Package Functions</h2></td></tr>
@@ -217,6 +228,34 @@ Static Package Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a5ec61547dbae1a47d6d71ab24570bb57" name="a5ec61547dbae1a47d6d71ab24570bb57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ec61547dbae1a47d6d71ab24570bb57">&#9670;&#160;</a></span>ClearWorldMirror()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int NebulaEngine.AppEntry.ClearWorldMirror </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>worldId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called by a level extension when a world it mirrors is emptied and refilled. </p>
+<p>The world stays and its entities do not: the ids the refilled world produces are the same ones the previous content had, so an entity left in the mirror here is a property running against content it was not authored on. </p>
+
+</div>
+</div>
 <a id="af6eedeb34e52b5e724f28efd75061d61" name="af6eedeb34e52b5e724f28efd75061d61"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af6eedeb34e52b5e724f28efd75061d61">&#9670;&#160;</a></span>CollectGarbage()</h2>
 
@@ -241,6 +280,34 @@ Static Package Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Called by the script feature unit after the game server has managed its entities, for every world whose entity count changed since the last sweep. </p>
+
+</div>
+</div>
+<a id="aec523f7d89993e7336a890bfc69ac437" name="aec523f7d89993e7336a890bfc69ac437"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec523f7d89993e7336a890bfc69ac437">&#9670;&#160;</a></span>CollectManagedGarbage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NebulaEngine.AppEntry.CollectManagedGarbage </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Run a full collection. </p>
+<p>Called by the editor's memory panel, which is the only side that asks for one. </p>
 
 </div>
 </div>
@@ -603,6 +670,111 @@ Static Package Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ab9a6f94f23c40d4533be8382a49bd77a" name="ab9a6f94f23c40d4533be8382a49bd77a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9a6f94f23c40d4533be8382a49bd77a">&#9670;&#160;</a></span>OnPhysicsFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NebulaEngine.AppEntry.OnPhysicsFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3348c98170e6b9d7b59a9a83da0b750a" name="a3348c98170e6b9d7b59a9a83da0b750a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3348c98170e6b9d7b59a9a83da0b750a">&#9670;&#160;</a></span>ReadMemorySample()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NebulaEngine.AppEntry.ReadMemorySample </td>
+          <td>(</td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>outBuffer</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>One read of the managed heap, written into a buffer the engine owns. </p>
+<p>Called by the editor's memory panel while it draws. </p>
+
+</div>
+</div>
+<a id="a80ca110be2651e15da69ad958ca146f4" name="a80ca110be2651e15da69ad958ca146f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80ca110be2651e15da69ad958ca146f4">&#9670;&#160;</a></span>RemapRefs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int NebulaEngine.AppEntry.RemapRefs </td>
+          <td>(</td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>textUtf8</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>textLen</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>pairsUtf8</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>pairsLen</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>outBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>maxLen</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The text with the named paths' references put as the given guids. </p>
+<p>This is what lets a text that names one file's records be written into a file that names them by its own. </p>
+
+</div>
+</div>
 <a id="a259a640f528f846956f963abb53c5b8d" name="a259a640f528f846956f963abb53c5b8d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a259a640f528f846956f963abb53c5b8d">&#9670;&#160;</a></span>RequestManagedReload()</h2>
 
@@ -821,6 +993,48 @@ Static Package Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The file's guid map, as "guid:entityId" pairs, for the duration of the call that needs it. </p>
+
+</div>
+</div>
+<a id="aa92c89eac9eee3980ff0c45fb0762184" name="aa92c89eac9eee3980ff0c45fb0762184"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa92c89eac9eee3980ff0c45fb0762184">&#9670;&#160;</a></span>TextRefs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int NebulaEngine.AppEntry.TextRefs </td>
+          <td>(</td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>textUtf8</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>length</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>outBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>maxLen</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The entity references one text carries, as "path\tguid" lines. </p>
+<p>This is the only way the level format can know which parts of a text name entities, because it does not read the text. </p>
 
 </div>
 </div>

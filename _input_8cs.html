@@ -122,6 +122,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One key as three words: held through the frame, pressed during it, released during it.  <a href="struct_nebula_1_1_game_1_1_input_1_1_key_words.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Nebula_2EGame_2EInput_2ESnapshot" id="r_Nebula_2EGame_2EInput_2ESnapshot"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_snapshot.html">Nebula.Game.Input.Snapshot</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The layout the engine writes with.  <a href="struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#details">More...</a><br /></td></tr>
+<tr class="memitem:Nebula_2EGame_2EInput_2EActionStateEntry" id="r_Nebula_2EGame_2EInput_2EActionStateEntry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_action_state_entry.html">Nebula.Game.Input.ActionStateEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One action for one player, as the engine wrote it: held, pressed, released, and the analog value.  <a href="struct_nebula_1_1_game_1_1_input_1_1_action_state_entry.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
@@ -223,85 +225,86 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a4a1660d5635a36c1b909d45d701aba54">Nebula.Game.Underbar</a> = 72
 , <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a1901606ea069a83dc7beea17881ef95a">Nebula.Game.Period</a> = 73
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a890ebf2ce6beb154deb673b3af2d03d4">Nebula.Game.Equality</a> = 74
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a982621712db76f723b7bb88b631dc64d">Nebula.Game.LeftShift</a> = 75
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a453fb623e752c5993f65bc410fd74fe5">Nebula.Game.Minus</a> = 74
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a890ebf2ce6beb154deb673b3af2d03d4">Nebula.Game.Equality</a> = 75
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a317d4a7487ee62605713987d4a037f83">Nebula.Game.RightShift</a> = 76
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a641642d3718d5db8994a79d51b43e88c">Nebula.Game.LeftControl</a> = 77
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a857bb13bb233ca520283eb9886509b65">Nebula.Game.RightControl</a> = 78
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aa8e5045b794f04990c89550912db96a1">Nebula.Game.LeftMenu</a> = 79
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a982621712db76f723b7bb88b631dc64d">Nebula.Game.LeftShift</a> = 76
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a317d4a7487ee62605713987d4a037f83">Nebula.Game.RightShift</a> = 77
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a641642d3718d5db8994a79d51b43e88c">Nebula.Game.LeftControl</a> = 78
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a857bb13bb233ca520283eb9886509b65">Nebula.Game.RightControl</a> = 79
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a93fb51343cf9c39e65bce6e1e4b8645b">Nebula.Game.RightMenu</a> = 80
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a3b9bacad47d80ba436ab9fca2a0afe7d">Nebula.Game.BrowserBack</a> = 81
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80adfef0402778ce8430205b2c875a39cba">Nebula.Game.BrowserForward</a> = 82
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a8e30d8ea7dc1b7d08e09cdc18b23a9fe">Nebula.Game.BrowserRefresh</a> = 83
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aa8e5045b794f04990c89550912db96a1">Nebula.Game.LeftMenu</a> = 80
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a93fb51343cf9c39e65bce6e1e4b8645b">Nebula.Game.RightMenu</a> = 81
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a3b9bacad47d80ba436ab9fca2a0afe7d">Nebula.Game.BrowserBack</a> = 82
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80adfef0402778ce8430205b2c875a39cba">Nebula.Game.BrowserForward</a> = 83
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80acf296841951f298b60a689521eccea2e">Nebula.Game.BrowserStop</a> = 84
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ac8814ad5c2f158da619f899f38c972b5">Nebula.Game.BrowserSearch</a> = 85
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80afed6c72bae0544ff39d0a157f66fbabe">Nebula.Game.BrowserFavorites</a> = 86
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ab5fb5a50989498163b49c9bf1aaec11e">Nebula.Game.BrowserHome</a> = 87
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a8e30d8ea7dc1b7d08e09cdc18b23a9fe">Nebula.Game.BrowserRefresh</a> = 84
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80acf296841951f298b60a689521eccea2e">Nebula.Game.BrowserStop</a> = 85
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ac8814ad5c2f158da619f899f38c972b5">Nebula.Game.BrowserSearch</a> = 86
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80afed6c72bae0544ff39d0a157f66fbabe">Nebula.Game.BrowserFavorites</a> = 87
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a98e0efccef4b465cb0edb78d2ddc4eed">Nebula.Game.VolumeMute</a> = 88
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a91f1f883ea91306f79dbf0ca1b108bad">Nebula.Game.VolumeDown</a> = 89
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af5311ec6ce071e43882685428cc9d56a">Nebula.Game.VolumeUp</a> = 90
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a51d77ec4c0726881b5371a0738cd1c17">Nebula.Game.MediaNextTrack</a> = 91
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ab5fb5a50989498163b49c9bf1aaec11e">Nebula.Game.BrowserHome</a> = 88
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a98e0efccef4b465cb0edb78d2ddc4eed">Nebula.Game.VolumeMute</a> = 89
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a91f1f883ea91306f79dbf0ca1b108bad">Nebula.Game.VolumeDown</a> = 90
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af5311ec6ce071e43882685428cc9d56a">Nebula.Game.VolumeUp</a> = 91
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0197bc5704dfe2402a928da5b0c632e2">Nebula.Game.MediaPrevTrack</a> = 92
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a4e98cb54aeee7205dd16a2a054810be0">Nebula.Game.MediaStop</a> = 93
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aad5b800a2da567cb4b91f857b48761ac">Nebula.Game.MediaPlayPause</a> = 94
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a3306698f0c5c6aacb96a3b7793e4f88c">Nebula.Game.LaunchMail</a> = 95
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a51d77ec4c0726881b5371a0738cd1c17">Nebula.Game.MediaNextTrack</a> = 92
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0197bc5704dfe2402a928da5b0c632e2">Nebula.Game.MediaPrevTrack</a> = 93
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a4e98cb54aeee7205dd16a2a054810be0">Nebula.Game.MediaStop</a> = 94
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aad5b800a2da567cb4b91f857b48761ac">Nebula.Game.MediaPlayPause</a> = 95
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a03ca085f98dc5a775f38ff9dea9af6c3">Nebula.Game.LaunchMediaSelect</a> = 96
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0191f269cd81b2b380e3b8da71d55af8">Nebula.Game.LaunchApp1</a> = 97
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ad36500bcf1ef7d76287a822daf8048f8">Nebula.Game.LaunchApp2</a> = 98
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aaf269d1e4ffb0df48d9cdf6b4d591a58">Nebula.Game.Key0</a> = 99
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a3306698f0c5c6aacb96a3b7793e4f88c">Nebula.Game.LaunchMail</a> = 96
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a03ca085f98dc5a775f38ff9dea9af6c3">Nebula.Game.LaunchMediaSelect</a> = 97
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0191f269cd81b2b380e3b8da71d55af8">Nebula.Game.LaunchApp1</a> = 98
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ad36500bcf1ef7d76287a822daf8048f8">Nebula.Game.LaunchApp2</a> = 99
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af64f4f750f097b4421a050c9d11d9c14">Nebula.Game.Key1</a> = 100
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ac31650e34686537020ee36190e71da5b">Nebula.Game.Key2</a> = 101
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a3d81009a6cd9a27e5ee8043024070dfb">Nebula.Game.Key3</a> = 102
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ae08e48afa7b3099b0df15613b907a648">Nebula.Game.Key4</a> = 103
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aaf269d1e4ffb0df48d9cdf6b4d591a58">Nebula.Game.Key0</a> = 100
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af64f4f750f097b4421a050c9d11d9c14">Nebula.Game.Key1</a> = 101
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ac31650e34686537020ee36190e71da5b">Nebula.Game.Key2</a> = 102
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a3d81009a6cd9a27e5ee8043024070dfb">Nebula.Game.Key3</a> = 103
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a850176141118349ca686347d2eed0b55">Nebula.Game.Key5</a> = 104
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aa0b2886a19d886ed19252edbda722a51">Nebula.Game.Key6</a> = 105
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a4275a26eae5db36de134edf05c64e44a">Nebula.Game.Key7</a> = 106
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a69a678929c3e0b081c385c16535414a3">Nebula.Game.Key8</a> = 107
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ae08e48afa7b3099b0df15613b907a648">Nebula.Game.Key4</a> = 104
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a850176141118349ca686347d2eed0b55">Nebula.Game.Key5</a> = 105
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aa0b2886a19d886ed19252edbda722a51">Nebula.Game.Key6</a> = 106
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a4275a26eae5db36de134edf05c64e44a">Nebula.Game.Key7</a> = 107
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a2ebdff99c5eacb157ec10aab842b082d">Nebula.Game.Key9</a> = 108
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a7fc56270e7a70fa81a5935b72eacbe29">Nebula.Game.A</a> = 109
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a9d5ed678fe57bcca610140957afab571">Nebula.Game.B</a> = 110
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0d61f8370cad1d412f80b84d143e1257">Nebula.Game.C</a> = 111
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a69a678929c3e0b081c385c16535414a3">Nebula.Game.Key8</a> = 108
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a2ebdff99c5eacb157ec10aab842b082d">Nebula.Game.Key9</a> = 109
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a7fc56270e7a70fa81a5935b72eacbe29">Nebula.Game.A</a> = 110
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a9d5ed678fe57bcca610140957afab571">Nebula.Game.B</a> = 111
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af623e75af30e62bbd73d6df5b50bb7b5">Nebula.Game.D</a> = 112
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a3a3ea00cfc35332cedf6e5e9a32e94da">Nebula.Game.E</a> = 113
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a800618943025315f869e4e1f09471012">Nebula.Game.F</a> = 114
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80adfcf28d0734569a6a693bc8194de62bf">Nebula.Game.G</a> = 115
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0d61f8370cad1d412f80b84d143e1257">Nebula.Game.C</a> = 112
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af623e75af30e62bbd73d6df5b50bb7b5">Nebula.Game.D</a> = 113
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a3a3ea00cfc35332cedf6e5e9a32e94da">Nebula.Game.E</a> = 114
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a800618943025315f869e4e1f09471012">Nebula.Game.F</a> = 115
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ac1d9f50f86825a1a2302ec2449c17196">Nebula.Game.H</a> = 116
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80add7536794b63bf90eccfd37f9b147d7f">Nebula.Game.I</a> = 117
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aff44570aca8241914870afbc310cdb85">Nebula.Game.J</a> = 118
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aa5f3c6a11b03839d46af9fb43c97c188">Nebula.Game.K</a> = 119
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80adfcf28d0734569a6a693bc8194de62bf">Nebula.Game.G</a> = 116
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ac1d9f50f86825a1a2302ec2449c17196">Nebula.Game.H</a> = 117
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80add7536794b63bf90eccfd37f9b147d7f">Nebula.Game.I</a> = 118
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aff44570aca8241914870afbc310cdb85">Nebula.Game.J</a> = 119
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ad20caec3b48a1eef164cb4ca81ba2587">Nebula.Game.L</a> = 120
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a69691c7bdcc3ce6d5d8a1361f22d04ac">Nebula.Game.M</a> = 121
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a8d9c307cb7f3c4a32822a51922d1ceaa">Nebula.Game.N</a> = 122
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af186217753c37b9b9f958d906208506e">Nebula.Game.O</a> = 123
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80aa5f3c6a11b03839d46af9fb43c97c188">Nebula.Game.K</a> = 120
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ad20caec3b48a1eef164cb4ca81ba2587">Nebula.Game.L</a> = 121
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a69691c7bdcc3ce6d5d8a1361f22d04ac">Nebula.Game.M</a> = 122
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a8d9c307cb7f3c4a32822a51922d1ceaa">Nebula.Game.N</a> = 123
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a44c29edb103a2872f519ad0c9a0fdaaa">Nebula.Game.P</a> = 124
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af09564c9ca56850d4cd6b3319e541aee">Nebula.Game.Q</a> = 125
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ae1e1d3d40573127e9ee0480caf1283d6">Nebula.Game.R</a> = 126
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a5dbc98dcc983a70728bd082d1a47546e">Nebula.Game.S</a> = 127
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af186217753c37b9b9f958d906208506e">Nebula.Game.O</a> = 124
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a44c29edb103a2872f519ad0c9a0fdaaa">Nebula.Game.P</a> = 125
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80af09564c9ca56850d4cd6b3319e541aee">Nebula.Game.Q</a> = 126
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ae1e1d3d40573127e9ee0480caf1283d6">Nebula.Game.R</a> = 127
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ab9ece18c950afbfa6b0fdbfa4ff731d3">Nebula.Game.T</a> = 128
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a4c614360da93c0a041b22e537de151eb">Nebula.Game.U</a> = 129
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a5206560a306a2e085a437fd258eb57ce">Nebula.Game.V</a> = 130
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a61e9c06ea9a85a5088a499df6458d276">Nebula.Game.W</a> = 131
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a5dbc98dcc983a70728bd082d1a47546e">Nebula.Game.S</a> = 128
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80ab9ece18c950afbfa6b0fdbfa4ff731d3">Nebula.Game.T</a> = 129
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a4c614360da93c0a041b22e537de151eb">Nebula.Game.U</a> = 130
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a5206560a306a2e085a437fd258eb57ce">Nebula.Game.V</a> = 131
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a02129bb861061d1a052c592e2dc6b383">Nebula.Game.X</a> = 132
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a57cec4137b614c87cb4e24a3d003a3e0">Nebula.Game.Y</a> = 133
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a21c2e59531c8710156d34a3c30ac81d5">Nebula.Game.Z</a> = 134
-, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a2e3ff85f1927526c8aed7debf8860cbb">Nebula.Game.NumKeyCodes</a> = 135
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a61e9c06ea9a85a5088a499df6458d276">Nebula.Game.W</a> = 132
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a02129bb861061d1a052c592e2dc6b383">Nebula.Game.X</a> = 133
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a57cec4137b614c87cb4e24a3d003a3e0">Nebula.Game.Y</a> = 134
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a21c2e59531c8710156d34a3c30ac81d5">Nebula.Game.Z</a> = 135
 , <br />
-&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0011e5adf86cf2b7dbc981fa5124af1b">Nebula.Game.InvalidKey</a> = 136
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a2e3ff85f1927526c8aed7debf8860cbb">Nebula.Game.NumKeyCodes</a> = 136
+, <a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a0011e5adf86cf2b7dbc981fa5124af1b">Nebula.Game.InvalidKey</a> = 137
 <br />
  }</td></tr>
 <tr class="memdesc:a1c07289800ca6b2ab86ee387f9b3bd80"><td class="mdescLeft">&#160;</td><td class="mdescRight">The key codes the engine's <a class="el" href="class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18" title="key codes">Input.Key.Code</a> has.  <a href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80">More...</a><br /></td></tr>
@@ -315,6 +318,26 @@ Enumerations</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="memdesc:a89075f36fb2582c31b75419e288204cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The mouse buttons the engine's <a class="el" href="class_input_1_1_mouse_button.html#af23250c9be1bb7af6b68c95ecb11f912" title="code enums">Input.MouseButton.Code</a> has, with the same values.  <a href="namespace_nebula_1_1_game.html#a89075f36fb2582c31b75419e288204cc">More...</a><br /></td></tr>
+<tr class="memitem:a99518106aad7661a0be18a3f713c9831" id="r_a99518106aad7661a0be18a3f713c9831"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831">Nebula.Game.Modifier</a> : uint { <br />
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a03f9a356fcab7b6688a2fc698d71c41b">Nebula.Game.NoModifier</a> = 0
+, <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a364489a13336aae16683cdd00e3b411a">Nebula.Game.LeftControlModifier</a> = 1 &lt;&lt; 0
+, <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a71fa3b18046dad92ca5f534714f2b7e7">Nebula.Game.RightControlModifier</a> = 1 &lt;&lt; 1
+, <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a907796c377ec2a1fa06df20a3e58bd60">Nebula.Game.LeftShiftModifier</a> = 1 &lt;&lt; 2
+, <br />
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831ae11f42d5a6a658c7b058b3613555b7d0">Nebula.Game.RightShiftModifier</a> = 1 &lt;&lt; 3
+, <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831acdf044d670351bb19586c149b980b2ad">Nebula.Game.LeftAltModifier</a> = 1 &lt;&lt; 4
+, <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a1179463ede792e7dd9b7b75d340e1cd5">Nebula.Game.RightAltModifier</a> = 1 &lt;&lt; 5
+, <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a46bd6abda159faeb97e5e5929affdbd8">Nebula.Game.LeftSuperModifier</a> = 1 &lt;&lt; 6
+, <br />
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a91aa4786f6d79fdd0cb8c94e2b1f51d5">Nebula.Game.RightSuperModifier</a> = 1 &lt;&lt; 7
+, <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831ac9a56b66fc6e5d13261b02ad173b9664">Nebula.Game.ControlModifier</a> = LeftControlModifier | RightControlModifier
+, <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a5592f6f44f582301112b08ae0d9ae40f">Nebula.Game.ShiftModifier</a> = LeftShiftModifier | RightShiftModifier
+, <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a6a29caa75381017a69d54f7467dfa3fd">Nebula.Game.AltModifier</a> = LeftAltModifier | RightAltModifier
+, <br />
+&#160;&#160;<a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831a34dad003b3cc1e66d99536f632d53132">Nebula.Game.SuperModifier</a> = LeftSuperModifier | RightSuperModifier
+<br />
+ }</td></tr>
+<tr class="memdesc:a99518106aad7661a0be18a3f713c9831"><td class="mdescLeft">&#160;</td><td class="mdescRight">The modifier bits the engine's <a class="el" href="namespace_input_1_1_modifier.html#a288f2edcdd11c0204e5d68e4da2aa752">Input.Modifier.Code</a> has.  <a href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831">More...</a><br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

@@ -33,6 +33,7 @@ var namespace_navigation_feature =
     [ "DefaultQueryFilter", "namespace_navigation_feature.html#ade72d3c1f68790d7f507f6b20a06d580", null ],
     [ "DrawAgents", "namespace_navigation_feature.html#a24d3d74badb240993844f0b3e365877f", null ],
     [ "DrawLoadedNavMeshes", "namespace_navigation_feature.html#abc8a8092e829c0c32facd6ad4f5f8476", null ],
+    [ "DrawNavMeshesAndAgents", "namespace_navigation_feature.html#abdd259a97be01b64879309bebe4badc9", null ],
     [ "FindActive", "namespace_navigation_feature.html#afd8a5ce07768e85a4990217553c70990", null ],
     [ "FindAgent", "namespace_navigation_feature.html#ae6566cceba2034d356488576e97fdcda", null ],
     [ "FindNavMesh", "namespace_navigation_feature.html#aee25424acf6872f6c6022324b25c32f7", null ],

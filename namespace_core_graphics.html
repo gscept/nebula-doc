@@ -1081,6 +1081,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a226e67b7fc4627c06928cf45cbf3f2ff"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> window mouse passthrough.  <br /></td></tr>
 <tr class="memitem:ae03c4b9365d1995c2d7fc1280a15138a" id="r_ae03c4b9365d1995c2d7fc1280a15138a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae03c4b9365d1995c2d7fc1280a15138a">WindowIsHovered</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id)</td></tr>
 <tr class="memdesc:ae03c4b9365d1995c2d7fc1280a15138a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get if window is hovered.  <br /></td></tr>
+<tr class="memitem:a047ccd4abfd4d00cc7f4947449794c92" id="r_a047ccd4abfd4d00cc7f4947449794c92"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec2.html">Math::vec2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a047ccd4abfd4d00cc7f4947449794c92">WindowGetScreenCursorPosition</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id)</td></tr>
+<tr class="memdesc:a047ccd4abfd4d00cc7f4947449794c92"><td class="mdescLeft">&#160;</td><td class="mdescRight">A cursor event is relative to where its window was when the event happened.  <br /></td></tr>
 <tr class="memitem:a63501a02a2573c942856e3b776225929" id="r_a63501a02a2573c942856e3b776225929"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#a63501a02a2573c942856e3b776225929">WindowGetUserData</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id)</td></tr>
 <tr class="memdesc:a63501a02a2573c942856e3b776225929"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get user data associated with window.  <br /></td></tr>
 <tr class="memitem:a6f423372e78269f3dc414255b5ff6b0a" id="r_a6f423372e78269f3dc414255b5ff6b0a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6f423372e78269f3dc414255b5ff6b0a">WindowShow</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id)</td></tr>
@@ -1249,8 +1251,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a27e93875d9ff1eaf0b77f8b0b97277b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get queue index.  <br /></td></tr>
 <tr class="memitem:a32027f43597c37147fb3151d01bd8d24" id="r_a32027f43597c37147fb3151d01bd8d24"><td class="memItemLeft">const <a class="el" href="class_util_1_1_set.html">Util::Set</a>&lt; uint32_t &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a32027f43597c37147fb3151d01bd8d24">GetQueueIndices</a> ()</td></tr>
 <tr class="memdesc:a32027f43597c37147fb3151d01bd8d24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get queue indices.  <br /></td></tr>
-<tr class="memitem:adb67bdd61f4dc787d8b09891a93e5095" id="r_adb67bdd61f4dc787d8b09891a93e5095"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adb67bdd61f4dc787d8b09891a93e5095">FinishFrame</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> frameIndex, const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_semaphore_id.html">CoreGraphics::SemaphoreId</a> &gt; &amp;backbufferSemaphores, const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_semaphore_id.html">CoreGraphics::SemaphoreId</a> &gt; &amp;renderingSemaphores)</td></tr>
-<tr class="memdesc:adb67bdd61f4dc787d8b09891a93e5095"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finish current frame.  <br /></td></tr>
+<tr class="memitem:af0232e157bd488d843bc0bf91021ffc1" id="r_af0232e157bd488d843bc0bf91021ffc1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af0232e157bd488d843bc0bf91021ffc1">FinishFrame</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> frameIndex, const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_semaphore_id.html">CoreGraphics::SemaphoreId</a> &gt; &amp;renderingSemaphores)</td></tr>
+<tr class="memdesc:af0232e157bd488d843bc0bf91021ffc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finish current frame, the rendering semaphores are signaled when the frame's work is done.  <br /></td></tr>
 <tr class="memitem:ae08426919186dd727d3b5461c1284212" id="r_ae08426919186dd727d3b5461c1284212"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae08426919186dd727d3b5461c1284212">NewFrame</a> ()</td></tr>
 <tr class="memdesc:ae08426919186dd727d3b5461c1284212"><td class="mdescLeft">&#160;</td><td class="mdescRight">Progress to next frame.  <br /></td></tr>
 <tr class="memitem:a149180fd4edd7f7053554a08706907f9" id="r_a149180fd4edd7f7053554a08706907f9"><td class="memItemLeft"><a class="el" href="class_core_graphics_1_1_image_file_format.html#a3d6599ecffd28b4c78ccb3aa0a9767c7">CoreGraphics::ImageFileFormat::Code</a>&#160;</td><td class="memItemRight"><a class="el" href="#a149180fd4edd7f7053554a08706907f9">SaveScreenshot</a> (<a class="el" href="class_core_graphics_1_1_image_file_format.html#a3d6599ecffd28b4c78ccb3aa0a9767c7">CoreGraphics::ImageFileFormat::Code</a> fmt, const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;outStream)</td></tr>
@@ -8800,8 +8802,8 @@ template&lt;class TYPE&gt; </div>
 
 </div>
 </div>
-<a id="adb67bdd61f4dc787d8b09891a93e5095" name="adb67bdd61f4dc787d8b09891a93e5095"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adb67bdd61f4dc787d8b09891a93e5095">&#9670;&#160;</a></span>FinishFrame()</h2>
+<a id="af0232e157bd488d843bc0bf91021ffc1" name="af0232e157bd488d843bc0bf91021ffc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0232e157bd488d843bc0bf91021ffc1">&#9670;&#160;</a></span>FinishFrame()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -8814,17 +8816,12 @@ template&lt;class TYPE&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_semaphore_id.html">CoreGraphics::SemaphoreId</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>backbufferSemaphores</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_semaphore_id.html">CoreGraphics::SemaphoreId</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>renderingSemaphores</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Finish current frame. </p>
+<p>Finish current frame, the rendering semaphores are signaled when the frame's work is done. </p>
 
 </div>
 </div>
@@ -14312,6 +14309,27 @@ template&lt;&gt; </div>
 </div><div class="memdoc">
 
 <p>Get window position. </p>
+
+</div>
+</div>
+<a id="a047ccd4abfd4d00cc7f4947449794c92" name="a047ccd4abfd4d00cc7f4947449794c92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a047ccd4abfd4d00cc7f4947449794c92">&#9670;&#160;</a></span>WindowGetScreenCursorPosition()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec2.html">Math::vec2</a> CoreGraphics::WindowGetScreenCursorPosition </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>A cursor event is relative to where its window was when the event happened. </p>
+<p>Get the cursor position on the screen, read now rather than from an event.</p>
+<p>Added to where the window is now, it is off by however far the window moved since, which for a window ImGui moves under the cursor is every frame. The cursor and the window are both read here, at the same time </p>
 
 </div>
 </div>

@@ -146,6 +146,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:ae66be3ace2364fb7110ba8928674b0ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Setup a new mesh.  <br /></td></tr>
 <tr class="memitem:ad0fe5f85c613a7d25c25542e3c288d38" id="r_ad0fe5f85c613a7d25c25542e3c288d38"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad0fe5f85c613a7d25c25542e3c288d38">Invalidate</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
 <tr class="memdesc:ad0fe5f85c613a7d25c25542e3c288d38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Invalidate terrain related resources.  <br /></td></tr>
+<tr class="memitem:ab833a9b3a32fbfb8981180731e23c38a" id="r_ab833a9b3a32fbfb8981180731e23c38a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab833a9b3a32fbfb8981180731e23c38a">ClearMeshes</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
+<tr class="memdesc:ab833a9b3a32fbfb8981180731e23c38a"><td class="mdescLeft">&#160;</td><td class="mdescRight">forget the meshes, SetupMesh starts at index 0 again. What an editor does to set the plants up anew  <br /></td></tr>
 <tr class="memitem:a4a61a5e5f529159be2f3950d5f8e87d0" id="r_a4a61a5e5f529159be2f3950d5f8e87d0"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4a61a5e5f529159be2f3950d5f8e87d0">UpdateViewResources</a> (const <a class="el" href="struct_graphics_1_1_view_id.html">Graphics::ViewId</a> view, const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
 <tr class="memdesc:a4a61a5e5f529159be2f3950d5f8e87d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">update resources  <br /></td></tr>
 </table><table class="memberdecls">
@@ -349,6 +351,34 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>allocate a new slice for this context </p>
+
+</div>
+</div>
+<a id="ab833a9b3a32fbfb8981180731e23c38a" name="ab833a9b3a32fbfb8981180731e23c38a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab833a9b3a32fbfb8981180731e23c38a">&#9670;&#160;</a></span>ClearMeshes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Vegetation::VegetationContext::ClearMeshes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>forget the meshes, SetupMesh starts at index 0 again. What an editor does to set the plants up anew </p>
+<p>The buffers stay, they are the instance's and not a mesh's. </p>
 
 </div>
 </div>

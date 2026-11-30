@@ -157,6 +157,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:afb291b90e8379d00d0cd2b92f2892c3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">the text for the named keys, each value read from the base text, or the field's default when the base has nothing.  <br /></td></tr>
 <tr class="memitem:a132eb437901551fe8460ce15c284e678" id="r_a132eb437901551fe8460ce15c284e678"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a132eb437901551fe8460ce15c284e678">SetRefContext</a> (const char *pairs)</td></tr>
 <tr class="memdesc:a132eb437901551fe8460ce15c284e678"><td class="mdescLeft">&#160;</td><td class="mdescRight">the file's guid map, as "guid:entityId" pairs.  <br /></td></tr>
+<tr class="memitem:a031277e71cfdf2b4aa0021a8696db6cd" id="r_a031277e71cfdf2b4aa0021a8696db6cd"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a031277e71cfdf2b4aa0021a8696db6cd">TextRefs</a> (const char *text, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_game_1_1_text_ref.html">Game::TextRef</a> &gt; &amp;out)</td></tr>
+<tr class="memdesc:a031277e71cfdf2b4aa0021a8696db6cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">the entity references a text names, as the paths this extension names its fields by.  <br /></td></tr>
+<tr class="memitem:a882c0d652c4d41ab9668bd3f5b7e19b1" id="r_a882c0d652c4d41ab9668bd3f5b7e19b1"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a882c0d652c4d41ab9668bd3f5b7e19b1">Remap</a> (const char *text, const char *pairs, <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;out)</td></tr>
+<tr class="memdesc:a882c0d652c4d41ab9668bd3f5b7e19b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">the text with the named paths' references put as the given guids, as "path\tguid" pairs  <br /></td></tr>
+<tr class="memitem:af85e87dd05ca5d121a3ba7d3f69e863f" id="r_af85e87dd05ca5d121a3ba7d3f69e863f"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#af85e87dd05ca5d121a3ba7d3f69e863f">ClearMirror</a> (uint32_t worldId)</td></tr>
+<tr class="memdesc:af85e87dd05ca5d121a3ba7d3f69e863f"><td class="mdescLeft">&#160;</td><td class="mdescRight">the mirror this extension keeps of a world, dropped.  <br /></td></tr>
 <tr class="memitem:aeddda921a67f656a77949708ef32bf33" id="r_aeddda921a67f656a77949708ef32bf33"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aeddda921a67f656a77949708ef32bf33">Draw</a> (<a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
 <tr class="memdesc:aeddda921a67f656a77949708ef32bf33"><td class="mdescLeft">&#160;</td><td class="mdescRight">the property section, drawn by the managed side through the editor's ImGui surface.  <br /></td></tr>
 <tr class="memitem:aaf1e36d93881c5dc692c11bf542c54f0" id="r_aaf1e36d93881c5dc692c11bf542c54f0"><td class="memItemLeft">static <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a>&#160;</td><td class="memItemRight"><a class="el" href="#aaf1e36d93881c5dc692c11bf542c54f0">ExtensionName</a> ()</td></tr>
@@ -188,6 +194,9 @@ Static Private Attributes</h2></td></tr>
 <tr class="memitem:a8aeaab77702bbf6c40089e61de85b8d9" id="r_a8aeaab77702bbf6c40089e61de85b8d9"><td class="memItemLeft">static void *&#160;</td><td class="memItemRight"><a class="el" href="#a8aeaab77702bbf6c40089e61de85b8d9">mergeJson</a> = nullptr</td></tr>
 <tr class="memitem:adadead637904871c5364d38fe533a58a" id="r_adadead637904871c5364d38fe533a58a"><td class="memItemLeft">static void *&#160;</td><td class="memItemRight"><a class="el" href="#adadead637904871c5364d38fe533a58a">resolveJson</a> = nullptr</td></tr>
 <tr class="memitem:ab47f10c53fa3137a7064fe120c9cdecd" id="r_ab47f10c53fa3137a7064fe120c9cdecd"><td class="memItemLeft">static void *&#160;</td><td class="memItemRight"><a class="el" href="#ab47f10c53fa3137a7064fe120c9cdecd">setRefContext</a> = nullptr</td></tr>
+<tr class="memitem:a9b06e06a8e375cda5e3d0580bac28141" id="r_a9b06e06a8e375cda5e3d0580bac28141"><td class="memItemLeft">static void *&#160;</td><td class="memItemRight"><a class="el" href="#a9b06e06a8e375cda5e3d0580bac28141">textRefs</a> = nullptr</td></tr>
+<tr class="memitem:a73931b37a0fe94921cd9bf3d8f2121e4" id="r_a73931b37a0fe94921cd9bf3d8f2121e4"><td class="memItemLeft">static void *&#160;</td><td class="memItemRight"><a class="el" href="#a73931b37a0fe94921cd9bf3d8f2121e4">remapRefs</a> = nullptr</td></tr>
+<tr class="memitem:af7c3bd88fb8ddcd03d9f01e9908f11ae" id="r_af7c3bd88fb8ddcd03d9f01e9908f11ae"><td class="memItemLeft">static void *&#160;</td><td class="memItemRight"><a class="el" href="#af7c3bd88fb8ddcd03d9f01e9908f11ae">clearWorldMirror</a> = nullptr</td></tr>
 <tr class="memitem:a8ad94fc0449b0938a652d05a0f21af26" id="r_a8ad94fc0449b0938a652d05a0f21af26"><td class="memItemLeft">static <a class="el" href="#a1bed4c23df512eeee9cf896276f1a953">ChangeFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8ad94fc0449b0938a652d05a0f21af26">changeCallback</a> = nullptr</td></tr>
 <tr class="memitem:a1a220fa2f74e4c0ae9a10562cd08df16" id="r_a1a220fa2f74e4c0ae9a10562cd08df16"><td class="memItemLeft">static <a class="el" href="#a684f8ec1d1edf6adafb9c6033cd4e80c">RevertFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1a220fa2f74e4c0ae9a10562cd08df16">revertCallback</a> = nullptr</td></tr>
 <tr class="memitem:ad23f640c510278e23335eba855d0cd60" id="r_ad23f640c510278e23335eba855d0cd60"><td class="memItemLeft">static <a class="el" href="#a9f430b65ed802b37b35643ce935e393a">AuthoredFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad23f640c510278e23335eba855d0cd60">authoredCallback</a> = nullptr</td></tr>
@@ -377,6 +386,36 @@ Static Private Attributes</h2></td></tr>
 <p>the json for one entity with only the named keys, which is what a linked entity writes </p>
 <p>The text for one entity with only the keys it authored.</p>
 <p>The keys are joined here rather than passed as an array, because the managed side cannot read this side's containers, and the same buffer pattern as the entity capture is what makes the length come back right when the buffer was too small. </p>
+
+</div>
+</div>
+<a id="af85e87dd05ca5d121a3ba7d3f69e863f" name="af85e87dd05ca5d121a3ba7d3f69e863f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af85e87dd05ca5d121a3ba7d3f69e863f">&#9670;&#160;</a></span>ClearMirror()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scripting::PropertyLevelExtension::ClearMirror </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>worldId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the mirror this extension keeps of a world, dropped. </p>
+<p>The mirror this extension keeps of a world, dropped.</p>
+<p>This is the only way the side that owns the mirror can be told that a world was emptied and refilled, because the formats cannot know which world an extension mirrors</p>
+<p>The formats cannot know which world an extension mirrors, so this is how a build that empties and refills a world tells this side that the mirror has to go with the content it had. </p>
 
 </div>
 </div>
@@ -702,6 +741,44 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a882c0d652c4d41ab9668bd3f5b7e19b1" name="a882c0d652c4d41ab9668bd3f5b7e19b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a882c0d652c4d41ab9668bd3f5b7e19b1">&#9670;&#160;</a></span>Remap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scripting::PropertyLevelExtension::Remap </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>pairs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the text with the named paths' references put as the given guids, as "path\tguid" pairs </p>
+<p>The text with the named paths' references put as the given guids.</p>
+<p>The same buffer pattern as the merge is what makes the length come back right when the buffer was too small. </p>
+
+</div>
+</div>
 <a id="a1e1ddbe56bd7dd1c8c73613d99c557fb" name="a1e1ddbe56bd7dd1c8c73613d99c557fb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1e1ddbe56bd7dd1c8c73613d99c557fb">&#9670;&#160;</a></span>RequestRevert()</h2>
 
@@ -922,6 +999,40 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a031277e71cfdf2b4aa0021a8696db6cd" name="a031277e71cfdf2b4aa0021a8696db6cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a031277e71cfdf2b4aa0021a8696db6cd">&#9670;&#160;</a></span>TextRefs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scripting::PropertyLevelExtension::TextRefs </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_game_1_1_text_ref.html">Game::TextRef</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the entity references a text names, as the paths this extension names its fields by. </p>
+<p>The entity references a text names.</p>
+<p>Only this side can answer, because the formats cannot read the text</p>
+<p>The managed side answers them as "path\tguid" lines, because this side cannot read the text, and the buffer is the only thing that comes back across the boundary. The strings have to be copied out of the buffer before it is used for anything else. </p>
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="abd25fe80f5afe02349b68c264a679641" name="abd25fe80f5afe02349b68c264a679641"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abd25fe80f5afe02349b68c264a679641">&#9670;&#160;</a></span>applyProperties</h2>
@@ -1000,6 +1111,28 @@ Static Private Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="#a1bed4c23df512eeee9cf896276f1a953">PropertyLevelExtension::ChangeFunc</a> Scripting::PropertyLevelExtension::changeCallback = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af7c3bd88fb8ddcd03d9f01e9908f11ae" name="af7c3bd88fb8ddcd03d9f01e9908f11ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7c3bd88fb8ddcd03d9f01e9908f11ae">&#9670;&#160;</a></span>clearWorldMirror</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * Scripting::PropertyLevelExtension::clearWorldMirror = nullptr</td>
         </tr>
       </table>
   </td>
@@ -1187,6 +1320,28 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a73931b37a0fe94921cd9bf3d8f2121e4" name="a73931b37a0fe94921cd9bf3d8f2121e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73931b37a0fe94921cd9bf3d8f2121e4">&#9670;&#160;</a></span>remapRefs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * Scripting::PropertyLevelExtension::remapRefs = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="adadead637904871c5364d38fe533a58a" name="adadead637904871c5364d38fe533a58a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adadead637904871c5364d38fe533a58a">&#9670;&#160;</a></span>resolveJson</h2>
 
@@ -1286,6 +1441,28 @@ Static Private Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">void * Scripting::PropertyLevelExtension::setRefContext = nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9b06e06a8e375cda5e3d0580bac28141" name="a9b06e06a8e375cda5e3d0580bac28141"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b06e06a8e375cda5e3d0580bac28141">&#9670;&#160;</a></span>textRefs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * Scripting::PropertyLevelExtension::textRefs = nullptr</td>
         </tr>
       </table>
   </td>

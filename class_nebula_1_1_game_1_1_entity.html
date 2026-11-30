@@ -129,6 +129,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a3d895b4d48f44dcd08e15fe7f163f57b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the entity has a certain property.  <br /></td></tr>
 <tr class="memitem:a7eee0fb87dd868f534472efc212c3c6c" id="r_a7eee0fb87dd868f534472efc212c3c6c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7eee0fb87dd868f534472efc212c3c6c">AddProperty</a> (<a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a> property, bool active=true)</td></tr>
 <tr class="memdesc:a7eee0fb87dd868f534472efc212c3c6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a property to the entity.  <br /></td></tr>
+<tr class="memitem:a694d6d556e99fb555a9a7b53c7293be3" id="r_a694d6d556e99fb555a9a7b53c7293be3"><td class="memItemLeft"><a class="el" href="class_nebula_1_1_game_1_1_action_queue.html">ActionQueue</a>&#160;</td><td class="memItemRight"><a class="el" href="#a694d6d556e99fb555a9a7b53c7293be3">GetActionQueue</a> ()</td></tr>
+<tr class="memdesc:a694d6d556e99fb555a9a7b53c7293be3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The entity's action queue, made on the first call.  <br /></td></tr>
 <tr class="memitem:af8bc8b13d7a963b45082487333e1550d" id="r_af8bc8b13d7a963b45082487333e1550d"><td class="memItemLeft">T&#160;</td><td class="memItemRight"><a class="el" href="#af8bc8b13d7a963b45082487333e1550d">GetProperty&lt; T &gt;</a> ()</td></tr>
 <tr class="memdesc:af8bc8b13d7a963b45082487333e1550d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the property if it exists in the entity.  <br /></td></tr>
 <tr class="memitem:a763fe520ea72b6ead07357014640b320" id="r_a763fe520ea72b6ead07357014640b320"><td class="memItemLeft"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a763fe520ea72b6ead07357014640b320">GetPosition</a> ()</td></tr>
@@ -156,6 +158,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pac-methods" class="groupheader"><a id="pac-methods" name="pac-methods"></a>
 Package Functions</h2></td></tr>
 <tr class="memitem:a57536aca47a92c871ef75df39924b77e" id="r_a57536aca47a92c871ef75df39924b77e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a57536aca47a92c871ef75df39924b77e">Entity</a> (<a class="el" href="#a6ea9572f1fd2159cc793240e9eb3d28d">World</a> world, UInt64 entityId)</td></tr>
+<tr class="memitem:ae56420b2790fedb7614dd01a62ae0236" id="r_ae56420b2790fedb7614dd01a62ae0236"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae56420b2790fedb7614dd01a62ae0236">UpdateProperties</a> ()</td></tr>
+<tr class="memdesc:ae56420b2790fedb7614dd01a62ae0236"><td class="mdescLeft">&#160;</td><td class="mdescRight">The entity's activation pass, called once per frame for an entity in a world that is simulating and has an instance.  <br /></td></tr>
 <tr class="memitem:af406a5ef5128826f9449bb21d3d95e5a" id="r_af406a5ef5128826f9449bb21d3d95e5a"><td class="memItemLeft"><a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a>&#160;</td><td class="memItemRight"><a class="el" href="#af406a5ef5128826f9449bb21d3d95e5a">GetProperty</a> (Type type)</td></tr>
 <tr class="memdesc:af406a5ef5128826f9449bb21d3d95e5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the property by its type, for a type that is only known at runtime.  <br /></td></tr>
 <tr class="memitem:a16b7d81094d892bc7875f79ead8a673c" id="r_a16b7d81094d892bc7875f79ead8a673c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a16b7d81094d892bc7875f79ead8a673c">RegisterMessage&lt; T &gt;</a> (IMessageHandler&lt; T &gt; handler)</td></tr>
@@ -183,6 +187,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a5a122330c7aec7f360e6eedbf444caf8" id="r_a5a122330c7aec7f360e6eedbf444caf8"><td class="memItemLeft">UInt64&#160;</td><td class="memItemRight"><a class="el" href="#a5a122330c7aec7f360e6eedbf444caf8">id</a> = 0xFFFFFFFFFFFFFFFF</td></tr>
 <tr class="memitem:a790464f81d9d230c51d95f72e2763cbd" id="r_a790464f81d9d230c51d95f72e2763cbd"><td class="memItemLeft"><a class="el" href="class_util_1_1_list.html">List</a>&lt; <a class="el" href="class_nebula_1_1_game_1_1_property.html">Property</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a790464f81d9d230c51d95f72e2763cbd">properties</a></td></tr>
 <tr class="memitem:ac0796a076a367bf012b3c26dd4484c8d" id="r_ac0796a076a367bf012b3c26dd4484c8d"><td class="memItemLeft"><a class="el" href="class_nebula_1_1_game_1_1_msg_dispatcher.html">MsgDispatcher</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac0796a076a367bf012b3c26dd4484c8d">dispatcher</a></td></tr>
+<tr class="memitem:a5b048766499a623f8865c5d6a9af2429" id="r_a5b048766499a623f8865c5d6a9af2429"><td class="memItemLeft"><a class="el" href="class_nebula_1_1_game_1_1_action_queue.html">ActionQueue</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5b048766499a623f8865c5d6a9af2429">actionQueue</a></td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a57536aca47a92c871ef75df39924b77e" name="a57536aca47a92c871ef75df39924b77e"></a>
@@ -244,7 +249,6 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Adds a property to the entity. </p>
-<p>The property is activated here when this world is simulating. In a world that is only being authored the value is recorded and OnActivate happens when the world starts simulating, which is what an editor's play button does. </p>
 
 </div>
 </div>
@@ -326,6 +330,33 @@ Private Attributes</h2></td></tr>
 
 <p>Release the managed side of the entity without touching the native one. </p>
 <p>Used when the world the entity belongs to goes away, because the native entities are gone with it and there is nothing left to delete through the api. </p>
+
+</div>
+</div>
+<a id="a694d6d556e99fb555a9a7b53c7293be3" name="a694d6d556e99fb555a9a7b53c7293be3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a694d6d556e99fb555a9a7b53c7293be3">&#9670;&#160;</a></span>GetActionQueue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_nebula_1_1_game_1_1_action_queue.html">ActionQueue</a> Nebula.Game.Entity.GetActionQueue </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The entity's action queue, made on the first call. </p>
 
 </div>
 </div>
@@ -876,7 +907,58 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ae56420b2790fedb7614dd01a62ae0236" name="ae56420b2790fedb7614dd01a62ae0236"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae56420b2790fedb7614dd01a62ae0236">&#9670;&#160;</a></span>UpdateProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Game.Entity.UpdateProperties </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel package">package</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The entity's activation pass, called once per frame for an entity in a world that is simulating and has an instance. </p>
+<p>A property that is not running is asked whether it should start, and one that is running is asked whether it should stop. This is what decides whether a property gets its frame events, so the pass runs before them.</p>
+<p>The queue runs after the pass, so a property that says it is done here lets the queue move on in the same frame. The property that becomes the front of the queue is activated by the pass on the next frame. </p>
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a5b048766499a623f8865c5d6a9af2429" name="a5b048766499a623f8865c5d6a9af2429"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b048766499a623f8865c5d6a9af2429">&#9670;&#160;</a></span>actionQueue</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_nebula_1_1_game_1_1_action_queue.html">ActionQueue</a> Nebula.Game.Entity.actionQueue</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ac0796a076a367bf012b3c26dd4484c8d" name="ac0796a076a367bf012b3c26dd4484c8d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac0796a076a367bf012b3c26dd4484c8d">&#9670;&#160;</a></span>dispatcher</h2>
 
@@ -1033,7 +1115,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The properties of the entity, in the order they were added. </p>
-<p>This is what the level format writes, because the order the properties were added in is the order the file gets. </p>
+<p>This is the set of what is attached to the entity. The level format reads it, and hot reload walks it and reattaches the properties in it. </p>
 
 </div>
 </div>

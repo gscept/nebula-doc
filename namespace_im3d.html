@@ -408,6 +408,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a8bb9754555d9ae0ec0e8d7efcb56f085 template"><td class="memItemLeft">T&#160;</td><td class="memItemRight"><a class="el" href="#a8bb9754555d9ae0ec0e8d7efcb56f085">Clamp</a> (T _a, T _min, T _max)</td></tr>
 <tr class="memitem:a78a50981f2bb68fa5f0775a590529f6f" id="r_a78a50981f2bb68fa5f0775a590529f6f"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a78a50981f2bb68fa5f0775a590529f6f">Remap</a> (float _x, float _start, float _end)</td></tr>
 <tr class="memitem:aa345ac35f555f55e177959bbaff0ee86" id="r_aa345ac35f555f55e177959bbaff0ee86"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa345ac35f555f55e177959bbaff0ee86">__ImplementPluginContext</a> (<a class="el" href="class_im3d_context.html">Im3dContext</a>)</td></tr>
+<tr class="memitem:a6ae6b73665a5057adb7506c16401257f" id="r_a6ae6b73665a5057adb7506c16401257f"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6ae6b73665a5057adb7506c16401257f">DrawShapes</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="namespace_core_graphics.html#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> queue, const <a class="el" href="class_math_1_1rectangle.html">Math::rectangle</a>&lt; int &gt; &amp;viewport, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> frame, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> bufferIndex)</td></tr>
+<tr class="memdesc:a6ae6b73665a5057adb7506c16401257f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The shapes for the script instance that draws them.  <br /></td></tr>
+<tr class="memitem:a37e9c2825630bcfd2627a93e6cedc121" id="r_a37e9c2825630bcfd2627a93e6cedc121"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a37e9c2825630bcfd2627a93e6cedc121">CreatePipelines</a> (const <a class="el" href="struct_core_graphics_1_1_render_pass_id.html">CoreGraphics::RenderPassId</a> pass)</td></tr>
 <tr class="memitem:a4490598561946754dd58bd7f7be8ed72" id="r_a4490598561946754dd58bd7f7be8ed72"><td class="memTemplParams" colspan="2">template&lt;typename filterFunc&gt; </td></tr>
 <tr class="memitem:a4490598561946754dd58bd7f7be8ed72 template"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4490598561946754dd58bd7f7be8ed72">CollectByFilter</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="struct_core_graphics_1_1_pipeline_id.html">PipelineId</a> pipeline, <a class="el" href="class_core_graphics_1_1_primitive_topology.html#a1aab21ba463f8fb76b8a8b7ef51c09db">PrimitiveTopology::Code</a> topology, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &amp;vertexBufferOffset, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &amp;vertexCount, filterFunc &amp;&amp;filter)</td></tr>
 </table><table class="memberdecls">
@@ -1010,6 +1013,31 @@ template&lt;typename filterFunc&gt; </div>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a37e9c2825630bcfd2627a93e6cedc121" name="a37e9c2825630bcfd2627a93e6cedc121"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37e9c2825630bcfd2627a93e6cedc121">&#9670;&#160;</a></span>CreatePipelines()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Im3d::CreatePipelines </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_render_pass_id.html">CoreGraphics::RenderPassId</a></td>          <td class="paramname"><span class="paramname"><em>pass</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1849,6 +1877,53 @@ template&lt;typename filterFunc&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6ae6b73665a5057adb7506c16401257f" name="a6ae6b73665a5057adb7506c16401257f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ae6b73665a5057adb7506c16401257f">&#9670;&#160;</a></span>DrawShapes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Im3d::DrawShapes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a></td>          <td class="paramname"><span class="paramname"><em>cmdBuf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespace_core_graphics.html#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a></td>          <td class="paramname"><span class="paramname"><em>queue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_math_1_1rectangle.html">Math::rectangle</a>&lt; int &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>viewport</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>frame</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>bufferIndex</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The shapes for the script instance that draws them. </p>
+<p><a class="el" href="namespace_im3d.html">Im3d</a>'s draw list is finished inside, so this runs once per frame </p>
 
 </div>
 </div>

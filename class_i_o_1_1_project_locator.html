@@ -133,6 +133,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a0e110d3f2f318730f0a80200a2e5a5b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">resolve the project root, empty string if it cannot be found  <br /></td></tr>
 <tr class="memitem:a1b58a5ec1d794d1a3d0a748c0409b1df" id="r_a1b58a5ec1d794d1a3d0a748c0409b1df"><td class="memItemLeft">static <a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1b58a5ec1d794d1a3d0a748c0409b1df">GetToolkitRoot</a> ()</td></tr>
 <tr class="memdesc:a1b58a5ec1d794d1a3d0a748c0409b1df"><td class="mdescLeft">&#160;</td><td class="mdescRight">resolve the toolkit (nebula root) directory, empty if not found  <br /></td></tr>
+<tr class="memitem:a5d6550547167a973cc3b4dc3470b781a" id="r_a5d6550547167a973cc3b4dc3470b781a"><td class="memItemLeft">static <a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5d6550547167a973cc3b4dc3470b781a">GetExportRoot</a> ()</td></tr>
+<tr class="memdesc:a5d6550547167a973cc3b4dc3470b781a"><td class="mdescLeft">&#160;</td><td class="mdescRight">resolve the export directory the build wrote this project's assets to, empty if unknown  <br /></td></tr>
 <tr class="memitem:a9560e848ad62be05307ee2297b5abaff" id="r_a9560e848ad62be05307ee2297b5abaff"><td class="memItemLeft">static <a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9560e848ad62be05307ee2297b5abaff">FindProjectRoot</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;startDir)</td></tr>
 <tr class="memdesc:a9560e848ad62be05307ee2297b5abaff"><td class="mdescLeft">&#160;</td><td class="mdescRight">walk up from startDir looking for the project info file  <br /></td></tr>
 </table><table class="memberdecls">
@@ -166,6 +168,35 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>walk up from startDir looking for the project info file </p>
+
+</div>
+</div>
+<a id="a5d6550547167a973cc3b4dc3470b781a" name="a5d6550547167a973cc3b4dc3470b781a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d6550547167a973cc3b4dc3470b781a">&#9670;&#160;</a></span>GetExportRoot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_string.html">String</a> IO::ProjectLocator::GetExportRoot </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>resolve the export directory the build wrote this project's assets to, empty if unknown </p>
+<p>The build compiles shaders, frame scripts and materials into the projectinfo DestDir of the project fips was run from, which need not be root:export (nebula itself exports to toolkit:syswork/export).</p>
+<p>Only valid while the resolved project is the one the binary was built for. </p>
 
 </div>
 </div>

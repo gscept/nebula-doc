@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_scripti
 <p><code>#include &lt;<a class="el" href="input_8h_source.html">input.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The layout the managed input mirror is built from. </p>
-<p>The eight byte fields come first and then the four byte ones, which is the order C# declares as well. In this order the entry is 128 bytes on both sides with no padding, and the field order is what makes that true. </p>
+<p>The eight byte fields come first and then the four byte ones, which is the order C# declares as well. In this order the entry is 136 bytes on both sides: 132 of fields and 4 bytes of padding at the end, because the eight byte fields put the entry on an eight byte boundary. The field order is what makes the two sides agree. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -130,6 +130,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a10283c822a4120e515b354ec7f3361ec" id="r_a10283c822a4120e515b354ec7f3361ec"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a10283c822a4120e515b354ec7f3361ec">hasFocus</a></td></tr>
 <tr class="memitem:ab948ce8656aea0e267b7857039ab11ec" id="r_ab948ce8656aea0e267b7857039ab11ec"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ab948ce8656aea0e267b7857039ab11ec">mouseCaptured</a></td></tr>
 <tr class="memitem:ad7b83643a1d8980b86622ed0771c09c7" id="r_ad7b83643a1d8980b86622ed0771c09c7"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad7b83643a1d8980b86622ed0771c09c7">keyCaptured</a></td></tr>
+<tr class="memitem:afbc5dc849c2cb88cb97d1929d2c09eed" id="r_afbc5dc849c2cb88cb97d1929d2c09eed"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#afbc5dc849c2cb88cb97d1929d2c09eed">mods</a></td></tr>
 <tr class="memitem:a56c167cc88fce94ffbc56f84d60eaadf" id="r_a56c167cc88fce94ffbc56f84d60eaadf"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a56c167cc88fce94ffbc56f84d60eaadf">pixelX</a></td></tr>
 <tr class="memitem:a580f8ef460bdb59b93b0343f3c68f101" id="r_a580f8ef460bdb59b93b0343f3c68f101"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a580f8ef460bdb59b93b0343f3c68f101">pixelY</a></td></tr>
 <tr class="memitem:a70b9c654556b05bfe3dad482e25420a8" id="r_a70b9c654556b05bfe3dad482e25420a8"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a70b9c654556b05bfe3dad482e25420a8">screenX</a></td></tr>
@@ -174,6 +175,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="struct_scripting_1_1_api_1_1_key_words.html">KeyWords</a> Scripting::Api::InputSnapshot::keys[3]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afbc5dc849c2cb88cb97d1929d2c09eed" name="afbc5dc849c2cb88cb97d1929d2c09eed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbc5dc849c2cb88cb97d1929d2c09eed">&#9670;&#160;</a></span>mods</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Scripting::Api::InputSnapshot::mods</td>
         </tr>
       </table>
 </div><div class="memdoc">

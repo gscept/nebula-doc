@@ -120,6 +120,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a15d5346349332895740280f978e6e0c6" id="r_a15d5346349332895740280f978e6e0c6"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a15d5346349332895740280f978e6e0c6">OnShutdown</a> ()</td></tr>
 <tr class="memitem:a0846a9de1d9f89d315f8def96c6666ed" id="r_a0846a9de1d9f89d315f8def96c6666ed"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a0846a9de1d9f89d315f8def96c6666ed">OnBeginFrame</a> ()</td></tr>
 <tr class="memitem:a276ce6c65d4b0047c457fc5326f9db31" id="r_a276ce6c65d4b0047c457fc5326f9db31"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a276ce6c65d4b0047c457fc5326f9db31">OnFrame</a> ()</td></tr>
+<tr class="memitem:aba545baadbfe0b967f3ca0383db522c9" id="r_aba545baadbfe0b967f3ca0383db522c9"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#aba545baadbfe0b967f3ca0383db522c9">OnPhysicsFrame</a> ()</td></tr>
+<tr class="memdesc:aba545baadbfe0b967f3ca0383db522c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The managed physics phase.  <br /></td></tr>
 <tr class="memitem:a7c50112dfbdf3740554331ced849906f" id="r_a7c50112dfbdf3740554331ced849906f"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a7c50112dfbdf3740554331ced849906f">OnEndFrame</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pac-methods" class="groupheader"><a id="pac-methods" name="pac-methods"></a>
@@ -207,6 +209,34 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="aba545baadbfe0b967f3ca0383db522c9" name="aba545baadbfe0b967f3ca0383db522c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba545baadbfe0b967f3ca0383db522c9">&#9670;&#160;</a></span>OnPhysicsFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Nebula.Game.NebulaApp.OnPhysicsFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The managed physics phase. </p>
+<p>Called from a callback inside the physics frame event, after the step, which is the point where the physics engine allows a body to be read. </p>
 
 </div>
 </div>

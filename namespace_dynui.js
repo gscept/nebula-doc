@@ -1,5 +1,6 @@
 var namespace_dynui =
 [
+    [ "ImguiDetach", "namespace_dynui_1_1_imgui_detach.html", "namespace_dynui_1_1_imgui_detach" ],
     [ "Graph", "class_dynui_1_1_graph.html", "class_dynui_1_1_graph" ],
     [ "ImguiAddon", "class_dynui_1_1_imgui_addon.html", "class_dynui_1_1_imgui_addon" ],
     [ "ImguiConsole", "class_dynui_1_1_imgui_console.html", "class_dynui_1_1_imgui_console" ],
@@ -24,8 +25,9 @@ var namespace_dynui =
     [ "__ImplementPluginContext", "namespace_dynui.html#ac30d999a3f97cb82b19b146cf0b7e5e3", null ],
     [ "AllocateImguiTextureId", "namespace_dynui.html#a9adf613e484a24170a316f2ea12f0e3a", null ],
     [ "DeallocateImguiTextureId", "namespace_dynui.html#a88515096acfde6f986d56eee3ac5d804", null ],
+    [ "FocusDetachedWindow", "namespace_dynui.html#a9011ddbfd18d2d20bcfaad553ace1752", null ],
     [ "ImGuiCloseButton", "namespace_dynui.html#a6f9851c6915d6f1d5c42715aa116408c", null ],
-    [ "ImguiDrawFunction", "namespace_dynui.html#a960ab720f7f43911fd79843bff02e16a", null ],
+    [ "ImguiDrawFunction", "namespace_dynui.html#af663e7515f11c38e5ea69e470a1213e2", null ],
     [ "ImGuiSpinner", "namespace_dynui.html#a71cd5265c6b094f64f39620d73cd8005", null ],
     [ "ImGuiToggleButton", "namespace_dynui.html#a907a2c62f5ed135270a642cece5b3e71", null ],
     [ "RecursiveDrawGpuMarker", "namespace_dynui.html#a335ab4fee1ce03724bee671f6db0f760", null ],
@@ -35,9 +37,9 @@ var namespace_dynui =
     [ "ImguiBoldFont", "namespace_dynui.html#af75861cd3b6fd42da282da1f6c58f279", null ],
     [ "ImguiDragAndDropFiles", "namespace_dynui.html#ab73700f499af46c350ff9ada9a955c5f", null ],
     [ "ImguiFont", "namespace_dynui.html#a79152c445b65be5def0b45e526e83bbc", null ],
-    [ "ImguiIconFont", "namespace_dynui.html#a3f554742072367c29e8f2758c5efd281", null ],
     [ "ImguiItFont", "namespace_dynui.html#a440d84c587bd9c29d970285491e6853c", null ],
     [ "ImguiTextureIdAllocator", "namespace_dynui.html#a783fff7e63f4bfac371ef1cd00979c70", null ],
+    [ "ImGuiWindowEchoFrames", "namespace_dynui.html#a2f2ff2d71ea768d7fb3bd618199d50f5", null ],
     [ "IndexBufferOffset", "namespace_dynui.html#a8accf5ef04d36cb001471496688ffea7", null ],
     [ "IndexOffset", "namespace_dynui.html#af1333cb933353ee9a775d3f2eb189f65", null ],
     [ "NebulaToImguiKeyCodes", "namespace_dynui.html#a10407741d522f065b3e49c93211a8169", null ],

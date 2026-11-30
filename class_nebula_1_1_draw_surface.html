@@ -144,6 +144,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7dc3158d2350eb824fd66a8455e0e63d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The options are the names separated by a zero byte and terminated by two, which is the form ImGui's combo takes.  <br /></td></tr>
 <tr class="memitem:a867c992d44acc63cfee5ad68e9a1cb79" id="r_a867c992d44acc63cfee5ad68e9a1cb79"><td class="memItemLeft">static unsafe bool&#160;</td><td class="memItemRight"><a class="el" href="#a867c992d44acc63cfee5ad68e9a1cb79">RowFloats</a> (string key, float[] values, int count, string description)</td></tr>
 <tr class="memdesc:a867c992d44acc63cfee5ad68e9a1cb79"><td class="mdescLeft">&#160;</td><td class="mdescRight">The components of one field.  <br /></td></tr>
+<tr class="memitem:a5143133fced4763d2fc8c086c6cacc6a" id="r_a5143133fced4763d2fc8c086c6cacc6a"><td class="memItemLeft">static unsafe bool&#160;</td><td class="memItemRight"><a class="el" href="#a5143133fced4763d2fc8c086c6cacc6a">RowEntity</a> (string key, <a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> value, out <a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> result, string description)</td></tr>
+<tr class="memdesc:a5143133fced4763d2fc8c086c6cacc6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">A row whose value is an entity reference.  <br /></td></tr>
 <tr class="memitem:ae63eb94a4d339e35d009660989dc010d" id="r_ae63eb94a4d339e35d009660989dc010d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae63eb94a4d339e35d009660989dc010d">PushId</a> (string id)</td></tr>
 <tr class="memitem:a24e0aae9f9d928c449d899a570eee4f8" id="r_a24e0aae9f9d928c449d899a570eee4f8"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a24e0aae9f9d928c449d899a570eee4f8">PopId</a> ()</td></tr>
 <tr class="memitem:a35997ebd24b98486aa2a623c9c270e0a" id="r_a35997ebd24b98486aa2a623c9c270e0a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a35997ebd24b98486aa2a623c9c270e0a">TextDisabled</a> (string text)</td></tr>
@@ -163,6 +165,7 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:a5285021fb71750e8d642debc8916f001" id="r_a5285021fb71750e8d642debc8916f001"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a5285021fb71750e8d642debc8916f001">RowBoolCall</a> (string key, [MarshalAs(UnmanagedType.I1)] bool value, IntPtr outValue, string description)</td></tr>
 <tr class="memitem:ae7f46909d2caf44f2d4e3dc1a3d737e2" id="r_ae7f46909d2caf44f2d4e3dc1a3d737e2"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ae7f46909d2caf44f2d4e3dc1a3d737e2">RowStringCall</a> (string key, string value, IntPtr outBuffer, int outLen, string description)</td></tr>
 <tr class="memitem:a8c1365b3c392607e90addda07d089230" id="r_a8c1365b3c392607e90addda07d089230"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a8c1365b3c392607e90addda07d089230">RowComboCall</a> (string key, IntPtr options, int index, IntPtr outIndex, string description)</td></tr>
+<tr class="memitem:a7a0ab16ba693261b4f9f1a90f9bf5213" id="r_a7a0ab16ba693261b4f9f1a90f9bf5213"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a7a0ab16ba693261b4f9f1a90f9bf5213">RowEntityCall</a> (string key, <a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> value, IntPtr outValue, string description)</td></tr>
 <tr class="memitem:a630cbf3eeef0664ed4fc5fbaa9dd7b3e" id="r_a630cbf3eeef0664ed4fc5fbaa9dd7b3e"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a630cbf3eeef0664ed4fc5fbaa9dd7b3e">RowFloatsCall</a> (string key, IntPtr values, int count, string description)</td></tr>
 <tr class="memitem:a50031a06301092f08bdb6ffcbab68030" id="r_a50031a06301092f08bdb6ffcbab68030"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a50031a06301092f08bdb6ffcbab68030">PushIdCall</a> (string id)</td></tr>
 <tr class="memitem:ad03cd8f9ed11d760df69682a2f589d17" id="r_ad03cd8f9ed11d760df69682a2f589d17"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad03cd8f9ed11d760df69682a2f589d17">PopIdCall</a> ()</td></tr>
@@ -597,6 +600,87 @@ Private Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>outIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>description</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5143133fced4763d2fc8c086c6cacc6a" name="a5143133fced4763d2fc8c086c6cacc6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5143133fced4763d2fc8c086c6cacc6a">&#9670;&#160;</a></span>RowEntity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool Nebula.DrawSurface.RowEntity </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>key</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">out <a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a></td>          <td class="paramname"><span class="paramname"><em>result</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>description</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A row whose value is an entity reference. </p>
+<p>The name is drawn by the surface, because it is the scene's and this side cannot read it, and the drop is accepted by the surface as well, because a drop can only be accepted by the side that draws with ImGui. The entity the drop gave comes back through the out value, and the answer is true when the value changed. </p>
+
+</div>
+</div>
+<a id="a7a0ab16ba693261b4f9f1a90f9bf5213" name="a7a0ab16ba693261b4f9f1a90f9bf5213"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a0ab16ba693261b4f9f1a90f9bf5213">&#9670;&#160;</a></span>RowEntityCall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.DrawSurface.RowEntityCall </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>key</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>outValue</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

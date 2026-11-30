@@ -39,6 +39,7 @@ var namespace_graphics =
     [ "AllocateGlobalConstants", "namespace_graphics.html#a8e63bcb086482ce918c6360ccc648fce", null ],
     [ "CalculatePerezDistribution", "namespace_graphics.html#ac96399889b3b370f950dca49c973290b", null ],
     [ "CalculateZenithLuminanceYxy", "namespace_graphics.html#a1f40e80c6cf2f4c7b7f2d4bdf1f1b306", null ],
+    [ "CommitPendingTickTables", "namespace_graphics.html#ac8e6ca9469d94bbebf1c94ea438c1c08", null ],
     [ "CreateBindlessRegistry", "namespace_graphics.html#a179a850be6299a7852ea48cdc0b16886", null ],
     [ "CreateEntity", "namespace_graphics.html#a11a61dfd7f732656a09ecd77b4895486", null ],
     [ "CreateGlobalConstants", "namespace_graphics.html#ace4e8d13cd64bd3061d3fa3e3d45757c", null ],

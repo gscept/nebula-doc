@@ -26,6 +26,7 @@ var namespace_win32 =
     [ "Win32Thread", "class_win32_1_1_win32_thread.html", "class_win32_1_1_win32_thread" ],
     [ "Win32ThreadBarrier", "class_win32_1_1_win32_thread_barrier.html", "class_win32_1_1_win32_thread_barrier" ],
     [ "Win32Timer", "class_win32_1_1_win32_timer.html", "class_win32_1_1_win32_timer" ],
+    [ "__declspec", "namespace_win32.html#adc558967b6a6ef631eabfebb4a98edbd", null ],
     [ "__ImplementClass", "namespace_win32.html#a0b81bd59f6ffce05eaf754337f16a060", null ],
     [ "__ImplementClass", "namespace_win32.html#a25333cb0019c686b4f4a381768268cc2", null ],
     [ "__ImplementClass", "namespace_win32.html#a27e972b298114e37f5f95ead203544d0", null ],

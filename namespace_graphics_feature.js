@@ -9,10 +9,19 @@ var namespace_graphics_feature =
     [ "__ImplementClass", "namespace_graphics_feature.html#a0582dcbf4a3ffc8dace2fd718d19956a", null ],
     [ "__ImplementSingleton", "namespace_graphics_feature.html#ae659d32c6ca4c3b6bc369fbb73bd3d9a", null ],
     [ "__ImplementSingleton", "namespace_graphics_feature.html#a9b5405c82f735ab6d7af8ec95db2d75b", null ],
+    [ "CharacterResourceFile", "namespace_graphics_feature.html#a926b2b6857bcee40c2e591be54aca75f", null ],
+    [ "DefaultTerrainResource", "namespace_graphics_feature.html#a171c860f29e0d33368830d54a2ec3736", null ],
     [ "DeregisterDDGIVolume", "namespace_graphics_feature.html#a7bfbf8b96db0915dac8162075618e327", null ],
     [ "DeregisterDecal", "namespace_graphics_feature.html#ab0bfb40a185d2a59084a4c1ee6635ff5", null ],
     [ "DeregisterLight", "namespace_graphics_feature.html#a91f0367616e0ee630b36f8f8536904a7", null ],
     [ "DeregisterModelEntity", "namespace_graphics_feature.html#a3970d9c01daef3582c895e23b0702add", null ],
+    [ "DeregisterTerrain", "namespace_graphics_feature.html#a115e305d8b9e4bd6c080ac8efbbe5529", null ],
+    [ "ReadTerrainFile", "namespace_graphics_feature.html#abca6cb2ba544ede900f7a55e5da0f797", null ],
     [ "RegisterModelEntity", "namespace_graphics_feature.html#a9f4adbef120a17261b8bdb6873e0fd03", null ],
-    [ "UpdateCameraSettings", "namespace_graphics_feature.html#ad63588a7f122e271f3464ef574315be0", null ]
+    [ "RegisterTerrainPathMappings", "namespace_graphics_feature.html#ad4964dc8412e9fb6a77639871f0470ab", null ],
+    [ "ResourcePath", "namespace_graphics_feature.html#a39f8e15d23bcd5494f176b6b4f87b0f5", null ],
+    [ "TerrainModel", "namespace_graphics_feature.html#a12469ac5080b0765fd09c90d8e80ebfc", null ],
+    [ "TerrainTexture", "namespace_graphics_feature.html#ae0e20d29e017b3512513d19208e0ff1a", null ],
+    [ "UpdateCameraSettings", "namespace_graphics_feature.html#ad63588a7f122e271f3464ef574315be0", null ],
+    [ "WriteTerrainWorkFile", "namespace_graphics_feature.html#a9ebd44eeda9eca7a28cad8f963b57050", null ]
 ];

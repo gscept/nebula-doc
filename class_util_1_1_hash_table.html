@@ -177,6 +177,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a20760dd44bb1a8a2a82c4e01f923da96"><td class="mdescLeft">&#160;</td><td class="mdescRight">find index in bucket  <br /></td></tr>
 <tr class="memitem:a553c24ed85c48c817624bc65cdcb8110" id="r_a553c24ed85c48c817624bc65cdcb8110"><td class="memItemLeft">VALUETYPE &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a553c24ed85c48c817624bc65cdcb8110">ValueAtIndex</a> (const KEYTYPE &amp;key, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> i) const</td></tr>
 <tr class="memdesc:a553c24ed85c48c817624bc65cdcb8110"><td class="mdescLeft">&#160;</td><td class="mdescRight">get value from key and bucket  <br /></td></tr>
+<tr class="memitem:a26d06f0d49954daa35649282ba58b77a" id="r_a26d06f0d49954daa35649282ba58b77a"><td class="memItemLeft">VALUETYPE *&#160;</td><td class="memItemRight"><a class="el" href="#a26d06f0d49954daa35649282ba58b77a">FindValue</a> (const KEYTYPE &amp;key) const</td></tr>
+<tr class="memdesc:a26d06f0d49954daa35649282ba58b77a"><td class="mdescLeft">&#160;</td><td class="mdescRight">the value for a key, or nullptr when the table has no entry for it.  <br /></td></tr>
 <tr class="memitem:a0664edef32235a11954b0b044829925f" id="r_a0664edef32235a11954b0b044829925f"><td class="memItemLeft"><a class="el" href="namespace_util.html#a87b3071227d8c725c43e4263dd4e91b6">StackArray</a>&lt; <a class="el" href="class_util_1_1_key_value_pair.html">KeyValuePair</a>&lt; KEYTYPE, VALUETYPE &gt;, STACK_SIZE &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0664edef32235a11954b0b044829925f">Content</a> () const</td></tr>
 <tr class="memdesc:a0664edef32235a11954b0b044829925f"><td class="mdescLeft">&#160;</td><td class="mdescRight">return array of all key/value pairs in the table (slow)  <br /></td></tr>
 <tr class="memitem:a5a879e1b1762c13643667599aef158fe" id="r_a5a879e1b1762c13643667599aef158fe"><td class="memItemLeft"><a class="el" href="namespace_util.html#a87b3071227d8c725c43e4263dd4e91b6">StackArray</a>&lt; KEYTYPE, STACK_SIZE &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5a879e1b1762c13643667599aef158fe">KeysAsArray</a> () const</td></tr>
@@ -571,6 +573,27 @@ template&lt;class KEYTYPE, class VALUETYPE, int TABLE_SIZE, int STACK_SIZE&gt; <
 </div><div class="memdoc">
 
 <p>find index in bucket </p>
+
+</div>
+</div>
+<a id="a26d06f0d49954daa35649282ba58b77a" name="a26d06f0d49954daa35649282ba58b77a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26d06f0d49954daa35649282ba58b77a">&#9670;&#160;</a></span>FindValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;class KEYTYPE, class VALUETYPE, int TABLE_SIZE, int STACK_SIZE&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">VALUETYPE * <a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt; KEYTYPE, VALUETYPE, TABLE_SIZE, STACK_SIZE &gt;::FindValue </td>
+          <td>(</td>
+          <td class="paramtype">const KEYTYPE &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the value for a key, or nullptr when the table has no entry for it. </p>
 
 </div>
 </div>

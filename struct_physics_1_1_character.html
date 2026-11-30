@@ -121,9 +121,61 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:abd6cb184c8a2ef240da9a5dbb81ef461" id="r_abd6cb184c8a2ef240da9a5dbb81ef461"><td class="memItemLeft">physx::PxController *&#160;</td><td class="memItemRight"><a class="el" href="#abd6cb184c8a2ef240da9a5dbb81ef461">controller</a></td></tr>
 <tr class="memitem:abe272d467fb2325401bdf1504973dda2" id="r_abe272d467fb2325401bdf1504973dda2"><td class="memItemLeft">Physics::ColliderType&#160;</td><td class="memItemRight"><a class="el" href="#abe272d467fb2325401bdf1504973dda2">type</a></td></tr>
 <tr class="memitem:a658f3f5b3b7fa64f0d42ed9ae43f1314" id="r_a658f3f5b3b7fa64f0d42ed9ae43f1314"><td class="memItemLeft"><a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a658f3f5b3b7fa64f0d42ed9ae43f1314">id</a></td></tr>
+<tr class="memitem:a602b6215630e6f41ad219f97660d173a" id="r_a602b6215630e6f41ad219f97660d173a"><td class="memItemLeft"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a602b6215630e6f41ad219f97660d173a">actor</a></td></tr>
+<tr class="memdesc:a602b6215630e6f41ad219f97660d173a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The controller owns a physx actor internally.  <br /></td></tr>
+<tr class="memitem:a2bb558a57a70d13aa7202b5d0920bbfd" id="r_a2bb558a57a70d13aa7202b5d0920bbfd"><td class="memItemLeft"><a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2bb558a57a70d13aa7202b5d0920bbfd">shape</a></td></tr>
+<tr class="memitem:a5c9b15f35c7dde04d1d8ed73048874b5" id="r_a5c9b15f35c7dde04d1d8ed73048874b5"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5c9b15f35c7dde04d1d8ed73048874b5">collisionGroup</a></td></tr>
+<tr class="memitem:a3495329ac9de51174f40cfcf0e06e368" id="r_a3495329ac9de51174f40cfcf0e06e368"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a3495329ac9de51174f40cfcf0e06e368">collisionMask</a></td></tr>
+<tr class="memitem:a937d466252b6a2cf97b19dd8a9be08a9" id="r_a937d466252b6a2cf97b19dd8a9be08a9"><td class="memItemLeft"><a class="el" href="namespace_physics.html#a2473d1dfc1ed953e54e46c790f190f46">CharacterHitCallbackType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a937d466252b6a2cf97b19dd8a9be08a9">reportCallback</a></td></tr>
+<tr class="memdesc:a937d466252b6a2cf97b19dd8a9be08a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">the report the create info carried, kept so the hit report can be forwarded without a lookup  <br /></td></tr>
 <tr class="memitem:a27c163daaf9e2a6ebd7a5f26be8a1aab" id="r_a27c163daaf9e2a6ebd7a5f26be8a1aab"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a27c163daaf9e2a6ebd7a5f26be8a1aab">userData</a></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a602b6215630e6f41ad219f97660d173a" name="a602b6215630e6f41ad219f97660d173a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a602b6215630e6f41ad219f97660d173a">&#9670;&#160;</a></span>actor</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> Physics::Character::actor</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The controller owns a physx actor internally. </p>
+<p>This context holds a record for that actor and for the shape attached to it, which is what lets a scene query name the entity the controller belongs to, and what lets the contact callbacks resolve it </p>
+
+</div>
+</div>
+<a id="a5c9b15f35c7dde04d1d8ed73048874b5" name="a5c9b15f35c7dde04d1d8ed73048874b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c9b15f35c7dde04d1d8ed73048874b5">&#9670;&#160;</a></span>collisionGroup</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Physics::Character::collisionGroup</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3495329ac9de51174f40cfcf0e06e368" name="a3495329ac9de51174f40cfcf0e06e368"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3495329ac9de51174f40cfcf0e06e368">&#9670;&#160;</a></span>collisionMask</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Physics::Character::collisionMask</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="abd6cb184c8a2ef240da9a5dbb81ef461" name="abd6cb184c8a2ef240da9a5dbb81ef461"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abd6cb184c8a2ef240da9a5dbb81ef461">&#9670;&#160;</a></span>controller</h2>
 
@@ -146,6 +198,36 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a> Physics::Character::id</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a937d466252b6a2cf97b19dd8a9be08a9" name="a937d466252b6a2cf97b19dd8a9be08a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a937d466252b6a2cf97b19dd8a9be08a9">&#9670;&#160;</a></span>reportCallback</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_physics.html#a2473d1dfc1ed953e54e46c790f190f46">CharacterHitCallbackType</a> Physics::Character::reportCallback</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the report the create info carried, kept so the hit report can be forwarded without a lookup </p>
+
+</div>
+</div>
+<a id="a2bb558a57a70d13aa7202b5d0920bbfd" name="a2bb558a57a70d13aa7202b5d0920bbfd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bb558a57a70d13aa7202b5d0920bbfd">&#9670;&#160;</a></span>shape</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a> Physics::Character::shape</td>
         </tr>
       </table>
 </div><div class="memdoc">

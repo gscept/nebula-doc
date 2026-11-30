@@ -167,6 +167,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ac64ce1f887b21698be82c8b6c94ff1a0" id="r_ac64ce1f887b21698be82c8b6c94ff1a0"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ac64ce1f887b21698be82c8b6c94ff1a0">IsValid</a> (<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> id)</td></tr>
 <tr class="memitem:a00218f901892a66a8611a57a624a63f4" id="r_a00218f901892a66a8611a57a624a63f4"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a00218f901892a66a8611a57a624a63f4">DiscardActor</a> (<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> id)</td></tr>
 <tr class="memdesc:a00218f901892a66a8611a57a624a63f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">destroy an actor and the shapes it owns  <br /></td></tr>
+<tr class="memitem:ad6c567e5be4c20d627c5f7e1e89d9254" id="r_ad6c567e5be4c20d627c5f7e1e89d9254"><td class="memItemLeft">static <a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad6c567e5be4c20d627c5f7e1e89d9254">RegisterActor</a> (physx::PxRigidActor *pxActor, uint64_t userData)</td></tr>
+<tr class="memdesc:ad6c567e5be4c20d627c5f7e1e89d9254"><td class="mdescLeft">&#160;</td><td class="mdescRight">take an actor which another context created into this context  <br /></td></tr>
+<tr class="memitem:ab143cd432e8ef2a3df5ad5c3a31055a9" id="r_ab143cd432e8ef2a3df5ad5c3a31055a9"><td class="memItemLeft">static <a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab143cd432e8ef2a3df5ad5c3a31055a9">RegisterShape</a> (physx::PxShape *pxShape, <a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> actor, uint64_t userData)</td></tr>
+<tr class="memdesc:ab143cd432e8ef2a3df5ad5c3a31055a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">take a shape which is already attached to a registered actor into this context  <br /></td></tr>
+<tr class="memitem:aa2316cc9578d4fcdd7a91ca881a43761" id="r_aa2316cc9578d4fcdd7a91ca881a43761"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa2316cc9578d4fcdd7a91ca881a43761">UnregisterActor</a> (<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> id)</td></tr>
+<tr class="memdesc:aa2316cc9578d4fcdd7a91ca881a43761"><td class="mdescLeft">&#160;</td><td class="mdescRight">clear the records this context holds for an actor and its shapes, without releasing the physx objects, which belong to whoever created them  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
@@ -1001,6 +1007,73 @@ Friends</h2></td></tr>
 
 </div>
 </div>
+<a id="ad6c567e5be4c20d627c5f7e1e89d9254" name="ad6c567e5be4c20d627c5f7e1e89d9254"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6c567e5be4c20d627c5f7e1e89d9254">&#9670;&#160;</a></span>RegisterActor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> Physics::ActorContext::RegisterActor </td>
+          <td>(</td>
+          <td class="paramtype">physx::PxRigidActor *</td>          <td class="paramname"><span class="paramname"><em>pxActor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>userData</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>take an actor which another context created into this context </p>
+
+</div>
+</div>
+<a id="ab143cd432e8ef2a3df5ad5c3a31055a9" name="ab143cd432e8ef2a3df5ad5c3a31055a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab143cd432e8ef2a3df5ad5c3a31055a9">&#9670;&#160;</a></span>RegisterShape()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a> Physics::ActorContext::RegisterShape </td>
+          <td>(</td>
+          <td class="paramtype">physx::PxShape *</td>          <td class="paramname"><span class="paramname"><em>pxShape</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a></td>          <td class="paramname"><span class="paramname"><em>actor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>userData</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>take a shape which is already attached to a registered actor into this context </p>
+
+</div>
+</div>
 <a id="aafe458db8909c2cf7b2f865051a0488f" name="aafe458db8909c2cf7b2f865051a0488f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aafe458db8909c2cf7b2f865051a0488f">&#9670;&#160;</a></span>RemoveShape()</h2>
 
@@ -1207,6 +1280,33 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa2316cc9578d4fcdd7a91ca881a43761" name="aa2316cc9578d4fcdd7a91ca881a43761"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2316cc9578d4fcdd7a91ca881a43761">&#9670;&#160;</a></span>UnregisterActor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Physics::ActorContext::UnregisterActor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>clear the records this context holds for an actor and its shapes, without releasing the physx objects, which belong to whoever created them </p>
 
 </div>
 </div>

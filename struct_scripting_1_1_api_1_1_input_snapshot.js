@@ -3,6 +3,7 @@ var struct_scripting_1_1_api_1_1_input_snapshot =
     [ "hasFocus", "struct_scripting_1_1_api_1_1_input_snapshot.html#a10283c822a4120e515b354ec7f3361ec", null ],
     [ "keyCaptured", "struct_scripting_1_1_api_1_1_input_snapshot.html#ad7b83643a1d8980b86622ed0771c09c7", null ],
     [ "keys", "struct_scripting_1_1_api_1_1_input_snapshot.html#a37f8df2ee7e7262340502ad839bfae3c", null ],
+    [ "mods", "struct_scripting_1_1_api_1_1_input_snapshot.html#afbc5dc849c2cb88cb97d1929d2c09eed", null ],
     [ "mouseCaptured", "struct_scripting_1_1_api_1_1_input_snapshot.html#ab948ce8656aea0e267b7857039ab11ec", null ],
     [ "mouseDoubleClicked", "struct_scripting_1_1_api_1_1_input_snapshot.html#af5a12cf3c4636bffaeeb62a4f07704f0", null ],
     [ "mouseDown", "struct_scripting_1_1_api_1_1_input_snapshot.html#a8c2b67dc764eeacd7dddc0d262a1d7f7", null ],

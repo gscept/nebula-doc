@@ -11,7 +11,7 @@ var namespace_materials =
     [ "ShaderConfigBatchTexture", "struct_materials_1_1_shader_config_batch_texture.html", "struct_materials_1_1_shader_config_batch_texture" ],
     [ "BatchIndex", "namespace_materials.html#ad316064c8fe52b179aaadbec06d6f43b", null ],
     [ "LoaderFunc", "namespace_materials.html#af09d97178629e229384bdb4d5c815739", null ],
-    [ "MaterialAllocator", "namespace_materials.html#af4ea655bf74c473e1ba54292ee6978d4", null ],
+    [ "MaterialAllocator", "namespace_materials.html#a777ed9b798a7e6553dd205220bfd3aa9", null ],
     [ "MaterialInstanceAllocator", "namespace_materials.html#a35832df49e8586e0f1b29d3422a3c706", null ],
     [ "BindlessBufferDirtyBits", "namespace_materials.html#ad7a6e28085a3dd447558c38d9bc4cf54", [
       [ "Graphics", "namespace_materials.html#ad7a6e28085a3dd447558c38d9bc4cf54a13a9172112a256bd4a2fe9c304666fb0", null ],
@@ -28,6 +28,7 @@ var namespace_materials =
     [ "DestroyMaterialInstance", "namespace_materials.html#a0c2a832b23ecdb65bf032f2b5659c57a", null ],
     [ "LoadFloat", "namespace_materials.html#a5636bc79c691a61803c2246845b4a42a", null ],
     [ "LoadMaterialParameter", "namespace_materials.html#a056a6d4dba7e98f8431cefea2fd2a0c3", null ],
+    [ "LoadMaterialParams", "namespace_materials.html#aa3cd711bd37da508349ff256917bae85", null ],
     [ "LoadTexture", "namespace_materials.html#ac18da2bde20ba0a4e6ab0d95c89f8793", null ],
     [ "LoadVec3", "namespace_materials.html#a5cb5def1927276ed42cd7d6306fefa9d", null ],
     [ "LoadVec4", "namespace_materials.html#ac83d1ce912ecd1b48199ef3a3ce9b695", null ],
@@ -38,9 +39,12 @@ var namespace_materials =
     [ "MaterialGetName", "namespace_materials.html#ad80d347e4e720b28b740a252affdd4d0", null ],
     [ "MaterialGetSortCode", "namespace_materials.html#a4dfe854e4796687cc5a291a12868b5b3", null ],
     [ "MaterialGetTemplate", "namespace_materials.html#a2220fd4e7f564dd8662930bd99562e1a", null ],
+    [ "MaterialGetVersion", "namespace_materials.html#aa8b18e3563c1a91083f65f6c2c9845c7", null ],
     [ "MaterialInstanceAllocate", "namespace_materials.html#ad6f9588f549b15565214244d0f1b455a", null ],
     [ "MaterialInstanceApply", "namespace_materials.html#a2b6a746471186914c029e3ad70df1726", null ],
     [ "MaterialInstanceBufferSize", "namespace_materials.html#a782f97123eb6c0a452b3f9ad0c655415", null ],
+    [ "MaterialReleaseTemplate", "namespace_materials.html#a908863d5f75ddd9424bb265d00ae27ef", null ],
+    [ "MaterialReloadTemplate", "namespace_materials.html#a09573fb8403cc20a9f5e29e37b048743", null ],
     [ "MaterialSetBufferBinding", "namespace_materials.html#a96771b145c34f101920758f9f5b92d73", null ],
     [ "MaterialSetConstant", "namespace_materials.html#a28e84a54fa3a07c12ef721ffac6f8805", null ],
     [ "MaterialSetConstants", "namespace_materials.html#af963716452daacaac6a3fb6cec6ee350", null ],
@@ -49,10 +53,12 @@ var namespace_materials =
     [ "MaterialSetTexture", "namespace_materials.html#ae0a8e570473e00b934a7a50afb5aa669", null ],
     [ "MaterialSetTexture", "namespace_materials.html#a41ee774b3eddbf0afba5c25f3a58b34f", null ],
     [ "MaterialSetTextureBindless", "namespace_materials.html#a5a744cfae975fcee6c91bfb2ad6f56b2", null ],
+    [ "MaterialSetupTemplate", "namespace_materials.html#a3f84b9522c1667a704441607ab1de9df", null ],
     [ "LoaderMap", "namespace_materials.html#a9944bdb8b64a4fdfa27a8609077be335", null ],
     [ "material", "namespace_materials.html#aed8f2753977b2237906857e07d0594ee", null ],
     [ "materialAllocator", "namespace_materials.html#a941d0277ca29f53a5d76edc5375112a1", null ],
     [ "materialInstanceAllocator", "namespace_materials.html#ab86483cfc9215ac57a30f8e352ff0a9c", null ],
     [ "materialLoaderState", "namespace_materials.html#a59fe8b7be75c5714fc3fe8b5377b76d1", null ],
-    [ "materialTextureLoadSection", "namespace_materials.html#a5b0fbbbe44634e36f8d3da6a2f12f7ac", null ]
+    [ "materialTextureLoadSection", "namespace_materials.html#a5b0fbbbe44634e36f8d3da6a2f12f7ac", null ],
+    [ "materialVersionCounter", "namespace_materials.html#a40abc4e1903fcea32298b088920f7aeb", null ]
 ];

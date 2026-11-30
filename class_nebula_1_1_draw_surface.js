@@ -19,6 +19,8 @@ var class_nebula_1_1_draw_surface =
     [ "RowBoolCall", "class_nebula_1_1_draw_surface.html#a5285021fb71750e8d642debc8916f001", null ],
     [ "RowCombo", "class_nebula_1_1_draw_surface.html#a7dc3158d2350eb824fd66a8455e0e63d", null ],
     [ "RowComboCall", "class_nebula_1_1_draw_surface.html#a8c1365b3c392607e90addda07d089230", null ],
+    [ "RowEntity", "class_nebula_1_1_draw_surface.html#a5143133fced4763d2fc8c086c6cacc6a", null ],
+    [ "RowEntityCall", "class_nebula_1_1_draw_surface.html#a7a0ab16ba693261b4f9f1a90f9bf5213", null ],
     [ "RowFloat", "class_nebula_1_1_draw_surface.html#a137b582021a0c1e7eb1b84693fc3fd68", null ],
     [ "RowFloatCall", "class_nebula_1_1_draw_surface.html#af813472361d2f0fa0c4f9aa32431708a", null ],
     [ "RowFloats", "class_nebula_1_1_draw_surface.html#a867c992d44acc63cfee5ad68e9a1cb79", null ],

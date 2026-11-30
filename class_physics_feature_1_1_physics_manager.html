@@ -148,12 +148,18 @@ Static Private Member Functions</h2></td></tr>
 <tr class="memitem:abd40a7fd637f3a729976127a07dd3221" id="r_abd40a7fd637f3a729976127a07dd3221"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#abd40a7fd637f3a729976127a07dd3221">InitPlaneCollider</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::PlaneCollider *)</td></tr>
 <tr class="memitem:a6bff2174964799f8b16003104664133e" id="r_a6bff2174964799f8b16003104664133e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6bff2174964799f8b16003104664133e">InitMeshCollider</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::MeshCollider *)</td></tr>
 <tr class="memitem:a47d353473c03b397ad948af65f53bda5" id="r_a47d353473c03b397ad948af65f53bda5"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a47d353473c03b397ad948af65f53bda5">InitHeightFieldCollider</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::HeightFieldCollider *)</td></tr>
+<tr class="memitem:ae4f75256a1851f17c506c06aef0161dc" id="r_ae4f75256a1851f17c506c06aef0161dc"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae4f75256a1851f17c506c06aef0161dc">InitCharacter</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::Character *)</td></tr>
+<tr class="memdesc:ae4f75256a1851f17c506c06aef0161dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize character component.  <br /></td></tr>
+<tr class="memitem:a4d88673802d10e9ec6dbc4720b2173ef" id="r_a4d88673802d10e9ec6dbc4720b2173ef"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4d88673802d10e9ec6dbc4720b2173ef">OnCharacterDecay</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::Character *)</td></tr>
+<tr class="memdesc:a4d88673802d10e9ec6dbc4720b2173ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">decay callback of the character component  <br /></td></tr>
 <tr class="memitem:a953fc5660c4f1b0ac84db9f2376e569e" id="r_a953fc5660c4f1b0ac84db9f2376e569e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a953fc5660c4f1b0ac84db9f2376e569e">Mark</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, uint32_t pending)</td></tr>
 <tr class="memdesc:a953fc5660c4f1b0ac84db9f2376e569e"><td class="mdescLeft">&#160;</td><td class="mdescRight">queues up work for an entity, see <a class="el" href="namespace_physics_feature.html#af88793e135c380d1c5ef8e4e949ef3df" title="what the physics manager has queued for an entity, mixed together in the pending field of the Physics...">PhysicsPending</a>.  <br /></td></tr>
 <tr class="memitem:a8f0ac14e5a97b45084eedcfc0f82a38b" id="r_a8f0ac14e5a97b45084eedcfc0f82a38b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8f0ac14e5a97b45084eedcfc0f82a38b">MarkShapeChanged</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>)</td></tr>
 <tr class="memdesc:a8f0ac14e5a97b45084eedcfc0f82a38b"><td class="mdescLeft">&#160;</td><td class="mdescRight">the collider components of the entity were changed, or added to an entity which already had a handle.  <br /></td></tr>
 <tr class="memitem:a578c5c6e7b6f29cf64e4d6dffce368ce" id="r_a578c5c6e7b6f29cf64e4d6dffce368ce"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a578c5c6e7b6f29cf64e4d6dffce368ce">MarkBodyChanged</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>)</td></tr>
 <tr class="memdesc:a578c5c6e7b6f29cf64e4d6dffce368ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">the body component of the entity changed: actor type, mass, damping, gravity, ccd, collision group or collision feedback.  <br /></td></tr>
+<tr class="memitem:a24e5d29ee218e9e910f9225fb42e7b3e" id="r_a24e5d29ee218e9e910f9225fb42e7b3e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a24e5d29ee218e9e910f9225fb42e7b3e">MarkCharacterChanged</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>)</td></tr>
+<tr class="memdesc:a24e5d29ee218e9e910f9225fb42e7b3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks that the character component changed.  <br /></td></tr>
 <tr class="memitem:a73d177e34910f85b6acce998987c6cfa" id="r_a73d177e34910f85b6acce998987c6cfa"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a73d177e34910f85b6acce998987c6cfa">MarkPoseChanged</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>)</td></tr>
 <tr class="memdesc:a73d177e34910f85b6acce998987c6cfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">the entity moved.  <br /></td></tr>
 <tr class="memitem:a65a65562ca1e695faacd98461e4169dd" id="r_a65a65562ca1e695faacd98461e4169dd"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a65a65562ca1e695faacd98461e4169dd">MarkComponentChange</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a>)</td></tr>
@@ -392,6 +398,43 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae4f75256a1851f17c506c06aef0161dc" name="ae4f75256a1851f17c506c06aef0161dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4f75256a1851f17c506c06aef0161dc">&#9670;&#160;</a></span>InitCharacter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::InitCharacter </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::Character *</td>          <td class="paramname"><span class="paramname"><em>character</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Initialize character component. </p>
+<p>The controller is built from the component, and the entity's Position is the foot of the character rather than the center of its shape </p>
 
 </div>
 </div>
@@ -793,6 +836,38 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a24e5d29ee218e9e910f9225fb42e7b3e" name="a24e5d29ee218e9e910f9225fb42e7b3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24e5d29ee218e9e910f9225fb42e7b3e">&#9670;&#160;</a></span>MarkCharacterChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::MarkCharacterChanged </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marks that the character component changed. </p>
+<p>A controller reads its shape parameters when it is created, so a change to radius, height, extents or the shape type means making a new controller </p>
+
+</div>
+</div>
 <a id="a65a65562ca1e695faacd98461e4169dd" name="a65a65562ca1e695faacd98461e4169dd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a65a65562ca1e695faacd98461e4169dd">&#9670;&#160;</a></span>MarkComponentChange()</h2>
 
@@ -959,6 +1034,42 @@ template&lt;typename COMPONENT_TYPE&gt; </div>
 
 <p>decay callback of the body components, which releases the physx actor of the entity </p>
 <p>A body component which goes away means that the entity is no longer a body, so its actor, and with it every shape attached to it, is released. </p>
+
+</div>
+</div>
+<a id="a4d88673802d10e9ec6dbc4720b2173ef" name="a4d88673802d10e9ec6dbc4720b2173ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d88673802d10e9ec6dbc4720b2173ef">&#9670;&#160;</a></span>OnCharacterDecay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::OnCharacterDecay </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::Character *</td>          <td class="paramname"><span class="paramname"><em>character</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>decay callback of the character component </p>
 
 </div>
 </div>

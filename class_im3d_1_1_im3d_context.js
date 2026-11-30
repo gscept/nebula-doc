@@ -30,5 +30,6 @@ var class_im3d_1_1_im3d_context =
     [ "SetGridOffset", "class_im3d_1_1_im3d_context.html#a07f0772711ed22e656335650cd069e9a", null ],
     [ "SetGridSize", "class_im3d_1_1_im3d_context.html#ae23800128b3e2367e7b1ec295f3b6ab3", null ],
     [ "SetGridStatus", "class_im3d_1_1_im3d_context.html#a6de49656a45cd988b3599f7e457e6256", null ],
+    [ "SetView", "class_im3d_1_1_im3d_context.html#a4a9428614253b19360bfd8f3ca813c81", null ],
     [ "SetViewportRect", "class_im3d_1_1_im3d_context.html#ab04e8cad1468f03d3752711d711008cc", null ]
 ];

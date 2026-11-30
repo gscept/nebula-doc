@@ -125,6 +125,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One key as three words: held through the frame, pressed during it, released during it.  <a href="struct_nebula_1_1_game_1_1_input_1_1_key_words.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Snapshot" id="r_Snapshot"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_snapshot.html">Snapshot</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The layout the engine writes with.  <a href="struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ActionStateEntry" id="r_ActionStateEntry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_action_state_entry.html">ActionStateEntry</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One action for one player, as the engine wrote it: held, pressed, released, and the analog value.  <a href="struct_nebula_1_1_game_1_1_input_1_1_action_state_entry.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -141,8 +143,34 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:aefafeba3a7195d59c19480e6a12b98f9" id="r_aefafeba3a7195d59c19480e6a12b98f9"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#aefafeba3a7195d59c19480e6a12b98f9">IsMousePressed</a> (<a class="el" href="namespace_nebula_1_1_game.html#a89075f36fb2582c31b75419e288204cc">MouseButton</a> button)</td></tr>
 <tr class="memitem:a4fd09b9545f49d0fd97c23b55736b632" id="r_a4fd09b9545f49d0fd97c23b55736b632"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a4fd09b9545f49d0fd97c23b55736b632">IsMouseReleased</a> (<a class="el" href="namespace_nebula_1_1_game.html#a89075f36fb2582c31b75419e288204cc">MouseButton</a> button)</td></tr>
 <tr class="memitem:a646975600e5738a830032999dc6b99f6" id="r_a646975600e5738a830032999dc6b99f6"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a646975600e5738a830032999dc6b99f6">IsMouseDoubleClicked</a> (<a class="el" href="namespace_nebula_1_1_game.html#a89075f36fb2582c31b75419e288204cc">MouseButton</a> button)</td></tr>
+<tr class="memitem:ac24501e5efb217fa91b068fa2363640e" id="r_ac24501e5efb217fa91b068fa2363640e"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ac24501e5efb217fa91b068fa2363640e">HasModifier</a> (<a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831">Modifier</a> mod)</td></tr>
+<tr class="memdesc:ac24501e5efb217fa91b068fa2363640e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Held at the time of the sync.  <br /></td></tr>
 <tr class="memitem:af9107c6f2ff351b75d6a14f3fe607dfa" id="r_af9107c6f2ff351b75d6a14f3fe607dfa"><td class="memItemLeft">static string&#160;</td><td class="memItemRight"><a class="el" href="#af9107c6f2ff351b75d6a14f3fe607dfa">CharInput</a> ()</td></tr>
 <tr class="memdesc:af9107c6f2ff351b75d6a14f3fe607dfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">The text the keyboard produced during this frame.  <br /></td></tr>
+<tr class="memitem:ac4d2bc73e4ecf94cf469a22f65705f2a" id="r_ac4d2bc73e4ecf94cf469a22f65705f2a"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#ac4d2bc73e4ecf94cf469a22f65705f2a">ResolveAction</a> (string name)</td></tr>
+<tr class="memdesc:ac4d2bc73e4ecf94cf469a22f65705f2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The id a name refers to, or -1 when the map does not have it.  <br /></td></tr>
+<tr class="memitem:aba99cdb38715c2333a142f7cdb305944" id="r_aba99cdb38715c2333a142f7cdb305944"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#aba99cdb38715c2333a142f7cdb305944">LoadKeymap</a> ()</td></tr>
+<tr class="memdesc:aba99cdb38715c2333a142f7cdb305944"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read the definitions file and then the player's file over it.  <br /></td></tr>
+<tr class="memitem:a3badb272814ace1804c4b6aa38065802" id="r_a3badb272814ace1804c4b6aa38065802"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a3badb272814ace1804c4b6aa38065802">SaveKeymap</a> ()</td></tr>
+<tr class="memdesc:a3badb272814ace1804c4b6aa38065802"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write every action as it is now, to the player's file.  <br /></td></tr>
+<tr class="memitem:a23e860921703ddeb14cdb9714de40b97" id="r_a23e860921703ddeb14cdb9714de40b97"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a23e860921703ddeb14cdb9714de40b97">IsActionHeld</a> (int action, int player=0)</td></tr>
+<tr class="memdesc:a23e860921703ddeb14cdb9714de40b97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Held at the time of the sync.  <br /></td></tr>
+<tr class="memitem:a24d015cf77d118f91ad1eb45160017e0" id="r_a24d015cf77d118f91ad1eb45160017e0"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a24d015cf77d118f91ad1eb45160017e0">IsActionPressed</a> (int action, int player=0)</td></tr>
+<tr class="memitem:a170cb668bae05aa09930efce57f62a0f" id="r_a170cb668bae05aa09930efce57f62a0f"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a170cb668bae05aa09930efce57f62a0f">IsActionReleased</a> (int action, int player=0)</td></tr>
+<tr class="memitem:ae8161c249e1fedeec3ec2a3016b0378a" id="r_ae8161c249e1fedeec3ec2a3016b0378a"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#ae8161c249e1fedeec3ec2a3016b0378a">GetActionValue</a> (int action, int player=0)</td></tr>
+<tr class="memdesc:ae8161c249e1fedeec3ec2a3016b0378a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The analog value of one action: 1.0 or -1.0 for a digital action, and the deadzoned value for a stick, a trigger, or the mouse.  <br /></td></tr>
+<tr class="memitem:ad5aad176ed7af303f2b74404419326bb" id="r_ad5aad176ed7af303f2b74404419326bb"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#ad5aad176ed7af303f2b74404419326bb">GetAxis</a> (int negativeAction, int positiveAction, int player=0)</td></tr>
+<tr class="memdesc:ad5aad176ed7af303f2b74404419326bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Two actions as one axis: the positive value minus the negative one.  <br /></td></tr>
+<tr class="memitem:acdb5303ebecce272e36040a1832b3439" id="r_acdb5303ebecce272e36040a1832b3439"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#acdb5303ebecce272e36040a1832b3439">GetAxis2</a> (int negativeX, int positiveX, int negativeY, int positiveY, int player=0)</td></tr>
+<tr class="memdesc:acdb5303ebecce272e36040a1832b3439"><td class="mdescLeft">&#160;</td><td class="mdescRight">Two axes as a pair.  <br /></td></tr>
+<tr class="memitem:a3a3ec950eb03ba8c78d12c6a45abbf18" id="r_a3a3ec950eb03ba8c78d12c6a45abbf18"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a3a3ec950eb03ba8c78d12c6a45abbf18">GetLastActionPlayer</a> (int action)</td></tr>
+<tr class="memdesc:a3a3ec950eb03ba8c78d12c6a45abbf18"><td class="mdescLeft">&#160;</td><td class="mdescRight">The player that last triggered an action, or -1 when none has.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:a0522cac260d8f7847935491f674d597e" id="r_a0522cac260d8f7847935491f674d597e"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#a0522cac260d8f7847935491f674d597e">MaxActions</a> = 256</td></tr>
+<tr class="memdesc:a0522cac260d8f7847935491f674d597e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The sizes the action mirror is built on.  <br /></td></tr>
+<tr class="memitem:adbc14105f26a535974bc54b77839db66" id="r_adbc14105f26a535974bc54b77839db66"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#adbc14105f26a535974bc54b77839db66">MaxPlayers</a> = 4</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -150,26 +178,36 @@ Properties</h2></td></tr>
 <tr class="memdesc:a847c58ecb3402462dc0cfdcf4efd03e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The size of the layout on this side.  <br /></td></tr>
 <tr class="memitem:aef8ec233040ed0c1741edf4123feb3f4" id="r_aef8ec233040ed0c1741edf4123feb3f4"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#aef8ec233040ed0c1741edf4123feb3f4">Wheel</a><code> [get]</code></td></tr>
 <tr class="memdesc:aef8ec233040ed0c1741edf4123feb3f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">The wheel as the net movement for the frame: 1 forward, -1 backward, 0 when it did not move.  <br /></td></tr>
-<tr class="memitem:acb3e5161c8a3de95946f8b61431d48ca" id="r_acb3e5161c8a3de95946f8b61431d48ca"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#acb3e5161c8a3de95946f8b61431d48ca">PixelPosition</a><code> [get]</code></td></tr>
-<tr class="memitem:a5ca6deb50d202e9c7da90d20ec930aa9" id="r_a5ca6deb50d202e9c7da90d20ec930aa9"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5ca6deb50d202e9c7da90d20ec930aa9">ScreenPosition</a><code> [get]</code></td></tr>
-<tr class="memdesc:a5ca6deb50d202e9c7da90d20ec930aa9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same position as 0.0 through 1.0.  <br /></td></tr>
-<tr class="memitem:ac614599acc3f30065476f5539627fb9a" id="r_ac614599acc3f30065476f5539627fb9a"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac614599acc3f30065476f5539627fb9a">Movement</a><code> [get]</code></td></tr>
-<tr class="memdesc:ac614599acc3f30065476f5539627fb9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The movement since the frame started.  <br /></td></tr>
+<tr class="memitem:af956b804a290d1d5e7eeb572f823f603" id="r_af956b804a290d1d5e7eeb572f823f603"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#af956b804a290d1d5e7eeb572f823f603">MousePixelPosition</a><code> [get]</code></td></tr>
+<tr class="memitem:a95ddcee1df6d27b4ce41455fbda5dd70" id="r_a95ddcee1df6d27b4ce41455fbda5dd70"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a95ddcee1df6d27b4ce41455fbda5dd70">MouseScreenPosition</a><code> [get]</code></td></tr>
+<tr class="memdesc:a95ddcee1df6d27b4ce41455fbda5dd70"><td class="mdescLeft">&#160;</td><td class="mdescRight">The mouse position as 0.0 through 1.0.  <br /></td></tr>
+<tr class="memitem:a75865b33f3305afe7af316a816dc3a53" id="r_a75865b33f3305afe7af316a816dc3a53"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a75865b33f3305afe7af316a816dc3a53">MouseMovement</a><code> [get]</code></td></tr>
+<tr class="memdesc:a75865b33f3305afe7af316a816dc3a53"><td class="mdescLeft">&#160;</td><td class="mdescRight">The movement since the frame started.  <br /></td></tr>
 <tr class="memitem:a7ab37c08bdff9221a75202811012f5e7" id="r_a7ab37c08bdff9221a75202811012f5e7"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a7ab37c08bdff9221a75202811012f5e7">HasFocus</a><code> [get]</code></td></tr>
 <tr class="memitem:a324610da62e8494e04aab1dae1195f3a" id="r_a324610da62e8494e04aab1dae1195f3a"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a324610da62e8494e04aab1dae1195f3a">MouseCaptured</a><code> [get]</code></td></tr>
 <tr class="memdesc:a324610da62e8494e04aab1dae1195f3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a handler holds the mouse.  <br /></td></tr>
 <tr class="memitem:a010012d0a9a3bc9b8fc74f79aef4cf03" id="r_a010012d0a9a3bc9b8fc74f79aef4cf03"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a010012d0a9a3bc9b8fc74f79aef4cf03">KeyCaptured</a><code> [get]</code></td></tr>
+<tr class="memitem:a750028796acb6543d9333b3f663a1069" id="r_a750028796acb6543d9333b3f663a1069"><td class="memItemLeft">static <a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831">Modifier</a>&#160;</td><td class="memItemRight"><a class="el" href="#a750028796acb6543d9333b3f663a1069">Modifiers</a><code> [get]</code></td></tr>
+<tr class="memdesc:a750028796acb6543d9333b3f663a1069"><td class="mdescLeft">&#160;</td><td class="mdescRight">The modifiers held at the time of the sync.  <br /></td></tr>
+<tr class="memitem:a00445b26c70b23d3a9ac6f6a233165ba" id="r_a00445b26c70b23d3a9ac6f6a233165ba"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a00445b26c70b23d3a9ac6f6a233165ba">ActionSnapshotSize</a><code> [get]</code></td></tr>
+<tr class="memdesc:a00445b26c70b23d3a9ac6f6a233165ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">The size of the action mirror on this side.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:a5333cf028c937c86cad408bc665e794d" id="r_a5333cf028c937c86cad408bc665e794d"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a5333cf028c937c86cad408bc665e794d">SyncCall</a> (IntPtr buffer, int bufferSize)</td></tr>
 <tr class="memitem:aa6ac6abef5d2ba33b4b45d3427ad0ba9" id="r_aa6ac6abef5d2ba33b4b45d3427ad0ba9"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#aa6ac6abef5d2ba33b4b45d3427ad0ba9">CharInputCall</a> (IntPtr outBuffer, int outLen)</td></tr>
+<tr class="memitem:ab93c32c91bc3380f0a52a77f6ee6a465" id="r_ab93c32c91bc3380f0a52a77f6ee6a465"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#ab93c32c91bc3380f0a52a77f6ee6a465">ActionSyncCall</a> (IntPtr stateBuffer, int stateSize, IntPtr lastPlayerBuffer, int lastPlayerSize)</td></tr>
+<tr class="memitem:ab225b48cddc2f202cf095dd35629eccd" id="r_ab225b48cddc2f202cf095dd35629eccd"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#ab225b48cddc2f202cf095dd35629eccd">ActionResolveCall</a> (string name)</td></tr>
+<tr class="memitem:ab33390ccbc5854e9c790fe780b2ea4f9" id="r_ab33390ccbc5854e9c790fe780b2ea4f9"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#ab33390ccbc5854e9c790fe780b2ea4f9">ActionLoadCall</a> ()</td></tr>
+<tr class="memitem:a3d7cf84326c90dfc647327bc95896570" id="r_a3d7cf84326c90dfc647327bc95896570"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a3d7cf84326c90dfc647327bc95896570">ActionSaveCall</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
 <tr class="memitem:a1395a836f1de747dd14bc68dbe92d2da" id="r_a1395a836f1de747dd14bc68dbe92d2da"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_key_words.html">KeyWords</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1395a836f1de747dd14bc68dbe92d2da">Words</a> (<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80">Key</a> key)</td></tr>
 <tr class="memdesc:a1395a836f1de747dd14bc68dbe92d2da"><td class="mdescLeft">&#160;</td><td class="mdescRight">The word a key code falls in.  <br /></td></tr>
 <tr class="memitem:a20a9c02948ac2ad03739256ed5bf3c20" id="r_a20a9c02948ac2ad03739256ed5bf3c20"><td class="memItemLeft">static <a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a>&#160;</td><td class="memItemRight"><a class="el" href="#a20a9c02948ac2ad03739256ed5bf3c20">Bit</a> (<a class="el" href="namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80">Key</a> key)</td></tr>
+<tr class="memitem:a1b9782b895f7ba53cc5026a47ba9b6d7" id="r_a1b9782b895f7ba53cc5026a47ba9b6d7"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a1b9782b895f7ba53cc5026a47ba9b6d7">Entry</a> (int action, int player)</td></tr>
+<tr class="memdesc:a1b9782b895f7ba53cc5026a47ba9b6d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The entry an action and a player decide.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Static Private Attributes</h2></td></tr>
@@ -178,8 +216,126 @@ Static Private Attributes</h2></td></tr>
 <tr class="memitem:ab7d3657d558182f8362b3ad21c27894c" id="r_ab7d3657d558182f8362b3ad21c27894c"><td class="memItemLeft">static readonly GCHandle&#160;</td><td class="memItemRight"><a class="el" href="#ab7d3657d558182f8362b3ad21c27894c">handle</a> = GCHandle.Alloc(<a class="el" href="#a30f64a51c1712fc16b35929374a4bd45">buffer</a>, GCHandleType.Pinned)</td></tr>
 <tr class="memitem:afb42e7e3782e35bb26e433d9c277d76d" id="r_afb42e7e3782e35bb26e433d9c277d76d"><td class="memItemLeft">static readonly byte[]&#160;</td><td class="memItemRight"><a class="el" href="#afb42e7e3782e35bb26e433d9c277d76d">charBuffer</a> = new byte[<a class="el" href="#aa788a80abd2e7c131317a195c38b134b">MaxCharInput</a>]</td></tr>
 <tr class="memitem:a2ed596ab3782128b2c695057fc2ce93b" id="r_a2ed596ab3782128b2c695057fc2ce93b"><td class="memItemLeft">static readonly GCHandle&#160;</td><td class="memItemRight"><a class="el" href="#a2ed596ab3782128b2c695057fc2ce93b">charHandle</a> = GCHandle.Alloc(<a class="el" href="#afb42e7e3782e35bb26e433d9c277d76d">charBuffer</a>, GCHandleType.Pinned)</td></tr>
+<tr class="memitem:afe5daca7145fac2bb927f81666eaf38a" id="r_afe5daca7145fac2bb927f81666eaf38a"><td class="memItemLeft">static readonly <a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_action_state_entry.html">ActionStateEntry</a>[]&#160;</td><td class="memItemRight"><a class="el" href="#afe5daca7145fac2bb927f81666eaf38a">actionStates</a> = new <a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_action_state_entry.html">ActionStateEntry</a>[<a class="el" href="#a0522cac260d8f7847935491f674d597e">MaxActions</a> * <a class="el" href="#adbc14105f26a535974bc54b77839db66">MaxPlayers</a>]</td></tr>
+<tr class="memitem:a36f36ddf9453975d56fd346b7687b499" id="r_a36f36ddf9453975d56fd346b7687b499"><td class="memItemLeft">static readonly int[]&#160;</td><td class="memItemRight"><a class="el" href="#a36f36ddf9453975d56fd346b7687b499">lastActionPlayer</a> = new int[<a class="el" href="#a0522cac260d8f7847935491f674d597e">MaxActions</a>]</td></tr>
+<tr class="memitem:ac969da1b15aaa130a963ae42e9e6f4c6" id="r_ac969da1b15aaa130a963ae42e9e6f4c6"><td class="memItemLeft">static readonly GCHandle&#160;</td><td class="memItemRight"><a class="el" href="#ac969da1b15aaa130a963ae42e9e6f4c6">actionHandle</a> = GCHandle.Alloc(<a class="el" href="#afe5daca7145fac2bb927f81666eaf38a">actionStates</a>, GCHandleType.Pinned)</td></tr>
+<tr class="memitem:a359035647677bebc57ec3e9f28e60457" id="r_a359035647677bebc57ec3e9f28e60457"><td class="memItemLeft">static readonly GCHandle&#160;</td><td class="memItemRight"><a class="el" href="#a359035647677bebc57ec3e9f28e60457">lastPlayerHandle</a> = GCHandle.Alloc(<a class="el" href="#a36f36ddf9453975d56fd346b7687b499">lastActionPlayer</a>, GCHandleType.Pinned)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ab33390ccbc5854e9c790fe780b2ea4f9" name="ab33390ccbc5854e9c790fe780b2ea4f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab33390ccbc5854e9c790fe780b2ea4f9">&#9670;&#160;</a></span>ActionLoadCall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.Game.Input.ActionLoadCall </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab225b48cddc2f202cf095dd35629eccd" name="ab225b48cddc2f202cf095dd35629eccd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab225b48cddc2f202cf095dd35629eccd">&#9670;&#160;</a></span>ActionResolveCall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.Game.Input.ActionResolveCall </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3d7cf84326c90dfc647327bc95896570" name="a3d7cf84326c90dfc647327bc95896570"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d7cf84326c90dfc647327bc95896570">&#9670;&#160;</a></span>ActionSaveCall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.Game.Input.ActionSaveCall </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab93c32c91bc3380f0a52a77f6ee6a465" name="ab93c32c91bc3380f0a52a77f6ee6a465"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab93c32c91bc3380f0a52a77f6ee6a465">&#9670;&#160;</a></span>ActionSyncCall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.Game.Input.ActionSyncCall </td>
+          <td>(</td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>stateBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>stateSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>lastPlayerBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>lastPlayerSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a20a9c02948ac2ad03739256ed5bf3c20" name="a20a9c02948ac2ad03739256ed5bf3c20"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a20a9c02948ac2ad03739256ed5bf3c20">&#9670;&#160;</a></span>Bit()</h2>
 
@@ -256,6 +412,297 @@ Static Private Attributes</h2></td></tr>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1b9782b895f7ba53cc5026a47ba9b6d7" name="a1b9782b895f7ba53cc5026a47ba9b6d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b9782b895f7ba53cc5026a47ba9b6d7">&#9670;&#160;</a></span>Entry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.Game.Input.Entry </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>action</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>player</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The entry an action and a player decide. </p>
+<p>The mirror is one block per player, each MaxActions entries long, which is the layout the engine writes. </p>
+
+</div>
+</div>
+<a id="ae8161c249e1fedeec3ec2a3016b0378a" name="ae8161c249e1fedeec3ec2a3016b0378a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8161c249e1fedeec3ec2a3016b0378a">&#9670;&#160;</a></span>GetActionValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Nebula.Game.Input.GetActionValue </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>action</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>player</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The analog value of one action: 1.0 or -1.0 for a digital action, and the deadzoned value for a stick, a trigger, or the mouse. </p>
+
+</div>
+</div>
+<a id="ad5aad176ed7af303f2b74404419326bb" name="ad5aad176ed7af303f2b74404419326bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5aad176ed7af303f2b74404419326bb">&#9670;&#160;</a></span>GetAxis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Nebula.Game.Input.GetAxis </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>negativeAction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>positiveAction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>player</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Two actions as one axis: the positive value minus the negative one. </p>
+
+</div>
+</div>
+<a id="acdb5303ebecce272e36040a1832b3439" name="acdb5303ebecce272e36040a1832b3439"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdb5303ebecce272e36040a1832b3439">&#9670;&#160;</a></span>GetAxis2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a> Nebula.Game.Input.GetAxis2 </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>negativeX</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>positiveX</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>negativeY</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>positiveY</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>player</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Two axes as a pair. </p>
+
+</div>
+</div>
+<a id="a3a3ec950eb03ba8c78d12c6a45abbf18" name="a3a3ec950eb03ba8c78d12c6a45abbf18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a3ec950eb03ba8c78d12c6a45abbf18">&#9670;&#160;</a></span>GetLastActionPlayer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.Game.Input.GetLastActionPlayer </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>action</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The player that last triggered an action, or -1 when none has. </p>
+<p>This is what a shared action answers with when the game does not know who asked for it. </p>
+
+</div>
+</div>
+<a id="ac24501e5efb217fa91b068fa2363640e" name="ac24501e5efb217fa91b068fa2363640e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac24501e5efb217fa91b068fa2363640e">&#9670;&#160;</a></span>HasModifier()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.Input.HasModifier </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831">Modifier</a></td>          <td class="paramname"><span class="paramname"><em>mod</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Held at the time of the sync. </p>
+<p>A group is held when either side of it is. </p>
+
+</div>
+</div>
+<a id="a23e860921703ddeb14cdb9714de40b97" name="a23e860921703ddeb14cdb9714de40b97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23e860921703ddeb14cdb9714de40b97">&#9670;&#160;</a></span>IsActionHeld()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.Input.IsActionHeld </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>action</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>player</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Held at the time of the sync. </p>
+<p>An action answers for a player through the device that player is on, so a game pad binding does not answer for a player on the keyboard. </p>
+
+</div>
+</div>
+<a id="a24d015cf77d118f91ad1eb45160017e0" name="a24d015cf77d118f91ad1eb45160017e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24d015cf77d118f91ad1eb45160017e0">&#9670;&#160;</a></span>IsActionPressed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.Input.IsActionPressed </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>action</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>player</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a170cb668bae05aa09930efce57f62a0f" name="a170cb668bae05aa09930efce57f62a0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a170cb668bae05aa09930efce57f62a0f">&#9670;&#160;</a></span>IsActionReleased()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.Input.IsActionReleased </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>action</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>player</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -448,6 +895,90 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="aba99cdb38715c2333a142f7cdb305944" name="aba99cdb38715c2333a142f7cdb305944"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba99cdb38715c2333a142f7cdb305944">&#9670;&#160;</a></span>LoadKeymap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.Input.LoadKeymap </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read the definitions file and then the player's file over it. </p>
+<p>Returns true when a file was read. An id you keep is still the same action afterwards, because a reload only adds actions at the end. A settings menu can rebind and reload without resolving again. The mirror is refreshed by the next Sync. </p>
+
+</div>
+</div>
+<a id="ac4d2bc73e4ecf94cf469a22f65705f2a" name="ac4d2bc73e4ecf94cf469a22f65705f2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4d2bc73e4ecf94cf469a22f65705f2a">&#9670;&#160;</a></span>ResolveAction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.Game.Input.ResolveAction </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The id a name refers to, or -1 when the map does not have it. </p>
+<p>Resolve once and keep the id: a reload changes bindings but never the order the actions are in, so an id you keep is still the same action. The name is marshalled, so call this at setup rather than in the frame. </p>
+
+</div>
+</div>
+<a id="a3badb272814ace1804c4b6aa38065802" name="a3badb272814ace1804c4b6aa38065802"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3badb272814ace1804c4b6aa38065802">&#9670;&#160;</a></span>SaveKeymap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.Input.SaveKeymap </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write every action as it is now, to the player's file. </p>
+<p>The definitions file is never written. </p>
+
+</div>
+</div>
 <a id="a20f63257453a881247783d34d5e04724" name="a20f63257453a881247783d34d5e04724"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a20f63257453a881247783d34d5e04724">&#9670;&#160;</a></span>Sync()</h2>
 
@@ -534,6 +1065,50 @@ Static Private Attributes</h2></td></tr>
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="ac969da1b15aaa130a963ae42e9e6f4c6" name="ac969da1b15aaa130a963ae42e9e6f4c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac969da1b15aaa130a963ae42e9e6f4c6">&#9670;&#160;</a></span>actionHandle</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly GCHandle Nebula.Game.Input.actionHandle = GCHandle.Alloc(<a class="el" href="#afe5daca7145fac2bb927f81666eaf38a">actionStates</a>, GCHandleType.Pinned)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afe5daca7145fac2bb927f81666eaf38a" name="afe5daca7145fac2bb927f81666eaf38a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe5daca7145fac2bb927f81666eaf38a">&#9670;&#160;</a></span>actionStates</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly <a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_action_state_entry.html">ActionStateEntry</a> [] Nebula.Game.Input.actionStates = new <a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_action_state_entry.html">ActionStateEntry</a>[<a class="el" href="#a0522cac260d8f7847935491f674d597e">MaxActions</a> * <a class="el" href="#adbc14105f26a535974bc54b77839db66">MaxPlayers</a>]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a30f64a51c1712fc16b35929374a4bd45" name="a30f64a51c1712fc16b35929374a4bd45"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a30f64a51c1712fc16b35929374a4bd45">&#9670;&#160;</a></span>buffer</h2>
 
@@ -622,6 +1197,75 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a36f36ddf9453975d56fd346b7687b499" name="a36f36ddf9453975d56fd346b7687b499"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36f36ddf9453975d56fd346b7687b499">&#9670;&#160;</a></span>lastActionPlayer</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly int [] Nebula.Game.Input.lastActionPlayer = new int[<a class="el" href="#a0522cac260d8f7847935491f674d597e">MaxActions</a>]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a359035647677bebc57ec3e9f28e60457" name="a359035647677bebc57ec3e9f28e60457"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a359035647677bebc57ec3e9f28e60457">&#9670;&#160;</a></span>lastPlayerHandle</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly GCHandle Nebula.Game.Input.lastPlayerHandle = GCHandle.Alloc(<a class="el" href="#a36f36ddf9453975d56fd346b7687b499">lastActionPlayer</a>, GCHandleType.Pinned)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0522cac260d8f7847935491f674d597e" name="a0522cac260d8f7847935491f674d597e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0522cac260d8f7847935491f674d597e">&#9670;&#160;</a></span>MaxActions</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int Nebula.Game.Input.MaxActions = 256</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The sizes the action mirror is built on. </p>
+<p>The engine states the same numbers and the test compares them, because the layout is the whole contract between the two sides. </p>
+
+</div>
+</div>
 <a id="aa788a80abd2e7c131317a195c38b134b" name="aa788a80abd2e7c131317a195c38b134b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa788a80abd2e7c131317a195c38b134b">&#9670;&#160;</a></span>MaxCharInput</h2>
 
@@ -644,7 +1288,54 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="adbc14105f26a535974bc54b77839db66" name="adbc14105f26a535974bc54b77839db66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbc14105f26a535974bc54b77839db66">&#9670;&#160;</a></span>MaxPlayers</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int Nebula.Game.Input.MaxPlayers = 4</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-property-members" id="doc-property-members"></a><h2 id="header-doc-property-members" class="groupheader">Property Documentation</h2>
+<a id="a00445b26c70b23d3a9ac6f6a233165ba" name="a00445b26c70b23d3a9ac6f6a233165ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00445b26c70b23d3a9ac6f6a233165ba">&#9670;&#160;</a></span>ActionSnapshotSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.Game.Input.ActionSnapshotSize</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel get">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The size of the action mirror on this side. </p>
+<p>The engine states the same number and the test compares them. </p>
+
+</div>
+</div>
 <a id="a7ab37c08bdff9221a75202811012f5e7" name="a7ab37c08bdff9221a75202811012f5e7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7ab37c08bdff9221a75202811012f5e7">&#9670;&#160;</a></span>HasFocus</h2>
 
@@ -689,6 +1380,31 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a750028796acb6543d9333b3f663a1069" name="a750028796acb6543d9333b3f663a1069"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a750028796acb6543d9333b3f663a1069">&#9670;&#160;</a></span>Modifiers</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_nebula_1_1_game.html#a99518106aad7661a0be18a3f713c9831">Modifier</a> Nebula.Game.Input.Modifiers</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel get">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The modifiers held at the time of the sync. </p>
+<p>The engine builds this from its own key states, which is what answers for a modifier key on its own. </p>
+
+</div>
+</div>
 <a id="a324610da62e8494e04aab1dae1195f3a" name="a324610da62e8494e04aab1dae1195f3a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a324610da62e8494e04aab1dae1195f3a">&#9670;&#160;</a></span>MouseCaptured</h2>
 
@@ -714,8 +1430,8 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ac614599acc3f30065476f5539627fb9a" name="ac614599acc3f30065476f5539627fb9a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac614599acc3f30065476f5539627fb9a">&#9670;&#160;</a></span>Movement</h2>
+<a id="a75865b33f3305afe7af316a816dc3a53" name="a75865b33f3305afe7af316a816dc3a53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75865b33f3305afe7af316a816dc3a53">&#9670;&#160;</a></span>MouseMovement</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -724,7 +1440,7 @@ Static Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a> Nebula.Game.Input.Movement</td>
+          <td class="memname"><a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a> Nebula.Game.Input.MouseMovement</td>
         </tr>
       </table>
   </td>
@@ -735,12 +1451,12 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The movement since the frame started. </p>
-<p>The engine builds it as the position the frame started at minus the position the event carried, which is the negative of the delta, and the raw move path assigns the delta itself. See ISSUES.md. </p>
+<p>The engine builds it as the position the frame started at minus the position the event carried, which is the negative of the delta, and the raw move path assigns the delta itself. </p>
 
 </div>
 </div>
-<a id="acb3e5161c8a3de95946f8b61431d48ca" name="acb3e5161c8a3de95946f8b61431d48ca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acb3e5161c8a3de95946f8b61431d48ca">&#9670;&#160;</a></span>PixelPosition</h2>
+<a id="af956b804a290d1d5e7eeb572f823f603" name="af956b804a290d1d5e7eeb572f823f603"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af956b804a290d1d5e7eeb572f823f603">&#9670;&#160;</a></span>MousePixelPosition</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -749,7 +1465,7 @@ Static Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a> Nebula.Game.Input.PixelPosition</td>
+          <td class="memname"><a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a> Nebula.Game.Input.MousePixelPosition</td>
         </tr>
       </table>
   </td>
@@ -761,8 +1477,8 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a5ca6deb50d202e9c7da90d20ec930aa9" name="a5ca6deb50d202e9c7da90d20ec930aa9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5ca6deb50d202e9c7da90d20ec930aa9">&#9670;&#160;</a></span>ScreenPosition</h2>
+<a id="a95ddcee1df6d27b4ce41455fbda5dd70" name="a95ddcee1df6d27b4ce41455fbda5dd70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95ddcee1df6d27b4ce41455fbda5dd70">&#9670;&#160;</a></span>MouseScreenPosition</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -771,7 +1487,7 @@ Static Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a> Nebula.Game.Input.ScreenPosition</td>
+          <td class="memname"><a class="el" href="struct_nebula_1_1_vector2.html">Vector2</a> Nebula.Game.Input.MouseScreenPosition</td>
         </tr>
       </table>
   </td>
@@ -781,7 +1497,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>The same position as 0.0 through 1.0. </p>
+<p>The mouse position as 0.0 through 1.0. </p>
 
 </div>
 </div>

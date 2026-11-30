@@ -136,9 +136,15 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a2e7c3e7f627f9c85f177b0503ba9848c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The maximum height of an obstacle which the character can climb.  <br /></td></tr>
 <tr class="memitem:ac9309adb9fd21f2fff7292a0baf3e2ef" id="r_ac9309adb9fd21f2fff7292a0baf3e2ef"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac9309adb9fd21f2fff7292a0baf3e2ef">materialId</a> = InvalidIndex</td></tr>
 <tr class="memdesc:ac9309adb9fd21f2fff7292a0baf3e2ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional physics material to use.  <br /></td></tr>
+<tr class="memitem:af1f7de402c091516b45e71187d6b815a" id="r_af1f7de402c091516b45e71187d6b815a"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#af1f7de402c091516b45e71187d6b815a">collisionGroup</a> = 0</td></tr>
+<tr class="memdesc:af1f7de402c091516b45e71187d6b815a"><td class="mdescLeft">&#160;</td><td class="mdescRight">word0 of the shape's filter data, which is what the simulation filter shader reads.  <br /></td></tr>
+<tr class="memitem:a4480fc2a556705543e1c7813edea7ac7" id="r_a4480fc2a556705543e1c7813edea7ac7"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a4480fc2a556705543e1c7813edea7ac7">collisionMask</a> = 0xFFFFFFFF</td></tr>
+<tr class="memdesc:a4480fc2a556705543e1c7813edea7ac7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The set of groups the controller accepts when it moves, matched against word0 of the hit shape's filter data.  <br /></td></tr>
 <tr class="memitem:"><td class="memItemLeft"><a class="el" href="union_physics_1_1_character_create_info_1_1_0funion_0e_8____unnamed0____.html">union </a>&#160;</td><td class="memItemRight"></td></tr>
 <tr class="memitem:a78b81b938723ed3639c077f0f754d789" id="r_a78b81b938723ed3639c077f0f754d789"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a78b81b938723ed3639c077f0f754d789">userData</a> = 0</td></tr>
 <tr class="memdesc:a78b81b938723ed3639c077f0f754d789"><td class="mdescLeft">&#160;</td><td class="mdescRight">Can be used to store application side information in the character.  <br /></td></tr>
+<tr class="memitem:ab44ab5d7ccd03e09a6f94195c9ba9493" id="r_ab44ab5d7ccd03e09a6f94195c9ba9493"><td class="memItemLeft"><a class="el" href="namespace_physics.html#a2473d1dfc1ed953e54e46c790f190f46">CharacterHitCallbackType</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab44ab5d7ccd03e09a6f94195c9ba9493">reportCallback</a> = nullptr</td></tr>
+<tr class="memdesc:ab44ab5d7ccd03e09a6f94195c9ba9493"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called for every shape the controller hits during move.  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="abf5a7a66e96bd8ae5073f7dfc94ab6bb" name="abf5a7a66e96bd8ae5073f7dfc94ab6bb"></a>
@@ -152,6 +158,40 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="af1f7de402c091516b45e71187d6b815a" name="af1f7de402c091516b45e71187d6b815a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1f7de402c091516b45e71187d6b815a">&#9670;&#160;</a></span>collisionGroup</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Physics::CharacterCreateInfo::collisionGroup = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>word0 of the shape's filter data, which is what the simulation filter shader reads. </p>
+<p>A character with the default group 0 is accepted by every query and collides with everything. </p>
+
+</div>
+</div>
+<a id="a4480fc2a556705543e1c7813edea7ac7" name="a4480fc2a556705543e1c7813edea7ac7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4480fc2a556705543e1c7813edea7ac7">&#9670;&#160;</a></span>collisionMask</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Physics::CharacterCreateInfo::collisionMask = 0xFFFFFFFF</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The set of groups the controller accepts when it moves, matched against word0 of the hit shape's filter data. </p>
+<p>The controller's own group is never accepted, so a character does not collide with itself. </p>
 
 </div>
 </div>
@@ -188,6 +228,23 @@ Public Attributes</h2></td></tr>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="namespace_physics.html#ae2ac4d01d9f2cd314c02e4ddabfa789f">Physics::SetPhysicsMaterial</a> </dd>
 <dd>
 <a class="el" href="namespace_physics.html#ae94c2d0fe8bca1aaa94b979253d03be2">Physics::LookupMaterial</a> </dd></dl>
+
+</div>
+</div>
+<a id="ab44ab5d7ccd03e09a6f94195c9ba9493" name="ab44ab5d7ccd03e09a6f94195c9ba9493"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab44ab5d7ccd03e09a6f94195c9ba9493">&#9670;&#160;</a></span>reportCallback</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_physics.html#a2473d1dfc1ed953e54e46c790f190f46">CharacterHitCallbackType</a> Physics::CharacterCreateInfo::reportCallback = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Called for every shape the controller hits during move. </p>
+<p>The report is only generated when move is called, which is the physics frame. </p>
 
 </div>
 </div>

@@ -127,6 +127,8 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
 <tr class="memitem:a4e6e07dad0073c2999a59a2fcff84020" id="r_a4e6e07dad0073c2999a59a2fcff84020"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a4e6e07dad0073c2999a59a2fcff84020">DrawFunc</a> = void(*)(<a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a>, void*, bool*)</td></tr>
+<tr class="memitem:a5a4320fdd97d421f11cbb1ee0720b7d8" id="r_a5a4320fdd97d421f11cbb1ee0720b7d8"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a5a4320fdd97d421f11cbb1ee0720b7d8">ResourceDrawFunc</a> = void(*)(<a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a>, const char* field, const char* resourceType, void*, bool*)</td></tr>
+<tr class="memdesc:a5a4320fdd97d421f11cbb1ee0720b7d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">draws a field that holds a resource, with the field's name and the URN type it takes (nullptr for any), on the field data  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -143,6 +145,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a1f70ae9692b27bfd15df632e4c605e41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set a custom draw function for one field of a component, it gets the field data instead of the component data.  <br /></td></tr>
 <tr class="memitem:a549395457d77a64e7009727bdb5564ba" id="r_a549395457d77a64e7009727bdb5564ba"><td class="memItemLeft">static <a class="el" href="#a4e6e07dad0073c2999a59a2fcff84020">DrawFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#a549395457d77a64e7009727bdb5564ba">GetFieldOverride</a> (<a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component, const char *field)</td></tr>
 <tr class="memdesc:a549395457d77a64e7009727bdb5564ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the custom draw function of a field, null if it has none.  <br /></td></tr>
+<tr class="memitem:a8503f3611c93a4b25a10260e095e7983" id="r_a8503f3611c93a4b25a10260e095e7983"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8503f3611c93a4b25a10260e095e7983">SetResourceFieldDrawer</a> (<a class="el" href="#a5a4320fdd97d421f11cbb1ee0720b7d8">ResourceDrawFunc</a> func)</td></tr>
+<tr class="memdesc:a8503f3611c93a4b25a10260e095e7983"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set how resource fields are drawn, the editor sets one that picks assets. Null draws them as text.  <br /></td></tr>
+<tr class="memitem:a9f97e5724d2c075f9749d25dd7f53fbe" id="r_a9f97e5724d2c075f9749d25dd7f53fbe"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9f97e5724d2c075f9749d25dd7f53fbe">DrawResourceField</a> (<a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> owner, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component, const char *field, const char *resourceType, void *data, bool *commit)</td></tr>
+<tr class="memdesc:a9f97e5724d2c075f9749d25dd7f53fbe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a field that holds a resource, a field of type resource or one that names a resourceType.  <br /></td></tr>
+<tr class="memitem:a92effc583d68adb3dc9661df7e3f1c15" id="r_a92effc583d68adb3dc9661df7e3f1c15"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a92effc583d68adb3dc9661df7e3f1c15">IsResourceField</a> (const char *fieldTypename, const char *resourceType)</td></tr>
+<tr class="memdesc:a92effc583d68adb3dc9661df7e3f1c15"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if a field of this type name and resource type holds a resource.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -157,6 +165,7 @@ Private Member Functions</h2></td></tr>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a03ef42949a0409658aa5f4c4ec824761" id="r_a03ef42949a0409658aa5f4c4ec824761"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="#a4e6e07dad0073c2999a59a2fcff84020">DrawFunc</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a03ef42949a0409658aa5f4c4ec824761">inspectors</a></td></tr>
 <tr class="memitem:aaa13ef5da7c941edbfdc538343028f96" id="r_aaa13ef5da7c941edbfdc538343028f96"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_game_1_1_component_inspection_1_1_field_override.html">FieldOverride</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aaa13ef5da7c941edbfdc538343028f96">fieldOverrides</a></td></tr>
+<tr class="memitem:a96382ef9a4341d7e0480051d5a5672fd" id="r_a96382ef9a4341d7e0480051d5a5672fd"><td class="memItemLeft"><a class="el" href="#a5a4320fdd97d421f11cbb1ee0720b7d8">ResourceDrawFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#a96382ef9a4341d7e0480051d5a5672fd">resourceDrawer</a> = nullptr</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Static Private Attributes</h2></td></tr>
@@ -174,6 +183,22 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5a4320fdd97d421f11cbb1ee0720b7d8" name="a5a4320fdd97d421f11cbb1ee0720b7d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a4320fdd97d421f11cbb1ee0720b7d8">&#9670;&#160;</a></span>ResourceDrawFunc</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a5a4320fdd97d421f11cbb1ee0720b7d8">Game::ComponentInspection::ResourceDrawFunc</a> = void(*)(<a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a>, const char* field, const char* resourceType, void*, bool*)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>draws a field that holds a resource, with the field's name and the URN type it takes (nullptr for any), on the field data </p>
 
 </div>
 </div>
@@ -296,6 +321,58 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a9f97e5724d2c075f9749d25dd7f53fbe" name="a9f97e5724d2c075f9749d25dd7f53fbe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f97e5724d2c075f9749d25dd7f53fbe">&#9670;&#160;</a></span>DrawResourceField()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Game::ComponentInspection::DrawResourceField </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>owner</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a></td>          <td class="paramname"><span class="paramname"><em>component</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>field</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>resourceType</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *</td>          <td class="paramname"><span class="paramname"><em>commit</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Draw a field that holds a resource, a field of type resource or one that names a resourceType. </p>
+<p>Without a drawer a resource is shown the way any string is, as text. </p>
+
+</div>
+</div>
 <a id="a549395457d77a64e7009727bdb5564ba" name="a549395457d77a64e7009727bdb5564ba"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a549395457d77a64e7009727bdb5564ba">&#9670;&#160;</a></span>GetFieldOverride()</h2>
 
@@ -352,6 +429,38 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The registry's constructor is called by the <a class="el" href="#aea6c16ca5e65d92d94b81e9d36c36cce" title="The registry&#39;s constructor is called by the Instance() method, and nobody else.">Instance()</a> method, and nobody else. </p>
+
+</div>
+</div>
+<a id="a92effc583d68adb3dc9661df7e3f1c15" name="a92effc583d68adb3dc9661df7e3f1c15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92effc583d68adb3dc9661df7e3f1c15">&#9670;&#160;</a></span>IsResourceField()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Game::ComponentInspection::IsResourceField </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>fieldTypename</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>resourceType</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>True if a field of this type name and resource type holds a resource. </p>
+<p>A field of type resource holds one whether or not it says which type, and a string field holds one when it names the type. </p>
 
 </div>
 </div>
@@ -449,6 +558,33 @@ template&lt;typename COMPONENT_TYPE&gt; </div>
 
 </div>
 </div>
+<a id="a8503f3611c93a4b25a10260e095e7983" name="a8503f3611c93a4b25a10260e095e7983"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8503f3611c93a4b25a10260e095e7983">&#9670;&#160;</a></span>SetResourceFieldDrawer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Game::ComponentInspection::SetResourceFieldDrawer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5a4320fdd97d421f11cbb1ee0720b7d8">ResourceDrawFunc</a></td>          <td class="paramname"><span class="paramname"><em>func</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set how resource fields are drawn, the editor sets one that picks assets. Null draws them as text. </p>
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="ab1416e699c065eb72c191acae900a936" name="ab1416e699c065eb72c191acae900a936"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab1416e699c065eb72c191acae900a936">&#9670;&#160;</a></span>debug</h2>
@@ -497,6 +633,28 @@ template&lt;typename COMPONENT_TYPE&gt; </div>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="#a4e6e07dad0073c2999a59a2fcff84020">DrawFunc</a>&gt; Game::ComponentInspection::inspectors</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a96382ef9a4341d7e0480051d5a5672fd" name="a96382ef9a4341d7e0480051d5a5672fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96382ef9a4341d7e0480051d5a5672fd">&#9670;&#160;</a></span>resourceDrawer</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a5a4320fdd97d421f11cbb1ee0720b7d8">ResourceDrawFunc</a> Game::ComponentInspection::resourceDrawer = nullptr</td>
         </tr>
       </table>
   </td>

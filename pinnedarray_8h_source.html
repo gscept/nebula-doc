@@ -847,91 +847,97 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('pinnedarray_8h
 <div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span> </div>
 <div class="line"><a id="l00748" name="l00748"></a><span class="lineno">  748</span>    <span class="keywordflow">if</span> (this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">capacity</a> &gt; 0)</div>
 <div class="line"><a id="l00749" name="l00749"></a><span class="lineno">  749</span>    {</div>
-<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>        <span class="comment">// If in small vector, run destructor</span></div>
-<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span>        this-&gt;<a class="code hl_function" href="class_util_1_1_array.html#a6641c90684293e2d0069d8d17f58ed10">DestroyRange</a>(0, this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a>);</div>
-<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>        <a class="code hl_function" href="namespace_memory.html#a13ae93b4a505f65296e8afd5cd682b79">Memory::FreeVirtual</a>(this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>, this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">capacity</a> * <span class="keyword">sizeof</span>(TYPE));</div>
-<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>    }</div>
-<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">capacity</a> = 0;</div>
-<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a> = 0;</div>
-<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>}</div>
+<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>        <span class="comment">// Only run the destructors. DestroyRange would construct each element again so the slot</span></div>
+<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span>        <span class="comment">// stays usable, but the memory is freed right after. At exit that construction can need</span></div>
+<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>        <span class="comment">// something already destroyed, like the string atom table a texture&#39;s create info uses</span></div>
+<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>        <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (!std::is_trivially_destructible&lt;TYPE&gt;::value)</div>
+<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>        {</div>
+<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> i = 0; i &lt; this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a>; i++)</div>
+<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>                this-&gt;<a class="code hl_function" href="class_util_1_1_array.html#a21c07be11835fbb8c32d6abad65d5034">Destroy</a>(&amp;this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[i]);</div>
+<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>        }</div>
+<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>        <a class="code hl_function" href="namespace_memory.html#a13ae93b4a505f65296e8afd5cd682b79">Memory::FreeVirtual</a>(this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>, this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">capacity</a> * <span class="keyword">sizeof</span>(TYPE));</div>
+<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>    }</div>
+<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">capacity</a> = 0;</div>
+<div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a> = 0;</div>
+<div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span>}</div>
 </div>
-<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span> </div>
-<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span><span class="comment">//------------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span><span class="keyword">template</span>&lt;<span class="keywordtype">int</span> MAX_ALLOCS, <span class="keyword">class</span> TYPE&gt;</div>
-<div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span><span class="keyword">inline</span> <span class="keywordtype">void</span> </div>
-<div class="foldopen" id="foldopen00764" data-start="{" data-end="}">
-<div class="line"><a id="l00764" name="l00764"></a><span class="lineno"><a class="line" href="class_util_1_1_pinned_array.html#a16e93e5b77b2d617f357e71fb056b976">  764</a></span><a class="code hl_function" href="class_util_1_1_pinned_array.html#a16e93e5b77b2d617f357e71fb056b976">PinnedArray&lt;MAX_ALLOCS, TYPE&gt;::Copy</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_util_1_1_pinned_array.html#afa6197d7c531818826b89cb257386722">PinnedArray&lt;MAX_ALLOCS, TYPE&gt;</a>&amp; src)</div>
-<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>{</div>
-<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span><span class="preprocessor">#if NEBULA_BOUNDSCHECKS</span></div>
-<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span><span class="comment">// Make sure array is either empty, or stack array before copy</span></div>
-<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span>    <a class="code hl_define" href="debug_8h.html#af07fc1acd3d67e0bcafa5ef5bcba4042">n_assert</a>(this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a9ff529ac064c57cfa5869ae09fc37bb0">stackElements</a>.data() == this-&gt;elements);</div>
-<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span> </div>
-<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>    this-&gt;<a class="code hl_function" href="class_util_1_1_pinned_array.html#a32838862123bc545db1a6d59437e0b71">GrowTo</a>(src.<a class="code hl_variable" href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">capacity</a>);</div>
-<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a5f49560321b88327e23c097fcc6a262d">grow</a> = src.<a class="code hl_variable" href="class_util_1_1_array.html#a5f49560321b88327e23c097fcc6a262d">grow</a>;</div>
-<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a> = src.<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a>;</div>
-<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>    <a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> i;</div>
-<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>    <span class="keywordflow">for</span> (i = 0; i &lt; this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a>; i++)</div>
-<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>    {</div>
-<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span>        this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[i] = src.<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[i];</div>
-<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>    }</div>
-<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>}</div>
+<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span> </div>
+<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span><span class="keyword">template</span>&lt;<span class="keywordtype">int</span> MAX_ALLOCS, <span class="keyword">class</span> TYPE&gt;</div>
+<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span><span class="keyword">inline</span> <span class="keywordtype">void</span> </div>
+<div class="foldopen" id="foldopen00770" data-start="{" data-end="}">
+<div class="line"><a id="l00770" name="l00770"></a><span class="lineno"><a class="line" href="class_util_1_1_pinned_array.html#a16e93e5b77b2d617f357e71fb056b976">  770</a></span><a class="code hl_function" href="class_util_1_1_pinned_array.html#a16e93e5b77b2d617f357e71fb056b976">PinnedArray&lt;MAX_ALLOCS, TYPE&gt;::Copy</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_util_1_1_pinned_array.html#afa6197d7c531818826b89cb257386722">PinnedArray&lt;MAX_ALLOCS, TYPE&gt;</a>&amp; src)</div>
+<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>{</div>
+<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span><span class="preprocessor">#if NEBULA_BOUNDSCHECKS</span></div>
+<div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span><span class="comment">// Make sure array is either empty, or stack array before copy</span></div>
+<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>    <a class="code hl_define" href="debug_8h.html#af07fc1acd3d67e0bcafa5ef5bcba4042">n_assert</a>(this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a9ff529ac064c57cfa5869ae09fc37bb0">stackElements</a>.data() == this-&gt;elements);</div>
+<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span> </div>
+<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span>    this-&gt;<a class="code hl_function" href="class_util_1_1_pinned_array.html#a32838862123bc545db1a6d59437e0b71">GrowTo</a>(src.<a class="code hl_variable" href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">capacity</a>);</div>
+<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a5f49560321b88327e23c097fcc6a262d">grow</a> = src.<a class="code hl_variable" href="class_util_1_1_array.html#a5f49560321b88327e23c097fcc6a262d">grow</a>;</div>
+<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>    this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a> = src.<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a>;</div>
+<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span>    <a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> i;</div>
+<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span>    <span class="keywordflow">for</span> (i = 0; i &lt; this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a>; i++)</div>
+<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>    {</div>
+<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>        this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[i] = src.<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[i];</div>
+<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span>    }</div>
+<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span>}</div>
 </div>
-<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span> </div>
-<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span><span class="comment">//------------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span><span class="keyword">template</span>&lt;<span class="keywordtype">int</span> MAX_ALLOCS, <span class="keyword">class</span> TYPE&gt;</div>
-<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span><span class="keyword">inline</span> <span class="keywordtype">void</span> </div>
-<div class="foldopen" id="foldopen00786" data-start="{" data-end="}">
-<div class="line"><a id="l00786" name="l00786"></a><span class="lineno"><a class="line" href="class_util_1_1_pinned_array.html#a449f709dc5c941c1674fd8d15f19d137">  786</a></span><a class="code hl_function" href="class_util_1_1_pinned_array.html#a449f709dc5c941c1674fd8d15f19d137">PinnedArray&lt;MAX_ALLOCS, TYPE&gt;::Move</a>(<a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> fromIndex, <a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> toIndex)</div>
-<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span>{</div>
-<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span><span class="preprocessor">#if NEBULA_BOUNDSCHECKS</span></div>
-<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>    <a class="code hl_define" href="debug_8h.html#af07fc1acd3d67e0bcafa5ef5bcba4042">n_assert</a>(this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>);</div>
-<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>    <a class="code hl_define" href="debug_8h.html#af07fc1acd3d67e0bcafa5ef5bcba4042">n_assert</a>(fromIndex &lt; this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a>);</div>
-<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span> </div>
-<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span><span class="comment">// nothing to move?</span></div>
-<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>    <span class="keywordflow">if</span> (fromIndex == toIndex)</div>
-<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>    {</div>
-<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span>    }</div>
+<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span> </div>
+<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span><span class="keyword">template</span>&lt;<span class="keywordtype">int</span> MAX_ALLOCS, <span class="keyword">class</span> TYPE&gt;</div>
+<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span><span class="keyword">inline</span> <span class="keywordtype">void</span> </div>
+<div class="foldopen" id="foldopen00792" data-start="{" data-end="}">
+<div class="line"><a id="l00792" name="l00792"></a><span class="lineno"><a class="line" href="class_util_1_1_pinned_array.html#a449f709dc5c941c1674fd8d15f19d137">  792</a></span><a class="code hl_function" href="class_util_1_1_pinned_array.html#a449f709dc5c941c1674fd8d15f19d137">PinnedArray&lt;MAX_ALLOCS, TYPE&gt;::Move</a>(<a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> fromIndex, <a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> toIndex)</div>
+<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span>{</div>
+<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span><span class="preprocessor">#if NEBULA_BOUNDSCHECKS</span></div>
+<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>    <a class="code hl_define" href="debug_8h.html#af07fc1acd3d67e0bcafa5ef5bcba4042">n_assert</a>(this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>);</div>
+<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>    <a class="code hl_define" href="debug_8h.html#af07fc1acd3d67e0bcafa5ef5bcba4042">n_assert</a>(fromIndex &lt; this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">count</a>);</div>
+<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span> </div>
-<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span>    <span class="comment">// compute number of elements to move</span></div>
-<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>    <a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> num = this-&gt;count - fromIndex;</div>
-<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span> </div>
-<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>    <span class="comment">// check if array needs to grow</span></div>
-<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>    <a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> neededSize = toIndex + num;</div>
-<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>    <span class="keywordflow">while</span> (neededSize &gt; this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">capacity</a>)</div>
-<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>    {</div>
-<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>        this-&gt;<a class="code hl_function" href="class_util_1_1_pinned_array.html#a8c7677846779ab2b0f04ead8310f8802">Grow</a>();</div>
-<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>    }</div>
-<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span> </div>
-<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>    <span class="keywordflow">if</span> (fromIndex &gt; toIndex)</div>
-<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>    {</div>
-<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>        <span class="comment">// this is a backward move</span></div>
-<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>        this-&gt;<a class="code hl_function" href="class_util_1_1_array.html#adca5d098e890312dc6b4f28a5c17cad4">MoveRange</a>(&amp;this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[toIndex], &amp;this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[fromIndex], num);</div>
-<div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span>        this-&gt;<a class="code hl_function" href="class_util_1_1_array.html#a6641c90684293e2d0069d8d17f58ed10">DestroyRange</a>(fromIndex + num - 1, this-&gt;count);</div>
-<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span>    }</div>
-<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span><span class="comment">// nothing to move?</span></div>
+<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>    <span class="keywordflow">if</span> (fromIndex == toIndex)</div>
+<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>    {</div>
+<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>    }</div>
+<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span> </div>
+<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>    <span class="comment">// compute number of elements to move</span></div>
+<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>    <a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> num = this-&gt;count - fromIndex;</div>
+<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span> </div>
+<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>    <span class="comment">// check if array needs to grow</span></div>
+<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>    <a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> neededSize = toIndex + num;</div>
+<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>    <span class="keywordflow">while</span> (neededSize &gt; this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">capacity</a>)</div>
+<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>    {</div>
+<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>        this-&gt;<a class="code hl_function" href="class_util_1_1_pinned_array.html#a8c7677846779ab2b0f04ead8310f8802">Grow</a>();</div>
+<div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span>    }</div>
+<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span> </div>
+<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>    <span class="keywordflow">if</span> (fromIndex &gt; toIndex)</div>
 <div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span>    {</div>
-<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span>        <span class="comment">// this is a forward move</span></div>
-<div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span>        <span class="keywordtype">int</span> i;  <span class="comment">// NOTE: this must remain signed for the following loop to work!!!</span></div>
-<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span>        <span class="keywordflow">for</span> (i = num - 1; i &gt;= 0; --i)</div>
-<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span>        {</div>
-<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>            this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[toIndex + i] = this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[fromIndex + i];</div>
-<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>        }</div>
-<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span> </div>
-<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>        <span class="comment">// destroy freed elements</span></div>
-<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>        this-&gt;<a class="code hl_function" href="class_util_1_1_array.html#a6641c90684293e2d0069d8d17f58ed10">DestroyRange</a>(fromIndex, toIndex);</div>
-<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>    }</div>
-<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span> </div>
-<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>    <span class="comment">// adjust array size</span></div>
-<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span>    this-&gt;count = toIndex + num;</div>
-<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>}</div>
+<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span>        <span class="comment">// this is a backward move</span></div>
+<div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span>        this-&gt;<a class="code hl_function" href="class_util_1_1_array.html#adca5d098e890312dc6b4f28a5c17cad4">MoveRange</a>(&amp;this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[toIndex], &amp;this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[fromIndex], num);</div>
+<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span>        this-&gt;<a class="code hl_function" href="class_util_1_1_array.html#a6641c90684293e2d0069d8d17f58ed10">DestroyRange</a>(fromIndex + num - 1, this-&gt;count);</div>
+<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span>    }</div>
+<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>    {</div>
+<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>        <span class="comment">// this is a forward move</span></div>
+<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>        <span class="keywordtype">int</span> i;  <span class="comment">// NOTE: this must remain signed for the following loop to work!!!</span></div>
+<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>        <span class="keywordflow">for</span> (i = num - 1; i &gt;= 0; --i)</div>
+<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>        {</div>
+<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span>            this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[toIndex + i] = this-&gt;<a class="code hl_variable" href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">elements</a>[fromIndex + i];</div>
+<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>        }</div>
+<div class="line"><a id="l00829" name="l00829"></a><span class="lineno">  829</span> </div>
+<div class="line"><a id="l00830" name="l00830"></a><span class="lineno">  830</span>        <span class="comment">// destroy freed elements</span></div>
+<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span>        this-&gt;<a class="code hl_function" href="class_util_1_1_array.html#a6641c90684293e2d0069d8d17f58ed10">DestroyRange</a>(fromIndex, toIndex);</div>
+<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>    }</div>
+<div class="line"><a id="l00833" name="l00833"></a><span class="lineno">  833</span> </div>
+<div class="line"><a id="l00834" name="l00834"></a><span class="lineno">  834</span>    <span class="comment">// adjust array size</span></div>
+<div class="line"><a id="l00835" name="l00835"></a><span class="lineno">  835</span>    this-&gt;count = toIndex + num;</div>
+<div class="line"><a id="l00836" name="l00836"></a><span class="lineno">  836</span>}</div>
 </div>
 </div>
-<div class="line"><a id="l00831" name="l00831"></a><span class="lineno">  831</span> </div>
-<div class="line"><a id="l00832" name="l00832"></a><span class="lineno">  832</span>} <span class="comment">// namespace Util</span></div>
+<div class="line"><a id="l00837" name="l00837"></a><span class="lineno">  837</span> </div>
+<div class="line"><a id="l00838" name="l00838"></a><span class="lineno">  838</span>} <span class="comment">// namespace Util</span></div>
 </div>
 </div>
 </div>
@@ -956,6 +962,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('pinnedarray_8h
 </div>
 <div class="ttc" id="aarray_8h_html"><div class="ttname"><a href="array_8h.html">array.h</a></div></div>
 <div class="ttc" id="aclass_math_1_1half_html"><div class="ttname"><a href="class_math_1_1half.html">Math::half</a></div><div class="ttdef"><b>Definition</b> half.h:20</div></div>
+<div class="ttc" id="aclass_util_1_1_array_html_a21c07be11835fbb8c32d6abad65d5034"><div class="ttname"><a href="class_util_1_1_array.html#a21c07be11835fbb8c32d6abad65d5034">Util::Array::Destroy</a></div><div class="ttdeci">void Destroy(TYPE *elm)</div><div class="ttdoc">destroy an element (call destructor without freeing memory)</div><div class="ttdef"><b>Definition</b> array.h:465</div></div>
 <div class="ttc" id="aclass_util_1_1_array_html_a27ecb528c6ec3d9f042b636f7f7a738e"><div class="ttname"><a href="class_util_1_1_array.html#a27ecb528c6ec3d9f042b636f7f7a738e">Util::Array&lt; Threading::ThreadId &gt;::capacity</a></div><div class="ttdeci">SizeT capacity</div><div class="ttdef"><b>Definition</b> array.h:264</div></div>
 <div class="ttc" id="aclass_util_1_1_array_html_a27ffa25351f3c984656d336f316f0bc5"><div class="ttname"><a href="class_util_1_1_array.html#a27ffa25351f3c984656d336f316f0bc5">Util::Array&lt; Threading::ThreadId &gt;::count</a></div><div class="ttdeci">SizeT count</div><div class="ttdef"><b>Definition</b> array.h:265</div></div>
 <div class="ttc" id="aclass_util_1_1_array_html_a528055b2d8a9c90b1a410a0d1b98d498"><div class="ttname"><a href="class_util_1_1_array.html#a528055b2d8a9c90b1a410a0d1b98d498">Util::Array&lt; Threading::ThreadId &gt;::elements</a></div><div class="ttdeci">Threading::ThreadId * elements</div><div class="ttdef"><b>Definition</b> array.h:266</div></div>
@@ -969,13 +976,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('pinnedarray_8h
 <div class="ttc" id="aclass_util_1_1_array_html_adca5d098e890312dc6b4f28a5c17cad4"><div class="ttname"><a href="class_util_1_1_array.html#adca5d098e890312dc6b4f28a5c17cad4">Util::Array::MoveRange</a></div><div class="ttdeci">void MoveRange(TYPE *to, TYPE *from, SizeT num)</div><div class="ttdoc">move range</div><div class="ttdef"><b>Definition</b> array.h:728</div></div>
 <div class="ttc" id="aclass_util_1_1_array_html_ae4de26f5cd93b6f295f55d6c5b7a1a45"><div class="ttname"><a href="class_util_1_1_array.html#ae4de26f5cd93b6f295f55d6c5b7a1a45">Util::Array::Array</a></div><div class="ttdeci">Array()</div><div class="ttdoc">constructor with default parameters</div><div class="ttdef"><b>Definition</b> array.h:275</div></div>
 <div class="ttc" id="aclass_util_1_1_array_html_ae8fbfc046ebad5c3c5930942d91832f6"><div class="ttname"><a href="class_util_1_1_array.html#ae8fbfc046ebad5c3c5930942d91832f6">Util::Array::Size</a></div><div class="ttdeci">const SizeT Size() const</div><div class="ttdoc">get number of elements in array</div><div class="ttdef"><b>Definition</b> array.h:934</div></div>
-<div class="ttc" id="aclass_util_1_1_pinned_array_html_a16e93e5b77b2d617f357e71fb056b976"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a16e93e5b77b2d617f357e71fb056b976">Util::PinnedArray::Copy</a></div><div class="ttdeci">void Copy(const PinnedArray&lt; MAX_ALLOCS, TYPE &gt; &amp;src)</div><div class="ttdoc">Copy from array.</div><div class="ttdef"><b>Definition</b> pinnedarray.h:764</div></div>
+<div class="ttc" id="aclass_util_1_1_pinned_array_html_a16e93e5b77b2d617f357e71fb056b976"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a16e93e5b77b2d617f357e71fb056b976">Util::PinnedArray::Copy</a></div><div class="ttdeci">void Copy(const PinnedArray&lt; MAX_ALLOCS, TYPE &gt; &amp;src)</div><div class="ttdoc">Copy from array.</div><div class="ttdef"><b>Definition</b> pinnedarray.h:770</div></div>
 <div class="ttc" id="aclass_util_1_1_pinned_array_html_a1818ea24b109913729877164f6c7b61c"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a1818ea24b109913729877164f6c7b61c">Util::PinnedArray::InsertSorted</a></div><div class="ttdeci">IndexT InsertSorted(const TYPE &amp;elm)</div><div class="ttdoc">insert element into sorted array, return index where element was included</div><div class="ttdef"><b>Definition</b> pinnedarray.h:372</div></div>
 <div class="ttc" id="aclass_util_1_1_pinned_array_html_a1a3a889cabed2431bed6140de0add77f"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a1a3a889cabed2431bed6140de0add77f">Util::PinnedArray::~PinnedArray</a></div><div class="ttdeci">~PinnedArray()</div><div class="ttdoc">Destructor.</div><div class="ttdef"><b>Definition</b> pinnedarray.h:205</div></div>
 <div class="ttc" id="aclass_util_1_1_pinned_array_html_a22d53d62121372d7c303d358c576e3ad"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a22d53d62121372d7c303d358c576e3ad">Util::PinnedArray::Delete</a></div><div class="ttdeci">void Delete()</div><div class="ttdoc">Delete array.</div><div class="ttdef"><b>Definition</b> pinnedarray.h:744</div></div>
 <div class="ttc" id="aclass_util_1_1_pinned_array_html_a32838862123bc545db1a6d59437e0b71"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a32838862123bc545db1a6d59437e0b71">Util::PinnedArray::GrowTo</a></div><div class="ttdeci">void GrowTo(SizeT newCapacity)</div><div class="ttdoc">Grow array by size.</div><div class="ttdef"><b>Definition</b> pinnedarray.h:704</div></div>
 <div class="ttc" id="aclass_util_1_1_pinned_array_html_a39cf32a3793a594054f3099cfea45d5a"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a39cf32a3793a594054f3099cfea45d5a">Util::PinnedArray::InsertAtEndOfIdenticalRange</a></div><div class="ttdeci">IndexT InsertAtEndOfIdenticalRange(IndexT startIndex, const TYPE &amp;elm)</div><div class="ttdoc">insert element at the first non-identical position, return index of inclusion position</div><div class="ttdef"><b>Definition</b> pinnedarray.h:461</div></div>
-<div class="ttc" id="aclass_util_1_1_pinned_array_html_a449f709dc5c941c1674fd8d15f19d137"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a449f709dc5c941c1674fd8d15f19d137">Util::PinnedArray::Move</a></div><div class="ttdeci">void Move(IndexT fromIndex, IndexT toIndex)</div><div class="ttdoc">move elements, grows array if needed</div><div class="ttdef"><b>Definition</b> pinnedarray.h:786</div></div>
+<div class="ttc" id="aclass_util_1_1_pinned_array_html_a449f709dc5c941c1674fd8d15f19d137"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a449f709dc5c941c1674fd8d15f19d137">Util::PinnedArray::Move</a></div><div class="ttdeci">void Move(IndexT fromIndex, IndexT toIndex)</div><div class="ttdoc">move elements, grows array if needed</div><div class="ttdef"><b>Definition</b> pinnedarray.h:792</div></div>
 <div class="ttc" id="aclass_util_1_1_pinned_array_html_a47da8ed3296bb442a7bf5c9ae461400c"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a47da8ed3296bb442a7bf5c9ae461400c">Util::PinnedArray::Reserve</a></div><div class="ttdeci">void Reserve(const SizeT count)</div><div class="ttdoc">Reserve an amount of memory (commits to memory).</div><div class="ttdef"><b>Definition</b> pinnedarray.h:571</div></div>
 <div class="ttc" id="aclass_util_1_1_pinned_array_html_a4fdd86c8437c098c3a9dcf6a51de28d5"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a4fdd86c8437c098c3a9dcf6a51de28d5">Util::PinnedArray::AppendArray</a></div><div class="ttdeci">void AppendArray(const PinnedArray&lt; MAX_ALLOCS, TYPE &gt; &amp;src)</div><div class="ttdoc">Append contents of another array.</div><div class="ttdef"><b>Definition</b> pinnedarray.h:483</div></div>
 <div class="ttc" id="aclass_util_1_1_pinned_array_html_a57147b78c2ab872c2cd848a28fa70624"><div class="ttname"><a href="class_util_1_1_pinned_array.html#a57147b78c2ab872c2cd848a28fa70624">Util::PinnedArray::Fit</a></div><div class="ttdeci">void Fit()</div><div class="ttdoc">Fit array to capacity.</div><div class="ttdef"><b>Definition</b> pinnedarray.h:654</div></div>

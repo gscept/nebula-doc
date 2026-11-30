@@ -123,6 +123,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_game_1_1
 <p>Every hook that writes a text writes it in the same order: the nodes by name and the keys inside a node by name. The formats compare texts as bytes, because they cannot read them, and an order that differed between the hooks would read as a change that no value changed.</p>
 <p>One text, one shape: the entity as one node per feature thing. The formats cannot read the text, so they cannot group it, and that is the only shape a file can carry. Everything that composes a text works in this shape, and an editor command holds this shape as well.</p>
 <p>The formats also hand the extension the file's guid map, because the extension cannot resolve what its own text names. A text that names entities is written as the guids the file names them by, and the map is only valid for the duration of the one call that needs it.</p>
+<p>A text that names entities is the one thing the formats cannot do on their own, because they cannot read the text. They know the guids a text names only when the extension says them, and they can put other guids into the text only when the extension writes them. That is what the two reference hooks are, and they are what makes an extension's references go through the same document as a component's: the document records them, and the scene patches and remaps them the way it does for a component field.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="class_game_1_1_level_extension_registry.html" title="The extensions the level formats write and read.">Game::LevelExtensionRegistry</a> </dd></dl>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
 </div><table class="memberdecls">
@@ -141,6 +142,12 @@ Public Types</h2></td></tr>
 <tr class="memdesc:ab4c5de0d88c4ffb17d651975bf114d72"><td class="mdescLeft">&#160;</td><td class="mdescRight">the text for the named keys, each value read from the given base text, or the field's default when the base has nothing.  <br /></td></tr>
 <tr class="memitem:aeb1c08b73cf110096d8a4485ebaaf57d" id="r_aeb1c08b73cf110096d8a4485ebaaf57d"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#aeb1c08b73cf110096d8a4485ebaaf57d">RefContextFunc</a> = void(*)(const char* pairs)</td></tr>
 <tr class="memdesc:aeb1c08b73cf110096d8a4485ebaaf57d"><td class="mdescLeft">&#160;</td><td class="mdescRight">the file's guid map as "guid:entityId" pairs, for the duration of one capture or apply  <br /></td></tr>
+<tr class="memitem:a24768e87cf1102a303ec7017577521fc" id="r_a24768e87cf1102a303ec7017577521fc"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a24768e87cf1102a303ec7017577521fc">RefsFunc</a> = void(*)(const char* text, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_game_1_1_text_ref.html">Game::TextRef</a>&gt;&amp; out)</td></tr>
+<tr class="memdesc:a24768e87cf1102a303ec7017577521fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">the entity references the text names, as the paths the extension names its fields by.  <br /></td></tr>
+<tr class="memitem:ad176d0b6c50790d2c6947485a380df42" id="r_ad176d0b6c50790d2c6947485a380df42"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ad176d0b6c50790d2c6947485a380df42">RemapFunc</a> = void(*)(const char* text, const char* pairs, <a class="el" href="class_util_1_1_string.html">Util::String</a>&amp; out)</td></tr>
+<tr class="memdesc:ad176d0b6c50790d2c6947485a380df42"><td class="mdescLeft">&#160;</td><td class="mdescRight">the text with the named paths' references put as the given guids, as "path\tguid" pairs.  <br /></td></tr>
+<tr class="memitem:aa35f26cbb8000fabcaf0a730f86c4e43" id="r_aa35f26cbb8000fabcaf0a730f86c4e43"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#aa35f26cbb8000fabcaf0a730f86c4e43">ClearMirrorFunc</a> = void(*)(uint32_t worldId)</td></tr>
+<tr class="memdesc:aa35f26cbb8000fabcaf0a730f86c4e43"><td class="mdescLeft">&#160;</td><td class="mdescRight">the mirror this extension keeps of a world, dropped.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -155,6 +162,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a76b92f441af972d2ac6504d40de4f912" id="r_a76b92f441af972d2ac6504d40de4f912"><td class="memItemLeft"><a class="el" href="#add6654e1cc15627ae755fe13a55dfbcf">MergeFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#a76b92f441af972d2ac6504d40de4f912">merge</a> = nullptr</td></tr>
 <tr class="memitem:af2c2e1285ad2b4565cee27ce556fc480" id="r_af2c2e1285ad2b4565cee27ce556fc480"><td class="memItemLeft"><a class="el" href="#ab4c5de0d88c4ffb17d651975bf114d72">ResolveFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#af2c2e1285ad2b4565cee27ce556fc480">resolve</a> = nullptr</td></tr>
 <tr class="memitem:a323cbd07bb9663e2a2ec034a1e4c29c3" id="r_a323cbd07bb9663e2a2ec034a1e4c29c3"><td class="memItemLeft"><a class="el" href="#aeb1c08b73cf110096d8a4485ebaaf57d">RefContextFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#a323cbd07bb9663e2a2ec034a1e4c29c3">refContext</a> = nullptr</td></tr>
+<tr class="memitem:aa16a74d18877f55a79a2583279cdb7f5" id="r_aa16a74d18877f55a79a2583279cdb7f5"><td class="memItemLeft"><a class="el" href="#a24768e87cf1102a303ec7017577521fc">RefsFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa16a74d18877f55a79a2583279cdb7f5">refs</a> = nullptr</td></tr>
+<tr class="memitem:a14914e1bdab4e1a7890079ae9f07497c" id="r_a14914e1bdab4e1a7890079ae9f07497c"><td class="memItemLeft"><a class="el" href="#ad176d0b6c50790d2c6947485a380df42">RemapFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#a14914e1bdab4e1a7890079ae9f07497c">remap</a> = nullptr</td></tr>
+<tr class="memitem:a6d8f1d43dc19ad308fce715a62a21bd6" id="r_a6d8f1d43dc19ad308fce715a62a21bd6"><td class="memItemLeft"><a class="el" href="#aa35f26cbb8000fabcaf0a730f86c4e43">ClearMirrorFunc</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6d8f1d43dc19ad308fce715a62a21bd6">clearMirror</a> = nullptr</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="aa46365cc171e02f880cfaf7b9cc3b317" name="aa46365cc171e02f880cfaf7b9cc3b317"></a>
@@ -205,6 +215,23 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="aa35f26cbb8000fabcaf0a730f86c4e43" name="aa35f26cbb8000fabcaf0a730f86c4e43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa35f26cbb8000fabcaf0a730f86c4e43">&#9670;&#160;</a></span>ClearMirrorFunc</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#aa35f26cbb8000fabcaf0a730f86c4e43">Game::LevelExtension::ClearMirrorFunc</a> = void(*)(uint32_t worldId)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the mirror this extension keeps of a world, dropped. </p>
+<p>An extension cannot know when a world is emptied and refilled, and a refilled world produces the same ids its entities had before, so a mirror that keeps them keeps things that are no longer on anything in the world. Null when the extension has no mirror </p>
+
+</div>
+</div>
 <a id="af9cdeed20247f9bf3f7a293b2d64b666" name="af9cdeed20247f9bf3f7a293b2d64b666"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af9cdeed20247f9bf3f7a293b2d64b666">&#9670;&#160;</a></span>KeysFunc</h2>
 
@@ -251,6 +278,40 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>the file's guid map as "guid:entityId" pairs, for the duration of one capture or apply </p>
+
+</div>
+</div>
+<a id="a24768e87cf1102a303ec7017577521fc" name="a24768e87cf1102a303ec7017577521fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24768e87cf1102a303ec7017577521fc">&#9670;&#160;</a></span>RefsFunc</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a24768e87cf1102a303ec7017577521fc">Game::LevelExtension::RefsFunc</a> = void(*)(const char* text, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_game_1_1_text_ref.html">Game::TextRef</a>&gt;&amp; out)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the entity references the text names, as the paths the extension names its fields by. </p>
+<p>The formats cannot read a text, so this is how they learn which parts of it name entities, and it is what lets a document record an extension reference the way it records a component one </p>
+
+</div>
+</div>
+<a id="ad176d0b6c50790d2c6947485a380df42" name="ad176d0b6c50790d2c6947485a380df42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad176d0b6c50790d2c6947485a380df42">&#9670;&#160;</a></span>RemapFunc</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ad176d0b6c50790d2c6947485a380df42">Game::LevelExtension::RemapFunc</a> = void(*)(const char* text, const char* pairs, <a class="el" href="class_util_1_1_string.html">Util::String</a>&amp; out)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the text with the named paths' references put as the given guids, as "path\tguid" pairs. </p>
+<p>A text that names entities can only be written into a file that has a record for them, and this is what lets the formats move a text from one file's guids to another's. A path the text does not name is left alone, and a path given with no guid is written as nothing </p>
 
 </div>
 </div>
@@ -318,6 +379,20 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a6d8f1d43dc19ad308fce715a62a21bd6" name="a6d8f1d43dc19ad308fce715a62a21bd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d8f1d43dc19ad308fce715a62a21bd6">&#9670;&#160;</a></span>clearMirror</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#aa35f26cbb8000fabcaf0a730f86c4e43">ClearMirrorFunc</a> Game::LevelExtension::clearMirror = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa47d30b1079a2a54c36b0054e9ccfec5" name="aa47d30b1079a2a54c36b0054e9ccfec5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa47d30b1079a2a54c36b0054e9ccfec5">&#9670;&#160;</a></span>keys</h2>
 
@@ -370,6 +445,34 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="#aeb1c08b73cf110096d8a4485ebaaf57d">RefContextFunc</a> Game::LevelExtension::refContext = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa16a74d18877f55a79a2583279cdb7f5" name="aa16a74d18877f55a79a2583279cdb7f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa16a74d18877f55a79a2583279cdb7f5">&#9670;&#160;</a></span>refs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a24768e87cf1102a303ec7017577521fc">RefsFunc</a> Game::LevelExtension::refs = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a14914e1bdab4e1a7890079ae9f07497c" name="a14914e1bdab4e1a7890079ae9f07497c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14914e1bdab4e1a7890079ae9f07497c">&#9670;&#160;</a></span>remap</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ad176d0b6c50790d2c6947485a380df42">RemapFunc</a> Game::LevelExtension::remap = nullptr</td>
         </tr>
       </table>
 </div><div class="memdoc">

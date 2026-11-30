@@ -121,10 +121,13 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a5515abea9463a1fb7e9b8630fe00f77f" id="r_a5515abea9463a1fb7e9b8630fe00f77f"><td class="memItemLeft">physx::PxActor *&#160;</td><td class="memItemRight"><a class="el" href="#a5515abea9463a1fb7e9b8630fe00f77f">actor</a></td></tr>
 <tr class="memitem:ab8cf03ba742f51c7a7c48c34d671a43b" id="r_ab8cf03ba742f51c7a7c48c34d671a43b"><td class="memItemLeft"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab8cf03ba742f51c7a7c48c34d671a43b">id</a></td></tr>
 <tr class="memitem:a7c679a63f2c5007b16b7e9c2c0ea5c92" id="r_a7c679a63f2c5007b16b7e9c2c0ea5c92"><td class="memItemLeft"><a class="el" href="struct_physics_1_1_actor_resource_id.html">ActorResourceId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7c679a63f2c5007b16b7e9c2c0ea5c92">res</a></td></tr>
+<tr class="memitem:a41c869282d3c439579ce926dcae65771" id="r_a41c869282d3c439579ce926dcae65771"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a41c869282d3c439579ce926dcae65771">ownsActor</a> = true</td></tr>
+<tr class="memdesc:a41c869282d3c439579ce926dcae65771"><td class="mdescLeft">&#160;</td><td class="mdescRight">false when this context only holds a record for the actor and not the actor itself, which is the case for the actor a character controller owns  <br /></td></tr>
 <tr class="memitem:a1bd5e785271119dd9aaebd2e131ce92c" id="r_a1bd5e785271119dd9aaebd2e131ce92c"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1bd5e785271119dd9aaebd2e131ce92c">shapes</a></td></tr>
 <tr class="memitem:abae93f6408e5cf92497ff0b362dc3349" id="r_abae93f6408e5cf92497ff0b362dc3349"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#abae93f6408e5cf92497ff0b362dc3349">mass</a></td></tr>
 <tr class="memitem:abfe5debf6cd747c54c0df7aec1002a04" id="r_abfe5debf6cd747c54c0df7aec1002a04"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#abfe5debf6cd747c54c0df7aec1002a04">collisionGroup</a></td></tr>
 <tr class="memitem:acc7dff1fbf677f08aad7899d88e4a0b8" id="r_acc7dff1fbf677f08aad7899d88e4a0b8"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#acc7dff1fbf677f08aad7899d88e4a0b8">feedback</a></td></tr>
+<tr class="memitem:a38d2edad2048dbf6e78e68164a4dc21f" id="r_a38d2edad2048dbf6e78e68164a4dc21f"><td class="memItemLeft"><a class="el" href="namespace_physics.html#aa2a64234e062a608f68d7bc9a42c9afb">AxisLock</a>&#160;</td><td class="memItemRight"><a class="el" href="#a38d2edad2048dbf6e78e68164a4dc21f">axisLock</a></td></tr>
 <tr class="memitem:a903a8c6001842eb786a1cad19f53d026" id="r_a903a8c6001842eb786a1cad19f53d026"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a903a8c6001842eb786a1cad19f53d026">userData</a></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
@@ -136,6 +139,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">physx::PxActor* Physics::Actor::actor</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a38d2edad2048dbf6e78e68164a4dc21f" name="a38d2edad2048dbf6e78e68164a4dc21f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38d2edad2048dbf6e78e68164a4dc21f">&#9670;&#160;</a></span>axisLock</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_physics.html#aa2a64234e062a608f68d7bc9a42c9afb">AxisLock</a> Physics::Actor::axisLock</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -195,6 +212,22 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a41c869282d3c439579ce926dcae65771" name="a41c869282d3c439579ce926dcae65771"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41c869282d3c439579ce926dcae65771">&#9670;&#160;</a></span>ownsActor</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::Actor::ownsActor = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>false when this context only holds a record for the actor and not the actor itself, which is the case for the actor a character controller owns </p>
 
 </div>
 </div>

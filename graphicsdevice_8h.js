@@ -33,7 +33,7 @@ var graphicsdevice_8h =
     [ "CoreGraphics::DelayedFreeMemory", "namespace_core_graphics.html#ad0cde60f22ae803f0e981db0e0b29544", null ],
     [ "CoreGraphics::DestroyGraphicsDevice", "namespace_core_graphics.html#aa2984fe71da599f6586fc252a4692ad4", null ],
     [ "CoreGraphics::EnqueueUploadsFlushAndFree", "namespace_core_graphics.html#a88101da7d7814b3b9f38f23d1a771809", null ],
-    [ "CoreGraphics::FinishFrame", "namespace_core_graphics.html#adb67bdd61f4dc787d8b09891a93e5095", null ],
+    [ "CoreGraphics::FinishFrame", "namespace_core_graphics.html#af0232e157bd488d843bc0bf91021ffc1", null ],
     [ "CoreGraphics::FinishQueries", "namespace_core_graphics.html#a849bf1e32873efb57d6189190336efd4", null ],
     [ "CoreGraphics::FlushUploads", "namespace_core_graphics.html#a5ec5e0f9ec44c081cdbe838b9307b755", null ],
     [ "CoreGraphics::FreeUploads", "namespace_core_graphics.html#a5a271cc9cb05151bdb2c2003c0709035", null ],

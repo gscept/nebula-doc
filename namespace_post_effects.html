@@ -148,6 +148,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a1b8bcba7e18c234b3b737842126f3e41" id="r_a1b8bcba7e18c234b3b737842126f3e41"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1b8bcba7e18c234b3b737842126f3e41">__ImplementPluginContext</a> (<a class="el" href="class_post_effects_1_1_bloom_context.html">PostEffects::BloomContext</a>)</td></tr>
 <tr class="memitem:ac473b8803c9cbab9269ff078b5dcab26" id="r_ac473b8803c9cbab9269ff078b5dcab26"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ac473b8803c9cbab9269ff078b5dcab26">WriteDirtUniform</a> (const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> texture)</td></tr>
 <tr class="memdesc:ac473b8803c9cbab9269ff078b5dcab26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dirt.x is 0 for the white placeholder.  <br /></td></tr>
+<tr class="memitem:ae6e7dc046664483995e47290d69dd0d8" id="r_ae6e7dc046664483995e47290d69dd0d8"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae6e7dc046664483995e47290d69dd0d8">WriteBloomTable</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table)</td></tr>
+<tr class="memdesc:ae6e7dc046664483995e47290d69dd0d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the textures and constants of the current size into one of the tables.  <br /></td></tr>
 <tr class="memitem:afe7180ac8d68efebb25f7dd4928b030e" id="r_afe7180ac8d68efebb25f7dd4928b030e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#afe7180ac8d68efebb25f7dd4928b030e">__ImplementPluginContext</a> (<a class="el" href="class_post_effects_1_1_dof_context.html">PostEffects::DofContext</a>)</td></tr>
 <tr class="memitem:a582140ecbe02eef85dfd9efd98d1fc11" id="r_a582140ecbe02eef85dfd9efd98d1fc11"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a582140ecbe02eef85dfd9efd98d1fc11">WriteDofSizes</a> ()</td></tr>
 <tr class="memdesc:a582140ecbe02eef85dfd9efd98d1fc11"><td class="mdescLeft">&#160;</td><td class="mdescRight">ColorSize is LightBuffer and HalfColor, the full-resolution circle of confusion.  <br /></td></tr>
@@ -157,9 +159,29 @@ Functions</h2></td></tr>
 <tr class="memdesc:a3943dafa72f2dff11a9b09c390916d45"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rebind the table for this buffered frame if a resize or a new dirt mask marked it.  <br /></td></tr>
 <tr class="memitem:a3ba62f689620fdd9e7d80c8a41c5e416" id="r_a3ba62f689620fdd9e7d80c8a41c5e416"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3ba62f689620fdd9e7d80c8a41c5e416">__ImplementPluginContext</a> (<a class="el" href="class_post_effects_1_1_downsampling_context.html">DownsamplingContext</a>)</td></tr>
 <tr class="memitem:ab0010d2428ea62538b8ea998955b3c57" id="r_ab0010d2428ea62538b8ea998955b3c57"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab0010d2428ea62538b8ea998955b3c57">DispatchSize</a> (<a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> numPixels)</td></tr>
-<tr class="memitem:a94910cb790f787ba4c919724b3fab60c" id="r_a94910cb790f787ba4c919724b3fab60c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a94910cb790f787ba4c919724b3fab60c">SetupMipChainResources</a> (<a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> tex, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_graphics_1_1_texture_view_id.html">CoreGraphics::TextureViewId</a> &gt; &amp;views, <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;name, bool depth, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> input, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> slot)</td></tr>
+<tr class="memitem:a465de7000afd7b76b28d5794c14cca46" id="r_a465de7000afd7b76b28d5794c14cca46"><td class="memTemplParams" colspan="2">template&lt;typename CONSTANTS&gt; </td></tr>
+<tr class="memitem:a465de7000afd7b76b28d5794c14cca46 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a465de7000afd7b76b28d5794c14cca46">UpdateDownsampleConstants</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">CoreGraphics::BufferId</a> buffer, const CONSTANTS &amp;constants)</td></tr>
+<tr class="memdesc:a465de7000afd7b76b28d5794c14cca46"><td class="mdescLeft">&#160;</td><td class="mdescRight">The constants are one buffer for all frames, so the update waits for the previous frame's dispatch to be done reading them, and the dispatch waits for the update.  <br /></td></tr>
+<tr class="memitem:a3ce02a1c2a71c8098f4a8a7644e3586a" id="r_a3ce02a1c2a71c8098f4a8a7644e3586a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3ce02a1c2a71c8098f4a8a7644e3586a">CreateMipChainViews</a> (<a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> tex, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_graphics_1_1_texture_view_id.html">CoreGraphics::TextureViewId</a> &gt; &amp;views, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;name, bool depth)</td></tr>
+<tr class="memdesc:a3ce02a1c2a71c8098f4a8a7644e3586a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates one view per mip of the texture.  <br /></td></tr>
+<tr class="memitem:aa76bdb803655d25bbbbf6a665bd427ac" id="r_aa76bdb803655d25bbbbf6a665bd427ac"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa76bdb803655d25bbbbf6a665bd427ac">SetMipChainViews</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table, const <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_graphics_1_1_texture_view_id.html">CoreGraphics::TextureViewId</a> &gt; &amp;views, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> input, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> slot)</td></tr>
+<tr class="memdesc:aa76bdb803655d25bbbbf6a665bd427ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the mip views in a table, mip 0 is the input and the others are the outputs.  <br /></td></tr>
+<tr class="memitem:adeef0383af5abcad8f3e8e68ee7a02d1" id="r_adeef0383af5abcad8f3e8e68ee7a02d1"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#adeef0383af5abcad8f3e8e68ee7a02d1">WriteColorDownsampleTable</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table)</td></tr>
+<tr class="memdesc:adeef0383af5abcad8f3e8e68ee7a02d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes one of the color downsample tables, with the views of the current size.  <br /></td></tr>
+<tr class="memitem:aaa2078bc17b14894c0e06458ae70fb37" id="r_aaa2078bc17b14894c0e06458ae70fb37"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aaa2078bc17b14894c0e06458ae70fb37">WriteDepthDownsampleTable</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table)</td></tr>
+<tr class="memdesc:aaa2078bc17b14894c0e06458ae70fb37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes one of the depth downsample tables, with the views of the current size.  <br /></td></tr>
+<tr class="memitem:a982b2edcc7179f5ac6242bda1ffc0727" id="r_a982b2edcc7179f5ac6242bda1ffc0727"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a982b2edcc7179f5ac6242bda1ffc0727">WriteExtractTable</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table)</td></tr>
+<tr class="memdesc:a982b2edcc7179f5ac6242bda1ffc0727"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes one of the depth extract tables, with the depth buffers of the current size.  <br /></td></tr>
 <tr class="memitem:aed34b8776b2f2a1d9d23b1d7c49b90a0" id="r_aed34b8776b2f2a1d9d23b1d7c49b90a0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aed34b8776b2f2a1d9d23b1d7c49b90a0">__ImplementPluginContext</a> (<a class="el" href="class_post_effects_1_1_histogram_context.html">PostEffects::HistogramContext</a>)</td></tr>
+<tr class="memitem:abf7e0be2b84c860005cae9cfd16f7372" id="r_abf7e0be2b84c860005cae9cfd16f7372"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#abf7e0be2b84c860005cae9cfd16f7372">WriteViewTable</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table, const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">CoreGraphics::BufferId</a> constants)</td></tr>
+<tr class="memdesc:abf7e0be2b84c860005cae9cfd16f7372"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes one of a view's tables, with the light buffer of the current size.  <br /></td></tr>
 <tr class="memitem:a2b89ea5be690ace1c69eeff61a7b9025" id="r_a2b89ea5be690ace1c69eeff61a7b9025"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2b89ea5be690ace1c69eeff61a7b9025">__ImplementPluginContext</a> (<a class="el" href="class_post_effects_1_1_s_s_a_o_context.html">PostEffects::SSAOContext</a>)</td></tr>
+<tr class="memitem:a29a566424ab63604297fc75f11048047" id="r_a29a566424ab63604297fc75f11048047"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a29a566424ab63604297fc75f11048047">WriteHbaoTable</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table)</td></tr>
+<tr class="memdesc:a29a566424ab63604297fc75f11048047"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write the internal targets of the current size into one of the HBAO tables.  <br /></td></tr>
+<tr class="memitem:a8b402b86ae1b50869fb873b7f9b3236e" id="r_a8b402b86ae1b50869fb873b7f9b3236e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8b402b86ae1b50869fb873b7f9b3236e">WriteBlurTableX</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table)</td></tr>
+<tr class="memdesc:a8b402b86ae1b50869fb873b7f9b3236e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write the internal targets of the current size into one of the horizontal blur tables.  <br /></td></tr>
+<tr class="memitem:a6e8190ba2f3a0435193b9b54d7ebbbce" id="r_a6e8190ba2f3a0435193b9b54d7ebbbce"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6e8190ba2f3a0435193b9b54d7ebbbce">WriteBlurTableY</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table)</td></tr>
+<tr class="memdesc:a6e8190ba2f3a0435193b9b54d7ebbbce"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write the internal target and the SSAO buffer of the current size into one of the vertical blur tables.  <br /></td></tr>
 <tr class="memitem:adb3614691649da130ae8a1afcdb97527" id="r_adb3614691649da130ae8a1afcdb97527"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#adb3614691649da130ae8a1afcdb97527">__ImplementPluginContext</a> (<a class="el" href="class_post_effects_1_1_s_s_r_context.html">PostEffects::SSRContext</a>)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
@@ -306,6 +328,47 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a3ce02a1c2a71c8098f4a8a7644e3586a" name="a3ce02a1c2a71c8098f4a8a7644e3586a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ce02a1c2a71c8098f4a8a7644e3586a">&#9670;&#160;</a></span>CreateMipChainViews()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::CreateMipChainViews </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a></td>          <td class="paramname"><span class="paramname"><em>tex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_graphics_1_1_texture_view_id.html">CoreGraphics::TextureViewId</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>views</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>depth</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Creates one view per mip of the texture. </p>
+
+</div>
+</div>
 <a id="ab0010d2428ea62538b8ea998955b3c57" name="ab0010d2428ea62538b8ea998955b3c57"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab0010d2428ea62538b8ea998955b3c57">&#9670;&#160;</a></span>DispatchSize()</h2>
 
@@ -323,36 +386,24 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a94910cb790f787ba4c919724b3fab60c" name="a94910cb790f787ba4c919724b3fab60c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a94910cb790f787ba4c919724b3fab60c">&#9670;&#160;</a></span>SetupMipChainResources()</h2>
+<a id="aa76bdb803655d25bbbbf6a665bd427ac" name="aa76bdb803655d25bbbbf6a665bd427ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa76bdb803655d25bbbbf6a665bd427ac">&#9670;&#160;</a></span>SetMipChainViews()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void PostEffects::SetupMipChainResources </td>
+          <td class="memname">void PostEffects::SetMipChainViews </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a></td>          <td class="paramname"><span class="paramname"><em>tex</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_graphics_1_1_texture_view_id.html">CoreGraphics::TextureViewId</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>views</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>depth</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_graphics_1_1_texture_view_id.html">CoreGraphics::TextureViewId</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>views</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -365,7 +416,14 @@ Variables</h2></td></tr>
           <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>slot</em></span>&#160;)</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
+
+<p>Sets the mip views in a table, mip 0 is the input and the others are the outputs. </p>
 
 </div>
 </div>
@@ -394,6 +452,171 @@ Variables</h2></td></tr>
 
 <p>Rebind the table for this buffered frame if a resize or a new dirt mask marked it. </p>
 <p>The GPU has finished the previous frame using this table, so it is safe to rewrite it. </p>
+
+</div>
+</div>
+<a id="a465de7000afd7b76b28d5794c14cca46" name="a465de7000afd7b76b28d5794c14cca46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a465de7000afd7b76b28d5794c14cca46">&#9670;&#160;</a></span>UpdateDownsampleConstants()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename CONSTANTS&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::UpdateDownsampleConstants </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a></td>          <td class="paramname"><span class="paramname"><em>cmdBuf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">CoreGraphics::BufferId</a></td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const CONSTANTS &amp;</td>          <td class="paramname"><span class="paramname"><em>constants</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The constants are one buffer for all frames, so the update waits for the previous frame's dispatch to be done reading them, and the dispatch waits for the update. </p>
+
+</div>
+</div>
+<a id="ae6e7dc046664483995e47290d69dd0d8" name="ae6e7dc046664483995e47290d69dd0d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6e7dc046664483995e47290d69dd0d8">&#9670;&#160;</a></span>WriteBloomTable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::WriteBloomTable </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes the textures and constants of the current size into one of the tables. </p>
+
+</div>
+</div>
+<a id="a8b402b86ae1b50869fb873b7f9b3236e" name="a8b402b86ae1b50869fb873b7f9b3236e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b402b86ae1b50869fb873b7f9b3236e">&#9670;&#160;</a></span>WriteBlurTableX()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::WriteBlurTableX </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write the internal targets of the current size into one of the horizontal blur tables. </p>
+
+</div>
+</div>
+<a id="a6e8190ba2f3a0435193b9b54d7ebbbce" name="a6e8190ba2f3a0435193b9b54d7ebbbce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e8190ba2f3a0435193b9b54d7ebbbce">&#9670;&#160;</a></span>WriteBlurTableY()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::WriteBlurTableY </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write the internal target and the SSAO buffer of the current size into one of the vertical blur tables. </p>
+
+</div>
+</div>
+<a id="adeef0383af5abcad8f3e8e68ee7a02d1" name="adeef0383af5abcad8f3e8e68ee7a02d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adeef0383af5abcad8f3e8e68ee7a02d1">&#9670;&#160;</a></span>WriteColorDownsampleTable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::WriteColorDownsampleTable </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes one of the color downsample tables, with the views of the current size. </p>
+
+</div>
+</div>
+<a id="aaa2078bc17b14894c0e06458ae70fb37" name="aaa2078bc17b14894c0e06458ae70fb37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa2078bc17b14894c0e06458ae70fb37">&#9670;&#160;</a></span>WriteDepthDownsampleTable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::WriteDepthDownsampleTable </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes one of the depth downsample tables, with the views of the current size. </p>
 
 </div>
 </div>
@@ -450,6 +673,91 @@ Variables</h2></td></tr>
 
 <p>ColorSize is LightBuffer and HalfColor, the full-resolution circle of confusion. </p>
 <p>HalfSize is BokehBuffer, the half-resolution gather. </p>
+
+</div>
+</div>
+<a id="a982b2edcc7179f5ac6242bda1ffc0727" name="a982b2edcc7179f5ac6242bda1ffc0727"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a982b2edcc7179f5ac6242bda1ffc0727">&#9670;&#160;</a></span>WriteExtractTable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::WriteExtractTable </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes one of the depth extract tables, with the depth buffers of the current size. </p>
+
+</div>
+</div>
+<a id="a29a566424ab63604297fc75f11048047" name="a29a566424ab63604297fc75f11048047"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29a566424ab63604297fc75f11048047">&#9670;&#160;</a></span>WriteHbaoTable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::WriteHbaoTable </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write the internal targets of the current size into one of the HBAO tables. </p>
+
+</div>
+</div>
+<a id="abf7e0be2b84c860005cae9cfd16f7372" name="abf7e0be2b84c860005cae9cfd16f7372"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf7e0be2b84c860005cae9cfd16f7372">&#9670;&#160;</a></span>WriteViewTable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PostEffects::WriteViewTable </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a></td>          <td class="paramname"><span class="paramname"><em>table</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">CoreGraphics::BufferId</a></td>          <td class="paramname"><span class="paramname"><em>constants</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes one of a view's tables, with the light buffer of the current size. </p>
 
 </div>
 </div>

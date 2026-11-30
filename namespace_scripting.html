@@ -122,6 +122,8 @@ Namespaces</h2></td></tr>
 Classes</h2></td></tr>
 <tr class="memitem:AssemblyId" id="r_AssemblyId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_scripting_1_1_assembly_id.html">AssemblyId</a></td></tr>
 <tr class="memitem:DotNET_5FAPI" id="r_DotNET_5FAPI"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_scripting_1_1_dot_n_e_t___a_p_i.html">DotNET_API</a></td></tr>
+<tr class="memitem:MemoryProfile" id="r_MemoryProfile"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_scripting_1_1_memory_profile.html">MemoryProfile</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The managed runtime's memory state, as this side can read it.  <a href="class_scripting_1_1_memory_profile.html#details">More...</a><br /></td></tr>
 <tr class="memitem:NSharpServer" id="r_NSharpServer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_scripting_1_1_n_sharp_server.html">NSharpServer</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">C# backend for the <a class="el" href="namespace_nebula.html">Nebula</a> scripting subsystem.  <a href="class_scripting_1_1_n_sharp_server.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PropertyLevelExtension" id="r_PropertyLevelExtension"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_scripting_1_1_property_level_extension.html">PropertyLevelExtension</a></td></tr>
@@ -130,6 +132,8 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
+<tr class="memitem:a6b35de6da4660ddd2fd5758522d6e3d5" id="r_a6b35de6da4660ddd2fd5758522d6e3d5"><td class="memItemLeft">typedef void(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a6b35de6da4660ddd2fd5758522d6e3d5">ReadMemorySampleFn</a>(void *)</td></tr>
+<tr class="memitem:a164373ad82e27399134b65976e86c942" id="r_a164373ad82e27399134b65976e86c942"><td class="memItemLeft">typedef void(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a164373ad82e27399134b65976e86c942">CollectManagedGarbageFn</a>()</td></tr>
 <tr class="memitem:a9acca5da603b3f21741748433711d5d4" id="r_a9acca5da603b3f21741748433711d5d4"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a9acca5da603b3f21741748433711d5d4">SerializePropertiesFn</a>(uint64_t, void *, int)</td></tr>
 <tr class="memitem:ad894f2c7194299c515cfd3fb793c7d65" id="r_ad894f2c7194299c515cfd3fb793c7d65"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#ad894f2c7194299c515cfd3fb793c7d65">ApplyPropertiesFn</a>(uint64_t, const char *, int)</td></tr>
 <tr class="memitem:afaf06f61c35f86928c7c65c4e8079d7e" id="r_afaf06f61c35f86928c7c65c4e8079d7e"><td class="memItemLeft">typedef void(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#afaf06f61c35f86928c7c65c4e8079d7e">DrawPropertiesFn</a>(uint64_t)</td></tr>
@@ -140,6 +144,9 @@ Typedefs</h2></td></tr>
 <tr class="memitem:aaf6bce8e239ca56bfdefb002eca1d12e" id="r_aaf6bce8e239ca56bfdefb002eca1d12e"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#aaf6bce8e239ca56bfdefb002eca1d12e">MergeJsonFn</a>(const char *, int, const char *, int, void *, int)</td></tr>
 <tr class="memitem:a9e43319096329bce0934396454e26eb2" id="r_a9e43319096329bce0934396454e26eb2"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a9e43319096329bce0934396454e26eb2">ResolveJsonFn</a>(const char *, int, const char *, int, void *, int)</td></tr>
 <tr class="memitem:aecd8d1766cf5ef7a920f05d4ddc39d2d" id="r_aecd8d1766cf5ef7a920f05d4ddc39d2d"><td class="memItemLeft">typedef void(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#aecd8d1766cf5ef7a920f05d4ddc39d2d">SetRefContextFn</a>(const char *, int)</td></tr>
+<tr class="memitem:a140593ce8b03251ff86361e128dfbdea" id="r_a140593ce8b03251ff86361e128dfbdea"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a140593ce8b03251ff86361e128dfbdea">TextRefsFn</a>(const char *, int, void *, int)</td></tr>
+<tr class="memitem:a0108bd55c9a7001d6e4be8633bf0ba94" id="r_a0108bd55c9a7001d6e4be8633bf0ba94"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a0108bd55c9a7001d6e4be8633bf0ba94">RemapRefsFn</a>(const char *, int, const char *, int, void *, int)</td></tr>
+<tr class="memitem:a8248a03482b270a57b67136fab158a34" id="r_a8248a03482b270a57b67136fab158a34"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a8248a03482b270a57b67136fab158a34">ClearWorldMirrorFn</a>(uint32_t)</td></tr>
 <tr class="memitem:a1ef01c5c294b481097a77c3df8144b59" id="r_a1ef01c5c294b481097a77c3df8144b59"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a1ef01c5c294b481097a77c3df8144b59">FlushEntityCreateQueueFn</a>(void *, int)</td></tr>
 <tr class="memitem:a8054ce7b89eb955778887514af15d76d" id="r_a8054ce7b89eb955778887514af15d76d"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a8054ce7b89eb955778887514af15d76d">CollectGarbageFn</a>(uint32_t)</td></tr>
 <tr class="memitem:a7ef5f55b7aff728e0dfab94beab2353f" id="r_a7ef5f55b7aff728e0dfab94beab2353f"><td class="memItemLeft">typedef int(CORECLR_DELEGATE_CALLTYPE *)&#160;</td><td class="memItemRight"><a class="el" href="#a7ef5f55b7aff728e0dfab94beab2353f">ClearWorldFn</a>(uint32_t)</td></tr>
@@ -156,7 +163,8 @@ Functions</h2></td></tr>
 <tr class="memitem:abe9b94f2da4e39311781e7f13b2f6858" id="r_abe9b94f2da4e39311781e7f13b2f6858"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abe9b94f2da4e39311781e7f13b2f6858">N_Print</a> (const char *string, int32_t is_stdout)</td></tr>
 <tr class="memitem:a10e569060d03931835e5292c88733821" id="r_a10e569060d03931835e5292c88733821"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a10e569060d03931835e5292c88733821">N_Error</a> (const char *string, int32_t is_stdout)</td></tr>
 <tr class="memitem:aeb1c667fa51350103b1418746b4552d1" id="r_aeb1c667fa51350103b1418746b4552d1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aeb1c667fa51350103b1418746b4552d1">N_Log</a> (const char *log_domain, const char *log_level, const char *message, int32_t fatal, void *user_data)</td></tr>
-<tr class="memitem:a871a293856d620e03914d6791ccfeff8" id="r_a871a293856d620e03914d6791ccfeff8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a871a293856d620e03914d6791ccfeff8">N_Assert</a> (bool value)</td></tr>
+<tr class="memitem:a28afd102bf57070d9345cc34d64e331a" id="r_a28afd102bf57070d9345cc34d64e331a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a28afd102bf57070d9345cc34d64e331a">N_AssertEx</a> (const char *expression, const char *file, int32_t line, const char *message, const char *stack, bool value)</td></tr>
+<tr class="memitem:accb0486bbe35568d2ebc132ad2a2da96" id="r_accb0486bbe35568d2ebc132ad2a2da96"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#accb0486bbe35568d2ebc132ad2a2da96">N_FaultReport</a> (const char *report)</td></tr>
 <tr class="memitem:a5316eb47134328e2ca894de5ee6ec1d5" id="r_a5316eb47134328e2ca894de5ee6ec1d5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5316eb47134328e2ca894de5ee6ec1d5">RecordPropertyChange</a> (uint64_t entityId, const char *path, const char *oldText, const char *newText)</td></tr>
 <tr class="memdesc:a5316eb47134328e2ca894de5ee6ec1d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The managed write path calls this when it writes a field.  <br /></td></tr>
 <tr class="memitem:a05a2ecd9be008484c05f40719c55ba38" id="r_a05a2ecd9be008484c05f40719c55ba38"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a05a2ecd9be008484c05f40719c55ba38">RequestPropertyRevert</a> (uint64_t entityId, const char *path)</td></tr>
@@ -207,6 +215,20 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a8248a03482b270a57b67136fab158a34" name="a8248a03482b270a57b67136fab158a34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8248a03482b270a57b67136fab158a34">&#9670;&#160;</a></span>ClearWorldMirrorFn</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef int(CORECLR_DELEGATE_CALLTYPE *) Scripting::ClearWorldMirrorFn(uint32_t)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a8054ce7b89eb955778887514af15d76d" name="a8054ce7b89eb955778887514af15d76d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8054ce7b89eb955778887514af15d76d">&#9670;&#160;</a></span>CollectGarbageFn</h2>
 
@@ -215,6 +237,20 @@ Variables</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">typedef int(CORECLR_DELEGATE_CALLTYPE *) Scripting::CollectGarbageFn(uint32_t)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a164373ad82e27399134b65976e86c942" name="a164373ad82e27399134b65976e86c942"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a164373ad82e27399134b65976e86c942">&#9670;&#160;</a></span>CollectManagedGarbageFn</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef void(CORECLR_DELEGATE_CALLTYPE *) Scripting::CollectManagedGarbageFn()</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -305,6 +341,34 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a6b35de6da4660ddd2fd5758522d6e3d5" name="a6b35de6da4660ddd2fd5758522d6e3d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b35de6da4660ddd2fd5758522d6e3d5">&#9670;&#160;</a></span>ReadMemorySampleFn</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef void(CORECLR_DELEGATE_CALLTYPE *) Scripting::ReadMemorySampleFn(void *)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0108bd55c9a7001d6e4be8633bf0ba94" name="a0108bd55c9a7001d6e4be8633bf0ba94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0108bd55c9a7001d6e4be8633bf0ba94">&#9670;&#160;</a></span>RemapRefsFn</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef int(CORECLR_DELEGATE_CALLTYPE *) Scripting::RemapRefsFn(const char *, int, const char *, int, void *, int)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a9e43319096329bce0934396454e26eb2" name="a9e43319096329bce0934396454e26eb2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9e43319096329bce0934396454e26eb2">&#9670;&#160;</a></span>ResolveJsonFn</h2>
 
@@ -355,6 +419,20 @@ Variables</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">typedef void(CORECLR_DELEGATE_CALLTYPE *) Scripting::SetRefContextFn(const char *, int)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a140593ce8b03251ff86361e128dfbdea" name="a140593ce8b03251ff86361e128dfbdea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a140593ce8b03251ff86361e128dfbdea">&#9670;&#160;</a></span>TextRefsFn</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef int(CORECLR_DELEGATE_CALLTYPE *) Scripting::TextRefsFn(const char *, int, void *, int)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -485,17 +563,41 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a871a293856d620e03914d6791ccfeff8" name="a871a293856d620e03914d6791ccfeff8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a871a293856d620e03914d6791ccfeff8">&#9670;&#160;</a></span>N_Assert()</h2>
+<a id="a28afd102bf57070d9345cc34d64e331a" name="a28afd102bf57070d9345cc34d64e331a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28afd102bf57070d9345cc34d64e331a">&#9670;&#160;</a></span>N_AssertEx()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void Scripting::N_Assert </td>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void Scripting::N_AssertEx </td>
           <td>(</td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>expression</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32_t</td>          <td class="paramname"><span class="paramname"><em>line</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>message</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>stack</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -517,6 +619,23 @@ Variables</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">int32_t</td>          <td class="paramname"><span class="paramname"><em>is_stdout</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="accb0486bbe35568d2ebc132ad2a2da96" name="accb0486bbe35568d2ebc132ad2a2da96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accb0486bbe35568d2ebc132ad2a2da96">&#9670;&#160;</a></span>N_FaultReport()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void Scripting::N_FaultReport </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>report</em></span></td><td>)</td>
+          <td></td>
         </tr>
       </table>
 </div><div class="memdoc">

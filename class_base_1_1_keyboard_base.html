@@ -148,6 +148,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a4b454e55cd6ee7468589a65e847075a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if key was released at least once in current frame  <br /></td></tr>
 <tr class="memitem:abd4f5702c980adbfd20286f0b7ebb210" id="r_abd4f5702c980adbfd20286f0b7ebb210"><td class="memItemLeft">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#abd4f5702c980adbfd20286f0b7ebb210">GetCharInput</a> () const</td></tr>
 <tr class="memdesc:abd4f5702c980adbfd20286f0b7ebb210"><td class="mdescLeft">&#160;</td><td class="mdescRight">get character input in current frame  <br /></td></tr>
+<tr class="memitem:aefc3a5d7015c5e04c42c1c7bb1ef826d" id="r_aefc3a5d7015c5e04c42c1c7bb1ef826d"><td class="memItemLeft"><a class="el" href="namespace_input_1_1_modifier.html#a288f2edcdd11c0204e5d68e4da2aa752">Input::Modifier::Code</a>&#160;</td><td class="memItemRight"><a class="el" href="#aefc3a5d7015c5e04c42c1c7bb1ef826d">GetMods</a> () const</td></tr>
+<tr class="memdesc:aefc3a5d7015c5e04c42c1c7bb1ef826d"><td class="mdescLeft">&#160;</td><td class="mdescRight">the modifiers held right now  <br /></td></tr>
+<tr class="memitem:af7c7f987475c48766979bb2e106bf5a3" id="r_af7c7f987475c48766979bb2e106bf5a3"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af7c7f987475c48766979bb2e106bf5a3">ModifierDown</a> (<a class="el" href="namespace_input_1_1_modifier.html#a288f2edcdd11c0204e5d68e4da2aa752">Input::Modifier::Code</a> mods) const</td></tr>
+<tr class="memdesc:af7c7f987475c48766979bb2e106bf5a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true when the held state satisfies the modifiers  <br /></td></tr>
 <tr class="inherit_header pub_methods_class_input_1_1_input_handler"><td colspan="2">Public Member Functions inherited from <a class="el" href="class_input_1_1_input_handler.html">Input::InputHandler</a></td></tr>
 <tr class="memitem:aefb2943a295ac3ccb57119a47ee3145d pub_methods_class_input_1_1_input_handler" id="r_aefb2943a295ac3ccb57119a47ee3145d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_input_1_1_input_handler.html#aefb2943a295ac3ccb57119a47ee3145d">InputHandler</a> ()</td></tr>
 <tr class="memdesc:aefb2943a295ac3ccb57119a47ee3145d pub_methods_class_input_1_1_input_handler"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
@@ -157,6 +161,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a9659e71748b0b5c53fe348b2bd7b592c pub_methods_class_input_1_1_input_handler"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if the input handler is currently attached  <br /></td></tr>
 <tr class="memitem:a5185e0c275da0e71eecf365b299f6959 pub_methods_class_input_1_1_input_handler" id="r_a5185e0c275da0e71eecf365b299f6959"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="class_input_1_1_input_handler.html#a5185e0c275da0e71eecf365b299f6959">IsCapturing</a> () const</td></tr>
 <tr class="memdesc:a5185e0c275da0e71eecf365b299f6959 pub_methods_class_input_1_1_input_handler"><td class="mdescLeft">&#160;</td><td class="mdescRight">return true if this input handler captures input  <br /></td></tr>
+<tr class="memitem:a98003add1bed2616b63287746c555c05 pub_methods_class_input_1_1_input_handler" id="r_a98003add1bed2616b63287746c555c05"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_input_1_1_input_handler.html#a98003add1bed2616b63287746c555c05">Poll</a> ()</td></tr>
+<tr class="memdesc:a98003add1bed2616b63287746c555c05 pub_methods_class_input_1_1_input_handler"><td class="mdescLeft">&#160;</td><td class="mdescRight">take this frame's state from the device.  <br /></td></tr>
 <tr class="inherit_header pub_methods_class_core_1_1_ref_counted"><td colspan="2">Public Member Functions inherited from <a class="el" href="class_core_1_1_ref_counted.html">Core::RefCounted</a></td></tr>
 <tr class="memitem:a14dc836b93eb63762debfe24642c377f pub_methods_class_core_1_1_ref_counted" id="r_a14dc836b93eb63762debfe24642c377f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_core_1_1_ref_counted.html#a14dc836b93eb63762debfe24642c377f">RefCounted</a> ()</td></tr>
 <tr class="memdesc:a14dc836b93eb63762debfe24642c377f pub_methods_class_core_1_1_ref_counted"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
@@ -383,6 +389,34 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="aefc3a5d7015c5e04c42c1c7bb1ef826d" name="aefc3a5d7015c5e04c42c1c7bb1ef826d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefc3a5d7015c5e04c42c1c7bb1ef826d">&#9670;&#160;</a></span>GetMods()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_input_1_1_modifier.html#a288f2edcdd11c0204e5d68e4da2aa752">Input::Modifier::Code</a> Base::KeyboardBase::GetMods </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the modifiers held right now </p>
+<p>The state is built from the key states rather than from what a window reported with an event, because a window's flags do not include the modifier key that is itself being pressed or released. </p>
+
+</div>
+</div>
 <a id="a58e6c1d1a7cae6cc1e5a1b3712fa9e7d" name="a58e6c1d1a7cae6cc1e5a1b3712fa9e7d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a58e6c1d1a7cae6cc1e5a1b3712fa9e7d">&#9670;&#160;</a></span>KeyDown()</h2>
 
@@ -461,6 +495,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>return true if key was released at least once in current frame </p>
+
+</div>
+</div>
+<a id="af7c7f987475c48766979bb2e106bf5a3" name="af7c7f987475c48766979bb2e106bf5a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7c7f987475c48766979bb2e106bf5a3">&#9670;&#160;</a></span>ModifierDown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Base::KeyboardBase::ModifierDown </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespace_input_1_1_modifier.html#a288f2edcdd11c0204e5d68e4da2aa752">Input::Modifier::Code</a></td>          <td class="paramname"><span class="paramname"><em>mods</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>return true when the held state satisfies the modifiers </p>
 
 </div>
 </div>

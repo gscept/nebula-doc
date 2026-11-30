@@ -1,5 +1,6 @@
 var vkgraphicsdevice_8h =
 [
+    [ "Vulkan::AddCmdBufferWaitSemaphore", "namespace_vulkan.html#a9cdb3bdaef222bdf2e343167a6254f7f", null ],
     [ "Vulkan::CachePipeline", "namespace_vulkan.html#a89e37a21a5e19a93a0419547e0cdf49c", null ],
     [ "Vulkan::ClearPending", "namespace_vulkan.html#a26290f814323eff2f7b9e1d8bdbd475a", null ],
     [ "Vulkan::DelayedDeleteVkBuffer", "namespace_vulkan.html#a0b2d59d816e5a30a49466896c0ff3f6b", null ],

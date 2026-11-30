@@ -18,6 +18,7 @@ var class_util_1_1_hash_table =
     [ "Erase", "class_util_1_1_hash_table.html#a80af7676d3d015cf4f3ec82d2bdc9864", null ],
     [ "EraseIndex", "class_util_1_1_hash_table.html#ac42e6f252e4051410d5e0fccbc974ca3", null ],
     [ "FindIndex", "class_util_1_1_hash_table.html#a20760dd44bb1a8a2a82c4e01f923da96", null ],
+    [ "FindValue", "class_util_1_1_hash_table.html#a26d06f0d49954daa35649282ba58b77a", null ],
     [ "GetHashCode", "class_util_1_1_hash_table.html#a67b7ab4966167575c1c576e5bf183b23", null ],
     [ "GetHashCode", "class_util_1_1_hash_table.html#a4d8e4d5c6f4cb7615d014a5fb0840575", null ],
     [ "GetHashCode", "class_util_1_1_hash_table.html#ad2a765b267fbbc5ba67a93a4613a4c2a", null ],

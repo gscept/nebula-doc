@@ -216,6 +216,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a0c8348d0e3d04a750882d5c0f59d2aa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get per-tick resource table for queue.  <br /></td></tr>
 <tr class="memitem:a81d49bd29958e5338cfb82420f442b50" id="r_a81d49bd29958e5338cfb82420f442b50"><td class="memItemLeft">const std::array&lt; <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a>,(<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>) <a class="el" href="#a84a96b71ceae397c5458a00ea585799aa739bbc164d7ae7537a72d8d829c4f914">GlobalTables::NumQueues</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a81d49bd29958e5338cfb82420f442b50">GetFrameResourceTables</a> (uint32_t bufferIndex)</td></tr>
 <tr class="memdesc:a81d49bd29958e5338cfb82420f442b50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get per-tick resource tables for all queues.  <br /></td></tr>
+<tr class="memitem:ac8e6ca9469d94bbebf1c94ea438c1c08" id="r_ac8e6ca9469d94bbebf1c94ea438c1c08"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac8e6ca9469d94bbebf1c94ea438c1c08">CommitPendingTickTables</a> (uint32_t bufferIndex)</td></tr>
+<tr class="memdesc:ac8e6ca9469d94bbebf1c94ea438c1c08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Textures registered while the frame is being recorded only have their bindless writes queued, and the frame's tick tables were committed when the frame started.  <br /></td></tr>
 <tr class="memitem:ab81989393c247ae5d55fa375ff8df386" id="r_ab81989393c247ae5d55fa375ff8df386"><td class="memItemLeft">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab81989393c247ae5d55fa375ff8df386">GetTickResourceTable</a> (uint32_t bufferIndex, <a class="el" href="#a84a96b71ceae397c5458a00ea585799a">GlobalTables</a> table)</td></tr>
 <tr class="memdesc:ab81989393c247ae5d55fa375ff8df386"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get per-tick resource table for queue.  <br /></td></tr>
 <tr class="memitem:ae19ee048812ba6859f9353307c98537d" id="r_ae19ee048812ba6859f9353307c98537d"><td class="memItemLeft">const std::array&lt; <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a>,(<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>) <a class="el" href="#a84a96b71ceae397c5458a00ea585799aa739bbc164d7ae7537a72d8d829c4f914">GlobalTables::NumQueues</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae19ee048812ba6859f9353307c98537d">GetTickResourceTables</a> (uint32_t bufferIndex)</td></tr>
@@ -609,6 +611,27 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac8e6ca9469d94bbebf1c94ea438c1c08" name="ac8e6ca9469d94bbebf1c94ea438c1c08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8e6ca9469d94bbebf1c94ea438c1c08">&#9670;&#160;</a></span>CommitPendingTickTables()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Graphics::CommitPendingTickTables </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>bufferIndex</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Textures registered while the frame is being recorded only have their bindless writes queued, and the frame's tick tables were committed when the frame started. </p>
+<p>Apply bindless texture writes queued during this frame to its tick tables, call before submitting the frame.</p>
+<p>Without this, sampling such a texture in the same frame reads whatever descriptor the slot held before. The bindless arrays are update after bind, so this is valid as long as the frame's command buffers haven't been submitted yet. </p>
 
 </div>
 </div>

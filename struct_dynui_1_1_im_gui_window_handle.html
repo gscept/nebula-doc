@@ -113,12 +113,50 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_dynui_1
   <div class="headertitle"><div class="title">Dynui::ImGuiWindowHandle Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<table class="memberdecls">
+
+<p><code>#include &lt;<a class="el" href="imguicontext_8h_source.html">imguicontext.h</a>&gt;</code></p>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>The platform side of a secondary ImGui viewport. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:ac5f96eb74d576b310ccecb997f35b8cf" id="r_ac5f96eb74d576b310ccecb997f35b8cf"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac5f96eb74d576b310ccecb997f35b8cf">wnd</a></td></tr>
+<tr class="memitem:a9aa47f6ee1c62e3c2981bff131a7efcf" id="r_a9aa47f6ee1c62e3c2981bff131a7efcf"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a9aa47f6ee1c62e3c2981bff131a7efcf">ownPosFrame</a> = -1000</td></tr>
+<tr class="memdesc:a9aa47f6ee1c62e3c2981bff131a7efcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">The frame the window was last moved or resized by ImGui itself.  <br /></td></tr>
+<tr class="memitem:ace5a4b8382129fa457bc77ca7bc5a1e0" id="r_ace5a4b8382129fa457bc77ca7bc5a1e0"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ace5a4b8382129fa457bc77ca7bc5a1e0">ownSizeFrame</a> = -1000</td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a9aa47f6ee1c62e3c2981bff131a7efcf" name="a9aa47f6ee1c62e3c2981bff131a7efcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9aa47f6ee1c62e3c2981bff131a7efcf">&#9670;&#160;</a></span>ownPosFrame</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Dynui::ImGuiWindowHandle::ownPosFrame = -1000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The frame the window was last moved or resized by ImGui itself. </p>
+<p>The window system reports those changes back as move and resize events, but late, after ImGui has already moved the window further. Taken as moves the user made, they put the window back where it was a few frames ago, which is what makes a dragged window jump. They are ignored for a few frames </p>
+
+</div>
+</div>
+<a id="ace5a4b8382129fa457bc77ca7bc5a1e0" name="ace5a4b8382129fa457bc77ca7bc5a1e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace5a4b8382129fa457bc77ca7bc5a1e0">&#9670;&#160;</a></span>ownSizeFrame</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Dynui::ImGuiWindowHandle::ownSizeFrame = -1000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ac5f96eb74d576b310ccecb997f35b8cf" name="ac5f96eb74d576b310ccecb997f35b8cf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac5f96eb74d576b310ccecb997f35b8cf">&#9670;&#160;</a></span>wnd</h2>
 
@@ -134,7 +172,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>/github/workspace/code/addons/dynui/<a class="el" href="imguicontext_8cc.html">imguicontext.cc</a></li>
+<li>/github/workspace/code/addons/dynui/<a class="el" href="imguicontext_8h_source.html">imguicontext.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

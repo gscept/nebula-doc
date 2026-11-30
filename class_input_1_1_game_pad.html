@@ -117,6 +117,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_input_1_
 <p><code>#include &lt;<a class="el" href="gamepad_8h_source.html">gamepad.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>An input handler which represents a game pad. </p>
+<p><a class="el" href="namespace_g_l_f_w.html">GLFW</a> is the game pad on Windows and <a class="el" href="namespace_linux.html">Linux</a>. It reports a fixed set of buttons and axes, and those are the codes <a class="el" href="class_base_1_1_game_pad_base.html" title="An input handler which represents one of at most 4 game pads.">Base::GamePadBase</a> uses.</p>
+<p>Keep this branch before <b>VULKAN</b>. A <a class="el" href="namespace_linux.html">Linux</a> build with the <a class="el" href="namespace_vulkan.html" title="Vulkan implementation of GPU acceleration structure.">Vulkan</a> renderer defines both, and a build that takes the <b>VULKAN</b> branch lands on <a class="el" href="class_base_1_1_game_pad_base.html" title="An input handler which represents one of at most 4 game pads.">Base::GamePadBase</a>, which has no device to read.</p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2007 Radon Labs GmbH (C) 2013-2020 Individual contributors, see AUTHORS file </dd></dl>
 </div><hr/>The documentation for this class was generated from the following file:<ul>
 <li>/github/workspace/code/input/input/<a class="el" href="gamepad_8h_source.html">gamepad.h</a></li>

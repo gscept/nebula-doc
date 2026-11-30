@@ -16,5 +16,7 @@ var struct_post_effects_1_1_0fstruct_0e_8histogram_state =
     [ "offset", "struct_post_effects_1_1_0fstruct_0e_8histogram_state.html#a4f1120647ac2ad5ca07d26eb0555381b", null ],
     [ "previousLum", "struct_post_effects_1_1_0fstruct_0e_8histogram_state.html#a36656261b909d1e6448c82c9d4363f5f", null ],
     [ "size", "struct_post_effects_1_1_0fstruct_0e_8histogram_state.html#a81cc1d234048bbbb1e0cc0cb98467870", null ],
-    [ "viewHistogramBuffers", "struct_post_effects_1_1_0fstruct_0e_8histogram_state.html#a35bcc8dd3af3dc51a618062aeb9eb903", null ]
+    [ "viewHistogramBuffers", "struct_post_effects_1_1_0fstruct_0e_8histogram_state.html#a35bcc8dd3af3dc51a618062aeb9eb903", null ],
+    [ "windowOffset", "struct_post_effects_1_1_0fstruct_0e_8histogram_state.html#aea6d68ebed46fc11a7dfa35a19ce8f66", null ],
+    [ "windowSize", "struct_post_effects_1_1_0fstruct_0e_8histogram_state.html#a73a54e61ff6993d51b2d4ffb3438d459", null ]
 ];

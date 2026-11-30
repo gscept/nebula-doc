@@ -8,5 +8,6 @@ var class_input_1_1_mouse_button =
       [ "InvalidMouseButton", "class_input_1_1_mouse_button.html#af23250c9be1bb7af6b68c95ecb11f912a681f0ccfa8394ebfaf53b04258791d96", null ]
     ] ],
     [ "FromString", "class_input_1_1_mouse_button.html#a500400f34f6c58177669680fb4b8b3b9", null ],
+    [ "IsValid", "class_input_1_1_mouse_button.html#aaad07397d5c1edf4336fd25935093359", null ],
     [ "ToString", "class_input_1_1_mouse_button.html#adb6042a159e274d6af2a7241d0d0ac0b", null ]
 ];

@@ -137,6 +137,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a0ea4abe7ba42233bdf9682bc46ab948c" id="r_a0ea4abe7ba42233bdf9682bc46ab948c"><td class="memItemLeft">static <a class="el" href="class_util_1_1_list.html">List</a>&lt; string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0ea4abe7ba42233bdf9682bc46ab948c">CollectKeys</a> (string text)</td></tr>
 <tr class="memdesc:a0ea4abe7ba42233bdf9682bc46ab948c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The keys one text carries, as "property.field" paths.  <br /></td></tr>
 <tr class="memitem:a6e10d94a234e6679eb0280713878770b" id="r_a6e10d94a234e6679eb0280713878770b"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a6e10d94a234e6679eb0280713878770b">JsonKeys</a> (string text, IntPtr outBuffer, int maxLen)</td></tr>
+<tr class="memitem:ac888084c9569e5cfa254a2e71d2f76f6" id="r_ac888084c9569e5cfa254a2e71d2f76f6"><td class="memItemLeft">static <a class="el" href="class_util_1_1_list.html">List</a>&lt; string &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac888084c9569e5cfa254a2e71d2f76f6">CollectRefs</a> (string text)</td></tr>
+<tr class="memdesc:ac888084c9569e5cfa254a2e71d2f76f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The entity references one text carries, as "path\tguid" lines.  <br /></td></tr>
+<tr class="memitem:a076508bc37f68e575d40089cc85d5e5d" id="r_a076508bc37f68e575d40089cc85d5e5d"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a076508bc37f68e575d40089cc85d5e5d">TextRefs</a> (string text, IntPtr outBuffer, int maxLen)</td></tr>
+<tr class="memitem:aa7eedca18a7b26059ea4d5efa017f5f7" id="r_aa7eedca18a7b26059ea4d5efa017f5f7"><td class="memItemLeft">static string&#160;</td><td class="memItemRight"><a class="el" href="#aa7eedca18a7b26059ea4d5efa017f5f7">RemapRefs</a> (string text, string pairs)</td></tr>
+<tr class="memdesc:aa7eedca18a7b26059ea4d5efa017f5f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The text with the named paths' references put as the given guids, as "path\tguid" lines.  <br /></td></tr>
+<tr class="memitem:a58b154db46d116becd79443197f8f4d1" id="r_a58b154db46d116becd79443197f8f4d1"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a58b154db46d116becd79443197f8f4d1">RemapRefs</a> (string text, string pairs, IntPtr outBuffer, int maxLen)</td></tr>
 <tr class="memitem:a591cdb2217b4b999ee1d9a18aeab8088" id="r_a591cdb2217b4b999ee1d9a18aeab8088"><td class="memItemLeft">static string&#160;</td><td class="memItemRight"><a class="el" href="#a591cdb2217b4b999ee1d9a18aeab8088">MergeJson</a> (string baseText, string overText)</td></tr>
 <tr class="memdesc:a591cdb2217b4b999ee1d9a18aeab8088"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the base text gives when the keys the other text carries are put over it.  <br /></td></tr>
 <tr class="memitem:a921117d507225838686b04946eb9229f" id="r_a921117d507225838686b04946eb9229f"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a921117d507225838686b04946eb9229f">MergeJson</a> (string baseText, string overText, IntPtr outBuffer, int maxLen)</td></tr>
@@ -207,6 +213,7 @@ Static Private Attributes</h2></td></tr>
 <tr class="memitem:ab802af66c2c8480648bbb26a466ea0b2" id="r_ab802af66c2c8480648bbb26a466ea0b2"><td class="memItemLeft">static readonly byte[]&#160;</td><td class="memItemRight"><a class="el" href="#ab802af66c2c8480648bbb26a466ea0b2">comboOptions</a> = new byte[4096]</td></tr>
 <tr class="memitem:a16c03af0e7ae38d3bf19a3fdd2a4994e" id="r_a16c03af0e7ae38d3bf19a3fdd2a4994e"><td class="memItemLeft">static readonly byte[]&#160;</td><td class="memItemRight"><a class="el" href="#a16c03af0e7ae38d3bf19a3fdd2a4994e">stringBuffer</a> = new byte[1024]</td></tr>
 <tr class="memitem:a59f02961397b460bf075425f1cd4d829" id="r_a59f02961397b460bf075425f1cd4d829"><td class="memItemLeft">static readonly float[]&#160;</td><td class="memItemRight"><a class="el" href="#a59f02961397b460bf075425f1cd4d829">floatBuffer</a> = new float[4]</td></tr>
+<tr class="memitem:ac9c488a6cba869e0de3c9f34b3fae300" id="r_ac9c488a6cba869e0de3c9f34b3fae300"><td class="memItemLeft">const <a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac9c488a6cba869e0de3c9f34b3fae300">InvalidEntityId</a> = 0xFFFFFFFFFFFFFFFF</td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a8ab549d1a81f8d76e82199f09eeee0ca" name="a8ab549d1a81f8d76e82199f09eeee0ca"></a>
@@ -534,6 +541,35 @@ Static Private Attributes</h2></td></tr>
 
 <p>The keys one text carries, as "property.field" paths. </p>
 <p>The level format cannot see inside the text, so this is how it knows which part of it an entity authored. </p>
+
+</div>
+</div>
+<a id="ac888084c9569e5cfa254a2e71d2f76f6" name="ac888084c9569e5cfa254a2e71d2f76f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac888084c9569e5cfa254a2e71d2f76f6">&#9670;&#160;</a></span>CollectRefs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_list.html">List</a>&lt; string &gt; Nebula.PropertyLevelFormat.CollectRefs </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>text</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The entity references one text carries, as "path\tguid" lines. </p>
+<p>The level format cannot see inside the text, so this is how it knows which parts of it name entities, and it is what lets it put its own file's guids back into the text.</p>
+<p>Only the fields this side knows are entity references, so a property the text names but this build does not have cannot be answered for. </p>
 
 </div>
 </div>
@@ -1123,6 +1159,77 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="aa7eedca18a7b26059ea4d5efa017f5f7" name="aa7eedca18a7b26059ea4d5efa017f5f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7eedca18a7b26059ea4d5efa017f5f7">&#9670;&#160;</a></span>RemapRefs() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">string Nebula.PropertyLevelFormat.RemapRefs </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>pairs</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The text with the named paths' references put as the given guids, as "path\tguid" lines. </p>
+<p>This is what lets a text that names one file's records be written into a file that names them by its own. A path given with no guid is written as nothing, which is what a file with no record for the target can carry. </p>
+
+</div>
+</div>
+<a id="a58b154db46d116becd79443197f8f4d1" name="a58b154db46d116becd79443197f8f4d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58b154db46d116becd79443197f8f4d1">&#9670;&#160;</a></span>RemapRefs() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.PropertyLevelFormat.RemapRefs </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>pairs</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>outBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>maxLen</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="af4514dd408ca7b907dbeaa5e92c2235c" name="af4514dd408ca7b907dbeaa5e92c2235c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af4514dd408ca7b907dbeaa5e92c2235c">&#9670;&#160;</a></span>RequestPropertyRevert()</h2>
 
@@ -1403,6 +1510,40 @@ Static Private Attributes</h2></td></tr>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a076508bc37f68e575d40089cc85d5e5d" name="a076508bc37f68e575d40089cc85d5e5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a076508bc37f68e575d40089cc85d5e5d">&#9670;&#160;</a></span>TextRefs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.PropertyLevelFormat.TextRefs </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>outBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>maxLen</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -1746,6 +1887,28 @@ Static Private Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">readonly <a class="el" href="class_util_1_1_dictionary.html">Dictionary</a>&lt;UInt64, string&gt; Nebula.PropertyLevelFormat.guidByRef = []</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac9c488a6cba869e0de3c9f34b3fae300" name="ac9c488a6cba869e0de3c9f34b3fae300"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9c488a6cba869e0de3c9f34b3fae300">&#9670;&#160;</a></span>InvalidEntityId</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> Nebula.PropertyLevelFormat.InvalidEntityId = 0xFFFFFFFFFFFFFFFF</td>
         </tr>
       </table>
   </td>

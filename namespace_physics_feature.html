@@ -113,10 +113,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_phys
   <div class="headertitle"><div class="title">PhysicsFeature Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p><a class="el" href="namespace_physics_feature_1_1_script_api.html">PhysicsFeature::ScriptApi</a>. </p>
+<p>The script facing side of the physics feature.</p>
+<p>This is compiled as an object library. The app links nsharp with -Wl,&ndash;exclude-libs,ALL, so a NEBULA_EXPORT symbol inside this module's archive does not reach the executable's dynamic symbol table, and [DllImport("__Internal")] cannot resolve it.</p>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:ScriptApi" id="r_ScriptApi"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_physics_feature_1_1_script_api.html">ScriptApi</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:CharacterManager" id="r_CharacterManager"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_feature_1_1_character_manager.html">CharacterManager</a></td></tr>
+<tr class="memitem:Physics" id="r_Physics"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_feature_1_1_physics.html">Physics</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The managed side of the physics feature.  <a href="class_physics_feature_1_1_physics.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PhysicsFeatureUnit" id="r_PhysicsFeatureUnit"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_feature_1_1_physics_feature_unit.html">PhysicsFeatureUnit</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up and interfaces with the physics subsystem.  <a href="class_physics_feature_1_1_physics_feature_unit.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PhysicsManager" id="r_PhysicsManager"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_feature_1_1_physics_manager.html">PhysicsManager</a></td></tr>
@@ -130,7 +141,8 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa34b07881984160980d14eb18349a1250">PendingBody</a> = 1 &lt;&lt; 2
 , <br />
 &#160;&#160;<a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa27c617e04fd65aedbf83d3c6e72572bf">PendingStructural</a> = 1 &lt;&lt; 3
-, <a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823">PendingAll</a> = PendingPose | PendingShape | PendingBody | PendingStructural
+, <a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa1ef686f50e318474f8d172d832102599">PendingController</a> = 1 &lt;&lt; 4
+, <a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823">PendingAll</a> = PendingPose | PendingShape | PendingBody | PendingStructural | PendingController
 <br />
  }</td></tr>
 <tr class="memdesc:af88793e135c380d1c5ef8e4e949ef3df"><td class="mdescLeft">&#160;</td><td class="mdescRight">what the physics manager has queued for an entity, mixed together in the pending field of the PhysicsActor component.  <a href="#af88793e135c380d1c5ef8e4e949ef3df">More...</a><br /></td></tr>
@@ -177,6 +189,11 @@ Functions</h2></td></tr>
 <tr class="memitem:a31d8c9ee9502797c7f01b24b9899f831" id="r_a31d8c9ee9502797c7f01b24b9899f831"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a31d8c9ee9502797c7f01b24b9899f831">BuildHeightFieldCollider</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::PhysicsActor &amp;actor)</td></tr>
 <tr class="memitem:a043020a950d972d852d3f435e3918e8d" id="r_a043020a950d972d852d3f435e3918e8d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a043020a950d972d852d3f435e3918e8d">PushActorPose</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, <a class="el" href="struct_physics_1_1_actor_id.html">Physics::ActorId</a> actorId)</td></tr>
 <tr class="memdesc:a043020a950d972d852d3f435e3918e8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pushes the transform of the entity onto its actor.  <br /></td></tr>
+<tr class="memitem:a6bd05a783dcdedea6af3f10dd8dad680" id="r_a6bd05a783dcdedea6af3f10dd8dad680"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6bd05a783dcdedea6af3f10dd8dad680">CharacterCenter</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::Character const &amp;character)</td></tr>
+<tr class="memdesc:a6bd05a783dcdedea6af3f10dd8dad680"><td class="mdescLeft">&#160;</td><td class="mdescRight">The center PhysX wants on the desc, from the entity's Position, which is the foot of the character.  <br /></td></tr>
+<tr class="memitem:a13b296fc4623402f738c0c76902b1a7a" id="r_a13b296fc4623402f738c0c76902b1a7a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a13b296fc4623402f738c0c76902b1a7a">OnCharacterHit</a> (<a class="el" href="struct_physics_1_1_character_hit_event.html">Physics::CharacterHitEvent</a> const &amp;event)</td></tr>
+<tr class="memitem:ac9ef7af815f0ef508f11c6361baf8a6d" id="r_ac9ef7af815f0ef508f11c6361baf8a6d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ac9ef7af815f0ef508f11c6361baf8a6d">BuildCharacter</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::PhysicsActor &amp;actor)</td></tr>
+<tr class="memdesc:ac9ef7af815f0ef508f11c6361baf8a6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the controller of an entity from its component.  <br /></td></tr>
 <tr class="memitem:a47a03071290c3aff81ee201064f6385c" id="r_a47a03071290c3aff81ee201064f6385c"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a47a03071290c3aff81ee201064f6385c">RebuildPhysicsEntity</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::PhysicsActor &amp;actor, uint32_t const pending)</td></tr>
 <tr class="memdesc:a47a03071290c3aff81ee201064f6385c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates, updates and releases physx actors and shapes for one entity, according to what is queued for it.  <br /></td></tr>
 <tr class="memitem:a3da308b808b019087d44955c76ab9b1a" id="r_a3da308b808b019087d44955c76ab9b1a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3da308b808b019087d44955c76ab9b1a">EnsureHandle</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
@@ -212,6 +229,8 @@ Functions</h2></td></tr>
 <tr><td class="fieldname"><a id="af88793e135c380d1c5ef8e4e949ef3dfa34b07881984160980d14eb18349a1250" name="af88793e135c380d1c5ef8e4e949ef3dfa34b07881984160980d14eb18349a1250"></a>PendingBody&#160;</td><td class="fielddoc"><p>create or update the physx actor of the body component </p>
 </td></tr>
 <tr><td class="fieldname"><a id="af88793e135c380d1c5ef8e4e949ef3dfa27c617e04fd65aedbf83d3c6e72572bf" name="af88793e135c380d1c5ef8e4e949ef3dfa27c617e04fd65aedbf83d3c6e72572bf"></a>PendingStructural&#160;</td><td class="fielddoc"><p>the actor has to look through its shapes for owners which no longer have a component. Only needed when the handle of an entity cannot name the shape it built, because a handle which can name its shape releases that shape itself </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af88793e135c380d1c5ef8e4e949ef3dfa1ef686f50e318474f8d172d832102599" name="af88793e135c380d1c5ef8e4e949ef3dfa1ef686f50e318474f8d172d832102599"></a>PendingController&#160;</td><td class="fielddoc"><p>build or rebuild the character controller of the entity. A controller reads its shape parameters when it is created, so a change to them means making a new one </p>
 </td></tr>
 <tr><td class="fieldname"><a id="af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823" name="af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823"></a>PendingAll&#160;</td><td class="fielddoc"></td></tr>
 </table>
@@ -460,6 +479,43 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ac9ef7af815f0ef508f11c6361baf8a6d" name="ac9ef7af815f0ef508f11c6361baf8a6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9ef7af815f0ef508f11c6361baf8a6d">&#9670;&#160;</a></span>BuildCharacter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::BuildCharacter </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::PhysicsActor &amp;</td>          <td class="paramname"><span class="paramname"><em>actor</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Builds the controller of an entity from its component. </p>
+<p>A controller reads its shape parameters when it is created and cannot be given new ones afterwards, so a change to the shape means releasing this controller and making another one. </p>
+
+</div>
+</div>
 <a id="adf5664787b3e5aaee05abf6a7619783a" name="adf5664787b3e5aaee05abf6a7619783a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adf5664787b3e5aaee05abf6a7619783a">&#9670;&#160;</a></span>BuildCollider()</h2>
 
@@ -700,6 +756,43 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6bd05a783dcdedea6af3f10dd8dad680" name="a6bd05a783dcdedea6af3f10dd8dad680"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bd05a783dcdedea6af3f10dd8dad680">&#9670;&#160;</a></span>CharacterCenter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> PhysicsFeature::CharacterCenter </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::Character const &amp;</td>          <td class="paramname"><span class="paramname"><em>character</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The center PhysX wants on the desc, from the entity's Position, which is the foot of the character. </p>
+<p>The foot is the bottom of the shape, so the center is half the shape above it. </p>
 
 </div>
 </div>
@@ -1017,6 +1110,31 @@ Functions</h2></td></tr>
           <td class="paramtype">Character &amp;</td>          <td class="paramname"><span class="paramname"><em>character</em></span>&#160;)</td>
         </tr>
       </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a13b296fc4623402f738c0c76902b1a7a" name="a13b296fc4623402f738c0c76902b1a7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13b296fc4623402f738c0c76902b1a7a">&#9670;&#160;</a></span>OnCharacterHit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::OnCharacterHit </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_character_hit_event.html">Physics::CharacterHitEvent</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>event</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 </div>

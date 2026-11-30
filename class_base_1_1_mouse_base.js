@@ -22,6 +22,7 @@ var class_base_1_1_mouse_base =
     [ "OnReleaseCapture", "class_base_1_1_mouse_base.html#a3f053c536eaf524fc21702b1ead565ea", null ],
     [ "OnReset", "class_base_1_1_mouse_base.html#aedcd7e04a6b6c943f7f93a57d3070511", null ],
     [ "UpdateMousePositions", "class_base_1_1_mouse_base.html#aa72c58e16a9c516ccfa83c64dd4ce04c", null ],
+    [ "WarpPosition", "class_base_1_1_mouse_base.html#ad77ec35fcf1d99088bce314c7df4c49d", null ],
     [ "WheelBackward", "class_base_1_1_mouse_base.html#a961a94bdf11adcc098030713dd3460e0", null ],
     [ "WheelForward", "class_base_1_1_mouse_base.html#a17a5716438ee766f9a052161d8cac204", null ],
     [ "beginFramePixelPosition", "class_base_1_1_mouse_base.html#af2345d57e8ac015a177c2f30d9acfdea", null ],

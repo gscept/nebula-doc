@@ -138,6 +138,8 @@ Properties</h2></td></tr>
 <tr class="memitem:a7a7de1303dc600a8de727e388c92a23c" id="r_a7a7de1303dc600a8de727e388c92a23c"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a7a7de1303dc600a8de727e388c92a23c">FixedFrameTime</a><code> [get, set]</code></td></tr>
 <tr class="memitem:a9eadbf100f93f7e4aac0d34fada61080" id="r_a9eadbf100f93f7e4aac0d34fada61080"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a9eadbf100f93f7e4aac0d34fada61080">Accumulator</a><code> [get, set]</code></td></tr>
 <tr class="memitem:a0708f319f7b1d860bf0b081f8c440b47" id="r_a0708f319f7b1d860bf0b081f8c440b47"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0708f319f7b1d860bf0b081f8c440b47">MaxStepsPerFrame</a><code> [get, set]</code></td></tr>
+<tr class="memitem:a9c8fc725dbc27003530ca665934781b7" id="r_a9c8fc725dbc27003530ca665934781b7"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a9c8fc725dbc27003530ca665934781b7">StepDelta</a><code> [get]</code></td></tr>
+<tr class="memdesc:a9c8fc725dbc27003530ca665934781b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The delta the current step runs on.  <br /></td></tr>
 <tr class="memitem:a3f67ec2e6b481b0d193afd6815fef99a" id="r_a3f67ec2e6b481b0d193afd6815fef99a"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a3f67ec2e6b481b0d193afd6815fef99a">TimeFactor</a><code> [get, set]</code></td></tr>
 <tr class="memdesc:a3f67ec2e6b481b0d193afd6815fef99a"><td class="mdescLeft">&#160;</td><td class="mdescRight">How fast this source runs relative to the frame time.  <br /></td></tr>
 <tr class="memitem:a7c1c6406dbafcf057f01a9d164fa956b" id="r_a7c1c6406dbafcf057f01a9d164fa956b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a7c1c6406dbafcf057f01a9d164fa956b">PauseCounter</a><code> [get, set]</code></td></tr>
@@ -496,6 +498,31 @@ Private Attributes</h2></td></tr>
 
 <p>Increment to pause this source, decrement to let it run again. </p>
 <p>A paused source does not advance and has no steps available. </p>
+
+</div>
+</div>
+<a id="a9c8fc725dbc27003530ca665934781b7" name="a9c8fc725dbc27003530ca665934781b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c8fc725dbc27003530ca665934781b7">&#9670;&#160;</a></span>StepDelta</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Nebula.Game.TimeSource.StepDelta</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The delta the current step runs on. </p>
+<p>For a source with a fixed step this is that step, which is what a fixed event runs on, and it is the same value for every step of a frame. For a source with no fixed step it is the frame delta. FrameTime is the whole frame and is not what a fixed event should integrate with. </p>
 
 </div>
 </div>

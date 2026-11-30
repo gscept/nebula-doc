@@ -3396,6 +3396,7 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Creates a new Matrix that contains a multiplication of two matrix. </p>
+<p>The right operand is the one applied first, which is the order the engine uses in Math::mat4::operator*, so this is the matrix that transforms a vector by matrix2 and then by matrix1. It is also the order <a class="el" href="struct_nebula_1_1_quaternion.html" title="An efficient mathematical representation for three dimensional rotations.">Quaternion</a>'s Hamilton product has, which is what makes a composed rotation agree with the quaternion it came from. XNA documents the other order, so this is the one place this file does not follow XNA. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">matrix1</td><td>Source Matrix.</td></tr>
@@ -3484,6 +3485,7 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Creates a new Matrix that contains a multiplication of two matrix. </p>
+<p>The right operand is the one applied first, same as Math::mat4::operator*. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">matrix1</td><td>Source Matrix.</td></tr>
@@ -3681,7 +3683,7 @@ Static Private Attributes</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>Result of the matrix multiplication.</dd></dl>
-<p>Using matrix multiplication algorithm - see <a href="http://en.wikipedia.org/wiki/Matrix_multiplication">http://en.wikipedia.org/wiki/Matrix_multiplication</a>. </p>
+<p>Using matrix multiplication algorithm - see <a href="http://en.wikipedia.org/wiki/Matrix_multiplication">http://en.wikipedia.org/wiki/Matrix_multiplication</a>. The right operand is the one applied first, same as Math::mat4::operator* and as <a class="el" href="struct_nebula_1_1_quaternion.html#abc6a4d7346481c98b5da16f225e2f33e" title="Creates a new Quaternion that contains a multiplication of two quaternions.">Quaternion.Multiply</a>, so matrix1 * matrix2 transforms a vector by matrix2 and then by matrix1. </p>
 
 </div>
 </div>

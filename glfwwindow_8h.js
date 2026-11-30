@@ -7,6 +7,7 @@ var glfwwindow_8h =
     [ "GLFW::DisableCallbacks", "namespace_g_l_f_w.html#a38b571a5313f2cdef0b29e40ba6ce773", null ],
     [ "GLFW::DropFunc", "namespace_g_l_f_w.html#a0fdcead0fd38d5851fc99a86403174db", null ],
     [ "GLFW::EnableCallbacks", "namespace_g_l_f_w.html#a8e9b29acc80df508c9202a0d3b10de5a", null ],
+    [ "GLFW::FlushFocusLoss", "namespace_g_l_f_w.html#a19abbb865c75e2dc4ee745d936319d0c", null ],
     [ "GLFW::FocusFunc", "namespace_g_l_f_w.html#ac95bdf04f365d7f62a19674a89254c07", null ],
     [ "GLFW::InternalSetupFunction", "namespace_g_l_f_w.html#a47177732ee5793d78b2ac94799713441", null ],
     [ "GLFW::KeyFunc", "namespace_g_l_f_w.html#a1ea01fe0ebe261162a5776cdbbe93b5f", null ],

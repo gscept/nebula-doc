@@ -372,6 +372,9 @@ var annotated_dup =
       [ "DecalContext", "class_decals_1_1_decal_context.html", "class_decals_1_1_decal_context" ]
     ] ],
     [ "Dynui", "namespace_dynui.html", [
+      [ "ImguiDetach", "namespace_dynui_1_1_imgui_detach.html", [
+        [ "DetachStateType", "struct_dynui_1_1_imgui_detach_1_1_detach_state_type.html", "struct_dynui_1_1_imgui_detach_1_1_detach_state_type" ]
+      ] ],
       [ "Graph", "class_dynui_1_1_graph.html", "class_dynui_1_1_graph" ],
       [ "ImguiAddon", "class_dynui_1_1_imgui_addon.html", "class_dynui_1_1_imgui_addon" ],
       [ "ImguiConsole", "class_dynui_1_1_imgui_console.html", "class_dynui_1_1_imgui_console" ],
@@ -467,6 +470,7 @@ var annotated_dup =
       [ "ProcessorJobContext", "struct_game_1_1_processor_job_context.html", "struct_game_1_1_processor_job_context" ],
       [ "ProcessorJobInput", "struct_game_1_1_processor_job_input.html", "struct_game_1_1_processor_job_input" ],
       [ "Scale", "struct_game_1_1_scale.html", "struct_game_1_1_scale" ],
+      [ "TextRef", "struct_game_1_1_text_ref.html", "struct_game_1_1_text_ref" ],
       [ "TimeManager", "class_game_1_1_time_manager.html", "class_game_1_1_time_manager" ],
       [ "TimeSource", "struct_game_1_1_time_source.html", "struct_game_1_1_time_source" ],
       [ "TimeSourceCreateInfo", "struct_game_1_1_time_source_create_info.html", "struct_game_1_1_time_source_create_info" ],
@@ -485,6 +489,7 @@ var annotated_dup =
     ] ],
     [ "GLFW", "namespace_g_l_f_w.html", [
       [ "GLFWDisplayDevice", "class_g_l_f_w_1_1_g_l_f_w_display_device.html", "class_g_l_f_w_1_1_g_l_f_w_display_device" ],
+      [ "GLFWGamePad", "class_g_l_f_w_1_1_g_l_f_w_game_pad.html", "class_g_l_f_w_1_1_g_l_f_w_game_pad" ],
       [ "GLFWInputServer", "class_g_l_f_w_1_1_g_l_f_w_input_server.html", "class_g_l_f_w_1_1_g_l_f_w_input_server" ]
     ] ],
     [ "Graphics", "namespace_graphics.html", [
@@ -586,6 +591,11 @@ var annotated_dup =
       [ "VertexData", "struct_im3d_1_1_vertex_data.html", "struct_im3d_1_1_vertex_data" ]
     ] ],
     [ "Input", "namespace_input.html", [
+      [ "ActionBinding", "struct_input_1_1_action_binding.html", "struct_input_1_1_action_binding" ],
+      [ "ActionEntry", "struct_input_1_1_action_entry.html", "struct_input_1_1_action_entry" ],
+      [ "ActionMap", "class_input_1_1_action_map.html", "class_input_1_1_action_map" ],
+      [ "ActionPrev", "struct_input_1_1_action_prev.html", "struct_input_1_1_action_prev" ],
+      [ "ActionState", "struct_input_1_1_action_state.html", "struct_input_1_1_action_state" ],
       [ "InputDisplayEventHandler", "class_input_1_1_input_display_event_handler.html", "class_input_1_1_input_display_event_handler" ],
       [ "InputEvent", "class_input_1_1_input_event.html", "class_input_1_1_input_event" ],
       [ "InputHandler", "class_input_1_1_input_handler.html", "class_input_1_1_input_handler" ],
@@ -593,7 +603,9 @@ var annotated_dup =
       [ "InputServer", "class_input_1_1_input_server.html", "class_input_1_1_input_server" ],
       [ "Key", "class_input_1_1_key.html", "class_input_1_1_key" ],
       [ "Mouse", "class_input_1_1_mouse.html", "class_input_1_1_mouse" ],
-      [ "MouseButton", "class_input_1_1_mouse_button.html", "class_input_1_1_mouse_button" ]
+      [ "MouseButton", "class_input_1_1_mouse_button.html", "class_input_1_1_mouse_button" ],
+      [ "PlayerDevice", "struct_input_1_1_player_device.html", "struct_input_1_1_player_device" ],
+      [ "PlayerSlot", "struct_input_1_1_player_slot.html", "struct_input_1_1_player_slot" ]
     ] ],
     [ "Interface", "namespace_interface.html", [
       [ "InterfaceBase", "class_interface_1_1_interface_base.html", "class_interface_1_1_interface_base" ],
@@ -852,6 +864,8 @@ var annotated_dup =
     ] ],
     [ "Nebula", "namespace_nebula.html", [
       [ "Game", "namespace_nebula_1_1_game.html", [
+        [ "ActionProperty", "class_nebula_1_1_game_1_1_action_property.html", "class_nebula_1_1_game_1_1_action_property" ],
+        [ "ActionQueue", "class_nebula_1_1_game_1_1_action_queue.html", "class_nebula_1_1_game_1_1_action_queue" ],
         [ "ComponentManager", "class_nebula_1_1_game_1_1_component_manager.html", "class_nebula_1_1_game_1_1_component_manager" ],
         [ "Entity", "class_nebula_1_1_game_1_1_entity.html", "class_nebula_1_1_game_1_1_entity" ],
         [ "EntityExtensions", "class_nebula_1_1_game_1_1_entity_extensions.html", "class_nebula_1_1_game_1_1_entity_extensions" ],
@@ -875,6 +889,15 @@ var annotated_dup =
         [ "TimeSourceSnapshot", "struct_nebula_1_1_game_1_1_time_source_snapshot.html", "struct_nebula_1_1_game_1_1_time_source_snapshot" ],
         [ "World", "class_nebula_1_1_game_1_1_world.html", "class_nebula_1_1_game_1_1_world" ]
       ] ],
+      [ "Ui", "namespace_nebula_1_1_ui.html", [
+        [ "Native", "class_nebula_1_1_ui_1_1_native.html", "class_nebula_1_1_ui_1_1_native" ],
+        [ "UiEvent", "struct_nebula_1_1_ui_1_1_ui_event.html", "struct_nebula_1_1_ui_1_1_ui_event" ],
+        [ "Element", "class_nebula_1_1_ui_1_1_element.html", "class_nebula_1_1_ui_1_1_element" ],
+        [ "Document", "class_nebula_1_1_ui_1_1_document.html", "class_nebula_1_1_ui_1_1_document" ],
+        [ "EventListener", "class_nebula_1_1_ui_1_1_event_listener.html", "class_nebula_1_1_ui_1_1_event_listener" ],
+        [ "DataModel", "class_nebula_1_1_ui_1_1_data_model.html", "class_nebula_1_1_ui_1_1_data_model" ],
+        [ "Ui", "class_nebula_1_1_ui_1_1_ui.html", "class_nebula_1_1_ui_1_1_ui" ]
+      ] ],
       [ "BoundingBox", "struct_nebula_1_1_bounding_box.html", "struct_nebula_1_1_bounding_box" ],
       [ "BoundingFrustum", "class_nebula_1_1_bounding_frustum.html", "class_nebula_1_1_bounding_frustum" ],
       [ "BoundingSphere", "struct_nebula_1_1_bounding_sphere.html", "struct_nebula_1_1_bounding_sphere" ],
@@ -882,6 +905,7 @@ var annotated_dup =
       [ "Debug", "class_nebula_1_1_debug.html", "class_nebula_1_1_debug" ],
       [ "DrawSurface", "class_nebula_1_1_draw_surface.html", "class_nebula_1_1_draw_surface" ],
       [ "ExportTypeAttribute", "class_nebula_1_1_export_type_attribute.html", null ],
+      [ "FaultReporter", "class_nebula_1_1_fault_reporter.html", "class_nebula_1_1_fault_reporter" ],
       [ "GamePluginContext", "class_nebula_1_1_game_plugin_context.html", "class_nebula_1_1_game_plugin_context" ],
       [ "HotReload", "class_nebula_1_1_hot_reload.html", "class_nebula_1_1_hot_reload" ],
       [ "HotReloadFactoryAttribute", "class_nebula_1_1_hot_reload_factory_attribute.html", "class_nebula_1_1_hot_reload_factory_attribute" ],
@@ -891,6 +915,7 @@ var annotated_dup =
       [ "IHotReloadManaged", "interface_nebula_1_1_i_hot_reload_managed.html", "interface_nebula_1_1_i_hot_reload_managed" ],
       [ "Mathf", "class_nebula_1_1_mathf.html", "class_nebula_1_1_mathf" ],
       [ "Matrix", "struct_nebula_1_1_matrix.html", "struct_nebula_1_1_matrix" ],
+      [ "MemoryProfile", "class_nebula_1_1_memory_profile.html", "class_nebula_1_1_memory_profile" ],
       [ "NebulaGamePluginAttribute", "class_nebula_1_1_nebula_game_plugin_attribute.html", "class_nebula_1_1_nebula_game_plugin_attribute" ],
       [ "NoHotReloadAttribute", "class_nebula_1_1_no_hot_reload_attribute.html", null ],
       [ "Plane", "struct_nebula_1_1_plane.html", "struct_nebula_1_1_plane" ],
@@ -963,6 +988,7 @@ var annotated_dup =
       [ "Character", "struct_physics_1_1_character.html", "struct_physics_1_1_character" ],
       [ "CharacterContext", "class_physics_1_1_character_context.html", "class_physics_1_1_character_context" ],
       [ "CharacterCreateInfo", "struct_physics_1_1_character_create_info.html", "struct_physics_1_1_character_create_info" ],
+      [ "CharacterHitEvent", "struct_physics_1_1_character_hit_event.html", "struct_physics_1_1_character_hit_event" ],
       [ "CharacterId", "struct_physics_1_1_character_id.html", "struct_physics_1_1_character_id" ],
       [ "ColliderDescription", "struct_physics_1_1_collider_description.html", "struct_physics_1_1_collider_description" ],
       [ "Constraint", "struct_physics_1_1_constraint.html", "struct_physics_1_1_constraint" ],
@@ -980,6 +1006,8 @@ var annotated_dup =
       [ "MeshGeometryInput", "struct_physics_1_1_mesh_geometry_input.html", "struct_physics_1_1_mesh_geometry_input" ],
       [ "PhysicsResourceId", "struct_physics_1_1_physics_resource_id.html", null ],
       [ "PhysxState", "class_physics_1_1_physx_state.html", "class_physics_1_1_physx_state" ],
+      [ "QueryFilter", "struct_physics_1_1_query_filter.html", "struct_physics_1_1_query_filter" ],
+      [ "RaycastHit", "struct_physics_1_1_raycast_hit.html", "struct_physics_1_1_raycast_hit" ],
       [ "Scene", "struct_physics_1_1_scene.html", "struct_physics_1_1_scene" ],
       [ "Shape", "struct_physics_1_1_shape.html", "struct_physics_1_1_shape" ],
       [ "ShapeHandle", "struct_physics_1_1_shape_handle.html", "struct_physics_1_1_shape_handle" ],
@@ -989,6 +1017,7 @@ var annotated_dup =
     ] ],
     [ "PhysicsFeature", "namespace_physics_feature.html", [
       [ "CharacterManager", "class_physics_feature_1_1_character_manager.html", "class_physics_feature_1_1_character_manager" ],
+      [ "Physics", "class_physics_feature_1_1_physics.html", "class_physics_feature_1_1_physics" ],
       [ "PhysicsFeatureUnit", "class_physics_feature_1_1_physics_feature_unit.html", "class_physics_feature_1_1_physics_feature_unit" ],
       [ "PhysicsManager", "class_physics_feature_1_1_physics_manager.html", "class_physics_feature_1_1_physics_manager" ]
     ] ],
@@ -1013,6 +1042,7 @@ var annotated_dup =
       [ "PosixReadWriteLock", "class_posix_1_1_posix_read_write_lock.html", "class_posix_1_1_posix_read_write_lock" ],
       [ "PosixSettings", "class_posix_1_1_posix_settings.html", "class_posix_1_1_posix_settings" ],
       [ "PosixSocket", "class_posix_1_1_posix_socket.html", "class_posix_1_1_posix_socket" ],
+      [ "PosixStackTrace", "class_posix_1_1_posix_stack_trace.html", "class_posix_1_1_posix_stack_trace" ],
       [ "PosixSystemInfo", "class_posix_1_1_posix_system_info.html", "class_posix_1_1_posix_system_info" ],
       [ "PosixThread", "class_posix_1_1_posix_thread.html", "class_posix_1_1_posix_thread" ],
       [ "PosixThreadBarrier", "class_posix_1_1_posix_thread_barrier.html", "class_posix_1_1_posix_thread_barrier" ],
@@ -1067,14 +1097,24 @@ var annotated_dup =
       [ "ResourceServer", "class_resources_1_1_resource_server.html", "class_resources_1_1_resource_server" ],
       [ "ResourceUnknownId", "struct_resources_1_1_resource_unknown_id.html", null ]
     ] ],
+    [ "RmlUi", "namespace_rml_ui.html", [
+      [ "ComponentBinding", "struct_rml_ui_1_1_component_binding.html", "struct_rml_ui_1_1_component_binding" ],
+      [ "RmlUiContext", "class_rml_ui_1_1_rml_ui_context.html", "class_rml_ui_1_1_rml_ui_context" ],
+      [ "RmlUiFileInterface", "class_rml_ui_1_1_rml_ui_file_interface.html", "class_rml_ui_1_1_rml_ui_file_interface" ],
+      [ "RmlUiInputHandler", "class_rml_ui_1_1_rml_ui_input_handler.html", "class_rml_ui_1_1_rml_ui_input_handler" ],
+      [ "RmlUiRenderInterface", "class_rml_ui_1_1_rml_ui_render_interface.html", "class_rml_ui_1_1_rml_ui_render_interface" ],
+      [ "RmlUiSystemInterface", "class_rml_ui_1_1_rml_ui_system_interface.html", "class_rml_ui_1_1_rml_ui_system_interface" ]
+    ] ],
     [ "Scripting", "namespace_scripting.html", [
       [ "Api", "namespace_scripting_1_1_api.html", [
+        [ "ActionStateEntry", "struct_scripting_1_1_api_1_1_action_state_entry.html", "struct_scripting_1_1_api_1_1_action_state_entry" ],
         [ "InputSnapshot", "struct_scripting_1_1_api_1_1_input_snapshot.html", "struct_scripting_1_1_api_1_1_input_snapshot" ],
         [ "KeyWords", "struct_scripting_1_1_api_1_1_key_words.html", "struct_scripting_1_1_api_1_1_key_words" ],
         [ "TimeSourceSnapshot", "struct_scripting_1_1_api_1_1_time_source_snapshot.html", "struct_scripting_1_1_api_1_1_time_source_snapshot" ]
       ] ],
       [ "AssemblyId", "struct_scripting_1_1_assembly_id.html", null ],
       [ "DotNET_API", "struct_scripting_1_1_dot_n_e_t___a_p_i.html", "struct_scripting_1_1_dot_n_e_t___a_p_i" ],
+      [ "MemoryProfile", "class_scripting_1_1_memory_profile.html", "class_scripting_1_1_memory_profile" ],
       [ "NSharpServer", "class_scripting_1_1_n_sharp_server.html", "class_scripting_1_1_n_sharp_server" ],
       [ "PropertyLevelExtension", "class_scripting_1_1_property_level_extension.html", "class_scripting_1_1_property_level_extension" ],
       [ "ScriptFeatureUnit", "class_scripting_1_1_script_feature_unit.html", "class_scripting_1_1_script_feature_unit" ]
@@ -1343,6 +1383,7 @@ var annotated_dup =
     [ "Archive", "class_i_o_1_1_archive.html", null ],
     [ "ArchiveFileSystem", "class_i_o_1_1_archive_file_system.html", null ],
     [ "ArchiveFileSystemBase", "class_base_1_1_archive_file_system_base.html", null ],
+    [ "AssetPreview", "class_graphics_feature_1_1_asset_preview.html", null ],
     [ "Barrier", "class_threading_1_1_barrier.html", null ],
     [ "BindlessRegistry", "class_graphics_1_1_bindless_registry.html", null ],
     [ "BufferSetup", "class_core_graphics_1_1_buffer_setup.html", null ],
@@ -1358,6 +1399,7 @@ var annotated_dup =
     [ "DarwinBarrier", "class_darwin_1_1_darwin_barrier.html", null ],
     [ "DisplayDevice", "class_core_graphics_1_1_display_device.html", null ],
     [ "Environment", "class_system_1_1_environment.html", null ],
+    [ "EnvironmentPanel", "class_graphics_feature_1_1_environment_panel.html", null ],
     [ "Event", "class_threading_1_1_event.html", null ],
     [ "FenceCreateInfo", "struct_fence_create_info.html", null ],
     [ "FileDialog", "class_i_o_1_1_file_dialog.html", null ],
@@ -1372,6 +1414,7 @@ var annotated_dup =
     [ "GLFWDisplayDevice", "class_open_g_l4_1_1_g_l_f_w_display_device.html", null ],
     [ "GLFWInputServer", "class_open_g_l4_1_1_g_l_f_w_input_server.html", null ],
     [ "GlobalConstants", "class_graphics_1_1_global_constants.html", null ],
+    [ "GraphicsProfilerPanel", "class_graphics_feature_1_1_graphics_profiler_panel.html", null ],
     [ "Guid", "class_util_1_1_guid.html", null ],
     [ "Hash", "class_util_1_1_hash.html", null ],
     [ "Heap", "class_memory_1_1_heap.html", null ],
@@ -1394,8 +1437,13 @@ var annotated_dup =
     [ "Library", "class_system_1_1_library.html", null ],
     [ "LinuxThreadId", "class_linux_1_1_linux_thread_id.html", null ],
     [ "ListExt", "class_list_ext.html", "class_list_ext" ],
+    [ "MaterialDocument", "class_graphics_feature_1_1_material_document.html", null ],
     [ "MemoryPool", "class_memory_1_1_memory_pool.html", null ],
+    [ "MemoryProfilerPanel", "class_scripting_1_1_memory_profiler_panel.html", null ],
     [ "MiniDump", "class_debug_1_1_mini_dump.html", null ],
+    [ "ModelDocument", "class_graphics_feature_1_1_model_document.html", null ],
+    [ "NavigationPanel", "class_navigation_feature_1_1_navigation_panel.html", null ],
+    [ "NavMeshDocument", "class_navigation_feature_1_1_nav_mesh_document.html", null ],
     [ "NebulaSettings", "class_system_1_1_nebula_settings.html", null ],
     [ "Nvx2StreamReader", "class_legacy_1_1_nvx2_stream_reader.html", null ],
     [ "Nvx3StreamReader", "class_legacy_1_1_nvx3_stream_reader.html", null ],
@@ -1413,6 +1461,7 @@ var annotated_dup =
     [ "Ptr", "class_ptr.html", "class_ptr" ],
     [ "QuadTree", "class_quad_tree.html", null ],
     [ "QuatX", "struct_quat_x.html", "struct_quat_x" ],
+    [ "ResourcesPanel", "class_graphics_feature_1_1_resources_panel.html", null ],
     [ "Round", "class_round.html", null ],
     [ "ShaderServer", "class_core_graphics_1_1_shader_server.html", null ],
     [ "ShapeRenderer", "class_core_graphics_1_1_shape_renderer.html", null ],
@@ -1420,7 +1469,6 @@ var annotated_dup =
     [ "Socket", "class_net_1_1_socket.html", null ],
     [ "Sqlite3FilterSet", "class_db2_1_1_sqlite3_filter_set.html", null ],
     [ "StackTrace", "class_debug_1_1_stack_trace.html", null ],
-    [ "StackWalkerToString", "class_stack_walker_to_string.html", "class_stack_walker_to_string" ],
     [ "StreamAnimationLoader", "class_core_animation_1_1_stream_animation_loader.html", null ],
     [ "StreamShaderLoader", "class_core_graphics_1_1_stream_shader_loader.html", null ],
     [ "StreamTextureCache", "class_core_graphics_1_1_stream_texture_cache.html", null ],
@@ -1429,7 +1477,10 @@ var annotated_dup =
     [ "TcpClient", "class_net_1_1_tcp_client.html", null ],
     [ "TcpClientConnection", "class_net_1_1_tcp_client_connection.html", null ],
     [ "TcpServer", "class_net_1_1_tcp_server.html", null ],
+    [ "TerrainPanel", "class_graphics_feature_1_1_terrain_panel.html", null ],
+    [ "TerrainSession", "class_graphics_feature_1_1_terrain_session.html", null ],
     [ "TextRenderer", "class_core_graphics_1_1_text_renderer.html", null ],
+    [ "TextureDocument", "class_graphics_feature_1_1_texture_document.html", null ],
     [ "Thread", "class_threading_1_1_thread.html", null ],
     [ "ThreadBarrier", "class_threading_1_1_thread_barrier.html", null ],
     [ "ThreadLocalMiniHeap", "struct_thread_local_mini_heap.html", "struct_thread_local_mini_heap" ],

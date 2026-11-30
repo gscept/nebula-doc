@@ -15,6 +15,7 @@ var class_nebula_1_1_game_1_1_time_source =
     [ "IsPaused", "class_nebula_1_1_game_1_1_time_source.html#abb21cee8f5488d00e06f02fdd71cf9ae", null ],
     [ "MaxStepsPerFrame", "class_nebula_1_1_game_1_1_time_source.html#a0708f319f7b1d860bf0b081f8c440b47", null ],
     [ "PauseCounter", "class_nebula_1_1_game_1_1_time_source.html#a7c1c6406dbafcf057f01a9d164fa956b", null ],
+    [ "StepDelta", "class_nebula_1_1_game_1_1_time_source.html#a9c8fc725dbc27003530ca665934781b7", null ],
     [ "Ticks", "class_nebula_1_1_game_1_1_time_source.html#a6b5113d711afb8ec883b8adccf0d1ad9", null ],
     [ "Time", "class_nebula_1_1_game_1_1_time_source.html#a49443b102156414144c0a34d12e84b82", null ],
     [ "TimeFactor", "class_nebula_1_1_game_1_1_time_source.html#a3f67ec2e6b481b0d193afd6815fef99a", null ]

@@ -126,11 +126,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a4710ae494a342d8eb08b51f9b56c16c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get an entity by id, or null if it doesn't exist.  <br /></td></tr>
 <tr class="memitem:abaf34d3fef06d93932151d1f279f45a6" id="r_abaf34d3fef06d93932151d1f279f45a6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abaf34d3fef06d93932151d1f279f45a6">RefreshMode</a> ()</td></tr>
 <tr class="memdesc:abaf34d3fef06d93932151d1f279f45a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the mode from the native world and runs the activation pass when it changed.  <br /></td></tr>
+<tr class="memitem:a0bf328f008be3efe7b4ef1b8c532160c" id="r_a0bf328f008be3efe7b4ef1b8c532160c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0bf328f008be3efe7b4ef1b8c532160c">UpdateProperties</a> ()</td></tr>
 <tr class="memitem:ae861b52904f701a077035812ffc31445" id="r_ae861b52904f701a077035812ffc31445"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae861b52904f701a077035812ffc31445">DeregisterEntity</a> (<a class="el" href="class_nebula_1_1_game_1_1_entity.html">Entity</a> entity)</td></tr>
 <tr class="memitem:a85cf519013d3501722338c9b20860133" id="r_a85cf519013d3501722338c9b20860133"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a85cf519013d3501722338c9b20860133">CollectGarbage</a> ()</td></tr>
 <tr class="memdesc:a85cf519013d3501722338c9b20860133"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes entities that no longer exist in the native world.  <br /></td></tr>
+<tr class="memitem:ab0c3481d4303075412b9d3c5a402cf02" id="r_ab0c3481d4303075412b9d3c5a402cf02"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab0c3481d4303075412b9d3c5a402cf02">ClearEntities</a> ()</td></tr>
+<tr class="memdesc:ab0c3481d4303075412b9d3c5a402cf02"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drops the world on the managed side.  <br /></td></tr>
 <tr class="memitem:af5b81b9ccbe3e1ac15cfbc6e4a12ad57" id="r_af5b81b9ccbe3e1ac15cfbc6e4a12ad57"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af5b81b9ccbe3e1ac15cfbc6e4a12ad57">Clear</a> ()</td></tr>
-<tr class="memdesc:af5b81b9ccbe3e1ac15cfbc6e4a12ad57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drops the world on the managed side.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -152,8 +154,8 @@ Package Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pac-static-methods" class="groupheader"><a id="pac-static-methods" name="pac-static-methods"></a>
 Static Package Functions</h2></td></tr>
-<tr class="memitem:afcd57f207accf02ed581e5558cee7d05" id="r_afcd57f207accf02ed581e5558cee7d05"><td class="memItemLeft">static IReadOnlyCollection&lt; <a class="el" href="#a9341b3e66202578ee7aa12e02ef477c4">World</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#afcd57f207accf02ed581e5558cee7d05">AllWorlds</a> ()</td></tr>
-<tr class="memdesc:afcd57f207accf02ed581e5558cee7d05"><td class="mdescLeft">&#160;</td><td class="mdescRight">The worlds the managed runtime has seen.  <br /></td></tr>
+<tr class="memitem:af550bd3aeed718f4390faa6c49ab197b" id="r_af550bd3aeed718f4390faa6c49ab197b"><td class="memItemLeft">static <a class="el" href="class_util_1_1_dictionary.html">Dictionary</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>, <a class="el" href="#a9341b3e66202578ee7aa12e02ef477c4">World</a> &gt;.ValueCollection&#160;</td><td class="memItemRight"><a class="el" href="#af550bd3aeed718f4390faa6c49ab197b">AllWorlds</a> ()</td></tr>
+<tr class="memdesc:af550bd3aeed718f4390faa6c49ab197b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The worlds the managed runtime has seen.  <br /></td></tr>
 <tr class="memitem:ac393f04ef174516f9b8f45db9dff3abf" id="r_ac393f04ef174516f9b8f45db9dff3abf"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ac393f04ef174516f9b8f45db9dff3abf">ClearAllProperties</a> ()</td></tr>
 <tr class="memdesc:ac393f04ef174516f9b8f45db9dff3abf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detaches properties from every world the managed runtime knows about.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -235,8 +237,8 @@ Static Private Attributes</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="afcd57f207accf02ed581e5558cee7d05" name="afcd57f207accf02ed581e5558cee7d05"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afcd57f207accf02ed581e5558cee7d05">&#9670;&#160;</a></span>AllWorlds()</h2>
+<a id="af550bd3aeed718f4390faa6c49ab197b" name="af550bd3aeed718f4390faa6c49ab197b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af550bd3aeed718f4390faa6c49ab197b">&#9670;&#160;</a></span>AllWorlds()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -245,7 +247,7 @@ Static Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">IReadOnlyCollection&lt; <a class="el" href="#a9341b3e66202578ee7aa12e02ef477c4">World</a> &gt; Nebula.Game.World.AllWorlds </td>
+          <td class="memname"><a class="el" href="class_util_1_1_dictionary.html">Dictionary</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>, <a class="el" href="#a9341b3e66202578ee7aa12e02ef477c4">World</a> &gt;.ValueCollection Nebula.Game.World.AllWorlds </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -259,7 +261,8 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The worlds the managed runtime has seen. </p>
-<p>A native world the plugin has not looked at is not in here, and cannot hold a managed property. </p>
+<p>A native world the plugin has not looked at is not in here, and cannot hold a managed property.</p>
+<p>The concrete collection type is the answer, not IReadOnlyCollection. A foreach over the interface boxes the enumerator struct, which is 40 bytes per iteration measured with GC.GetAllocatedBytesForCurrentThread(), against 0 for a foreach over this. The frame path walks it three times per frame. </p>
 
 </div>
 </div>
@@ -285,9 +288,6 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-
-<p>Drops the world on the managed side. </p>
-<p>Called when the native world is destroyed </p>
 
 </div>
 </div>
@@ -316,6 +316,35 @@ Static Private Attributes</h2></td></tr>
 
 <p>Detaches properties from every world the managed runtime knows about. </p>
 <p>A property can only be attached from C#, so the worlds the runtime has seen are the only ones that can hold one. </p>
+
+</div>
+</div>
+<a id="ab0c3481d4303075412b9d3c5a402cf02" name="ab0c3481d4303075412b9d3c5a402cf02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0c3481d4303075412b9d3c5a402cf02">&#9670;&#160;</a></span>ClearEntities()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Game.World.ClearEntities </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Drops the world on the managed side. </p>
+<p>Called when the native world is destroyed</p>
+<p>Drops the mirror's entities and keeps the world. This is for a world that is emptied and refilled rather than destroyed. The ids it produces afterwards are the same ones its entities had before, so a mirror that keeps the old ones keeps properties that are no longer on anything in the world, and a property that is still registered runs against the content that is there now. </p>
 
 </div>
 </div>
@@ -634,6 +663,31 @@ Static Private Attributes</h2></td></tr>
 
 <p>Add an entity reported by the native entity callback. </p>
 <p>Entities that are already mirrored are skipped, which is what keeps entities created from C# from being added twice. </p>
+
+</div>
+</div>
+<a id="a0bf328f008be3efe7b4ef1b8c532160c" name="a0bf328f008be3efe7b4ef1b8c532160c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bf328f008be3efe7b4ef1b8c532160c">&#9670;&#160;</a></span>UpdateProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Game.World.UpdateProperties </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>

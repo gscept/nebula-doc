@@ -8,6 +8,7 @@ var struct_terrain_1_1_0fstruct_0e_8terrain_state =
     [ "mipRenderPadding", "struct_terrain_1_1_0fstruct_0e_8terrain_state.html#aed77593bd5a317034a9e308aa4fa53bf", null ],
     [ "renderToggle", "struct_terrain_1_1_0fstruct_0e_8terrain_state.html#a6650900c46cf6a91f1b2676bed7913d3", null ],
     [ "shadowMapInvalid", "struct_terrain_1_1_0fstruct_0e_8terrain_state.html#abbd162842a4a2c45eef2a0656814d5cf", null ],
+    [ "spareShadowMap", "struct_terrain_1_1_0fstruct_0e_8terrain_state.html#a37d0bc31c300fca870b8e17f67d9a351", null ],
     [ "sun", "struct_terrain_1_1_0fstruct_0e_8terrain_state.html#a888f82229f65280cc78616857a6b3ddd", null ],
     [ "syncPoint", "struct_terrain_1_1_0fstruct_0e_8terrain_state.html#ace43533be74c72f00cf37096093b5e70", null ],
     [ "terrainPosBuffer", "struct_terrain_1_1_0fstruct_0e_8terrain_state.html#ac88401faeead2f5418a79598cdf93cb0", null ],

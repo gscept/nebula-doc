@@ -132,6 +132,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a2ef13cb430960966c36b65516d37d99b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the character center point.  <br /></td></tr>
 <tr class="memitem:a5392068f5326429e0e6bd063079ee676" id="r_a5392068f5326429e0e6bd063079ee676"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5392068f5326429e0e6bd063079ee676">GetCharacterFootPosition</a> (<a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a> characterId)</td></tr>
 <tr class="memdesc:a5392068f5326429e0e6bd063079ee676"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the position of the lowest point of the characters collider in worldspace.  <br /></td></tr>
+<tr class="memitem:ac0aa1fc4dc244fb422f6927cb651501a" id="r_ac0aa1fc4dc244fb422f6927cb651501a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ac0aa1fc4dc244fb422f6927cb651501a">SetCharacterFilter</a> (<a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a> characterId, uint32_t group, uint32_t mask)</td></tr>
+<tr class="memdesc:ac0aa1fc4dc244fb422f6927cb651501a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the group and mask the controller moves with.  <br /></td></tr>
+<tr class="memitem:ae17bd3b7426dc80e0617ccc5a20ec29f" id="r_ae17bd3b7426dc80e0617ccc5a20ec29f"><td class="memItemLeft">static <a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae17bd3b7426dc80e0617ccc5a20ec29f">GetCharacterActor</a> (<a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a> characterId)</td></tr>
+<tr class="memitem:aecfb69205777b3aaab6ee7f9bf33d2d3" id="r_aecfb69205777b3aaab6ee7f9bf33d2d3"><td class="memItemLeft">static <a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a>&#160;</td><td class="memItemRight"><a class="el" href="#aecfb69205777b3aaab6ee7f9bf33d2d3">GetCharacterShape</a> (<a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a> characterId)</td></tr>
 <tr class="memitem:a5ad4f1f63fcccc79c59c85132dc52430" id="r_a5ad4f1f63fcccc79c59c85132dc52430"><td class="memItemLeft">static <a class="el" href="namespace_physics.html#a069b2bc96207046ed3fc8d45f7e7a912">CharacterCollision</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5ad4f1f63fcccc79c59c85132dc52430">MoveCharacter</a> (<a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a> characterId, <a class="el" href="struct_math_1_1vector.html">Math::vector</a> const &amp;displacement, float minDist, float timeSinceLastMove)</td></tr>
 <tr class="memdesc:a5ad4f1f63fcccc79c59c85132dc52430"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displace a character, and check/resolve collisions along the way.  <br /></td></tr>
 </table>
@@ -220,6 +224,31 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ae17bd3b7426dc80e0617ccc5a20ec29f" name="ae17bd3b7426dc80e0617ccc5a20ec29f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae17bd3b7426dc80e0617ccc5a20ec29f">&#9670;&#160;</a></span>GetCharacterActor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_1_1_actor_id.html">Physics::ActorId</a> Physics::CharacterContext::GetCharacterActor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a></td>          <td class="paramname"><span class="paramname"><em>characterId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a2ef13cb430960966c36b65516d37d99b" name="a2ef13cb430960966c36b65516d37d99b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2ef13cb430960966c36b65516d37d99b">&#9670;&#160;</a></span>GetCharacterCenterPosition()</h2>
 
@@ -272,6 +301,31 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Get the position of the lowest point of the characters collider in worldspace. </p>
+
+</div>
+</div>
+<a id="aecfb69205777b3aaab6ee7f9bf33d2d3" name="aecfb69205777b3aaab6ee7f9bf33d2d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecfb69205777b3aaab6ee7f9bf33d2d3">&#9670;&#160;</a></span>GetCharacterShape()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_1_1_shape_id.html">Physics::ShapeId</a> Physics::CharacterContext::GetCharacterShape </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a></td>          <td class="paramname"><span class="paramname"><em>characterId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -376,6 +430,42 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Sets the characters half extents. <a class="el" href="struct_physics_1_1_character.html">Character</a> needs to be of box type. </p>
+
+</div>
+</div>
+<a id="ac0aa1fc4dc244fb422f6927cb651501a" name="ac0aa1fc4dc244fb422f6927cb651501a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0aa1fc4dc244fb422f6927cb651501a">&#9670;&#160;</a></span>SetCharacterFilter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Physics::CharacterContext::SetCharacterFilter </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_character_id.html">CharacterId</a></td>          <td class="paramname"><span class="paramname"><em>characterId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>group</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>mask</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the group and mask the controller moves with. </p>
 
 </div>
 </div>

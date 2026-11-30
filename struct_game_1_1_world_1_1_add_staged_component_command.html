@@ -120,6 +120,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a074688df16c62763f1ebf43915f16f72" id="r_a074688df16c62763f1ebf43915f16f72"><td class="memItemLeft"><a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a074688df16c62763f1ebf43915f16f72">componentId</a> = ComponentId::Invalid()</td></tr>
 <tr class="memitem:a7325acb5e92b024de3c5ec9fcd297e5f" id="r_a7325acb5e92b024de3c5ec9fcd297e5f"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7325acb5e92b024de3c5ec9fcd297e5f">dataSize</a> = 0</td></tr>
 <tr class="memitem:aaa833bb9c57c6858468b5a468f4cb6ce" id="r_aaa833bb9c57c6858468b5a468f4cb6ce"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#aaa833bb9c57c6858468b5a468f4cb6ce">data</a> = nullptr</td></tr>
+<tr class="memitem:a6f210a8695c64589b6bc8ad5cd80b86d" id="r_a6f210a8695c64589b6bc8ad5cd80b86d"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6f210a8695c64589b6bc8ad5cd80b86d">next</a> = InvalidIndex</td></tr>
+<tr class="memdesc:a6f210a8695c64589b6bc8ad5cd80b86d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The next command staged for the same entity, or InvalidIndex.  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a074688df16c62763f1ebf43915f16f72" name="a074688df16c62763f1ebf43915f16f72"></a>
@@ -175,6 +177,23 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6f210a8695c64589b6bc8ad5cd80b86d" name="a6f210a8695c64589b6bc8ad5cd80b86d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f210a8695c64589b6bc8ad5cd80b86d">&#9670;&#160;</a></span>next</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> Game::World::AddStagedComponentCommand::next = InvalidIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The next command staged for the same entity, or InvalidIndex. </p>
+<p>A staged component is not in the entity's table, so the chain is what answers for it until the queue runs </p>
 
 </div>
 </div>

@@ -536,6 +536,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a33631508e7e7b011fed57eba8d97233e"><td class="mdescLeft">&#160;</td><td class="mdescRight">perform a set of sparse image binding operations  <br /></td></tr>
 <tr class="memitem:a62c87b67db2b5dcfa1f1d5e7758f952a" id="r_a62c87b67db2b5dcfa1f1d5e7758f952a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a62c87b67db2b5dcfa1f1d5e7758f952a">SparseBufferBind</a> (const VkBuffer buf, const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; VkSparseMemoryBind &gt; &amp;binds)</td></tr>
 <tr class="memdesc:a62c87b67db2b5dcfa1f1d5e7758f952a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perform a set of sparse binding operations for buffers.  <br /></td></tr>
+<tr class="memitem:a9cdb3bdaef222bdf2e343167a6254f7f" id="r_a9cdb3bdaef222bdf2e343167a6254f7f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9cdb3bdaef222bdf2e343167a6254f7f">AddCmdBufferWaitSemaphore</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, VkSemaphore sem)</td></tr>
+<tr class="memdesc:a9cdb3bdaef222bdf2e343167a6254f7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The submission the command buffer ends up in waits for the semaphore.  <br /></td></tr>
 <tr class="memitem:a26290f814323eff2f7b9e1d8bdbd475a" id="r_a26290f814323eff2f7b9e1d8bdbd475a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a26290f814323eff2f7b9e1d8bdbd475a">ClearPending</a> ()</td></tr>
 <tr class="memdesc:a26290f814323eff2f7b9e1d8bdbd475a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear pending resources.  <br /></td></tr>
 <tr class="memitem:a0ef106fef650c4adf198081dec77934c" id="r_a0ef106fef650c4adf198081dec77934c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0ef106fef650c4adf198081dec77934c">DeviceLost</a> ()</td></tr>
@@ -668,6 +670,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a4f5c85ae5de0554a5ffc4934e621e659"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get vulkan swapchain.  <br /></td></tr>
 <tr class="memitem:a77806470725ae8a24f222ab6879ba838" id="r_a77806470725ae8a24f222ab6879ba838"><td class="memItemLeft">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; VkImageView &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a77806470725ae8a24f222ab6879ba838">SwapchainGetVkImageViews</a> (const <a class="el" href="struct_core_graphics_1_1_swapchain_id.html">CoreGraphics::SwapchainId</a> id)</td></tr>
 <tr class="memdesc:a77806470725ae8a24f222ab6879ba838"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get vulkan image views.  <br /></td></tr>
+<tr class="memitem:ae5d8dcfc66b3137560430f3117785816" id="r_ae5d8dcfc66b3137560430f3117785816"><td class="memItemLeft">VkSurfaceKHR&#160;</td><td class="memItemRight"><a class="el" href="#ae5d8dcfc66b3137560430f3117785816">SwapchainGetVkSurface</a> (const <a class="el" href="struct_core_graphics_1_1_swapchain_id.html">CoreGraphics::SwapchainId</a> id)</td></tr>
+<tr class="memdesc:ae5d8dcfc66b3137560430f3117785816"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the surface the swapchain owns, null once a replacing swapchain has taken it over.  <br /></td></tr>
 <tr class="memitem:a8d3f7772d3b56af84e4d24f03ce124b8" id="r_a8d3f7772d3b56af84e4d24f03ce124b8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8d3f7772d3b56af84e4d24f03ce124b8">__ImplementClass</a> (<a class="el" href="class_vulkan_1_1_vk_text_renderer.html">Vulkan::VkTextRenderer</a>, 'VKTR', <a class="el" href="class_base_1_1_text_renderer_base.html">Base::TextRendererBase</a>)</td></tr>
 <tr class="memitem:a457410d6e00dae9ad0fea899624d8eb2" id="r_a457410d6e00dae9ad0fea899624d8eb2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a457410d6e00dae9ad0fea899624d8eb2">__ImplementSingleton</a> (<a class="el" href="class_vulkan_1_1_vk_text_renderer.html">Vulkan::VkTextRenderer</a>)</td></tr>
 <tr class="memitem:af6142b5081cb889cd464647d98675d6a" id="r_af6142b5081cb889cd464647d98675d6a"><td class="memItemLeft">const VkImage&#160;</td><td class="memItemRight"><a class="el" href="#af6142b5081cb889cd464647d98675d6a">TextureGetVkImage</a> (const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> id)</td></tr>
@@ -2036,6 +2040,31 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9cdb3bdaef222bdf2e343167a6254f7f" name="a9cdb3bdaef222bdf2e343167a6254f7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cdb3bdaef222bdf2e343167a6254f7f">&#9670;&#160;</a></span>AddCmdBufferWaitSemaphore()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Vulkan::AddCmdBufferWaitSemaphore </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a></td>          <td class="paramname"><span class="paramname"><em>cmdBuf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">VkSemaphore</td>          <td class="paramname"><span class="paramname"><em>sem</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The submission the command buffer ends up in waits for the semaphore. </p>
+<p>Make the submission the command buffer ends up in wait for a binary semaphore.</p>
+<p>The wait has to be on that submission, a wait on a later one doesn't hold back the command buffer </p>
 
 </div>
 </div>
@@ -4077,6 +4106,25 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Get vulkan image views. </p>
+
+</div>
+</div>
+<a id="ae5d8dcfc66b3137560430f3117785816" name="ae5d8dcfc66b3137560430f3117785816"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5d8dcfc66b3137560430f3117785816">&#9670;&#160;</a></span>SwapchainGetVkSurface()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">VkSurfaceKHR Vulkan::SwapchainGetVkSurface </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_swapchain_id.html">CoreGraphics::SwapchainId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the surface the swapchain owns, null once a replacing swapchain has taken it over. </p>
 
 </div>
 </div>

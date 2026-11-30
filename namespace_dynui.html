@@ -117,6 +117,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_dynu
 <div class="textblock"><p>Imgui Profiler UI. </p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2022 Individual contributors, see AUTHORS file </dd></dl>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:ImguiDetach" id="r_ImguiDetach"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_dynui_1_1_imgui_detach.html">ImguiDetach</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:Graph" id="r_Graph"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_dynui_1_1_graph.html">Graph</a></td></tr>
@@ -138,6 +142,7 @@ Classes</h2></td></tr>
 <tr class="memitem:ImguiState" id="r_ImguiState"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_dynui_1_1_imgui_state.html">ImguiState</a></td></tr>
 <tr class="memitem:ImguiTextureId" id="r_ImguiTextureId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_dynui_1_1_imgui_texture_id.html">ImguiTextureId</a></td></tr>
 <tr class="memitem:ImGuiWindowHandle" id="r_ImGuiWindowHandle"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_dynui_1_1_im_gui_window_handle.html">ImGuiWindowHandle</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The platform side of a secondary ImGui viewport.  <a href="struct_dynui_1_1_im_gui_window_handle.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -145,9 +150,11 @@ Functions</h2></td></tr>
 <tr class="memitem:ade0789354735a8035bc0548bf8f9458e" id="r_ade0789354735a8035bc0548bf8f9458e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ade0789354735a8035bc0548bf8f9458e">__ImplementInterfaceSingleton</a> (<a class="el" href="class_dynui_1_1_imgui_console.html">Dynui::ImguiConsole</a>)</td></tr>
 <tr class="memitem:a396ab2501e79d2d62d9a3c32844844f8" id="r_a396ab2501e79d2d62d9a3c32844844f8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a396ab2501e79d2d62d9a3c32844844f8">__ImplementClass</a> (<a class="el" href="class_dynui_1_1_imgui_console_handler.html">Dynui::ImguiConsoleHandler</a>, 'IMCH', <a class="el" href="class_i_o_1_1_console_handler.html">IO::ConsoleHandler</a>)</td></tr>
 <tr class="memitem:a183f465c8e98262f2820da6323d0a776" id="r_a183f465c8e98262f2820da6323d0a776"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a183f465c8e98262f2820da6323d0a776">__ImplementClass</a> (<a class="el" href="class_dynui_1_1_imgui_addon.html">Dynui::ImguiAddon</a>, 'IMFU', <a class="el" href="class_core_1_1_ref_counted.html">Core::RefCounted</a>)</td></tr>
-<tr class="memitem:a960ab720f7f43911fd79843bff02e16a" id="r_a960ab720f7f43911fd79843bff02e16a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a960ab720f7f43911fd79843bff02e16a">ImguiDrawFunction</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="class_math_1_1rectangle.html">Math::rectangle</a>&lt; int &gt; &amp;viewport, ImDrawData *data)</td></tr>
-<tr class="memdesc:a960ab720f7f43911fd79843bff02e16a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imgui rendering function.  <br /></td></tr>
+<tr class="memitem:af663e7515f11c38e5ea69e470a1213e2" id="r_af663e7515f11c38e5ea69e470a1213e2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af663e7515f11c38e5ea69e470a1213e2">ImguiDrawFunction</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="class_math_1_1rectangle.html">Math::rectangle</a>&lt; int &gt; &amp;viewport, ImDrawData *data, const <a class="el" href="struct_core_graphics_1_1_pipeline_id.html">CoreGraphics::PipelineId</a> pipeline=CoreGraphics::InvalidPipelineId)</td></tr>
+<tr class="memdesc:af663e7515f11c38e5ea69e470a1213e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imgui rendering function.  <br /></td></tr>
 <tr class="memitem:ac30d999a3f97cb82b19b146cf0b7e5e3" id="r_ac30d999a3f97cb82b19b146cf0b7e5e3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac30d999a3f97cb82b19b146cf0b7e5e3">__ImplementPluginContext</a> (<a class="el" href="class_dynui_1_1_imgui_context.html">ImguiContext</a>)</td></tr>
+<tr class="memitem:a9011ddbfd18d2d20bcfaad553ace1752" id="r_a9011ddbfd18d2d20bcfaad553ace1752"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9011ddbfd18d2d20bcfaad553ace1752">FocusDetachedWindow</a> ()</td></tr>
+<tr class="memdesc:a9011ddbfd18d2d20bcfaad553ace1752"><td class="mdescLeft">&#160;</td><td class="mdescRight">A window that got its OS window when it was let go takes the keyboard with it.  <br /></td></tr>
 <tr class="memitem:a9adf613e484a24170a316f2ea12f0e3a" id="r_a9adf613e484a24170a316f2ea12f0e3a"><td class="memItemLeft"><a class="el" href="namespace_ids.html#aa0d7db4adc4f444ebea663b861bfcd1c">Ids::Id32</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9adf613e484a24170a316f2ea12f0e3a">AllocateImguiTextureId</a> (const <a class="el" href="struct_dynui_1_1_imgui_texture_id.html">ImguiTextureId</a> &amp;data)</td></tr>
 <tr class="memdesc:a9adf613e484a24170a316f2ea12f0e3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocate imgui texture.  <br /></td></tr>
 <tr class="memitem:a631e5b5fa303422ad6e1aa7ae287e3fb" id="r_a631e5b5fa303422ad6e1aa7ae287e3fb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a631e5b5fa303422ad6e1aa7ae287e3fb">SetImguiTextureIdData</a> (<a class="el" href="namespace_ids.html#aa0d7db4adc4f444ebea663b861bfcd1c">Ids::Id32</a> id, const <a class="el" href="struct_dynui_1_1_imgui_texture_id.html">ImguiTextureId</a> &amp;data)</td></tr>
@@ -185,7 +192,8 @@ Variables</h2></td></tr>
 <tr class="memitem:a79152c445b65be5def0b45e526e83bbc" id="r_a79152c445b65be5def0b45e526e83bbc"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="#a79152c445b65be5def0b45e526e83bbc">ImguiFont</a></td></tr>
 <tr class="memitem:af75861cd3b6fd42da282da1f6c58f279" id="r_af75861cd3b6fd42da282da1f6c58f279"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="#af75861cd3b6fd42da282da1f6c58f279">ImguiBoldFont</a></td></tr>
 <tr class="memitem:a440d84c587bd9c29d970285491e6853c" id="r_a440d84c587bd9c29d970285491e6853c"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="#a440d84c587bd9c29d970285491e6853c">ImguiItFont</a></td></tr>
-<tr class="memitem:a3f554742072367c29e8f2758c5efd281" id="r_a3f554742072367c29e8f2758c5efd281"><td class="memItemLeft">ImFont *&#160;</td><td class="memItemRight"><a class="el" href="#a3f554742072367c29e8f2758c5efd281">ImguiIconFont</a></td></tr>
+<tr class="memitem:a2f2ff2d71ea768d7fb3bd618199d50f5" id="r_a2f2ff2d71ea768d7fb3bd618199d50f5"><td class="memItemLeft">constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a2f2ff2d71ea768d7fb3bd618199d50f5">ImGuiWindowEchoFrames</a> = 3</td></tr>
+<tr class="memdesc:a2f2ff2d71ea768d7fb3bd618199d50f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">how many frames after ImGui moved or resized a window its own change can still come back  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a183f465c8e98262f2820da6323d0a776" name="a183f465c8e98262f2820da6323d0a776"></a>
@@ -442,6 +450,34 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a9011ddbfd18d2d20bcfaad553ace1752" name="a9011ddbfd18d2d20bcfaad553ace1752"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9011ddbfd18d2d20bcfaad553ace1752">&#9670;&#160;</a></span>FocusDetachedWindow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dynui::FocusDetachedWindow </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A window that got its OS window when it was let go takes the keyboard with it. </p>
+<p>ImGui makes the window without taking the focus, so without this the keys keep going to the main window although the dropped window is the one ImGui has focused </p>
+
+</div>
+</div>
 <a id="a6f9851c6915d6f1d5c42715aa116408c" name="a6f9851c6915d6f1d5c42715aa116408c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6f9851c6915d6f1d5c42715aa116408c">&#9670;&#160;</a></span>ImGuiCloseButton()</h2>
 
@@ -465,8 +501,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a960ab720f7f43911fd79843bff02e16a" name="a960ab720f7f43911fd79843bff02e16a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a960ab720f7f43911fd79843bff02e16a">&#9670;&#160;</a></span>ImguiDrawFunction()</h2>
+<a id="af663e7515f11c38e5ea69e470a1213e2" name="af663e7515f11c38e5ea69e470a1213e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af663e7515f11c38e5ea69e470a1213e2">&#9670;&#160;</a></span>ImguiDrawFunction()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -484,7 +520,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">ImDrawData *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>&#160;)</td>
+          <td class="paramtype">ImDrawData *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_pipeline_id.html">CoreGraphics::PipelineId</a></td>          <td class="paramname"><span class="paramname"><em>pipeline</em></span><span class="paramdefsep"> = </span><span class="paramdefval">CoreGraphics::InvalidPipelineId</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -726,20 +767,6 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a3f554742072367c29e8f2758c5efd281" name="a3f554742072367c29e8f2758c5efd281"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3f554742072367c29e8f2758c5efd281">&#9670;&#160;</a></span>ImguiIconFont</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">ImFont * Dynui::ImguiIconFont</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="a440d84c587bd9c29d970285491e6853c" name="a440d84c587bd9c29d970285491e6853c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a440d84c587bd9c29d970285491e6853c">&#9670;&#160;</a></span>ImguiItFont</h2>
 
@@ -768,6 +795,30 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2f2ff2d71ea768d7fb3bd618199d50f5" name="a2f2ff2d71ea768d7fb3bd618199d50f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f2ff2d71ea768d7fb3bd618199d50f5">&#9670;&#160;</a></span>ImGuiWindowEchoFrames</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Dynui::ImGuiWindowEchoFrames = 3</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>how many frames after ImGui moved or resized a window its own change can still come back </p>
 
 </div>
 </div>

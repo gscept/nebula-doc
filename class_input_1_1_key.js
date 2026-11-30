@@ -75,6 +75,7 @@ var class_input_1_1_key =
       [ "Comma", "class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a149997ab34822bf1de83deecc2ad3e02", null ],
       [ "Underbar", "class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a0a5fa6fed76e3df88d496403191aa145", null ],
       [ "Period", "class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18ac118003a59891136938609f7948999fb", null ],
+      [ "Minus", "class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a5ac9df413f2deaccf0c1f3397bbbb3ae", null ],
       [ "Equality", "class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a647c2c8effc4f1987f58205c6bc8038a", null ],
       [ "LeftShift", "class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a4592e64048660b88cfe931d19fbff354", null ],
       [ "RightShift", "class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a09f42262860d66a2663838fc0c4760d7", null ],

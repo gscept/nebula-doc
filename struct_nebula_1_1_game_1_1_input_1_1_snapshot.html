@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_nebula_
 <div class="contents">
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The layout the engine writes with. </p>
-<p>The eight byte fields come first and then the four byte ones, which is the order that puts the entry at 128 bytes on both sides without padding. </p>
+<p>The eight byte fields come first and then the four byte ones, which is the order that puts the entry at 136 bytes on both sides: 132 of fields and 4 bytes of padding at the end, because the eight byte fields put the entry on an eight byte boundary. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pac-attribs" class="groupheader"><a id="pac-attribs" name="pac-attribs"></a>
 Package Attributes</h2></td></tr>
@@ -130,6 +130,7 @@ Package Attributes</h2></td></tr>
 <tr class="memitem:a7148932fbcd2698c96932936110da307" id="r_a7148932fbcd2698c96932936110da307"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7148932fbcd2698c96932936110da307">hasFocus</a></td></tr>
 <tr class="memitem:a7812dd903d247ff7da6b9212fbd33241" id="r_a7812dd903d247ff7da6b9212fbd33241"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7812dd903d247ff7da6b9212fbd33241">mouseCaptured</a></td></tr>
 <tr class="memitem:a911cfcc43539412cc36709860454deb0" id="r_a911cfcc43539412cc36709860454deb0"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a911cfcc43539412cc36709860454deb0">keyCaptured</a></td></tr>
+<tr class="memitem:a328a4f000b4d03d65448045916146ff7" id="r_a328a4f000b4d03d65448045916146ff7"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a328a4f000b4d03d65448045916146ff7">mods</a></td></tr>
 <tr class="memitem:aac4a08d6e628811a860afae22fc38d73" id="r_aac4a08d6e628811a860afae22fc38d73"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aac4a08d6e628811a860afae22fc38d73">pixelX</a></td></tr>
 <tr class="memitem:ab3041b9045ee35658c0243de3acf5bab" id="r_ab3041b9045ee35658c0243de3acf5bab"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ab3041b9045ee35658c0243de3acf5bab">pixelY</a></td></tr>
 <tr class="memitem:aa4a8a148085d9a1a6e98b24a8a503b37" id="r_aa4a8a148085d9a1a6e98b24a8a503b37"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aa4a8a148085d9a1a6e98b24a8a503b37">screenX</a></td></tr>
@@ -237,6 +238,28 @@ Package Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="struct_nebula_1_1_game_1_1_input_1_1_key_words.html">KeyWords</a> Nebula.Game.Input.Snapshot.keys2</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel package">package</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a328a4f000b4d03d65448045916146ff7" name="a328a4f000b4d03d65448045916146ff7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a328a4f000b4d03d65448045916146ff7">&#9670;&#160;</a></span>mods</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> Nebula.Game.Input.Snapshot.mods</td>
         </tr>
       </table>
   </td>

@@ -9,6 +9,7 @@ var vkswapchain_8cc =
     [ "CoreGraphics::SwapchainGetQueueType", "namespace_core_graphics.html#a1128f108d4873676e497bd5044de4172", null ],
     [ "Vulkan::SwapchainGetVkDevice", "namespace_vulkan.html#a9cd8bc061898498a4791a9ae70141e0a", null ],
     [ "Vulkan::SwapchainGetVkImageViews", "namespace_vulkan.html#a77806470725ae8a24f222ab6879ba838", null ],
+    [ "Vulkan::SwapchainGetVkSurface", "namespace_vulkan.html#ae5d8dcfc66b3137560430f3117785816", null ],
     [ "Vulkan::SwapchainGetVkSwapchain", "namespace_vulkan.html#a4f5c85ae5de0554a5ffc4934e621e659", null ],
     [ "CoreGraphics::SwapchainPresent", "namespace_core_graphics.html#a4aae10714ff88f126e2b762b77bc8936", null ],
     [ "CoreGraphics::SwapchainSwap", "namespace_core_graphics.html#a9c74330d34d2958a947934b0b3db68d1", null ],

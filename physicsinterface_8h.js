@@ -12,6 +12,7 @@ var physicsinterface_8h =
     [ "Physics::ShapeId", "struct_physics_1_1_shape_id.html", "struct_physics_1_1_shape_id" ],
     [ "Physics::Actor", "struct_physics_1_1_actor.html", "struct_physics_1_1_actor" ],
     [ "Physics::Shape", "struct_physics_1_1_shape.html", "struct_physics_1_1_shape" ],
+    [ "Physics::CharacterHitEvent", "struct_physics_1_1_character_hit_event.html", "struct_physics_1_1_character_hit_event" ],
     [ "Physics::Character", "struct_physics_1_1_character.html", "struct_physics_1_1_character" ],
     [ "Physics::Constraint", "struct_physics_1_1_constraint.html", "struct_physics_1_1_constraint" ],
     [ "Physics::Aggregate", "struct_physics_1_1_aggregate.html", "struct_physics_1_1_aggregate" ],
@@ -22,13 +23,24 @@ var physicsinterface_8h =
     [ "Physics::ColliderDescription", "struct_physics_1_1_collider_description.html", "struct_physics_1_1_collider_description" ],
     [ "Physics::BodyDescription", "struct_physics_1_1_body_description.html", "struct_physics_1_1_body_description" ],
     [ "Physics::Scene", "struct_physics_1_1_scene.html", "struct_physics_1_1_scene" ],
+    [ "Physics::AxisLock", "namespace_physics.html#aa2a64234e062a608f68d7bc9a42c9afb", null ],
     [ "Physics::CharacterCollision", "namespace_physics.html#a069b2bc96207046ed3fc8d45f7e7a912", null ],
+    [ "Physics::CharacterHitCallbackType", "namespace_physics.html#a2473d1dfc1ed953e54e46c790f190f46", null ],
     [ "Physics::EventCallbackType", "namespace_physics.html#aec146a67924686f56d93c0b669414d1d", null ],
     [ "Physics::UpdateFunctionType", "namespace_physics.html#ac4be4935a750e3efb636ec09c8724869", null ],
     [ "Physics::ActorType", "namespace_physics.html#a303c363e8dc20be9dd9232685b2e81e3", [
       [ "Physics::Static", "namespace_physics.html#a303c363e8dc20be9dd9232685b2e81e3a02e521a19b147e35cf3f7d189a5b02fc", null ],
       [ "Physics::Kinematic", "namespace_physics.html#a303c363e8dc20be9dd9232685b2e81e3a1fc607d02b98e98a8447e620d7d4e6a5", null ],
       [ "Physics::Dynamic", "namespace_physics.html#a303c363e8dc20be9dd9232685b2e81e3a11255276fb3a95e0be1d8f5d0753ebec", null ]
+    ] ],
+    [ "Physics::AxisLockBits", "namespace_physics.html#a8db8be7fdd39313ca20993c03a6429ba", [
+      [ "Physics::LockLinearX", "namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baab1635cb56ad8122a4dc5566f15d8292a", null ],
+      [ "Physics::LockLinearY", "namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baad680c87f9b7dfb7673b1ad671b8ed20a", null ],
+      [ "Physics::LockLinearZ", "namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baa4983783903aedef670eeca3d69023c4a", null ],
+      [ "Physics::LockAngularX", "namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baa52f066f5277ae09c55855ad48e659f7f", null ],
+      [ "Physics::LockAngularY", "namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baa945a56234e438d8941f5412a06352423", null ],
+      [ "Physics::LockAngularZ", "namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baafef7e8b1465b6c41a6292bd1645e22c2", null ],
+      [ "Physics::AxisLockBitsMax", "namespace_physics.html#a8db8be7fdd39313ca20993c03a6429baaec021cce27929791d148486ca7f4a576", null ]
     ] ],
     [ "Physics::CharacterCollisionBits", "namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1", [
       [ "Physics::Sides", "namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1a34e042d0953b6e46f002028c5cb91423", null ],

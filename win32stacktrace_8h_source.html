@@ -115,26 +115,25 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('win32stacktrac
 <div class="contents">
 <a href="win32stacktrace_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment">//------------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="types_8h.html">core/types.h</a>&quot;</span></div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="string_8h.html">util/string.h</a>&quot;</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">//------------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_win32.html">Win32</a></div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>{</div>
-<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="class_win32_1_1_win32_stack_trace.html">   17</a></span><span class="keyword">class </span><a class="code hl_class" href="class_win32_1_1_win32_stack_trace.html">Win32StackTrace</a></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>{</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="class_util_1_1_array.html">Util::Array&lt;Util::String&gt;</a> <a class="code hl_function" href="class_win32_1_1_win32_stack_trace.html#a9c4d2f2d2960454ec93ac456b7fd9520">GenerateStackTrace</a>();</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_win32_1_1_win32_stack_trace.html#a32ae0fcb04b25e31795e72227f2ea685">PrintStackTrace</a>(<span class="keywordtype">int</span> skip = 3);</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>};</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="types_8h.html">core/types.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="string_8h.html">util/string.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_win32.html">Win32</a></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>{</div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_win32_1_1_win32_stack_trace.html">   18</a></span><span class="keyword">class </span><a class="code hl_class" href="class_win32_1_1_win32_stack_trace.html">Win32StackTrace</a></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>{</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_win32_1_1_win32_stack_trace.html#ac7cc6835f63f829257005a0e7e44fcd2">   22</a></span>    <span class="keyword">static</span> <span class="keyword">const</span> <a class="code hl_class" href="class_util_1_1_array.html">Util::Array&lt;Util::String&gt;</a> <a class="code hl_function" href="class_win32_1_1_win32_stack_trace.html#ac7cc6835f63f829257005a0e7e44fcd2">GenerateStackTrace</a>();</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_win32_1_1_win32_stack_trace.html#a6621089e85baf46fc57e7ed5f013aec1">   24</a></span>    <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_win32_1_1_win32_stack_trace.html#a6621089e85baf46fc57e7ed5f013aec1">PrintStackTrace</a>(<span class="keywordtype">int</span> skip = 0);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>};</div>
 </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>}</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>}</div>
 <div class="ttc" id="aclass_util_1_1_array_html"><div class="ttname"><a href="class_util_1_1_array.html">Util::Array</a></div><div class="ttdoc">Nebula&#39;s dynamic array class.</div><div class="ttdef"><b>Definition</b> array.h:61</div></div>
-<div class="ttc" id="aclass_win32_1_1_win32_stack_trace_html"><div class="ttname"><a href="class_win32_1_1_win32_stack_trace.html">Win32::Win32StackTrace</a></div><div class="ttdef"><b>Definition</b> win32stacktrace.h:18</div></div>
-<div class="ttc" id="aclass_win32_1_1_win32_stack_trace_html_a32ae0fcb04b25e31795e72227f2ea685"><div class="ttname"><a href="class_win32_1_1_win32_stack_trace.html#a32ae0fcb04b25e31795e72227f2ea685">Win32::Win32StackTrace::PrintStackTrace</a></div><div class="ttdeci">static void PrintStackTrace(int skip=3)</div><div class="ttdef"><b>Definition</b> win32stacktrace.cc:47</div></div>
-<div class="ttc" id="aclass_win32_1_1_win32_stack_trace_html_a9c4d2f2d2960454ec93ac456b7fd9520"><div class="ttname"><a href="class_win32_1_1_win32_stack_trace.html#a9c4d2f2d2960454ec93ac456b7fd9520">Win32::Win32StackTrace::GenerateStackTrace</a></div><div class="ttdeci">static const Util::Array&lt; Util::String &gt; GenerateStackTrace()</div><div class="ttdoc">create a stack trace string</div><div class="ttdef"><b>Definition</b> win32stacktrace.cc:36</div></div>
+<div class="ttc" id="aclass_win32_1_1_win32_stack_trace_html"><div class="ttname"><a href="class_win32_1_1_win32_stack_trace.html">Win32::Win32StackTrace</a></div><div class="ttdef"><b>Definition</b> win32stacktrace.h:19</div></div>
+<div class="ttc" id="aclass_win32_1_1_win32_stack_trace_html_a6621089e85baf46fc57e7ed5f013aec1"><div class="ttname"><a href="class_win32_1_1_win32_stack_trace.html#a6621089e85baf46fc57e7ed5f013aec1">Win32::Win32StackTrace::PrintStackTrace</a></div><div class="ttdeci">static void PrintStackTrace(int skip=0)</div><div class="ttdoc">print the stack trace with n_printf, leaving out the caller&#39;s first skip frames</div></div>
+<div class="ttc" id="aclass_win32_1_1_win32_stack_trace_html_ac7cc6835f63f829257005a0e7e44fcd2"><div class="ttname"><a href="class_win32_1_1_win32_stack_trace.html#ac7cc6835f63f829257005a0e7e44fcd2">Win32::Win32StackTrace::GenerateStackTrace</a></div><div class="ttdeci">static const Util::Array&lt; Util::String &gt; GenerateStackTrace()</div><div class="ttdoc">create a stack trace, one line per frame starting at the caller, also written straight to stderr</div></div>
 <div class="ttc" id="anamespace_win32_html"><div class="ttname"><a href="namespace_win32.html">Win32</a></div><div class="ttdoc">[TODO: Describe Win32 subsystem]</div></div>
 <div class="ttc" id="astring_8h_html"><div class="ttname"><a href="string_8h.html">string.h</a></div></div>
 <div class="ttc" id="atypes_8h_html"><div class="ttname"><a href="types_8h.html">types.h</a></div></div>

@@ -113,9 +113,18 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_nebula_1
   <div class="headertitle"><div class="title">Nebula.Game.Property Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>A behaviour attached to an entity. </p>
+<p>A property runs in a world that is simulating, only if ShouldActivate returns true. A property can decide for itself when it starts and when it stops. </p>
+</div>
+<p>Inherited by <a class="el" href="class_nebula_1_1_game_1_1_action_property.html">Nebula.Game.ActionProperty</a>.</p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a6bec0758b7fa8f73839efca6f35df685" id="r_a6bec0758b7fa8f73839efca6f35df685"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a6bec0758b7fa8f73839efca6f35df685">ShouldActivate</a> ()</td></tr>
+<tr class="memdesc:a6bec0758b7fa8f73839efca6f35df685"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override in subclass to tell the entity whether this property should be running.  <br /></td></tr>
+<tr class="memitem:a40082c80842bc3392aeceb531f22269c" id="r_a40082c80842bc3392aeceb531f22269c"><td class="memItemLeft">virtual bool&#160;</td><td class="memItemRight"><a class="el" href="#a40082c80842bc3392aeceb531f22269c">ShouldDeactivate</a> ()</td></tr>
+<tr class="memdesc:a40082c80842bc3392aeceb531f22269c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override in subclass to tell the entity that this property should stop running.  <br /></td></tr>
 <tr class="memitem:a5daea934bc171ff25ef67114681238d7" id="r_a5daea934bc171ff25ef67114681238d7"><td class="memItemLeft">virtual <a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9f">Nebula.Game.FrameEvent</a>[]&#160;</td><td class="memItemRight"><a class="el" href="#a5daea934bc171ff25ef67114681238d7">AcceptedEvents</a> ()</td></tr>
 <tr class="memdesc:a5daea934bc171ff25ef67114681238d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Override in subclass to tell the property manager which methods to call for this class.  <br /></td></tr>
 <tr class="memitem:a49c2a6aaabc15d8d603e2a978580ac05" id="r_a49c2a6aaabc15d8d603e2a978580ac05"><td class="memItemLeft">virtual <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a49c2a6aaabc15d8d603e2a978580ac05">FixedTimeSource</a> ()</td></tr>
@@ -134,6 +143,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a2be51785cfe6728cb9700a02ea0c162a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called once for every fixed step the time source has available this frame.  <br /></td></tr>
 <tr class="memitem:a3b2ff5ae87dc6223f57b92ab283beb1e" id="r_a3b2ff5ae87dc6223f57b92ab283beb1e"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a3b2ff5ae87dc6223f57b92ab283beb1e">OnFrame</a> ()</td></tr>
 <tr class="memdesc:a3b2ff5ae87dc6223f57b92ab283beb1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called once every frame.  <br /></td></tr>
+<tr class="memitem:af9f084c6f3bef8ac6b0761b4b7e3f889" id="r_af9f084c6f3bef8ac6b0761b4b7e3f889"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#af9f084c6f3bef8ac6b0761b4b7e3f889">OnPhysicsFrame</a> ()</td></tr>
+<tr class="memdesc:af9f084c6f3bef8ac6b0761b4b7e3f889"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called once for every step the physics time source has available this frame.  <br /></td></tr>
 <tr class="memitem:a5c268759642c2458c1b4d012503fa3c9" id="r_a5c268759642c2458c1b4d012503fa3c9"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a5c268759642c2458c1b4d012503fa3c9">OnEndFrame</a> ()</td></tr>
 <tr class="memdesc:a5c268759642c2458c1b4d012503fa3c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called once every frame at the end of the frame.  <br /></td></tr>
 <tr class="memitem:a041e69c99baa1ded033eead5d9c82aba" id="r_a041e69c99baa1ded033eead5d9c82aba"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a041e69c99baa1ded033eead5d9c82aba">Destroy</a> ()</td></tr>
@@ -152,7 +163,11 @@ Package Functions</h2></td></tr>
 <tr class="memdesc:af1637aa701b25aad9ee3f92b1207d451"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs OnActivate and records that it has run.  <br /></td></tr>
 <tr class="memitem:a9f87c04c9ac6484d92afb0344e16dd5b" id="r_a9f87c04c9ac6484d92afb0344e16dd5b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9f87c04c9ac6484d92afb0344e16dd5b">Deactivate</a> ()</td></tr>
 <tr class="memdesc:a9f87c04c9ac6484d92afb0344e16dd5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs OnDeactivate for a property that was activated.  <br /></td></tr>
+<tr class="memitem:a33a9892c52eaf5dacfe01d8fc7dbdd7d" id="r_a33a9892c52eaf5dacfe01d8fc7dbdd7d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a33a9892c52eaf5dacfe01d8fc7dbdd7d">AskActivate</a> ()</td></tr>
+<tr class="memdesc:a33a9892c52eaf5dacfe01d8fc7dbdd7d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The activation gate, with the fault guard around the plugin's answer.  <br /></td></tr>
+<tr class="memitem:a75ae4bcfbc940d733c0d76892371d22a" id="r_a75ae4bcfbc940d733c0d76892371d22a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a75ae4bcfbc940d733c0d76892371d22a">AskDeactivate</a> ()</td></tr>
 <tr class="memitem:a8ad4fe24c9c806568ecb3fd1528c78d1" id="r_a8ad4fe24c9c806568ecb3fd1528c78d1"><td class="memItemLeft"><a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9f">FrameEvent</a>[]&#160;</td><td class="memItemRight"><a class="el" href="#a8ad4fe24c9c806568ecb3fd1528c78d1">GetAcceptedEvents</a> ()</td></tr>
+<tr class="memdesc:a8ad4fe24c9c806568ecb3fd1528c78d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The events this property is registered for, which is what the property manager calls it for.  <br /></td></tr>
 <tr class="memitem:abe74dc1b1419ca53921079a2aa2bbc7a" id="r_abe74dc1b1419ca53921079a2aa2bbc7a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abe74dc1b1419ca53921079a2aa2bbc7a">AttachMessages</a> ()</td></tr>
 <tr class="memitem:a39d1edf2b9e177f9da382252accbedf1" id="r_a39d1edf2b9e177f9da382252accbedf1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a39d1edf2b9e177f9da382252accbedf1">DetachMessages</a> ()</td></tr>
 </table><table class="memberdecls">
@@ -165,6 +180,11 @@ Properties</h2></td></tr>
 <tr class="memitem:a2c4ea73ff05ad3cad3693b45461fab47" id="r_a2c4ea73ff05ad3cad3693b45461fab47"><td class="memItemLeft">Entity&#160;</td><td class="memItemRight"><a class="el" href="#a2c4ea73ff05ad3cad3693b45461fab47">Entity</a><code> [get, set]</code></td></tr>
 <tr class="memdesc:a2c4ea73ff05ad3cad3693b45461fab47"><td class="mdescLeft">&#160;</td><td class="mdescRight">The entity that owns this property.  <br /></td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Static Private Member Functions</h2></td></tr>
+<tr class="memitem:a915dc8af1df309cc19967c4b7ac3a0cf" id="r_a915dc8af1df309cc19967c4b7ac3a0cf"><td class="memItemLeft">static <a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9f">FrameEvent</a>[]&#160;</td><td class="memItemRight"><a class="el" href="#a915dc8af1df309cc19967c4b7ac3a0cf">DetectEvents</a> (Type type)</td></tr>
+<tr class="memdesc:a915dc8af1df309cc19967c4b7ac3a0cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">The event methods a property type overrides.  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a9a3f947b6f27965b3f93aebd17ba8d40" id="r_a9a3f947b6f27965b3f93aebd17ba8d40"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9a3f947b6f27965b3f93aebd17ba8d40">requestedActive</a></td></tr>
@@ -172,6 +192,11 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:aadb292dac03184fb2f213b2d645d28ff" id="r_aadb292dac03184fb2f213b2d645d28ff"><td class="memItemLeft"><a class="el" href="#a2c4ea73ff05ad3cad3693b45461fab47">Entity</a>&#160;</td><td class="memItemRight"><a class="el" href="#aadb292dac03184fb2f213b2d645d28ff">entity</a></td></tr>
 <tr class="memitem:a93cce2d809556acd3bc3eaca921a97ff" id="r_a93cce2d809556acd3bc3eaca921a97ff"><td class="memItemLeft"><a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9f">FrameEvent</a>[]&#160;</td><td class="memItemRight"><a class="el" href="#a93cce2d809556acd3bc3eaca921a97ff">acceptedEvents</a></td></tr>
 <tr class="memitem:aa5eea1881fd903c1216091609df176f8" id="r_aa5eea1881fd903c1216091609df176f8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa5eea1881fd903c1216091609df176f8">acceptedEventsCached</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Static Private Attributes</h2></td></tr>
+<tr class="memitem:aae3b31759175b35fa262971127e39d76" id="r_aae3b31759175b35fa262971127e39d76"><td class="memItemLeft">static readonly string[]&#160;</td><td class="memItemRight"><a class="el" href="#aae3b31759175b35fa262971127e39d76">eventMethodNames</a></td></tr>
+<tr class="memitem:a19438030135fddc9a5b0f33a93b9f8d2" id="r_a19438030135fddc9a5b0f33a93b9f8d2"><td class="memItemLeft">static readonly ConditionalWeakTable&lt; Type, <a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9f">FrameEvent</a>[]&gt;&#160;</td><td class="memItemRight"><a class="el" href="#a19438030135fddc9a5b0f33a93b9f8d2">detectedEvents</a> = new()</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a5daea934bc171ff25ef67114681238d7" name="a5daea934bc171ff25ef67114681238d7"></a>
@@ -198,6 +223,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Override in subclass to tell the property manager which methods to call for this class. </p>
+<p>The default is the event methods this class overrides, resolved once per type and shared by every property of it. An override here is only needed to name an event the class has no method for, or to take away one of the events the detection finds. </p>
 
 </div>
 </div>
@@ -225,7 +251,60 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Runs OnActivate and records that it has run. </p>
-<p>Called by the setter when the world is simulating, and by the world when its mode changes to simulating </p>
+<p>Called by the entity's activation pass when the world is simulating, and by the world when its mode changes to simulating </p>
+
+</div>
+</div>
+<a id="a33a9892c52eaf5dacfe01d8fc7dbdd7d" name="a33a9892c52eaf5dacfe01d8fc7dbdd7d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33a9892c52eaf5dacfe01d8fc7dbdd7d">&#9670;&#160;</a></span>AskActivate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.Property.AskActivate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel package">package</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The activation gate, with the fault guard around the plugin's answer. </p>
+<p>A property that throws here is asked again on the next frame </p>
+
+</div>
+</div>
+<a id="a75ae4bcfbc940d733c0d76892371d22a" name="a75ae4bcfbc940d733c0d76892371d22a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75ae4bcfbc940d733c0d76892371d22a">&#9670;&#160;</a></span>AskDeactivate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.Property.AskDeactivate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel package">package</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -335,6 +414,34 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a915dc8af1df309cc19967c4b7ac3a0cf" name="a915dc8af1df309cc19967c4b7ac3a0cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a915dc8af1df309cc19967c4b7ac3a0cf">&#9670;&#160;</a></span>DetectEvents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9f">FrameEvent</a>[] Nebula.Game.Property.DetectEvents </td>
+          <td>(</td>
+          <td class="paramtype">Type</td>          <td class="paramname"><span class="paramname"><em>type</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The event methods a property type overrides. </p>
+<p>A method declared somewhere below <a class="el" href="class_nebula_1_1_game_1_1_property.html" title="A behaviour attached to an entity.">Property</a> is an override the class made, and an inherited override is still the one the first class in the chain made. A method that only hides the base one is not a virtual slot, so the call still goes to <a class="el" href="class_nebula_1_1_game_1_1_property.html" title="A behaviour attached to an entity.">Property</a> and it does not count. </p>
+
+</div>
+</div>
 <a id="a49c2a6aaabc15d8d603e2a978580ac05" name="a49c2a6aaabc15d8d603e2a978580ac05"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a49c2a6aaabc15d8d603e2a978580ac05">&#9670;&#160;</a></span>FixedTimeSource()</h2>
 
@@ -385,6 +492,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>The events this property is registered for, which is what the property manager calls it for. </p>
+<p>Asked once per property, at registration, and not on the frame path. A type that has not been seen before is the only time the detection runs. </p>
 
 </div>
 </div>
@@ -467,7 +577,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Called once every frame at the beginning of the frame. </p>
-<p>Override in subclass. The property AcceptedEvents must return the <a class="el" href="class_threading_1_1_event.html">Event</a> code for this method to be called at all, and the property has to be active, which only happens in a world that is simulating. </p>
+<p>Override in subclass. If this method is overridden, it will be called automatically if the property is active. </p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a5daea934bc171ff25ef67114681238d7" title="Override in subclass to tell the property manager which methods to call for this class.">AcceptedEvents()</a></dd></dl>
 
 </div>
@@ -524,7 +634,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Called once every frame at the end of the frame. </p>
-<p>Override in subclass. The property AcceptedEvents must return the <a class="el" href="class_threading_1_1_event.html">Event</a> code for this method to be called at all, and the property has to be active, which only happens in a world that is simulating. </p>
+<p>Override in subclass. If this method is overridden, it will be called automatically if the property is active. </p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a5daea934bc171ff25ef67114681238d7" title="Override in subclass to tell the property manager which methods to call for this class.">AcceptedEvents()</a></dd></dl>
 
 </div>
@@ -553,7 +663,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Called once for every fixed step the time source has available this frame. </p>
-<p>Override in subclass. The property AcceptedEvents must return the <a class="el" href="class_threading_1_1_event.html">Event</a> code for this method to be called at all, and the property has to be active, which only happens in a world that is simulating. A source with no fixed step gives one call per frame. </p>
+<p>Override in subclass. If this method is overridden, it will be called automatically if the property is active. with no fixed step gives one call per frame. </p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a5daea934bc171ff25ef67114681238d7" title="Override in subclass to tell the property manager which methods to call for this class.">AcceptedEvents()</a>, <a class="el" href="#a49c2a6aaabc15d8d603e2a978580ac05" title="The time source this property&#39;s fixed events run on.">FixedTimeSource()</a></dd></dl>
 
 </div>
@@ -582,7 +692,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Called once every frame. </p>
-<p>Override in subclass. The property AcceptedEvents must return the <a class="el" href="class_threading_1_1_event.html">Event</a> code for this method to be called at all, and the property has to be active, which only happens in a world that is simulating. </p>
+<p>Override in subclass. If this method is overridden, it will be called automatically if the property is active. </p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a5daea934bc171ff25ef67114681238d7" title="Override in subclass to tell the property manager which methods to call for this class.">AcceptedEvents()</a></dd></dl>
 
 </div>
@@ -612,6 +722,35 @@ Private Attributes</h2></td></tr>
 
 <p>Called when a message is sent to the property's associated entity. </p>
 <p>Only called for a property in a world that is simulating, which is the same rule the update methods have </p>
+
+</div>
+</div>
+<a id="af9f084c6f3bef8ac6b0761b4b7e3f889" name="af9f084c6f3bef8ac6b0761b4b7e3f889"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9f084c6f3bef8ac6b0761b4b7e3f889">&#9670;&#160;</a></span>OnPhysicsFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Nebula.Game.Property.OnPhysicsFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called once for every step the physics time source has available this frame. </p>
+<p>Override in subclass. If this method is overridden, it will be called automatically if the property is active. This is called from inside the physics frame event, after the step has been fetched, which is the point where the physics engine allows a body to be read. A write here is picked up by the next step. The event only exists when the physics feature is linked, so a property that subscribes to it in a project without that feature is never called. </p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="#a5daea934bc171ff25ef67114681238d7" title="Override in subclass to tell the property manager which methods to call for this class.">AcceptedEvents()</a></dd></dl>
 
 </div>
 </div>
@@ -670,6 +809,64 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6bec0758b7fa8f73839efca6f35df685" name="a6bec0758b7fa8f73839efca6f35df685"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bec0758b7fa8f73839efca6f35df685">&#9670;&#160;</a></span>ShouldActivate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Nebula.Game.Property.ShouldActivate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Override in subclass to tell the entity whether this property should be running. </p>
+<p>Asked once per frame, for a property that is not running, in a world that is simulating. The default is true, so a property that does not override it is activated immediately </p>
+
+<p>Reimplemented in <a class="el" href="class_nebula_1_1_game_1_1_action_property.html#a64056f6ec933e2d43667be1b54068df8">Nebula.Game.ActionProperty</a>.</p>
+
+</div>
+</div>
+<a id="a40082c80842bc3392aeceb531f22269c" name="a40082c80842bc3392aeceb531f22269c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40082c80842bc3392aeceb531f22269c">&#9670;&#160;</a></span>ShouldDeactivate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Nebula.Game.Property.ShouldDeactivate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Override in subclass to tell the entity that this property should stop running. </p>
+<p>Asked once per frame, for a property that is running, in a world that is simulating. The default is false, so a property that does not override it is never deactivated by itself. </p>
 
 </div>
 </div>
@@ -767,6 +964,28 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a19438030135fddc9a5b0f33a93b9f8d2" name="a19438030135fddc9a5b0f33a93b9f8d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19438030135fddc9a5b0f33a93b9f8d2">&#9670;&#160;</a></span>detectedEvents</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly ConditionalWeakTable&lt;Type, <a class="el" href="namespace_nebula_1_1_game.html#a3e616b2f32af017ff6f872f269572f9f">FrameEvent</a>[]&gt; Nebula.Game.Property.detectedEvents = new()</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aadb292dac03184fb2f213b2d645d28ff" name="aadb292dac03184fb2f213b2d645d28ff"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aadb292dac03184fb2f213b2d645d28ff">&#9670;&#160;</a></span>entity</h2>
 
@@ -787,6 +1006,41 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+</div>
+</div>
+<a id="aae3b31759175b35fa262971127e39d76" name="aae3b31759175b35fa262971127e39d76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae3b31759175b35fa262971127e39d76">&#9670;&#160;</a></span>eventMethodNames</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">readonly string [] Nebula.Game.Property.eventMethodNames</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">                                                =</div>
+<div class="line">[</div>
+<div class="line">    nameof(<a class="code hl_function" href="#ab940a2cc0953a34182becb0d572ac6f6">OnBeginFrame</a>),</div>
+<div class="line">    nameof(<a class="code hl_function" href="#a2be51785cfe6728cb9700a02ea0c162a">OnFixedFrame</a>),</div>
+<div class="line">    nameof(<a class="code hl_function" href="#a3b2ff5ae87dc6223f57b92ab283beb1e">OnFrame</a>),</div>
+<div class="line">    nameof(<a class="code hl_function" href="#af9f084c6f3bef8ac6b0761b4b7e3f889">OnPhysicsFrame</a>),</div>
+<div class="line">    nameof(<a class="code hl_function" href="#a5c268759642c2458c1b4d012503fa3c9">OnEndFrame</a>)</div>
+<div class="line">]</div>
+<div class="ttc" id="aclass_nebula_1_1_game_1_1_property_html_a2be51785cfe6728cb9700a02ea0c162a"><div class="ttname"><a href="#a2be51785cfe6728cb9700a02ea0c162a">Nebula.Game.Property.OnFixedFrame</a></div><div class="ttdeci">virtual void OnFixedFrame()</div><div class="ttdoc">Called once for every fixed step the time source has available this frame.</div><div class="ttdef"><b>Definition</b> Property.cs:393</div></div>
+<div class="ttc" id="aclass_nebula_1_1_game_1_1_property_html_a3b2ff5ae87dc6223f57b92ab283beb1e"><div class="ttname"><a href="#a3b2ff5ae87dc6223f57b92ab283beb1e">Nebula.Game.Property.OnFrame</a></div><div class="ttdeci">virtual void OnFrame()</div><div class="ttdoc">Called once every frame.</div><div class="ttdef"><b>Definition</b> Property.cs:403</div></div>
+<div class="ttc" id="aclass_nebula_1_1_game_1_1_property_html_a5c268759642c2458c1b4d012503fa3c9"><div class="ttname"><a href="#a5c268759642c2458c1b4d012503fa3c9">Nebula.Game.Property.OnEndFrame</a></div><div class="ttdeci">virtual void OnEndFrame()</div><div class="ttdoc">Called once every frame at the end of the frame.</div><div class="ttdef"><b>Definition</b> Property.cs:427</div></div>
+<div class="ttc" id="aclass_nebula_1_1_game_1_1_property_html_ab940a2cc0953a34182becb0d572ac6f6"><div class="ttname"><a href="#ab940a2cc0953a34182becb0d572ac6f6">Nebula.Game.Property.OnBeginFrame</a></div><div class="ttdeci">virtual void OnBeginFrame()</div><div class="ttdoc">Called once every frame at the beginning of the frame.</div><div class="ttdef"><b>Definition</b> Property.cs:381</div></div>
+<div class="ttc" id="aclass_nebula_1_1_game_1_1_property_html_af9f084c6f3bef8ac6b0761b4b7e3f889"><div class="ttname"><a href="#af9f084c6f3bef8ac6b0761b4b7e3f889">Nebula.Game.Property.OnPhysicsFrame</a></div><div class="ttdeci">virtual void OnPhysicsFrame()</div><div class="ttdoc">Called once for every step the physics time source has available this frame.</div><div class="ttdef"><b>Definition</b> Property.cs:417</div></div>
+</div><!-- fragment -->
 </div>
 </div>
 <a id="a9a3f947b6f27965b3f93aebd17ba8d40" name="a9a3f947b6f27965b3f93aebd17ba8d40"></a>
@@ -833,7 +1087,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Activate or deactivate property This is not trivial and can potentially be costly. </p>
-<p>The value is whether the property is really running, which is the result of OnActivate having been called. When the world is not simulating the setter only records the intent, and the activation happens when the world starts simulating. </p>
+<p>The value is whether the property is really running, which is the result of OnActivate having been called. </p>
 
 </div>
 </div>

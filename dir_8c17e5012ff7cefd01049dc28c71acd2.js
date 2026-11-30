@@ -2,6 +2,8 @@ var dir_8c17e5012ff7cefd01049dc28c71acd2 =
 [
     [ "base", "dir_371146b49340f84d3d4c34570bc793e8.html", "dir_371146b49340f84d3d4c34570bc793e8" ],
     [ "glfw", "dir_37d47b35a600897723b5982f8c0b9332.html", "dir_37d47b35a600897723b5982f8c0b9332" ],
+    [ "actionmap.cc", "actionmap_8cc.html", "actionmap_8cc" ],
+    [ "actionmap.h", "actionmap_8h.html", "actionmap_8h" ],
     [ "char.h", "char_8h.html", "char_8h" ],
     [ "gamepad.cc", "gamepad_8cc.html", null ],
     [ "gamepad.h", "gamepad_8h.html", null ],
@@ -15,6 +17,8 @@ var dir_8c17e5012ff7cefd01049dc28c71acd2 =
     [ "key.h", "key_8h.html", "key_8h" ],
     [ "keyboard.cc", "keyboard_8cc.html", null ],
     [ "keyboard.h", "keyboard_8h.html", null ],
+    [ "modifier.cc", "modifier_8cc.html", "modifier_8cc" ],
+    [ "modifier.h", "modifier_8h.html", "modifier_8h" ],
     [ "mouse.cc", "mouse_8cc.html", null ],
     [ "mouse.h", "mouse_8h.html", "mouse_8h" ],
     [ "mousebutton.cc", "mousebutton_8cc.html", null ],

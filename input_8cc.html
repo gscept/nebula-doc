@@ -119,7 +119,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('input_8cc.html
 <code>#include &quot;<a class="el" href="keyboard_8h_source.html">input/keyboard.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="mouse_8h_source.html">input/mouse.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="key_8h_source.html">input/key.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="modifier_8h_source.html">input/modifier.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="mousebutton_8h_source.html">input/mousebutton.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="actionmap_8h_source.html">input/actionmap.h</a>&quot;</code><br />
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
@@ -132,6 +134,17 @@ Functions</h2></td></tr>
 <tr class="memdesc:a1137a4b25d3f867b1549ec09b4ff9f82"><td class="mdescLeft">&#160;</td><td class="mdescRight">The state is read as it stands when the call is made, which is why the managed side calls this at the beginning of its frame and not anywhere else.  <br /></td></tr>
 <tr class="memitem:a7d04ba43e356f0bca80114cbc4a56917" id="r_a7d04ba43e356f0bca80114cbc4a56917"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a7d04ba43e356f0bca80114cbc4a56917">Scripting::Api::InputCharInput</a> (char *outBuffer, int outLen)</td></tr>
 <tr class="memdesc:a7d04ba43e356f0bca80114cbc4a56917"><td class="mdescLeft">&#160;</td><td class="mdescRight">The text the keyboard produced during this frame, as utf8 into the buffer C# owns.  <br /></td></tr>
+<tr class="memitem:a3c4ddaddda5ad807e48f2c67c3c843e2" id="r_a3c4ddaddda5ad807e48f2c67c3c843e2"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a3c4ddaddda5ad807e48f2c67c3c843e2">Scripting::Api::ActionSync</a> (void *stateBuffer, int stateSize, void *lastPlayerBuffer, int lastPlayerSize)</td></tr>
+<tr class="memdesc:a3c4ddaddda5ad807e48f2c67c3c843e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy this frame's action state into the buffers C# owns.  <br /></td></tr>
+<tr class="memitem:aca7ff1efe52bf3e8a885d03100dffce1" id="r_aca7ff1efe52bf3e8a885d03100dffce1"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#aca7ff1efe52bf3e8a885d03100dffce1">Scripting::Api::ActionResolve</a> (const char *name)</td></tr>
+<tr class="memdesc:aca7ff1efe52bf3e8a885d03100dffce1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The id a name refers to, or -1 when the map does not have it.  <br /></td></tr>
+<tr class="memitem:a099c7305d692ebf5f6f170dd0d9581f5" id="r_a099c7305d692ebf5f6f170dd0d9581f5"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a099c7305d692ebf5f6f170dd0d9581f5">Scripting::Api::ActionMaxActions</a> ()</td></tr>
+<tr class="memdesc:a099c7305d692ebf5f6f170dd0d9581f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The size of the mirror on both sides.  <br /></td></tr>
+<tr class="memitem:a08d4bac51dedceb783001d3c5e1bbf63" id="r_a08d4bac51dedceb783001d3c5e1bbf63"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a08d4bac51dedceb783001d3c5e1bbf63">Scripting::Api::ActionMaxPlayers</a> ()</td></tr>
+<tr class="memitem:a2dba2cf8924d8efd98d079885e842d8f" id="r_a2dba2cf8924d8efd98d079885e842d8f"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a2dba2cf8924d8efd98d079885e842d8f">Scripting::Api::ActionLoad</a> ()</td></tr>
+<tr class="memdesc:a2dba2cf8924d8efd98d079885e842d8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read the definitions and then the player's file over them.  <br /></td></tr>
+<tr class="memitem:a7406cf1f87934eb30835f4aca464e3b0" id="r_a7406cf1f87934eb30835f4aca464e3b0"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a7406cf1f87934eb30835f4aca464e3b0">Scripting::Api::ActionSave</a> ()</td></tr>
+<tr class="memdesc:a7406cf1f87934eb30835f4aca464e3b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write every action as it is now, to the player's file.  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

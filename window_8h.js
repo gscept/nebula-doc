@@ -11,6 +11,7 @@ var window_8h =
     [ "CoreGraphics::WindowGetDisplayMode", "namespace_core_graphics.html#ab25bfa0596685b1da1df5f308a4d61cc", null ],
     [ "CoreGraphics::WindowGetIcon", "namespace_core_graphics.html#adc3f7f215d22e8850cebf00a3b7961e3", null ],
     [ "CoreGraphics::WindowGetPosition", "namespace_core_graphics.html#ac0da24be00ef19cb89a6342ce14a8c90", null ],
+    [ "CoreGraphics::WindowGetScreenCursorPosition", "namespace_core_graphics.html#a047ccd4abfd4d00cc7f4947449794c92", null ],
     [ "CoreGraphics::WindowGetSize", "namespace_core_graphics.html#ad437e98a2b3b118f6c5230ab5f86aa60", null ],
     [ "CoreGraphics::WindowGetSwapchain", "namespace_core_graphics.html#a9c7447b627ba1bdbc6207c0ffc7b28b1", null ],
     [ "CoreGraphics::WindowGetTitle", "namespace_core_graphics.html#abf14f0e34171060ed45bcc0e0059f15d", null ],

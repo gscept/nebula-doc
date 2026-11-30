@@ -20,5 +20,6 @@ var struct_dynui_1_1_imgui_state =
     [ "uiShader", "struct_dynui_1_1_imgui_state.html#a2b50504615cf7601152492786bf2b567", null ],
     [ "vbos", "struct_dynui_1_1_imgui_state.html#ac17052933c97cb74179f7a3bc15539f0", null ],
     [ "vertexPtrs", "struct_dynui_1_1_imgui_state.html#a6f5f6b4c356f76a29847d1bb66ff350f", null ],
-    [ "vlo", "struct_dynui_1_1_imgui_state.html#a2d5d4a61e4f0fa5acd4d7eee26596323", null ]
+    [ "vlo", "struct_dynui_1_1_imgui_state.html#a2d5d4a61e4f0fa5acd4d7eee26596323", null ],
+    [ "windowPipeline", "struct_dynui_1_1_imgui_state.html#a71de5f6c14fd8214ad71fb3b1be696dc", null ]
 ];

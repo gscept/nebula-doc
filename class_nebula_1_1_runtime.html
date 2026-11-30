@@ -130,6 +130,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a657146b85bedd9c75289fbbdffc802b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shutdown the nebula runtime.  <br /></td></tr>
 <tr class="memitem:a4e5ce0284a17d4d197fe8a07939d674a" id="r_a4e5ce0284a17d4d197fe8a07939d674a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4e5ce0284a17d4d197fe8a07939d674a">OnBeginFrame</a> ()</td></tr>
 <tr class="memitem:afb468f8d4804653fb67588c4e7f6ea64" id="r_afb468f8d4804653fb67588c4e7f6ea64"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afb468f8d4804653fb67588c4e7f6ea64">OnFrame</a> ()</td></tr>
+<tr class="memitem:a7e08c01b999ab42447568ce02f57938a" id="r_a7e08c01b999ab42447568ce02f57938a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7e08c01b999ab42447568ce02f57938a">OnPhysicsFrame</a> ()</td></tr>
 <tr class="memitem:aa4ea899f2785b047ab2983f26eeafe3c" id="r_aa4ea899f2785b047ab2983f26eeafe3c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa4ea899f2785b047ab2983f26eeafe3c">OnEndFrame</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pac-static-methods" class="groupheader"><a id="pac-static-methods" name="pac-static-methods"></a>
@@ -143,11 +144,13 @@ Private Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
 <tr class="memitem:a40f364aaa69bed8df7ae15f8c16314d0" id="r_a40f364aaa69bed8df7ae15f8c16314d0"><td class="memItemLeft">static&#160;</td><td class="memItemRight"><a class="el" href="#a40f364aaa69bed8df7ae15f8c16314d0">Runtime</a> ()</td></tr>
+<tr class="memitem:a087dcb12527b55660b1f689e1f785dfa" id="r_a087dcb12527b55660b1f689e1f785dfa"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a087dcb12527b55660b1f689e1f785dfa">RegisterFaultHandlers</a> ()</td></tr>
 <tr class="memitem:ae5de74b1a265a3e5d83b16470b2de372" id="r_ae5de74b1a265a3e5d83b16470b2de372"><td class="memItemLeft">static IntPtr&#160;</td><td class="memItemRight"><a class="el" href="#ae5de74b1a265a3e5d83b16470b2de372">ImportResolver</a> (string libraryName, Assembly assembly, DllImportSearchPath? searchPath)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Static Private Attributes</h2></td></tr>
 <tr class="memitem:ada96e20fcdcee4fbfb21442f1ccda850" id="r_ada96e20fcdcee4fbfb21442f1ccda850"><td class="memItemLeft">static readonly <a class="el" href="class_nebula_1_1_runtime_1_1_runtime_data.html">RuntimeData</a>&#160;</td><td class="memItemRight"><a class="el" href="#ada96e20fcdcee4fbfb21442f1ccda850">runtimeData</a> = new <a class="el" href="class_nebula_1_1_runtime_1_1_runtime_data.html">RuntimeData</a>()</td></tr>
+<tr class="memitem:ae3bbee1e6c5225edd64d32c1528528a0" id="r_ae3bbee1e6c5225edd64d32c1528528a0"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ae3bbee1e6c5225edd64d32c1528528a0">faultHandlersRegistered</a></td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a40f364aaa69bed8df7ae15f8c16314d0" name="a40f364aaa69bed8df7ae15f8c16314d0"></a>
@@ -337,6 +340,31 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a7e08c01b999ab42447568ce02f57938a" name="a7e08c01b999ab42447568ce02f57938a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e08c01b999ab42447568ce02f57938a">&#9670;&#160;</a></span>OnPhysicsFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Runtime.OnPhysicsFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a396878fece459ec0e9814bb65d365e13" name="a396878fece459ec0e9814bb65d365e13"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a396878fece459ec0e9814bb65d365e13">&#9670;&#160;</a></span>OverrideNebulaApp()</h2>
 
@@ -368,6 +396,31 @@ Static Private Attributes</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a087dcb12527b55660b1f689e1f785dfa" name="a087dcb12527b55660b1f689e1f785dfa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a087dcb12527b55660b1f689e1f785dfa">&#9670;&#160;</a></span>RegisterFaultHandlers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Runtime.RegisterFaultHandlers </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -457,6 +510,28 @@ Static Private Attributes</h2></td></tr>
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="ae3bbee1e6c5225edd64d32c1528528a0" name="ae3bbee1e6c5225edd64d32c1528528a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3bbee1e6c5225edd64d32c1528528a0">&#9670;&#160;</a></span>faultHandlersRegistered</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Runtime.faultHandlersRegistered</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ada96e20fcdcee4fbfb21442f1ccda850" name="ada96e20fcdcee4fbfb21442f1ccda850"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ada96e20fcdcee4fbfb21442f1ccda850">&#9670;&#160;</a></span>runtimeData</h2>
 

@@ -7,7 +7,7 @@ var struct_post_effects_1_1_0fstruct_0e_8bloom_state =
     [ "intermediateProgram", "struct_post_effects_1_1_0fstruct_0e_8bloom_state.html#a12df63389782cfcf2d2e4bb359b3b19d", null ],
     [ "mergeProgram", "struct_post_effects_1_1_0fstruct_0e_8bloom_state.html#af61e7657d165be1fb6f544c2587ca4ab", null ],
     [ "numMips", "struct_post_effects_1_1_0fstruct_0e_8bloom_state.html#a9b0cacfe8c1083a1712973e5c16430a9", null ],
-    [ "resourceTable", "struct_post_effects_1_1_0fstruct_0e_8bloom_state.html#a1e44fc0b3f128608c366759ab6cc5f41", null ],
+    [ "resourceTables", "struct_post_effects_1_1_0fstruct_0e_8bloom_state.html#aea977441b09ec65767f44af09f79ddce", null ],
     [ "shader", "struct_post_effects_1_1_0fstruct_0e_8bloom_state.html#ac71877df981abbbea099e989a8600a80", null ],
     [ "uniforms", "struct_post_effects_1_1_0fstruct_0e_8bloom_state.html#a7f0b185ef62ac392bc635c5817ba79c9", null ]
 ];

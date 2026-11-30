@@ -153,6 +153,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a8b84a4e7938b519050f6991bc15297f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">draw XYZ axes  <br /></td></tr>
 <tr class="memitem:a55e8479a033b4aecc2fdd55031f36ccb" id="r_a55e8479a033b4aecc2fdd55031f36ccb"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a55e8479a033b4aecc2fdd55031f36ccb">OnPrepareView</a> (const <a class="el" href="struct_graphics_1_1_view_id.html">Graphics::ViewId</a> view, const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
 <tr class="memdesc:a55e8479a033b4aecc2fdd55031f36ccb"><td class="mdescLeft">&#160;</td><td class="mdescRight">called before frame  <br /></td></tr>
+<tr class="memitem:a4a9428614253b19360bfd8f3ca813c81" id="r_a4a9428614253b19360bfd8f3ca813c81"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4a9428614253b19360bfd8f3ca813c81">SetView</a> (const <a class="el" href="struct_graphics_1_1_view_id.html">Graphics::ViewId</a> view)</td></tr>
+<tr class="memdesc:a4a9428614253b19360bfd8f3ca813c81"><td class="mdescLeft">&#160;</td><td class="mdescRight">the view the gizmos are drawn into.  <br /></td></tr>
 <tr class="memitem:ab35a4a87f534197c61512273ee173501" id="r_ab35a4a87f534197c61512273ee173501"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab35a4a87f534197c61512273ee173501">Render</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> frameIndex)</td></tr>
 <tr class="memdesc:ab35a4a87f534197c61512273ee173501"><td class="mdescLeft">&#160;</td><td class="mdescRight">called when rendering a frame batch  <br /></td></tr>
 <tr class="memitem:a7551c9082079bb91724cc7e91c3a051f" id="r_a7551c9082079bb91724cc7e91c3a051f"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a7551c9082079bb91724cc7e91c3a051f">HandleInput</a> (const <a class="el" href="class_input_1_1_input_event.html">Input::InputEvent</a> &amp;event)</td></tr>
@@ -1136,6 +1138,34 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4a9428614253b19360bfd8f3ca813c81" name="a4a9428614253b19360bfd8f3ca813c81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a9428614253b19360bfd8f3ca813c81">&#9670;&#160;</a></span>SetView()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Im3dContext::SetView </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_view_id.html">Graphics::ViewId</a></td>          <td class="paramname"><span class="paramname"><em>view</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the view the gizmos are drawn into. </p>
+<p>The app data is prepared for this view only, because the draw list is finished once per frame </p>
 
 </div>
 </div>

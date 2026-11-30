@@ -12,6 +12,7 @@ var struct_vulkan_1_1_graphics_device_state =
     [ "adapter", "struct_vulkan_1_1_graphics_device_state.html#a1b9b9d1e4467f402605df8f4c06a409c", null ],
     [ "alloc", "struct_vulkan_1_1_graphics_device_state.html#a1a300b742881c6a92c82cbc3a864306a", null ],
     [ "cache", "struct_vulkan_1_1_graphics_device_state.html#a2ea445eb65fd46743dcd888a13c66e48", null ],
+    [ "cmdBufferWaitSemaphores", "struct_vulkan_1_1_graphics_device_state.html#aa96f99794f162fd69aa8a9a9298324d1", null ],
     [ "computeQueueCount", "struct_vulkan_1_1_graphics_device_state.html#a3897075b4c77b32528c9948008033068", null ],
     [ "computeQueueFamily", "struct_vulkan_1_1_graphics_device_state.html#ac7fa3ea5a0b3108213766099fb85e773", null ],
     [ "constantBufferRings", "struct_vulkan_1_1_graphics_device_state.html#ac04a711c426290f153e68fa9cd8277ae", null ],

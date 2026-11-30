@@ -15,6 +15,7 @@ var class_input_1_1_input_handler =
     [ "OnReleaseCapture", "class_input_1_1_input_handler.html#a5ef31430a577823f95e3edccf163e388", null ],
     [ "OnRemove", "class_input_1_1_input_handler.html#a6ba33460c62952a3234ef185b0f44632", null ],
     [ "OnReset", "class_input_1_1_input_handler.html#abe56719abf00c4b78e06dd372d51446a", null ],
+    [ "Poll", "class_input_1_1_input_handler.html#a98003add1bed2616b63287746c555c05", null ],
     [ "Base::InputServerBase", "class_input_1_1_input_handler.html#a129ae3274626ed20f308b1ee4babf47a", null ],
     [ "isAttached", "class_input_1_1_input_handler.html#a6fac766c9a374a97f9d56a817946b989", null ],
     [ "isCapturing", "class_input_1_1_input_handler.html#a975f12d474b2b12b878a445272d4d1bc", null ]

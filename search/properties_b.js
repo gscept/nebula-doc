@@ -18,7 +18,10 @@ var searchData=
   ['mintcream_15',['MintCream',['../struct_nebula_1_1_color.html#adca7ea36694a533b0bcb54fa3fdba98c',1,'Nebula::Color']]],
   ['mistyrose_16',['MistyRose',['../struct_nebula_1_1_color.html#a9c95a0ca8ec651a49ae4e5c3cbe54230',1,'Nebula::Color']]],
   ['moccasin_17',['Moccasin',['../struct_nebula_1_1_color.html#ad6e9818b30df830896e2096244c836e0',1,'Nebula::Color']]],
-  ['monogameorange_18',['MonoGameOrange',['../struct_nebula_1_1_color.html#a7a6df44e39f1a65ca63eaade8d0903fa',1,'Nebula::Color']]],
-  ['mousecaptured_19',['MouseCaptured',['../class_nebula_1_1_game_1_1_input.html#a324610da62e8494e04aab1dae1195f3a',1,'Nebula::Game::Input']]],
-  ['movement_20',['Movement',['../class_nebula_1_1_game_1_1_input.html#ac614599acc3f30065476f5539627fb9a',1,'Nebula::Game::Input']]]
+  ['modifiers_18',['Modifiers',['../class_nebula_1_1_game_1_1_input.html#a750028796acb6543d9333b3f663a1069',1,'Nebula::Game::Input']]],
+  ['monogameorange_19',['MonoGameOrange',['../struct_nebula_1_1_color.html#a7a6df44e39f1a65ca63eaade8d0903fa',1,'Nebula::Color']]],
+  ['mousecaptured_20',['MouseCaptured',['../class_nebula_1_1_game_1_1_input.html#a324610da62e8494e04aab1dae1195f3a',1,'Nebula::Game::Input']]],
+  ['mousemovement_21',['MouseMovement',['../class_nebula_1_1_game_1_1_input.html#a75865b33f3305afe7af316a816dc3a53',1,'Nebula::Game::Input']]],
+  ['mousepixelposition_22',['MousePixelPosition',['../class_nebula_1_1_game_1_1_input.html#af956b804a290d1d5e7eeb572f823f603',1,'Nebula::Game::Input']]],
+  ['mousescreenposition_23',['MouseScreenPosition',['../class_nebula_1_1_game_1_1_input.html#a95ddcee1df6d27b4ce41455fbda5dd70',1,'Nebula::Game::Input']]]
 ];
