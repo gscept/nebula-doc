@@ -179,11 +179,15 @@ Classes</h2></td></tr>
 <tr class="memitem:PhysicsResourceId" id="r_PhysicsResourceId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_physics_resource_id.html">PhysicsResourceId</a></td></tr>
 <tr class="memitem:PhysxState" id="r_PhysxState"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_1_1_physx_state.html">PhysxState</a></td></tr>
 <tr class="memitem:QueryFilter" id="r_QueryFilter"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_query_filter.html">QueryFilter</a></td></tr>
+<tr class="memitem:QueryShape" id="r_QueryShape"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_query_shape.html">QueryShape</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shape a query sweeps through the scene.  <a href="struct_physics_1_1_query_shape.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RaycastHit" id="r_RaycastHit"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_raycast_hit.html">RaycastHit</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A query hit.  <a href="struct_physics_1_1_raycast_hit.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A raycast hit.  <a href="struct_physics_1_1_raycast_hit.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Scene" id="r_Scene"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_scene.html">Scene</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">physx scene classes, foundation and physics are duplicated here for convenience instead of static getters, might be removed later on  <a href="struct_physics_1_1_scene.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Shape" id="r_Shape"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_shape.html">Shape</a></td></tr>
+<tr class="memitem:ShapeCastHit" id="r_ShapeCastHit"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_shape_cast_hit.html">ShapeCastHit</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shape cast hit.  <a href="struct_physics_1_1_shape_cast_hit.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ShapeHandle" id="r_ShapeHandle"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_shape_handle.html">ShapeHandle</a></td></tr>
 <tr class="memitem:ShapeId" id="r_ShapeId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a></td></tr>
 <tr class="memitem:StreamActorPool" id="r_StreamActorPool"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_1_1_stream_actor_pool.html">StreamActorPool</a></td></tr>
@@ -281,6 +285,18 @@ Functions</h2></td></tr>
 <tr class="memdesc:a6b290efe6e4ce9841ac85f265393c9e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closest hit along a ray. The direction has to be normalized. False when nothing was hit.  <br /></td></tr>
 <tr class="memitem:ac3860b9b0ce6ce090afe130575849721" id="r_ac3860b9b0ce6ce090afe130575849721"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac3860b9b0ce6ce090afe130575849721">SegmentCast</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;from, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;to, <a class="el" href="struct_physics_1_1_raycast_hit.html">Physics::RaycastHit</a> &amp;out, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
 <tr class="memdesc:ac3860b9b0ce6ce090afe130575849721"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closest hit along a segment. The direction is the segment itself.  <br /></td></tr>
+<tr class="memitem:adb70b9d38c4c89a2a5f2b61c081029ef" id="r_adb70b9d38c4c89a2a5f2b61c081029ef"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#adb70b9d38c4c89a2a5f2b61c081029ef">ShapeCast</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="struct_physics_1_1_query_shape.html">Physics::QueryShape</a> &amp;shape, const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;direction, float maxDistance, <a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;out, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
+<tr class="memdesc:adb70b9d38c4c89a2a5f2b61c081029ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closest hit along a swept shape. The direction has to be normalized. False when nothing was hit.  <br /></td></tr>
+<tr class="memitem:a628435ad4d9960389ca217f179b421be" id="r_a628435ad4d9960389ca217f179b421be"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a628435ad4d9960389ca217f179b421be">ShapeCastAny</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="struct_physics_1_1_query_shape.html">Physics::QueryShape</a> &amp;shape, const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;direction, float maxDistance, <a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;out, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
+<tr class="memdesc:a628435ad4d9960389ca217f179b421be"><td class="mdescLeft">&#160;</td><td class="mdescRight">First hit found along a swept shape, which is not necessarily the closest.  <br /></td></tr>
+<tr class="memitem:ae1c2d439290a2a373fd09a1a6d1f73ae" id="r_ae1c2d439290a2a373fd09a1a6d1f73ae"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae1c2d439290a2a373fd09a1a6d1f73ae">SphereCast</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;center, float radius, const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;direction, float maxDistance, <a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;out, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
+<tr class="memdesc:ae1c2d439290a2a373fd09a1a6d1f73ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closest hit along a swept sphere.  <br /></td></tr>
+<tr class="memitem:a9d771516261d9b01bb9b7bc18c42a00c" id="r_a9d771516261d9b01bb9b7bc18c42a00c"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9d771516261d9b01bb9b7bc18c42a00c">SphereCastAny</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;center, float radius, const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;direction, float maxDistance, <a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;out, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
+<tr class="memdesc:a9d771516261d9b01bb9b7bc18c42a00c"><td class="mdescLeft">&#160;</td><td class="mdescRight">First hit found along a swept sphere. See <a class="el" href="#a628435ad4d9960389ca217f179b421be" title="First hit found along a swept shape, which is not necessarily the closest.">Physics::ShapeCastAny</a>.  <br /></td></tr>
+<tr class="memitem:a7be36b726a767f68a118887acf9e5ef8" id="r_a7be36b726a767f68a118887acf9e5ef8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7be36b726a767f68a118887acf9e5ef8">BoxCast</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="class_math_1_1transform.html">Math::transform</a> &amp;pose, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;direction, float maxDistance, <a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;out, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
+<tr class="memdesc:a7be36b726a767f68a118887acf9e5ef8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closest hit along a swept box. The pose is the box at the start of the cast.  <br /></td></tr>
+<tr class="memitem:a26d83a6c22e31698ea1d2eaab4ee1d58" id="r_a26d83a6c22e31698ea1d2eaab4ee1d58"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a26d83a6c22e31698ea1d2eaab4ee1d58">BoxCastAny</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="class_math_1_1transform.html">Math::transform</a> &amp;pose, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;direction, float maxDistance, <a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;out, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
+<tr class="memdesc:a26d83a6c22e31698ea1d2eaab4ee1d58"><td class="mdescLeft">&#160;</td><td class="mdescRight">First hit found along a swept box. See <a class="el" href="#a628435ad4d9960389ca217f179b421be" title="First hit found along a swept shape, which is not necessarily the closest.">Physics::ShapeCastAny</a>.  <br /></td></tr>
 <tr class="memitem:a7540681513bb3c99db73f19e3cd41882" id="r_a7540681513bb3c99db73f19e3cd41882"><td class="memItemLeft">static PxShape *&#160;</td><td class="memItemRight"><a class="el" href="#a7540681513bb3c99db73f19e3cd41882">GetShapeCopy</a> (PxShape *shape, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> const &amp;scale)</td></tr>
 <tr class="memitem:ac1368c3e8eef7c26dffdf7678938ce22" id="r_ac1368c3e8eef7c26dffdf7678938ce22"><td class="memItemLeft">static PxShape *&#160;</td><td class="memItemRight"><a class="el" href="#ac1368c3e8eef7c26dffdf7678938ce22">CreateColliderShape</a> (physx::PxGeometryHolder geometry, physx::PxMaterial *material, physx::PxTransform const &amp;trans, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;colliderName, bool exclusive)</td></tr>
 <tr class="memitem:a45e07c7a6fc7b984c707ee5329edf6f2" id="r_a45e07c7a6fc7b984c707ee5329edf6f2"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a45e07c7a6fc7b984c707ee5329edf6f2">AddCollider</a> (physx::PxGeometryHolder geometry, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> material, const <a class="el" href="class_math_1_1transform.html">Math::transform</a> &amp;trans, const char *name, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;colliderName, <a class="el" href="struct_physics_1_1_body_info.html">BodyInfo</a> &amp;bodyInfo, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, <a class="el" href="namespace_ids.html#aa0d7db4adc4f444ebea663b861bfcd1c">Ids::Id32</a> entry)</td></tr>
@@ -849,6 +865,102 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Apply the material, flags and filter data of a description onto an existing shape. </p>
+
+</div>
+</div>
+<a id="a7be36b726a767f68a118887acf9e5ef8" name="a7be36b726a767f68a118887acf9e5ef8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7be36b726a767f68a118887acf9e5ef8">&#9670;&#160;</a></span>BoxCast()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::BoxCast </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_math_1_1transform.html">Math::transform</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pose</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>direction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Closest hit along a swept box. The pose is the box at the start of the cast. </p>
+
+</div>
+</div>
+<a id="a26d83a6c22e31698ea1d2eaab4ee1d58" name="a26d83a6c22e31698ea1d2eaab4ee1d58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26d83a6c22e31698ea1d2eaab4ee1d58">&#9670;&#160;</a></span>BoxCastAny()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::BoxCastAny </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_math_1_1transform.html">Math::transform</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pose</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>direction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>First hit found along a swept box. See <a class="el" href="#a628435ad4d9960389ca217f179b421be" title="First hit found along a swept shape, which is not necessarily the closest.">Physics::ShapeCastAny</a>. </p>
 
 </div>
 </div>
@@ -1962,6 +2074,93 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="adb70b9d38c4c89a2a5f2b61c081029ef" name="adb70b9d38c4c89a2a5f2b61c081029ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb70b9d38c4c89a2a5f2b61c081029ef">&#9670;&#160;</a></span>ShapeCast()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::ShapeCast </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_shape.html">Physics::QueryShape</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>shape</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>direction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Closest hit along a swept shape. The direction has to be normalized. False when nothing was hit. </p>
+
+</div>
+</div>
+<a id="a628435ad4d9960389ca217f179b421be" name="a628435ad4d9960389ca217f179b421be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a628435ad4d9960389ca217f179b421be">&#9670;&#160;</a></span>ShapeCastAny()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::ShapeCastAny </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_shape.html">Physics::QueryShape</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>shape</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>direction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>First hit found along a swept shape, which is not necessarily the closest. </p>
+<p>This is the fast path for a caller that only needs to know that something is in the way. The direction has to be normalized </p>
+
+</div>
+</div>
 <a id="a53923e58ea149e8f8e4466431ff849e5" name="a53923e58ea149e8f8e4466431ff849e5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a53923e58ea149e8f8e4466431ff849e5">&#9670;&#160;</a></span>ShutDown()</h2>
 
@@ -1978,6 +2177,102 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>close the physics subsystem </p>
+
+</div>
+</div>
+<a id="ae1c2d439290a2a373fd09a1a6d1f73ae" name="ae1c2d439290a2a373fd09a1a6d1f73ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1c2d439290a2a373fd09a1a6d1f73ae">&#9670;&#160;</a></span>SphereCast()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::SphereCast </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>direction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Closest hit along a swept sphere. </p>
+
+</div>
+</div>
+<a id="a9d771516261d9b01bb9b7bc18c42a00c" name="a9d771516261d9b01bb9b7bc18c42a00c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d771516261d9b01bb9b7bc18c42a00c">&#9670;&#160;</a></span>SphereCastAny()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::SphereCastAny </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>direction</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>First hit found along a swept sphere. See <a class="el" href="#a628435ad4d9960389ca217f179b421be" title="First hit found along a swept shape, which is not necessarily the closest.">Physics::ShapeCastAny</a>. </p>
 
 </div>
 </div>

@@ -19,7 +19,7 @@ var searchData=
   ['f9_16',['F9',['../class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a785b9478e73a9f8f273c61db58edaa78',1,'Input::Key::F9'],['../namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a892a245e287c163080b23db737d3c4c9',1,'Nebula.Game.F9']]],
   ['face_17',['face',['../struct_vulkan_1_1_vk_deferred_command_1_1_delegate_1_1_0fstruct_0e_8____unnamed0_____8image_upd.html#ae33127b9cbcc193b20b01d3421265e08',1,'Vulkan::VkDeferredCommand::Delegate::[struct].__unnamed0__.imageUpd']]],
   ['facecullingdisabled_18',['FaceCullingDisabled',['../namespace_core_graphics.html#a6f663d98245e5d119e17eb0a133b658fa86a38bdbde5bbc5b0eb4f378e9d09483',1,'CoreGraphics']]],
-  ['faceindex_19',['faceIndex',['../struct_physics_1_1_raycast_hit.html#ab210cad74a2546710696e4de6ef05734',1,'Physics::RaycastHit']]],
+  ['faceindex_19',['faceIndex',['../struct_physics_1_1_raycast_hit.html#ab210cad74a2546710696e4de6ef05734',1,'Physics::RaycastHit::faceIndex'],['../struct_physics_1_1_shape_cast_hit.html#a7843096633d005ea08fef3d6fc43d53e',1,'Physics::ShapeCastHit::faceIndex']]],
   ['factory_20',['Factory',['../class_core_1_1_factory.html',1,'Core::Factory'],['../class_core_1_1_factory.html#ac7cbc27d555420ce1e88f3333487d5eb',1,'Core::Factory::Factory()']]],
   ['factory_2ecc_21',['factory.cc',['../factory_8cc.html',1,'']]],
   ['factory_2eh_22',['factory.h',['../factory_8h.html',1,'']]],

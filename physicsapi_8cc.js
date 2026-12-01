@@ -1,10 +1,13 @@
 var physicsapi_8cc =
 [
     [ "PhysicsFeature::ScriptApi::CopyHit", "namespace_physics_feature_1_1_script_api.html#a8eade431d68f0be7f4855dff39678576", null ],
+    [ "PhysicsFeature::ScriptApi::CopyShapeCastHit", "namespace_physics_feature_1_1_script_api.html#a2daa06b3fecce5629541a46b1e65a81a", null ],
     [ "PhysicsFeature::ScriptApi::Physics_AddForce", "namespace_physics_feature_1_1_script_api.html#ac86d2bccb1550986e083e9dd3cad191f", null ],
     [ "PhysicsFeature::ScriptApi::Physics_AddImpulse", "namespace_physics_feature_1_1_script_api.html#a350e51b548389b665a8a2297cf76b944", null ],
     [ "PhysicsFeature::ScriptApi::Physics_AddImpulseAtPoint", "namespace_physics_feature_1_1_script_api.html#a566236df8df19667dbf06772257a81c8", null ],
     [ "PhysicsFeature::ScriptApi::Physics_AddTorque", "namespace_physics_feature_1_1_script_api.html#af3a0cd58e9cc8338bd590b71d2154894", null ],
+    [ "PhysicsFeature::ScriptApi::Physics_BoxCast", "namespace_physics_feature_1_1_script_api.html#a9783b00db616c63012feec09268a49a2", null ],
+    [ "PhysicsFeature::ScriptApi::Physics_BoxCastAny", "namespace_physics_feature_1_1_script_api.html#a5a8365442cae5a440415a234b6d285a6", null ],
     [ "PhysicsFeature::ScriptApi::Physics_GetAngularVelocity", "namespace_physics_feature_1_1_script_api.html#ab18570c4746e45f852a8fcfa3abf7de0", null ],
     [ "PhysicsFeature::ScriptApi::Physics_GetCharacterCenterPosition", "namespace_physics_feature_1_1_script_api.html#a5d11f4f741f02e6d369729ed52482528", null ],
     [ "PhysicsFeature::ScriptApi::Physics_GetCharacterFootPosition", "namespace_physics_feature_1_1_script_api.html#af78ee32671c653a1ca26b35c1a5950e2", null ],
@@ -22,6 +25,8 @@ var physicsapi_8cc =
     [ "PhysicsFeature::ScriptApi::Physics_SetCharacterPosition", "namespace_physics_feature_1_1_script_api.html#af070906b55f86cdaea718bc1238bd9bf", null ],
     [ "PhysicsFeature::ScriptApi::Physics_SetVelocity", "namespace_physics_feature_1_1_script_api.html#a8f32799216773914e93d6fe4a4c480d4", null ],
     [ "PhysicsFeature::ScriptApi::Physics_Sleep", "namespace_physics_feature_1_1_script_api.html#aa05eee01e824cb374d9b60ca9871c3b7", null ],
+    [ "PhysicsFeature::ScriptApi::Physics_SphereCast", "namespace_physics_feature_1_1_script_api.html#a99ea08bbd26958f2a5bab30718e0a1d4", null ],
+    [ "PhysicsFeature::ScriptApi::Physics_SphereCastAny", "namespace_physics_feature_1_1_script_api.html#adf7c070c45e9bc9fb6c92609bc8502a2", null ],
     [ "PhysicsFeature::ScriptApi::Physics_WakeUp", "namespace_physics_feature_1_1_script_api.html#abee5a67757ff791db1d0c1a169e048b4", null ],
     [ "PhysicsFeature::ScriptApi::ResolveActor", "namespace_physics_feature_1_1_script_api.html#af5e52cd11765a103a62cab3e9408b89e", null ],
     [ "PhysicsFeature::ScriptApi::ResolveCharacter", "namespace_physics_feature_1_1_script_api.html#ab22f153378f4b5084ec6c8c1f6b8122b", null ],

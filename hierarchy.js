@@ -1188,6 +1188,7 @@ var hierarchy =
     [ "Vulkan::QueryBundle::QueryChunk", "struct_vulkan_1_1_query_bundle_1_1_query_chunk.html", null ],
     [ "NavigationFeature::QueryFilter", "struct_navigation_feature_1_1_query_filter.html", null ],
     [ "Physics::QueryFilter", "struct_physics_1_1_query_filter.html", null ],
+    [ "Physics::QueryShape", "struct_physics_1_1_query_shape.html", null ],
     [ "Vulkan::QueryBundle::QueryState", "struct_vulkan_1_1_query_bundle_1_1_query_state.html", null ],
     [ "Util::Queue&lt; TYPE &gt;", "class_util_1_1_queue.html", null ],
     [ "Util::Queue&lt; Util::KeyValuePair&lt; PRITYPE, TYPE &gt; &gt;", "class_util_1_1_queue.html", [
@@ -1548,6 +1549,7 @@ var hierarchy =
     [ "Vegetation::ShaderSet", "struct_vegetation_1_1_shader_set.html", null ],
     [ "Lighting::LightContext::ShadowData", "struct_lighting_1_1_light_context_1_1_shadow_data.html", null ],
     [ "Physics::Shape", "struct_physics_1_1_shape.html", null ],
+    [ "Physics::ShapeCastHit", "struct_physics_1_1_shape_cast_hit.html", null ],
     [ "Physics::ShapeHandle", "struct_physics_1_1_shape_handle.html", null ],
     [ "Physics::ShapeId", "struct_physics_1_1_shape_id.html", null ],
     [ "ShapeRenderer", "class_core_graphics_1_1_shape_renderer.html", null ],

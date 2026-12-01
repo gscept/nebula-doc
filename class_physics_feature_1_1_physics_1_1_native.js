@@ -4,6 +4,8 @@ var class_physics_feature_1_1_physics_1_1_native =
     [ "AddImpulse", "class_physics_feature_1_1_physics_1_1_native.html#a326b86e8398064af662f12989bc01e24", null ],
     [ "AddImpulseAtPoint", "class_physics_feature_1_1_physics_1_1_native.html#a7b51c4abbf2429aeaeb50192f10fc0bc", null ],
     [ "AddTorque", "class_physics_feature_1_1_physics_1_1_native.html#a5bf378aed48bb77920cc436e8d2fcda4", null ],
+    [ "BoxCast", "class_physics_feature_1_1_physics_1_1_native.html#acad9d98f48bd783ebe1087c1c73aa557", null ],
+    [ "BoxCastAny", "class_physics_feature_1_1_physics_1_1_native.html#a3285d78b8b0b5f8bf09e025d0c22ee0a", null ],
     [ "GetAngularVelocity", "class_physics_feature_1_1_physics_1_1_native.html#aa7cc1e2e0e1cd0e92cb25f5860262b5d", null ],
     [ "GetCharacterCenterPosition", "class_physics_feature_1_1_physics_1_1_native.html#aa8e0ceb4ce7b0892ae9f0864a173f9be", null ],
     [ "GetCharacterFootPosition", "class_physics_feature_1_1_physics_1_1_native.html#a88763d2714f8aca8a7b961d5c66161e1", null ],
@@ -21,5 +23,7 @@ var class_physics_feature_1_1_physics_1_1_native =
     [ "SetCharacterPosition", "class_physics_feature_1_1_physics_1_1_native.html#afaa157ed891ca9e556860cf8fb762581", null ],
     [ "SetVelocity", "class_physics_feature_1_1_physics_1_1_native.html#ae21467bc8142256c45b1accccd73357d", null ],
     [ "Sleep", "class_physics_feature_1_1_physics_1_1_native.html#a488d923a0e11ba2449fc3f869ab79b63", null ],
+    [ "SphereCast", "class_physics_feature_1_1_physics_1_1_native.html#af79446a8b474adcdc275151f980026b1", null ],
+    [ "SphereCastAny", "class_physics_feature_1_1_physics_1_1_native.html#a3060b4474e4edcb765cce7024d50371a", null ],
     [ "WakeUp", "class_physics_feature_1_1_physics_1_1_native.html#aa37e1104e58bb08151ab24a13f855ae7", null ]
 ];

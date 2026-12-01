@@ -148,7 +148,7 @@ var searchData=
   ['bounds_145',['bounds',['../struct_navigation_1_1_build_1_1_build_input.html#a782aaae03ee1540623b2ca2baaecfc09',1,'Navigation::Build::BuildInput']]],
   ['box_146',['box',['../class_util_1_1_quad_tree_1_1_node.html#a7ed45c94a50c954a2fe47c85838bc05a',1,'Util::QuadTree::Node::box'],['../union_physics_1_1_character_create_info_1_1_0funion_0e_8____unnamed0____.html#ae9c4b4bdd11fee40a1164e85667336d6',1,'Physics::CharacterCreateInfo::[union].__unnamed0__::box']]],
   ['boxes_147',['boxes',['../struct_visibility_1_1_visibility_system_1_1_entity.html#a03e7e5e63175ac229a8b7ccab2fe9f08',1,'Visibility::VisibilitySystem::Entity']]],
-  ['boxextents_148',['boxExtents',['../struct_physics_1_1_collider_description.html#ab699a619f59b03c293b50aaf3c842b27',1,'Physics::ColliderDescription']]],
+  ['boxextents_148',['boxExtents',['../struct_physics_1_1_query_shape.html#acf4f0810ea8f51da3c5ba15c1726761f',1,'Physics::QueryShape::boxExtents'],['../struct_physics_1_1_collider_description.html#ab699a619f59b03c293b50aaf3c842b27',1,'Physics::ColliderDescription::boxExtents']]],
   ['brightnessthreshold_149',['brightnessThreshold',['../struct_g_i_1_1_d_d_g_i_context_1_1_volume_setup.html#a3f7a3e85accc2f9045c2e12a63e37971',1,'GI::DDGIContext::VolumeSetup::brightnessThreshold'],['../struct_g_i_1_1_d_d_g_i_context_1_1_volume.html#aa26336aae4f509a991073ef0966bde52',1,'GI::DDGIContext::Volume::brightnessThreshold']]],
   ['bucket_150',['bucket',['../struct_memory_1_1_range_allocator_1_1_bin_index.html#a9e417c4f1c33bb40efd6b0d88f89be6c',1,'Memory::RangeAllocator::BinIndex']]],
   ['bucket_5findex_5fshift_151',['BUCKET_INDEX_SHIFT',['../namespace_memory.html#a78dbb628d4102fc888c862fab0af9bc2',1,'Memory']]],
