@@ -16,6 +16,7 @@ var class_physics_feature_1_1_physics_manager =
     [ "InitRigidbody", "class_physics_feature_1_1_physics_manager.html#a3ef11451be39a55fd6f9f665e6c23661", null ],
     [ "InitSphereCollider", "class_physics_feature_1_1_physics_manager.html#a19847587581f63263c03e19a30b8cd89", null ],
     [ "InitStaticBody", "class_physics_feature_1_1_physics_manager.html#addf8ecd1aecc7b9389c46f309da876c1", null ],
+    [ "InitTriggerVolume", "class_physics_feature_1_1_physics_manager.html#a474939b5e559765a228ebd8d3a057c5a", null ],
     [ "IsColliderComponent", "class_physics_feature_1_1_physics_manager.html#ab4e5e9b943b09e0d281e2455264f09c3", null ],
     [ "Mark", "class_physics_feature_1_1_physics_manager.html#a953fc5660c4f1b0ac84db9f2376e569e", null ],
     [ "MarkBodyChanged", "class_physics_feature_1_1_physics_manager.html#a578c5c6e7b6f29cf64e4d6dffce368ce", null ],
@@ -30,6 +31,7 @@ var class_physics_feature_1_1_physics_manager =
     [ "OnColliderComponentDecay", "class_physics_feature_1_1_physics_manager.html#add9a387d7a223b0084e019c6f19e97e1", null ],
     [ "OnDeactivate", "class_physics_feature_1_1_physics_manager.html#a3adec5d05b41eaf7f7cbdf52da4145ed", null ],
     [ "OnDecay", "class_physics_feature_1_1_physics_manager.html#a038031ac69754108e47b7c74095e7935", null ],
+    [ "OnTriggerVolumeDecay", "class_physics_feature_1_1_physics_manager.html#adba194f6298be7f7b6dd2e27941a69a9", null ],
     [ "RebuildQueued", "class_physics_feature_1_1_physics_manager.html#aa6c1e14d7043a305c9e6a544a47ccaea", null ],
     [ "ReleaseShapeForEntity", "class_physics_feature_1_1_physics_manager.html#aa6c50455c52790bf04d9ffcc2f9c2438", null ],
     [ "rebuildQueue", "class_physics_feature_1_1_physics_manager.html#aa1a6bd8d0717647d9a76ff9551fc7e65", null ]

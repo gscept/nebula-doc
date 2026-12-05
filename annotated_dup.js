@@ -1004,6 +1004,7 @@ var annotated_dup =
       [ "HeightFieldInput", "struct_physics_1_1_height_field_input.html", "struct_physics_1_1_height_field_input" ],
       [ "Material", "struct_physics_1_1_material.html", "struct_physics_1_1_material" ],
       [ "MeshGeometryInput", "struct_physics_1_1_mesh_geometry_input.html", "struct_physics_1_1_mesh_geometry_input" ],
+      [ "OverlapHit", "struct_physics_1_1_overlap_hit.html", "struct_physics_1_1_overlap_hit" ],
       [ "PhysicsResourceId", "struct_physics_1_1_physics_resource_id.html", null ],
       [ "PhysxState", "class_physics_1_1_physx_state.html", "class_physics_1_1_physx_state" ],
       [ "QueryFilter", "struct_physics_1_1_query_filter.html", "struct_physics_1_1_query_filter" ],
@@ -1015,6 +1016,7 @@ var annotated_dup =
       [ "ShapeHandle", "struct_physics_1_1_shape_handle.html", "struct_physics_1_1_shape_handle" ],
       [ "ShapeId", "struct_physics_1_1_shape_id.html", "struct_physics_1_1_shape_id" ],
       [ "StreamActorPool", "class_physics_1_1_stream_actor_pool.html", "class_physics_1_1_stream_actor_pool" ],
+      [ "TriggerEvent", "struct_physics_1_1_trigger_event.html", "struct_physics_1_1_trigger_event" ],
       [ "VisualDebugger", "class_physics_1_1_visual_debugger.html", "class_physics_1_1_visual_debugger" ]
     ] ],
     [ "PhysicsFeature", "namespace_physics_feature.html", [

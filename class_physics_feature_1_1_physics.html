@@ -120,6 +120,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_physics_
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:ITriggerHandler" id="r_ITriggerHandler"><td class="memItemLeft">interface &#160;</td><td class="memItemRight"><a class="el" href="interface_physics_feature_1_1_physics_1_1_i_trigger_handler.html">ITriggerHandler</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A property that wants the trigger events of the entity it is on.  <a href="interface_physics_feature_1_1_physics_1_1_i_trigger_handler.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Native" id="r_Native"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_feature_1_1_physics_1_1_native.html">Native</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
@@ -170,6 +172,14 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a2d720cd61c83f8fb30ddc8d2e3c7710c"><td class="mdescLeft">&#160;</td><td class="mdescRight">First hit found along a swept box, which is not necessarily the closest.  <br /></td></tr>
 <tr class="memitem:aa54874c2e41e8ef08eeb40c5fbfe06c5" id="r_aa54874c2e41e8ef08eeb40c5fbfe06c5"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#aa54874c2e41e8ef08eeb40c5fbfe06c5">BoxCastAny</a> (<a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> center, <a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a> orientation, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> halfExtents, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> direction, float maxDistance, ref ShapeCastHit hit, ref QueryFilter filter)</td></tr>
 <tr class="memitem:a25a41c8234760a96afa2ac37afefb4ab" id="r_a25a41c8234760a96afa2ac37afefb4ab"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a25a41c8234760a96afa2ac37afefb4ab">BoxCastAny</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> scene, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> center, <a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a> orientation, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> halfExtents, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> direction, float maxDistance, ref ShapeCastHit hit, ref QueryFilter filter)</td></tr>
+<tr class="memitem:a83145d6768675060869f3a795c101685" id="r_a83145d6768675060869f3a795c101685"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a83145d6768675060869f3a795c101685">OverlapSphere</a> (<a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> center, float radius, OverlapHit[] buffer, ref QueryFilter filter)</td></tr>
+<tr class="memdesc:a83145d6768675060869f3a795c101685"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shapes that overlap a sphere, written to the buffer the caller owns.  <br /></td></tr>
+<tr class="memitem:ad60507403cdcb109453599646fbbca48" id="r_ad60507403cdcb109453599646fbbca48"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad60507403cdcb109453599646fbbca48">OverlapSphere</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> scene, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> center, float radius, OverlapHit[] buffer, ref QueryFilter filter)</td></tr>
+<tr class="memitem:a0da9840f9b3a8e374775af615ee9d1b9" id="r_a0da9840f9b3a8e374775af615ee9d1b9"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0da9840f9b3a8e374775af615ee9d1b9">OverlapBox</a> (<a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> center, <a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a> orientation, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> halfExtents, OverlapHit[] buffer, ref QueryFilter filter)</td></tr>
+<tr class="memdesc:a0da9840f9b3a8e374775af615ee9d1b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shapes that overlap a box, written to the buffer the caller owns.  <br /></td></tr>
+<tr class="memitem:a0bbe62a66948baf6bd2177c19c98b198" id="r_a0bbe62a66948baf6bd2177c19c98b198"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0bbe62a66948baf6bd2177c19c98b198">OverlapBox</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> scene, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> center, <a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a> orientation, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> halfExtents, OverlapHit[] buffer, ref QueryFilter filter)</td></tr>
+<tr class="memitem:ab70f863b4f877cbd714b1741d250ab9f" id="r_ab70f863b4f877cbd714b1741d250ab9f"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab70f863b4f877cbd714b1741d250ab9f">PollTriggerEvents</a> (<a class="el" href="class_nebula_1_1_game_1_1_world.html">World</a> world, TriggerEvent[] buffer)</td></tr>
+<tr class="memdesc:ab70f863b4f877cbd714b1741d250ab9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read the trigger events the last step reported and call the handlers of the entity the volume belongs to.  <br /></td></tr>
 <tr class="memitem:aa872e15e87d0e47f27eac2f125b44cbf" id="r_aa872e15e87d0e47f27eac2f125b44cbf"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#aa872e15e87d0e47f27eac2f125b44cbf">IsCharacterValid</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> characterId)</td></tr>
 <tr class="memdesc:aa872e15e87d0e47f27eac2f125b44cbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the id is in the controller pool.  <br /></td></tr>
 <tr class="memitem:aefcf681ea0836d64da680f4428f61fb6" id="r_aefcf681ea0836d64da680f4428f61fb6"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a>&#160;</td><td class="memItemRight"><a class="el" href="#aefcf681ea0836d64da680f4428f61fb6">GetCharacterFootPosition</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> characterId)</td></tr>
@@ -978,6 +988,226 @@ Static Private Attributes</h2></td></tr>
 
 <p>A filter with the values the native struct starts with. </p>
 <p>A C# struct cannot give its fields default values, so a new QueryFilter() has mask 0 and excludeActorId 0. <a class="el" href="class_physics_feature_1_1_physics_1_1_native.html">Native</a> starts with every group accepted and no actor excluded, which is not what a fresh struct gives, so build a filter with this rather than with new. </p>
+
+</div>
+</div>
+<a id="a0bbe62a66948baf6bd2177c19c98b198" name="a0bbe62a66948baf6bd2177c19c98b198"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bbe62a66948baf6bd2177c19c98b198">&#9670;&#160;</a></span>OverlapBox() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> PhysicsFeature.Physics.OverlapBox </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OverlapHit[]</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ref QueryFilter</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0da9840f9b3a8e374775af615ee9d1b9" name="a0da9840f9b3a8e374775af615ee9d1b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0da9840f9b3a8e374775af615ee9d1b9">&#9670;&#160;</a></span>OverlapBox() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> PhysicsFeature.Physics.OverlapBox </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OverlapHit[]</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ref QueryFilter</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shapes that overlap a box, written to the buffer the caller owns. </p>
+<p>Returns the number written.</p>
+<p>See the remarks on OverlapSphere. </p>
+
+</div>
+</div>
+<a id="ad60507403cdcb109453599646fbbca48" name="ad60507403cdcb109453599646fbbca48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad60507403cdcb109453599646fbbca48">&#9670;&#160;</a></span>OverlapSphere() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> PhysicsFeature.Physics.OverlapSphere </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OverlapHit[]</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ref QueryFilter</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a83145d6768675060869f3a795c101685" name="a83145d6768675060869f3a795c101685"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83145d6768675060869f3a795c101685">&#9670;&#160;</a></span>OverlapSphere() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> PhysicsFeature.Physics.OverlapSphere </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">OverlapHit[]</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ref QueryFilter</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shapes that overlap a sphere, written to the buffer the caller owns. </p>
+<p>Returns the number written.</p>
+<p>The hits are not sorted, and one query answers with at most 256. When there were more hits than the buffer can hold, an arbitrary subset is written, so a caller that needs all of them has to give a buffer that is at least that big. </p>
+<p>A trigger shape is reported here like any other shape, because a scene query does not use the simulation filter. A volume that only accepts one group is not found from a query of another one. </p>
+
+</div>
+</div>
+<a id="ab70f863b4f877cbd714b1741d250ab9f" name="ab70f863b4f877cbd714b1741d250ab9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab70f863b4f877cbd714b1741d250ab9f">&#9670;&#160;</a></span>PollTriggerEvents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> PhysicsFeature.Physics.PollTriggerEvents </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_nebula_1_1_game_1_1_world.html">World</a></td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">TriggerEvent[]</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read the trigger events the last step reported and call the handlers of the entity the volume belongs to. </p>
+<p>Returns the number read.</p>
+<p>This has to be called from the managed physics phase, because the buffer is the one the step filled and the next step resets it. </p>
+<p>An entity with no managed mirror is skipped, which is the case for an entity that only exists on the native side. </p>
+<p>Nothing is allocated here: the events are read from the array the caller owns, and a handler is called with a reference into it. A handler that keeps an event has to copy the fields it wants, because the buffer is reused on the next call. </p>
 
 </div>
 </div>

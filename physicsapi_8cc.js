@@ -1,7 +1,9 @@
 var physicsapi_8cc =
 [
     [ "PhysicsFeature::ScriptApi::CopyHit", "namespace_physics_feature_1_1_script_api.html#a8eade431d68f0be7f4855dff39678576", null ],
+    [ "PhysicsFeature::ScriptApi::CopyOverlapHit", "namespace_physics_feature_1_1_script_api.html#af75f9d439a96489fad600ec6b8d337d6", null ],
     [ "PhysicsFeature::ScriptApi::CopyShapeCastHit", "namespace_physics_feature_1_1_script_api.html#a2daa06b3fecce5629541a46b1e65a81a", null ],
+    [ "PhysicsFeature::ScriptApi::CopyTriggerEvent", "namespace_physics_feature_1_1_script_api.html#afeec6bf7cb74155d089f1e32a726a774", null ],
     [ "PhysicsFeature::ScriptApi::Physics_AddForce", "namespace_physics_feature_1_1_script_api.html#ac86d2bccb1550986e083e9dd3cad191f", null ],
     [ "PhysicsFeature::ScriptApi::Physics_AddImpulse", "namespace_physics_feature_1_1_script_api.html#a350e51b548389b665a8a2297cf76b944", null ],
     [ "PhysicsFeature::ScriptApi::Physics_AddImpulseAtPoint", "namespace_physics_feature_1_1_script_api.html#a566236df8df19667dbf06772257a81c8", null ],
@@ -18,7 +20,10 @@ var physicsapi_8cc =
     [ "PhysicsFeature::ScriptApi::Physics_IsCharacterValid", "namespace_physics_feature_1_1_script_api.html#a768124f3c93ef63a561c87b7ffb3e52f", null ],
     [ "PhysicsFeature::ScriptApi::Physics_IsSleeping", "namespace_physics_feature_1_1_script_api.html#a87e78b65ba48f92a250dacf1641f520a", null ],
     [ "PhysicsFeature::ScriptApi::Physics_MoveCharacter", "namespace_physics_feature_1_1_script_api.html#aa32160552eadf4414a2722e73a2d4478", null ],
+    [ "PhysicsFeature::ScriptApi::Physics_OverlapBox", "namespace_physics_feature_1_1_script_api.html#a618d87bdb24ced6b2b8bbe8197df6cb6", null ],
+    [ "PhysicsFeature::ScriptApi::Physics_OverlapSphere", "namespace_physics_feature_1_1_script_api.html#a5815416c7985213b59441992f175a60d", null ],
     [ "PhysicsFeature::ScriptApi::Physics_Raycast", "namespace_physics_feature_1_1_script_api.html#a7710a45d865d6eb1fd7115006bb284a0", null ],
+    [ "PhysicsFeature::ScriptApi::Physics_ReadTriggerEvents", "namespace_physics_feature_1_1_script_api.html#afec94cd9ad624100d14946f9b49a358d", null ],
     [ "PhysicsFeature::ScriptApi::Physics_SegmentCast", "namespace_physics_feature_1_1_script_api.html#a66b30961ad47b65af9dc89433fb50b5d", null ],
     [ "PhysicsFeature::ScriptApi::Physics_SetAngularVelocity", "namespace_physics_feature_1_1_script_api.html#ac0b52b38bbb34010980fa49b6bb24528", null ],
     [ "PhysicsFeature::ScriptApi::Physics_SetCharacterHeight", "namespace_physics_feature_1_1_script_api.html#ad6eea2025784de7d23a4d3f49800e160", null ],
@@ -31,5 +36,6 @@ var physicsapi_8cc =
     [ "PhysicsFeature::ScriptApi::ResolveActor", "namespace_physics_feature_1_1_script_api.html#af5e52cd11765a103a62cab3e9408b89e", null ],
     [ "PhysicsFeature::ScriptApi::ResolveCharacter", "namespace_physics_feature_1_1_script_api.html#ab22f153378f4b5084ec6c8c1f6b8122b", null ],
     [ "PhysicsFeature::ScriptApi::ResolveDynamic", "namespace_physics_feature_1_1_script_api.html#a43dd2c34e54aaae5be74d6adae9216fc", null ],
-    [ "PhysicsFeature::ScriptApi::ResolveFilter", "namespace_physics_feature_1_1_script_api.html#ac237acdf7c73073d062b8e1b6065ccf1", null ]
+    [ "PhysicsFeature::ScriptApi::ResolveFilter", "namespace_physics_feature_1_1_script_api.html#ac237acdf7c73073d062b8e1b6065ccf1", null ],
+    [ "PhysicsFeature::ScriptApi::MaxOverlapHits", "namespace_physics_feature_1_1_script_api.html#a1ce1619db2c38e00fb0610efa4774bd7", null ]
 ];

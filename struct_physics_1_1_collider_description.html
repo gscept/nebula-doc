@@ -125,6 +125,10 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a9d91e6c7e2401a6d0e8ce6f48690db14" id="r_a9d91e6c7e2401a6d0e8ce6f48690db14"><td class="memItemLeft">Physics::ColliderType&#160;</td><td class="memItemRight"><a class="el" href="#a9d91e6c7e2401a6d0e8ce6f48690db14">type</a> = Physics::ColliderType_Box</td></tr>
 <tr class="memitem:a893a62f0df5a77abe21adba6b3954445" id="r_a893a62f0df5a77abe21adba6b3954445"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a893a62f0df5a77abe21adba6b3954445">materialId</a> = InvalidIndex</td></tr>
 <tr class="memitem:a6774852aa1afc56f25f9dc0fd089e1fb" id="r_a6774852aa1afc56f25f9dc0fd089e1fb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6774852aa1afc56f25f9dc0fd089e1fb">isTrigger</a> = false</td></tr>
+<tr class="memitem:a78a331e155ccf1af5c1a768114b8ed48" id="r_a78a331e155ccf1af5c1a768114b8ed48"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a78a331e155ccf1af5c1a768114b8ed48">mask</a> = 0xFFFFFFFF</td></tr>
+<tr class="memdesc:a78a331e155ccf1af5c1a768114b8ed48"><td class="mdescLeft">&#160;</td><td class="mdescRight">word2 of the shape's filter data, which is the set of groups a trigger shape accepts.  <br /></td></tr>
+<tr class="memitem:a7209481e42eb00bceb7305e4031593c1" id="r_a7209481e42eb00bceb7305e4031593c1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7209481e42eb00bceb7305e4031593c1">reportExit</a> = true</td></tr>
+<tr class="memdesc:a7209481e42eb00bceb7305e4031593c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">word3 of the shape's filter data, bit 0.  <br /></td></tr>
 <tr class="memitem:a6aa76ea3789a54c7b069d198366d74b8" id="r_a6aa76ea3789a54c7b069d198366d74b8"><td class="memItemLeft"><a class="el" href="class_math_1_1transform.html">Math::transform</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6aa76ea3789a54c7b069d198366d74b8">transform</a></td></tr>
 <tr class="memdesc:a6aa76ea3789a54c7b069d198366d74b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">local transform of the shape, relative to the actor it belongs to  <br /></td></tr>
 <tr class="memitem:ab699a619f59b03c293b50aaf3c842b27" id="r_ab699a619f59b03c293b50aaf3c842b27"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab699a619f59b03c293b50aaf3c842b27">boxExtents</a> = <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>(0.5f, 0.5f, 0.5f)</td></tr>
@@ -214,6 +218,23 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a78a331e155ccf1af5c1a768114b8ed48" name="a78a331e155ccf1af5c1a768114b8ed48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78a331e155ccf1af5c1a768114b8ed48">&#9670;&#160;</a></span>mask</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Physics::ColliderDescription::mask = 0xFFFFFFFF</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>word2 of the shape's filter data, which is the set of groups a trigger shape accepts. </p>
+<p>Only a trigger pair reads it, and the default accepts everything </p>
+
+</div>
+</div>
 <a id="a893a62f0df5a77abe21adba6b3954445" name="a893a62f0df5a77abe21adba6b3954445"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a893a62f0df5a77abe21adba6b3954445">&#9670;&#160;</a></span>materialId</h2>
 
@@ -239,6 +260,23 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7209481e42eb00bceb7305e4031593c1" name="a7209481e42eb00bceb7305e4031593c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7209481e42eb00bceb7305e4031593c1">&#9670;&#160;</a></span>reportExit</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::ColliderDescription::reportExit = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>word3 of the shape's filter data, bit 0. </p>
+<p>A trigger with this bit set reports the overlap ending as well as it starting. Only a trigger pair reads it </p>
 
 </div>
 </div>

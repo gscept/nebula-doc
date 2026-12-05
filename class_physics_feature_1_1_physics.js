@@ -1,5 +1,6 @@
 var class_physics_feature_1_1_physics =
 [
+    [ "ITriggerHandler", "interface_physics_feature_1_1_physics_1_1_i_trigger_handler.html", "interface_physics_feature_1_1_physics_1_1_i_trigger_handler" ],
     [ "Native", "class_physics_feature_1_1_physics_1_1_native.html", "class_physics_feature_1_1_physics_1_1_native" ],
     [ "AddForce", "class_physics_feature_1_1_physics.html#a7599fa7e4c70aa84b965460fe8a5d933", null ],
     [ "AddImpulse", "class_physics_feature_1_1_physics.html#a46811bb98c975bffc8782a9f2c05648b", null ],
@@ -22,6 +23,11 @@ var class_physics_feature_1_1_physics =
     [ "IsSleeping", "class_physics_feature_1_1_physics.html#a863c5944564e51c50d4b1795f7fc1310", null ],
     [ "MoveCharacter", "class_physics_feature_1_1_physics.html#ae458dd48cc4a3b424b6b66a6d1f58d1a", null ],
     [ "NewQueryFilter", "class_physics_feature_1_1_physics.html#a1cbe7204ccad5cc6ed769f299b8a19c5", null ],
+    [ "OverlapBox", "class_physics_feature_1_1_physics.html#a0bbe62a66948baf6bd2177c19c98b198", null ],
+    [ "OverlapBox", "class_physics_feature_1_1_physics.html#a0da9840f9b3a8e374775af615ee9d1b9", null ],
+    [ "OverlapSphere", "class_physics_feature_1_1_physics.html#ad60507403cdcb109453599646fbbca48", null ],
+    [ "OverlapSphere", "class_physics_feature_1_1_physics.html#a83145d6768675060869f3a795c101685", null ],
+    [ "PollTriggerEvents", "class_physics_feature_1_1_physics.html#ab70f863b4f877cbd714b1741d250ab9f", null ],
     [ "Raycast", "class_physics_feature_1_1_physics.html#ac3a8a5384fcf526ab32c03fdc7405eec", null ],
     [ "Raycast", "class_physics_feature_1_1_physics.html#ac46ce6609a9c34874927c0af05c00dad", null ],
     [ "Raycast", "class_physics_feature_1_1_physics.html#a842d31edab7cc15d77202e066d73080d", null ],

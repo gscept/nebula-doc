@@ -882,6 +882,7 @@ var hierarchy =
     [ "IpAddress", "class_net_1_1_ip_address.html", null ],
     [ "Util::HashTable&lt; KEYTYPE, VALUETYPE, TABLE_SIZE, STACK_SIZE &gt;::Iterator", "class_util_1_1_hash_table_1_1_iterator.html", null ],
     [ "Util::List&lt; TYPE &gt;::Iterator", "class_util_1_1_list_1_1_iterator.html", null ],
+    [ "PhysicsFeature.Physics.ITriggerHandler", "interface_physics_feature_1_1_physics_1_1_i_trigger_handler.html", null ],
     [ "Fibers::FiberQueue::Job", "struct_fibers_1_1_fiber_queue_1_1_job.html", null ],
     [ "Jobs2::JobContext", "struct_jobs2_1_1_job_context.html", null ],
     [ "Jobs::JobContext", "struct_jobs_1_1_job_context.html", null ],
@@ -1073,6 +1074,7 @@ var hierarchy =
     [ "OSX::OSXMemoryPool", "class_o_s_x_1_1_o_s_x_memory_pool.html", null ],
     [ "OSXThreadId", "class_o_s_x_1_1_o_s_x_thread_id.html", null ],
     [ "OSX::OSXThreadLocalPtr&lt; TYPE &gt;", "class_o_s_x_1_1_o_s_x_thread_local_ptr.html", null ],
+    [ "Physics::OverlapHit", "struct_physics_1_1_overlap_hit.html", null ],
     [ "Game::PackedLevel", "class_game_1_1_packed_level.html", null ],
     [ "Win32::ParentWindow", "struct_win32_1_1_parent_window.html", null ],
     [ "Particles::Particle", "struct_particles_1_1_particle.html", null ],
@@ -1783,6 +1785,7 @@ var hierarchy =
     [ "Math::transform44", "class_math_1_1transform44.html", null ],
     [ "Attr::Transform44TypeClass", "class_attr_1_1_transform44_type_class.html", null ],
     [ "Models::ModelContext::ModelInstance::Transformable", "struct_models_1_1_model_context_1_1_model_instance_1_1_transformable.html", null ],
+    [ "Physics::TriggerEvent", "struct_physics_1_1_trigger_event.html", null ],
     [ "true", null, [
       [ "Nebula.GamePluginContext.PluginLoadContext", "class_nebula_1_1_game_plugin_context_1_1_plugin_load_context.html", null ]
     ] ],

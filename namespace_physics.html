@@ -176,6 +176,8 @@ Classes</h2></td></tr>
 <tr class="memitem:Material" id="r_Material"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_material.html">Material</a></td></tr>
 <tr class="memitem:MeshGeometryInput" id="r_MeshGeometryInput"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_mesh_geometry_input.html">MeshGeometryInput</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triangle geometry for the cooking layer.  <a href="struct_physics_1_1_mesh_geometry_input.html#details">More...</a><br /></td></tr>
+<tr class="memitem:OverlapHit" id="r_OverlapHit"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_overlap_hit.html">OverlapHit</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A shape an overlap query found.  <a href="struct_physics_1_1_overlap_hit.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PhysicsResourceId" id="r_PhysicsResourceId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_physics_resource_id.html">PhysicsResourceId</a></td></tr>
 <tr class="memitem:PhysxState" id="r_PhysxState"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_1_1_physx_state.html">PhysxState</a></td></tr>
 <tr class="memitem:QueryFilter" id="r_QueryFilter"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_query_filter.html">QueryFilter</a></td></tr>
@@ -191,6 +193,8 @@ Classes</h2></td></tr>
 <tr class="memitem:ShapeHandle" id="r_ShapeHandle"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_shape_handle.html">ShapeHandle</a></td></tr>
 <tr class="memitem:ShapeId" id="r_ShapeId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a></td></tr>
 <tr class="memitem:StreamActorPool" id="r_StreamActorPool"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_1_1_stream_actor_pool.html">StreamActorPool</a></td></tr>
+<tr class="memitem:TriggerEvent" id="r_TriggerEvent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_trigger_event.html">TriggerEvent</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An overlap a trigger shape reported.  <a href="struct_physics_1_1_trigger_event.html#details">More...</a><br /></td></tr>
 <tr class="memitem:VisualDebugger" id="r_VisualDebugger"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_1_1_visual_debugger.html">VisualDebugger</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Class that communicates with the physics visual debugger program.  <a href="class_physics_1_1_visual_debugger.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
@@ -201,6 +205,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:a2473d1dfc1ed953e54e46c790f190f46" id="r_a2473d1dfc1ed953e54e46c790f190f46"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a2473d1dfc1ed953e54e46c790f190f46">CharacterHitCallbackType</a> = void (*) (const <a class="el" href="struct_physics_1_1_character_hit_event.html">CharacterHitEvent</a>&amp;)</td></tr>
 <tr class="memitem:ac4be4935a750e3efb636ec09c8724869" id="r_ac4be4935a750e3efb636ec09c8724869"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#ac4be4935a750e3efb636ec09c8724869">UpdateFunctionType</a> = void (*) (const <a class="el" href="struct_physics_1_1_actor.html">Actor</a>&amp;)</td></tr>
 <tr class="memitem:aec146a67924686f56d93c0b669414d1d" id="r_aec146a67924686f56d93c0b669414d1d"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#aec146a67924686f56d93c0b669414d1d">EventCallbackType</a> = void (*) (const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_physics_1_1_contact_event.html">ContactEvent</a>&gt;&amp;)</td></tr>
+<tr class="memitem:adabd905800564dc5d95020894ab7fe8b" id="r_adabd905800564dc5d95020894ab7fe8b"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#adabd905800564dc5d95020894ab7fe8b">TriggerEventCallbackType</a> = void (*) (const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_physics_1_1_trigger_event.html">TriggerEvent</a>&gt;&amp;)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -231,6 +236,10 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#a8db8be7fdd39313ca20993c03a6429baaec021cce27929791d148486ca7f4a576">AxisLockBitsMax</a>
 <br />
  }</td></tr>
+<tr class="memitem:a097e564eb9fd6dc780eb1e5464ed918d" id="r_a097e564eb9fd6dc780eb1e5464ed918d"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a097e564eb9fd6dc780eb1e5464ed918d">TriggerStatus</a> { <a class="el" href="#a097e564eb9fd6dc780eb1e5464ed918da8339f95c7f7fb70128f7362349b80b9b">TriggerStatus_Invalid</a> = 0
+, <a class="el" href="#a097e564eb9fd6dc780eb1e5464ed918da0c789b749fa906f7f7254be70d574c60">TriggerStatus_Enter</a> = 1
+, <a class="el" href="#a097e564eb9fd6dc780eb1e5464ed918da3866d9065cca9f34889096c6b29d9d20">TriggerStatus_Exit</a> = 2
+ }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -245,8 +254,8 @@ Functions</h2></td></tr>
 <tr class="memitem:abc29b9cd4f332900de62f761a9dfa6f9" id="r_abc29b9cd4f332900de62f761a9dfa6f9"><td class="memItemLeft">static PxMaterial *&#160;</td><td class="memItemRight"><a class="el" href="#abc29b9cd4f332900de62f761a9dfa6f9">ResolveShapeMaterial</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> materialId)</td></tr>
 <tr class="memitem:ac0907fc8261b85e8ef6e09da3e30ad51" id="r_ac0907fc8261b85e8ef6e09da3e30ad51"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#ac0907fc8261b85e8ef6e09da3e30ad51">ResolveShapeDensity</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> materialId)</td></tr>
 <tr class="memitem:aa0c51bb655001f89043800d3d4bb2579" id="r_aa0c51bb655001f89043800d3d4bb2579"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa0c51bb655001f89043800d3d4bb2579">ApplyShapeFlags</a> (PxShape *shape, bool isTrigger)</td></tr>
-<tr class="memitem:a390ee55f7427cb1efe57b0a073e0b95a" id="r_a390ee55f7427cb1efe57b0a073e0b95a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a390ee55f7427cb1efe57b0a073e0b95a">ApplyShapeFilterData</a> (PxShape *shape, <a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> actor)</td></tr>
-<tr class="memdesc:a390ee55f7427cb1efe57b0a073e0b95a"><td class="mdescLeft">&#160;</td><td class="mdescRight">word0 is the collision group and word1 the feedback, which is what the simulation filter reads  <br /></td></tr>
+<tr class="memitem:a2393009f641b1e396bf1f14ee775afd6" id="r_a2393009f641b1e396bf1f14ee775afd6"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a2393009f641b1e396bf1f14ee775afd6">ApplyShapeFilterData</a> (PxShape *pxShape, <a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> actor, const <a class="el" href="struct_physics_1_1_shape.html">Shape</a> &amp;shape)</td></tr>
+<tr class="memdesc:a2393009f641b1e396bf1f14ee775afd6"><td class="mdescLeft">&#160;</td><td class="mdescRight">word0 is the collision group and word1 the feedback, which is what the simulation filter reads  <br /></td></tr>
 <tr class="memitem:aa4b55b785dd3d6b6221f5ede8d34a8b1" id="r_aa4b55b785dd3d6b6221f5ede8d34a8b1"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa4b55b785dd3d6b6221f5ede8d34a8b1">ApplyShapeState</a> (<a class="el" href="struct_physics_1_1_shape.html">Shape</a> &amp;shape, const <a class="el" href="struct_physics_1_1_collider_description.html">ColliderDescription</a> &amp;desc)</td></tr>
 <tr class="memdesc:aa4b55b785dd3d6b6221f5ede8d34a8b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply the material, flags and filter data of a description onto an existing shape.  <br /></td></tr>
 <tr class="memitem:a3ef175b4d4d1132089b19bebd6fcf9c0" id="r_a3ef175b4d4d1132089b19bebd6fcf9c0"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3ef175b4d4d1132089b19bebd6fcf9c0">ApplyMass</a> (<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> actor)</td></tr>
@@ -277,6 +286,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a65cd5d5e4ad0e44aabc99778d79ea6cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the currently registered geometry loader  <br /></td></tr>
 <tr class="memitem:a27ec0d731e5dc8c7efd8d34eaaab8096" id="r_a27ec0d731e5dc8c7efd8d34eaaab8096"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a27ec0d731e5dc8c7efd8d34eaaab8096">IndexSize</a> (<a class="el" href="#a7ef6431140459ed72bd0b295d6233250">Physics::IndexType</a> type)</td></tr>
 <tr class="memdesc:a27ec0d731e5dc8c7efd8d34eaaab8096"><td class="mdescLeft">&#160;</td><td class="mdescRight">Byte size of an index type.  <br /></td></tr>
+<tr class="memitem:a45a998bb7cba5b9500e21585a193943e" id="r_a45a998bb7cba5b9500e21585a193943e"><td class="memItemLeft">static uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a45a998bb7cba5b9500e21585a193943e">ResolveEntity</a> (<a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a> shape, <a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> actor)</td></tr>
+<tr class="memdesc:a45a998bb7cba5b9500e21585a193943e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The entity a shape belongs to.  <br /></td></tr>
 <tr class="memitem:a9c27d8aba39015a68e804818bd8a46b7" id="r_a9c27d8aba39015a68e804818bd8a46b7"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9c27d8aba39015a68e804818bd8a46b7">CollectActiveActors</a> (<a class="el" href="struct_physics_1_1_scene.html">Physics::Scene</a> &amp;scene)</td></tr>
 <tr class="memdesc:a9c27d8aba39015a68e804818bd8a46b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills the scene with the actors PhysX reports active.  <br /></td></tr>
 <tr class="memitem:ab73576007fc0d9dcd98b53d9a86827af" id="r_ab73576007fc0d9dcd98b53d9a86827af"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab73576007fc0d9dcd98b53d9a86827af">PreSceneUpdates</a> (<a class="el" href="struct_physics_1_1_scene.html">Physics::Scene</a> &amp;scene)</td></tr>
@@ -297,6 +308,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:a7be36b726a767f68a118887acf9e5ef8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closest hit along a swept box. The pose is the box at the start of the cast.  <br /></td></tr>
 <tr class="memitem:a26d83a6c22e31698ea1d2eaab4ee1d58" id="r_a26d83a6c22e31698ea1d2eaab4ee1d58"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a26d83a6c22e31698ea1d2eaab4ee1d58">BoxCastAny</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="class_math_1_1transform.html">Math::transform</a> &amp;pose, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;direction, float maxDistance, <a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;out, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
 <tr class="memdesc:a26d83a6c22e31698ea1d2eaab4ee1d58"><td class="mdescLeft">&#160;</td><td class="mdescRight">First hit found along a swept box. See <a class="el" href="#a628435ad4d9960389ca217f179b421be" title="First hit found along a swept shape, which is not necessarily the closest.">Physics::ShapeCastAny</a>.  <br /></td></tr>
+<tr class="memitem:aeb35ea27b579435ee6b36176a6a17a76" id="r_aeb35ea27b579435ee6b36176a6a17a76"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aeb35ea27b579435ee6b36176a6a17a76">OverlapShape</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="struct_physics_1_1_query_shape.html">Physics::QueryShape</a> &amp;shape, <a class="el" href="struct_physics_1_1_overlap_hit.html">Physics::OverlapHit</a> *out, uint32_t maxCount, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
+<tr class="memdesc:aeb35ea27b579435ee6b36176a6a17a76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shapes that overlap a query shape, written to the caller's buffer. Returns the number written.  <br /></td></tr>
+<tr class="memitem:ae785502e3d621dd781ddfd9f57281740" id="r_ae785502e3d621dd781ddfd9f57281740"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae785502e3d621dd781ddfd9f57281740">OverlapSphere</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;center, float radius, <a class="el" href="struct_physics_1_1_overlap_hit.html">Physics::OverlapHit</a> *out, uint32_t maxCount, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
+<tr class="memdesc:ae785502e3d621dd781ddfd9f57281740"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shapes that overlap a sphere. See <a class="el" href="#aeb35ea27b579435ee6b36176a6a17a76" title="Shapes that overlap a query shape, written to the caller&#39;s buffer. Returns the number written.">Physics::OverlapShape</a>.  <br /></td></tr>
+<tr class="memitem:ae1771b9f3205f8890d5df2b91635095e" id="r_ae1771b9f3205f8890d5df2b91635095e"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae1771b9f3205f8890d5df2b91635095e">OverlapBox</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> scene, const <a class="el" href="class_math_1_1transform.html">Math::transform</a> &amp;pose, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, <a class="el" href="struct_physics_1_1_overlap_hit.html">Physics::OverlapHit</a> *out, uint32_t maxCount, const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;filter)</td></tr>
+<tr class="memdesc:ae1771b9f3205f8890d5df2b91635095e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shapes that overlap a box. The pose is the box itself.  <br /></td></tr>
 <tr class="memitem:a7540681513bb3c99db73f19e3cd41882" id="r_a7540681513bb3c99db73f19e3cd41882"><td class="memItemLeft">static PxShape *&#160;</td><td class="memItemRight"><a class="el" href="#a7540681513bb3c99db73f19e3cd41882">GetShapeCopy</a> (PxShape *shape, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> const &amp;scale)</td></tr>
 <tr class="memitem:ac1368c3e8eef7c26dffdf7678938ce22" id="r_ac1368c3e8eef7c26dffdf7678938ce22"><td class="memItemLeft">static PxShape *&#160;</td><td class="memItemRight"><a class="el" href="#ac1368c3e8eef7c26dffdf7678938ce22">CreateColliderShape</a> (physx::PxGeometryHolder geometry, physx::PxMaterial *material, physx::PxTransform const &amp;trans, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;colliderName, bool exclusive)</td></tr>
 <tr class="memitem:a45e07c7a6fc7b984c707ee5329edf6f2" id="r_a45e07c7a6fc7b984c707ee5329edf6f2"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a45e07c7a6fc7b984c707ee5329edf6f2">AddCollider</a> (physx::PxGeometryHolder geometry, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> material, const <a class="el" href="class_math_1_1transform.html">Math::transform</a> &amp;trans, const char *name, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;colliderName, <a class="el" href="struct_physics_1_1_body_info.html">BodyInfo</a> &amp;bodyInfo, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, <a class="el" href="namespace_ids.html#aa0d7db4adc4f444ebea663b861bfcd1c">Ids::Id32</a> entry)</td></tr>
@@ -312,6 +329,8 @@ Functions</h2></td></tr>
 <tr class="memitem:ab7a3d44ccfd6366c4d4aeafd2aabc0df" id="r_ab7a3d44ccfd6366c4d4aeafd2aabc0df"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab7a3d44ccfd6366c4d4aeafd2aabc0df">DestroyScene</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> sceneId)</td></tr>
 <tr class="memitem:a06a97b72f4565260a296050f0559b9c2" id="r_a06a97b72f4565260a296050f0559b9c2"><td class="memItemLeft"><a class="el" href="struct_physics_1_1_scene.html">Physics::Scene</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a06a97b72f4565260a296050f0559b9c2">GetScene</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> idx)</td></tr>
 <tr class="memitem:a5d8a186d066bc76626cea4e607f5a3fc" id="r_a5d8a186d066bc76626cea4e607f5a3fc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5d8a186d066bc76626cea4e607f5a3fc">SetEventCallback</a> (<a class="el" href="#aec146a67924686f56d93c0b669414d1d">EventCallbackType</a> callback, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> sceneId)</td></tr>
+<tr class="memitem:ac0943223be880323969737a3e5caee48" id="r_ac0943223be880323969737a3e5caee48"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac0943223be880323969737a3e5caee48">SetTriggerEventCallback</a> (<a class="el" href="#adabd905800564dc5d95020894ab7fe8b">TriggerEventCallbackType</a> callback, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> sceneId=0)</td></tr>
+<tr class="memdesc:ac0943223be880323969737a3e5caee48"><td class="mdescLeft">&#160;</td><td class="mdescRight">called once per step for every trigger pair PhysX reported on that step  <br /></td></tr>
 <tr class="memitem:a029c6f67c107be1b1d2506b2f90863f6" id="r_a029c6f67c107be1b1d2506b2f90863f6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a029c6f67c107be1b1d2506b2f90863f6">SetActiveActorCallback</a> (<a class="el" href="#ac4be4935a750e3efb636ec09c8724869">UpdateFunctionType</a> callback, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> sceneId=0)</td></tr>
 <tr class="memdesc:a029c6f67c107be1b1d2506b2f90863f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">called once per step for every actor PhysX reported active on that step  <br /></td></tr>
 <tr class="memitem:a325331d3ad9046ad39aefd9b16c88e9b" id="r_a325331d3ad9046ad39aefd9b16c88e9b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a325331d3ad9046ad39aefd9b16c88e9b">RenderDebug</a> ()</td></tr>
@@ -418,6 +437,20 @@ Variables</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">using <a class="el" href="#aec146a67924686f56d93c0b669414d1d">Physics::EventCallbackType</a> = void (*) (const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_physics_1_1_contact_event.html">ContactEvent</a>&gt;&amp;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adabd905800564dc5d95020894ab7fe8b" name="adabd905800564dc5d95020894ab7fe8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adabd905800564dc5d95020894ab7fe8b">&#9670;&#160;</a></span>TriggerEventCallbackType</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#adabd905800564dc5d95020894ab7fe8b">Physics::TriggerEventCallbackType</a> = void (*) (const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_physics_1_1_trigger_event.html">TriggerEvent</a>&gt;&amp;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -542,6 +575,28 @@ Variables</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a84683982878b1fb79fdf30ea55833d3ca4d3aa4c4cd1766a1773ebde235478393" name="a84683982878b1fb79fdf30ea55833d3ca4d3aa4c4cd1766a1773ebde235478393"></a>ActorIdType&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a84683982878b1fb79fdf30ea55833d3caf576a98f2daf26915c616e54e98750c2" name="a84683982878b1fb79fdf30ea55833d3caf576a98f2daf26915c616e54e98750c2"></a>MeshIdType&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a097e564eb9fd6dc780eb1e5464ed918d" name="a097e564eb9fd6dc780eb1e5464ed918d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a097e564eb9fd6dc780eb1e5464ed918d">&#9670;&#160;</a></span>TriggerStatus</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a097e564eb9fd6dc780eb1e5464ed918d">Physics::TriggerStatus</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a097e564eb9fd6dc780eb1e5464ed918da8339f95c7f7fb70128f7362349b80b9b" name="a097e564eb9fd6dc780eb1e5464ed918da8339f95c7f7fb70128f7362349b80b9b"></a>TriggerStatus_Invalid&#160;</td><td class="fielddoc"><p>not a trigger report </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a097e564eb9fd6dc780eb1e5464ed918da0c789b749fa906f7f7254be70d574c60" name="a097e564eb9fd6dc780eb1e5464ed918da0c789b749fa906f7f7254be70d574c60"></a>TriggerStatus_Enter&#160;</td><td class="fielddoc"><p>the two shapes started overlapping on this step </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a097e564eb9fd6dc780eb1e5464ed918da3866d9065cca9f34889096c6b29d9d20" name="a097e564eb9fd6dc780eb1e5464ed918da3866d9065cca9f34889096c6b29d9d20"></a>TriggerStatus_Exit&#160;</td><td class="fielddoc"><p>they stopped overlapping on this step </p>
+</td></tr>
 </table>
 
 </div>
@@ -776,8 +831,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a390ee55f7427cb1efe57b0a073e0b95a" name="a390ee55f7427cb1efe57b0a073e0b95a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a390ee55f7427cb1efe57b0a073e0b95a">&#9670;&#160;</a></span>ApplyShapeFilterData()</h2>
+<a id="a2393009f641b1e396bf1f14ee775afd6" name="a2393009f641b1e396bf1f14ee775afd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2393009f641b1e396bf1f14ee775afd6">&#9670;&#160;</a></span>ApplyShapeFilterData()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -788,12 +843,17 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">void Physics::ApplyShapeFilterData </td>
           <td>(</td>
-          <td class="paramtype">PxShape *</td>          <td class="paramname"><span class="paramname"><em>shape</em></span>, </td>
+          <td class="paramtype">PxShape *</td>          <td class="paramname"><span class="paramname"><em>pxShape</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a></td>          <td class="paramname"><span class="paramname"><em>actor</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a></td>          <td class="paramname"><span class="paramname"><em>actor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_shape.html">Shape</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>shape</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -804,7 +864,8 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>word0 is the collision group and word1 the feedback, which is what the simulation filter reads </p>
-<p>The same words are put on the query filter data. <a class="el" href="struct_physics_1_1_scene.html" title="physx scene classes, foundation and physics are duplicated here for convenience instead of static get...">Scene</a> queries read that one, and a query that filters by group has nothing to read otherwise. Note that a shape with the default group 0 has zero filter data, which is why the query filter in <a class="el" href="scenequery_8cc.html">physics/scenequery.cc</a> does not rely on PhysX's own data filter </p>
+<p>The same words are put on the query filter data. <a class="el" href="struct_physics_1_1_scene.html" title="physx scene classes, foundation and physics are duplicated here for convenience instead of static get...">Scene</a> queries read that one, and a query that filters by group has nothing to read otherwise. Note that a shape with the default group 0 has zero filter data, which is why the query filter in <a class="el" href="scenequery_8cc.html">physics/scenequery.cc</a> does not rely on PhysX's own data filter</p>
+<dl class="section note"><dt>Note</dt><dd>word2 is the set of groups a trigger accepts and word3 bit 0 is whether it reports the overlap ending. Only the simulation filter reads those two, and only for a trigger pair </dd></dl>
 
 </div>
 </div>
@@ -1649,6 +1710,130 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="ae1771b9f3205f8890d5df2b91635095e" name="ae1771b9f3205f8890d5df2b91635095e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1771b9f3205f8890d5df2b91635095e">&#9670;&#160;</a></span>OverlapBox()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Physics::OverlapBox </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_math_1_1transform.html">Math::transform</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pose</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_overlap_hit.html">Physics::OverlapHit</a> *</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Shapes that overlap a box. The pose is the box itself. </p>
+
+</div>
+</div>
+<a id="aeb35ea27b579435ee6b36176a6a17a76" name="aeb35ea27b579435ee6b36176a6a17a76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb35ea27b579435ee6b36176a6a17a76">&#9670;&#160;</a></span>OverlapShape()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Physics::OverlapShape </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_shape.html">Physics::QueryShape</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>shape</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_overlap_hit.html">Physics::OverlapHit</a> *</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Shapes that overlap a query shape, written to the caller's buffer. Returns the number written. </p>
+
+</div>
+</div>
+<a id="ae785502e3d621dd781ddfd9f57281740" name="ae785502e3d621dd781ddfd9f57281740"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae785502e3d621dd781ddfd9f57281740">&#9670;&#160;</a></span>OverlapSphere()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t Physics::OverlapSphere </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_overlap_hit.html">Physics::OverlapHit</a> *</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Shapes that overlap a sphere. See <a class="el" href="#aeb35ea27b579435ee6b36176a6a17a76" title="Shapes that overlap a query shape, written to the caller&#39;s buffer. Returns the number written.">Physics::OverlapShape</a>. </p>
+
+</div>
+</div>
 <a id="a72eb78f81c7d024e72ef120ca0502c2d" name="a72eb78f81c7d024e72ef120ca0502c2d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a72eb78f81c7d024e72ef120ca0502c2d">&#9670;&#160;</a></span>PostSceneUpdates()</h2>
 
@@ -1814,6 +1999,37 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a45a998bb7cba5b9500e21585a193943e" name="a45a998bb7cba5b9500e21585a193943e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45a998bb7cba5b9500e21585a193943e">&#9670;&#160;</a></span>ResolveEntity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t Physics::ResolveEntity </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a></td>          <td class="paramname"><span class="paramname"><em>shape</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a></td>          <td class="paramname"><span class="paramname"><em>actor</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The entity a shape belongs to. </p>
 
 </div>
 </div>
@@ -2052,6 +2268,29 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac0943223be880323969737a3e5caee48" name="ac0943223be880323969737a3e5caee48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0943223be880323969737a3e5caee48">&#9670;&#160;</a></span>SetTriggerEventCallback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Physics::SetTriggerEventCallback </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#adabd905800564dc5d95020894ab7fe8b">TriggerEventCallbackType</a></td>          <td class="paramname"><span class="paramname"><em>callback</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>sceneId</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>called once per step for every trigger pair PhysX reported on that step </p>
 
 </div>
 </div>

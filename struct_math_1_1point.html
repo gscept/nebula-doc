@@ -132,8 +132,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:afcdce61eeb24c6da990770514be2d031"><td class="mdescLeft">&#160;</td><td class="mdescRight">construct from values  <br /></td></tr>
 <tr class="memitem:a85c8202d7eb693e0456041e99e0f2550" id="r_a85c8202d7eb693e0456041e99e0f2550"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a85c8202d7eb693e0456041e99e0f2550">point</a> (<a class="el" href="namespace_math.html#aa2733c5340f0e631b4e55bbda18b3243">scalar</a> v)</td></tr>
 <tr class="memdesc:a85c8202d7eb693e0456041e99e0f2550"><td class="mdescLeft">&#160;</td><td class="mdescRight">construct from single value  <br /></td></tr>
-<tr class="memitem:a2ce870be633b574a69dddb123ea8d283" id="r_a2ce870be633b574a69dddb123ea8d283"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2ce870be633b574a69dddb123ea8d283">point</a> (const point &amp;rhs)</td></tr>
-<tr class="memdesc:a2ce870be633b574a69dddb123ea8d283"><td class="mdescLeft">&#160;</td><td class="mdescRight">copy constructor  <br /></td></tr>
+<tr class="memitem:a6aa7c50538edfa891b12a099a23b9560" id="r_a6aa7c50538edfa891b12a099a23b9560"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6aa7c50538edfa891b12a099a23b9560">point</a> (const point &amp;rhs)=default</td></tr>
+<tr class="memdesc:a6aa7c50538edfa891b12a099a23b9560"><td class="mdescLeft">&#160;</td><td class="mdescRight">copy constructor  <br /></td></tr>
 <tr class="memitem:a85cf584d3e0b2b66b2255c9066e722b9" id="r_a85cf584d3e0b2b66b2255c9066e722b9"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a85cf584d3e0b2b66b2255c9066e722b9">point</a> (const <a class="el" href="struct_math_1_1vec3.html">vec3</a> &amp;rhs)</td></tr>
 <tr class="memdesc:a85cf584d3e0b2b66b2255c9066e722b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">construct from <a class="el" href="struct_math_1_1vec3.html" title="A 3D vector.">vec3</a>  <br /></td></tr>
 <tr class="memitem:abf1c5a9a75462959f8d509387c46b480" id="r_abf1c5a9a75462959f8d509387c46b480"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abf1c5a9a75462959f8d509387c46b480">point</a> (const <a class="el" href="struct_math_1_1vec4.html">vec4</a> &amp;rhs)</td></tr>
@@ -152,8 +152,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a71e56f109d1ca718f8744a96e572c25f"><td class="mdescLeft">&#160;</td><td class="mdescRight">write content to 16-byte-aligned memory through the write cache  <br /></td></tr>
 <tr class="memitem:aee5a69bda805677eb4b12aa1978cac01" id="r_aee5a69bda805677eb4b12aa1978cac01"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aee5a69bda805677eb4b12aa1978cac01">storeu3</a> (<a class="el" href="namespace_math.html#aa2733c5340f0e631b4e55bbda18b3243">scalar</a> *ptr) const</td></tr>
 <tr class="memdesc:aee5a69bda805677eb4b12aa1978cac01"><td class="mdescLeft">&#160;</td><td class="mdescRight">write content to unaligned memory through the write cache  <br /></td></tr>
-<tr class="memitem:a222f359a00b888c51c9e592bf43ca8c2" id="r_a222f359a00b888c51c9e592bf43ca8c2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a222f359a00b888c51c9e592bf43ca8c2">operator=</a> (const <a class="el" href="#aa04de3183ac910d1e8f4ab7b03b82d7d">point</a> &amp;rhs)</td></tr>
-<tr class="memdesc:a222f359a00b888c51c9e592bf43ca8c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">assignment operator  <br /></td></tr>
+<tr class="memitem:a9cbaf057b5d1353bd5efbc20fcb7a848" id="r_a9cbaf057b5d1353bd5efbc20fcb7a848"><td class="memItemLeft"><a class="el" href="#aa04de3183ac910d1e8f4ab7b03b82d7d">point</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a9cbaf057b5d1353bd5efbc20fcb7a848">operator=</a> (const <a class="el" href="#aa04de3183ac910d1e8f4ab7b03b82d7d">point</a> &amp;rhs)=default</td></tr>
+<tr class="memdesc:a9cbaf057b5d1353bd5efbc20fcb7a848"><td class="mdescLeft">&#160;</td><td class="mdescRight">assignment operator  <br /></td></tr>
 <tr class="memitem:a573d50c429ca87c6d5b291f52b704823" id="r_a573d50c429ca87c6d5b291f52b704823"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a573d50c429ca87c6d5b291f52b704823">operator=</a> (const __m128 &amp;rhs)</td></tr>
 <tr class="memdesc:a573d50c429ca87c6d5b291f52b704823"><td class="mdescLeft">&#160;</td><td class="mdescRight">assign an vmVector4  <br /></td></tr>
 <tr class="memitem:a4d6be6c379bc5bf3499ae532328ca1b8" id="r_a4d6be6c379bc5bf3499ae532328ca1b8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4d6be6c379bc5bf3499ae532328ca1b8">operator+=</a> (const <a class="el" href="struct_math_1_1vector.html">vector</a> &amp;rhs)</td></tr>
@@ -242,19 +242,27 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a2ce870be633b574a69dddb123ea8d283" name="a2ce870be633b574a69dddb123ea8d283"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2ce870be633b574a69dddb123ea8d283">&#9670;&#160;</a></span>point() <span class="overload">[4/7]</span></h2>
+<a id="a6aa7c50538edfa891b12a099a23b9560" name="a6aa7c50538edfa891b12a099a23b9560"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6aa7c50538edfa891b12a099a23b9560">&#9670;&#160;</a></span>point() <span class="overload">[4/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">__forceinline Math::point::point </td>
+          <td class="memname">Math::point::point </td>
           <td>(</td>
           <td class="paramtype">const point &amp;</td>          <td class="paramname"><span class="paramname"><em>rhs</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>copy constructor </p>
@@ -454,19 +462,27 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a222f359a00b888c51c9e592bf43ca8c2" name="a222f359a00b888c51c9e592bf43ca8c2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a222f359a00b888c51c9e592bf43ca8c2">&#9670;&#160;</a></span>operator=() <span class="overload">[2/2]</span></h2>
+<a id="a9cbaf057b5d1353bd5efbc20fcb7a848" name="a9cbaf057b5d1353bd5efbc20fcb7a848"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cbaf057b5d1353bd5efbc20fcb7a848">&#9670;&#160;</a></span>operator=() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">__forceinline void Math::point::operator= </td>
+          <td class="memname"><a class="el" href="#aa04de3183ac910d1e8f4ab7b03b82d7d">point</a> &amp; Math::point::operator= </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="#aa04de3183ac910d1e8f4ab7b03b82d7d">point</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rhs</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p>assignment operator </p>

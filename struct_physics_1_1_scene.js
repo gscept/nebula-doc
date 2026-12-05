@@ -8,5 +8,7 @@ var struct_physics_1_1_scene =
     [ "foundation", "struct_physics_1_1_scene.html#a04803c3f0afb3fc8aa5e690f1fbabfb0", null ],
     [ "physics", "struct_physics_1_1_scene.html#a53ab1b5d0b1dda808d5c4763df054d0f", null ],
     [ "scene", "struct_physics_1_1_scene.html#acaf6cf608fbd58ef279bebba87cdb861", null ],
+    [ "triggerEventBuffer", "struct_physics_1_1_scene.html#addf751f7b987d9328d54e24c4275652a", null ],
+    [ "triggerEventCallback", "struct_physics_1_1_scene.html#a849b8fc6270a999af2f9f3481b33da0b", null ],
     [ "updateFunction", "struct_physics_1_1_scene.html#a2cd35bc848c719179c8503f293d6f71b", null ]
 ];

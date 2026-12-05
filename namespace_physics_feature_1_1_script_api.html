@@ -141,6 +141,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a8eade431d68f0be7f4855dff39678576"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a hit into the buffer the managed side owns.  <br /></td></tr>
 <tr class="memitem:a2daa06b3fecce5629541a46b1e65a81a" id="r_a2daa06b3fecce5629541a46b1e65a81a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a2daa06b3fecce5629541a46b1e65a81a">CopyShapeCastHit</a> (const <a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;hit, PhysicsFeature::ShapeCastHit *outHit)</td></tr>
 <tr class="memdesc:a2daa06b3fecce5629541a46b1e65a81a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a shape cast hit into the buffer the managed side owns.  <br /></td></tr>
+<tr class="memitem:af75f9d439a96489fad600ec6b8d337d6" id="r_af75f9d439a96489fad600ec6b8d337d6"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#af75f9d439a96489fad600ec6b8d337d6">CopyOverlapHit</a> (const <a class="el" href="struct_physics_1_1_overlap_hit.html">Physics::OverlapHit</a> &amp;hit, PhysicsFeature::OverlapHit *outHit)</td></tr>
+<tr class="memitem:afeec6bf7cb74155d089f1e32a726a774" id="r_afeec6bf7cb74155d089f1e32a726a774"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afeec6bf7cb74155d089f1e32a726a774">CopyTriggerEvent</a> (const <a class="el" href="struct_physics_1_1_trigger_event.html">Physics::TriggerEvent</a> &amp;event, PhysicsFeature::TriggerEvent *outEvent)</td></tr>
 <tr class="memitem:ac237acdf7c73073d062b8e1b6065ccf1" id="r_ac237acdf7c73073d062b8e1b6065ccf1"><td class="memItemLeft">static <a class="el" href="struct_physics_1_1_query_filter.html">Physics::QueryFilter</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac237acdf7c73073d062b8e1b6065ccf1">ResolveFilter</a> (const PhysicsFeature::QueryFilter *filter)</td></tr>
 <tr class="memdesc:ac237acdf7c73073d062b8e1b6065ccf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The filter arrives as a pointer because a blittable managed struct passed with ref is a pointer on this side.  <br /></td></tr>
 <tr class="memitem:a7710a45d865d6eb1fd7115006bb284a0" id="r_a7710a45d865d6eb1fd7115006bb284a0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7710a45d865d6eb1fd7115006bb284a0">Physics_Raycast</a> (uint32_t scene, <a class="el" href="struct_math_1_1point.html">Math::point</a> origin, <a class="el" href="struct_math_1_1vector.html">Math::vector</a> direction, float maxDistance, PhysicsFeature::RaycastHit *outHit, const PhysicsFeature::QueryFilter *filter)</td></tr>
@@ -151,6 +153,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a9783b00db616c63012feec09268a49a2" id="r_a9783b00db616c63012feec09268a49a2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9783b00db616c63012feec09268a49a2">Physics_BoxCast</a> (uint32_t scene, <a class="el" href="struct_math_1_1point.html">Math::point</a> center, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> halfExtents, <a class="el" href="struct_math_1_1vector.html">Math::vector</a> direction, float maxDistance, PhysicsFeature::ShapeCastHit *outHit, const PhysicsFeature::QueryFilter *filter)</td></tr>
 <tr class="memitem:a5a8365442cae5a440415a234b6d285a6" id="r_a5a8365442cae5a440415a234b6d285a6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5a8365442cae5a440415a234b6d285a6">Physics_BoxCastAny</a> (uint32_t scene, <a class="el" href="struct_math_1_1point.html">Math::point</a> center, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> halfExtents, <a class="el" href="struct_math_1_1vector.html">Math::vector</a> direction, float maxDistance, PhysicsFeature::ShapeCastHit *outHit, const PhysicsFeature::QueryFilter *filter)</td></tr>
 <tr class="memdesc:a5a8365442cae5a440415a234b6d285a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The first hit found along a swept box, which is not necessarily the closest.  <br /></td></tr>
+<tr class="memitem:a5815416c7985213b59441992f175a60d" id="r_a5815416c7985213b59441992f175a60d"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a5815416c7985213b59441992f175a60d">Physics_OverlapSphere</a> (uint32_t scene, <a class="el" href="struct_math_1_1point.html">Math::point</a> center, float radius, PhysicsFeature::OverlapHit *outBuffer, uint32_t maxCount, const PhysicsFeature::QueryFilter *filter)</td></tr>
+<tr class="memitem:a618d87bdb24ced6b2b8bbe8197df6cb6" id="r_a618d87bdb24ced6b2b8bbe8197df6cb6"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a618d87bdb24ced6b2b8bbe8197df6cb6">Physics_OverlapBox</a> (uint32_t scene, <a class="el" href="struct_math_1_1point.html">Math::point</a> center, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> halfExtents, PhysicsFeature::OverlapHit *outBuffer, uint32_t maxCount, const PhysicsFeature::QueryFilter *filter)</td></tr>
+<tr class="memitem:afec94cd9ad624100d14946f9b49a358d" id="r_afec94cd9ad624100d14946f9b49a358d"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#afec94cd9ad624100d14946f9b49a358d">Physics_ReadTriggerEvents</a> (uint32_t scene, PhysicsFeature::TriggerEvent *outBuffer, uint32_t maxCount)</td></tr>
 <tr class="memitem:ab22f153378f4b5084ec6c8c1f6b8122b" id="r_ab22f153378f4b5084ec6c8c1f6b8122b"><td class="memItemLeft">static <a class="el" href="struct_physics_1_1_character_id.html">Physics::CharacterId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab22f153378f4b5084ec6c8c1f6b8122b">ResolveCharacter</a> (uint32_t characterId)</td></tr>
 <tr class="memitem:a768124f3c93ef63a561c87b7ffb3e52f" id="r_a768124f3c93ef63a561c87b7ffb3e52f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a768124f3c93ef63a561c87b7ffb3e52f">Physics_IsCharacterValid</a> (uint32_t characterId)</td></tr>
 <tr class="memitem:af78ee32671c653a1ca26b35c1a5950e2" id="r_af78ee32671c653a1ca26b35c1a5950e2"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#af78ee32671c653a1ca26b35c1a5950e2">Physics_GetCharacterFootPosition</a> (uint32_t characterId)</td></tr>
@@ -160,6 +165,10 @@ Functions</h2></td></tr>
 <tr class="memitem:af070906b55f86cdaea718bc1238bd9bf" id="r_af070906b55f86cdaea718bc1238bd9bf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af070906b55f86cdaea718bc1238bd9bf">Physics_SetCharacterPosition</a> (uint32_t characterId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> footPosition)</td></tr>
 <tr class="memdesc:af070906b55f86cdaea718bc1238bd9bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">A teleport, which is what PhysX documents this as: it does not check for collisions.  <br /></td></tr>
 <tr class="memitem:ad6eea2025784de7d23a4d3f49800e160" id="r_ad6eea2025784de7d23a4d3f49800e160"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad6eea2025784de7d23a4d3f49800e160">Physics_SetCharacterHeight</a> (uint32_t characterId, float newHeight)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a1ce1619db2c38e00fb0610efa4774bd7" id="r_a1ce1619db2c38e00fb0610efa4774bd7"><td class="memItemLeft">static const uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a1ce1619db2c38e00fb0610efa4774bd7">MaxOverlapHits</a> = 256</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a8eade431d68f0be7f4855dff39678576" name="a8eade431d68f0be7f4855dff39678576"></a>
@@ -194,6 +203,35 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="af75f9d439a96489fad600ec6b8d337d6" name="af75f9d439a96489fad600ec6b8d337d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af75f9d439a96489fad600ec6b8d337d6">&#9670;&#160;</a></span>CopyOverlapHit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::ScriptApi::CopyOverlapHit </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_overlap_hit.html">Physics::OverlapHit</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>hit</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::OverlapHit *</td>          <td class="paramname"><span class="paramname"><em>outHit</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a2daa06b3fecce5629541a46b1e65a81a" name="a2daa06b3fecce5629541a46b1e65a81a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2daa06b3fecce5629541a46b1e65a81a">&#9670;&#160;</a></span>CopyShapeCastHit()</h2>
 
@@ -222,6 +260,35 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Write a shape cast hit into the buffer the managed side owns. </p>
+
+</div>
+</div>
+<a id="afeec6bf7cb74155d089f1e32a726a774" name="afeec6bf7cb74155d089f1e32a726a774"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afeec6bf7cb74155d089f1e32a726a774">&#9670;&#160;</a></span>CopyTriggerEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::ScriptApi::CopyTriggerEvent </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_physics_1_1_trigger_event.html">Physics::TriggerEvent</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>event</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::TriggerEvent *</td>          <td class="paramname"><span class="paramname"><em>outEvent</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -614,6 +681,93 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a618d87bdb24ced6b2b8bbe8197df6cb6" name="a618d87bdb24ced6b2b8bbe8197df6cb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a618d87bdb24ced6b2b8bbe8197df6cb6">&#9670;&#160;</a></span>Physics_OverlapBox()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> uint32_t PhysicsFeature::ScriptApi::Physics_OverlapBox </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1point.html">Math::point</a></td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1quat.html">Math::quat</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a></td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::OverlapHit *</td>          <td class="paramname"><span class="paramname"><em>outBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const PhysicsFeature::QueryFilter *</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5815416c7985213b59441992f175a60d" name="a5815416c7985213b59441992f175a60d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5815416c7985213b59441992f175a60d">&#9670;&#160;</a></span>Physics_OverlapSphere()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> uint32_t PhysicsFeature::ScriptApi::Physics_OverlapSphere </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1point.html">Math::point</a></td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::OverlapHit *</td>          <td class="paramname"><span class="paramname"><em>outBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const PhysicsFeature::QueryFilter *</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a7710a45d865d6eb1fd7115006bb284a0" name="a7710a45d865d6eb1fd7115006bb284a0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7710a45d865d6eb1fd7115006bb284a0">&#9670;&#160;</a></span>Physics_Raycast()</h2>
 
@@ -649,6 +803,32 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const PhysicsFeature::QueryFilter *</td>          <td class="paramname"><span class="paramname"><em>filter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afec94cd9ad624100d14946f9b49a358d" name="afec94cd9ad624100d14946f9b49a358d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afec94cd9ad624100d14946f9b49a358d">&#9670;&#160;</a></span>Physics_ReadTriggerEvents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> uint32_t PhysicsFeature::ScriptApi::Physics_ReadTriggerEvents </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::TriggerEvent *</td>          <td class="paramname"><span class="paramname"><em>outBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>maxCount</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1012,6 +1192,29 @@ Functions</h2></td></tr>
 
 <p>The filter arrives as a pointer because a blittable managed struct passed with ref is a pointer on this side. </p>
 <p>The excluded actor is named by an id the managed side holds, so it has to be resolved against the pool before the query uses it </p>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a id="a1ce1619db2c38e00fb0610efa4774bd7" name="a1ce1619db2c38e00fb0610efa4774bd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ce1619db2c38e00fb0610efa4774bd7">&#9670;&#160;</a></span>MaxOverlapHits</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint32_t PhysicsFeature::ScriptApi::MaxOverlapHits = 256</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>

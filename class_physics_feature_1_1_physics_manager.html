@@ -148,6 +148,10 @@ Static Private Member Functions</h2></td></tr>
 <tr class="memitem:abd40a7fd637f3a729976127a07dd3221" id="r_abd40a7fd637f3a729976127a07dd3221"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#abd40a7fd637f3a729976127a07dd3221">InitPlaneCollider</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::PlaneCollider *)</td></tr>
 <tr class="memitem:a6bff2174964799f8b16003104664133e" id="r_a6bff2174964799f8b16003104664133e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6bff2174964799f8b16003104664133e">InitMeshCollider</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::MeshCollider *)</td></tr>
 <tr class="memitem:a47d353473c03b397ad948af65f53bda5" id="r_a47d353473c03b397ad948af65f53bda5"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a47d353473c03b397ad948af65f53bda5">InitHeightFieldCollider</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::HeightFieldCollider *)</td></tr>
+<tr class="memitem:a474939b5e559765a228ebd8d3a057c5a" id="r_a474939b5e559765a228ebd8d3a057c5a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a474939b5e559765a228ebd8d3a057c5a">InitTriggerVolume</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::TriggerVolume *)</td></tr>
+<tr class="memdesc:a474939b5e559765a228ebd8d3a057c5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks a collider the entity already has as a trigger.  <br /></td></tr>
+<tr class="memitem:adba194f6298be7f7b6dd2e27941a69a9" id="r_adba194f6298be7f7b6dd2e27941a69a9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#adba194f6298be7f7b6dd2e27941a69a9">OnTriggerVolumeDecay</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::TriggerVolume *)</td></tr>
+<tr class="memdesc:adba194f6298be7f7b6dd2e27941a69a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">decay callback of the trigger marker, which makes the shape stop being a trigger  <br /></td></tr>
 <tr class="memitem:ae4f75256a1851f17c506c06aef0161dc" id="r_ae4f75256a1851f17c506c06aef0161dc"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae4f75256a1851f17c506c06aef0161dc">InitCharacter</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::Character *)</td></tr>
 <tr class="memdesc:ae4f75256a1851f17c506c06aef0161dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize character component.  <br /></td></tr>
 <tr class="memitem:a4d88673802d10e9ec6dbc4720b2173ef" id="r_a4d88673802d10e9ec6dbc4720b2173ef"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4d88673802d10e9ec6dbc4720b2173ef">OnCharacterDecay</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::Character *)</td></tr>
@@ -738,6 +742,44 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a474939b5e559765a228ebd8d3a057c5a" name="a474939b5e559765a228ebd8d3a057c5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a474939b5e559765a228ebd8d3a057c5a">&#9670;&#160;</a></span>InitTriggerVolume()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::InitTriggerVolume </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::TriggerVolume *</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Marks a collider the entity already has as a trigger. </p>
+<p>A volume does not carry a shape of its own, so this only says what the shape the collider component built is. PhysX cannot make a triangle mesh or a height field a trigger, so a marker on one of those answers with an error</p>
+<dl class="section note"><dt>Note</dt><dd>The order the components arrive in does not matter. A marker which arrives before the collider names nothing, and the shape is built as a trigger when the collider arrives. </dd></dl>
+
+</div>
+</div>
 <a id="ab4e5e9b943b09e0d281e2455264f09c3" name="ab4e5e9b943b09e0d281e2455264f09c3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab4e5e9b943b09e0d281e2455264f09c3">&#9670;&#160;</a></span>IsColliderComponent()</h2>
 
@@ -1197,6 +1239,44 @@ template&lt;typename COMPONENT_TYPE&gt; </div>
 <p>A handle which owned no actor was a collider belonging to another entity, and that entity is marked so that the shapes it no longer has a component for are released. </p>
 
 <p>Reimplemented from <a class="el" href="class_game_1_1_manager.html#a64b85c09db062b4ed1c87786657d2ec5">Game::Manager</a>.</p>
+
+</div>
+</div>
+<a id="adba194f6298be7f7b6dd2e27941a69a9" name="adba194f6298be7f7b6dd2e27941a69a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adba194f6298be7f7b6dd2e27941a69a9">&#9670;&#160;</a></span>OnTriggerVolumeDecay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::OnTriggerVolumeDecay </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::TriggerVolume *</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>decay callback of the trigger marker, which makes the shape stop being a trigger </p>
+<p>A trigger marker which goes away makes the shape a simulation shape again.</p>
+<p>The collider component is still there, so the shape is not released, only rebuilt without the trigger flag. </p>
 
 </div>
 </div>

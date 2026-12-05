@@ -119,9 +119,12 @@ var searchData=
   ['trianglelistadjacency_116',['TriangleListAdjacency',['../class_core_graphics_1_1_primitive_topology.html#a1aab21ba463f8fb76b8a8b7ef51c09dba1b775d0004e0591f65c8c52128e8a1f2',1,'CoreGraphics::PrimitiveTopology']]],
   ['trianglestrip_117',['TriangleStrip',['../class_core_graphics_1_1_primitive_topology.html#a1aab21ba463f8fb76b8a8b7ef51c09dba95ba5eb014af8734de0e8366fea80092',1,'CoreGraphics::PrimitiveTopology']]],
   ['trianglestripadjacency_118',['TriangleStripAdjacency',['../class_core_graphics_1_1_primitive_topology.html#a1aab21ba463f8fb76b8a8b7ef51c09dbad86827c0ef32b65ca798edfb96c0f60e',1,'CoreGraphics::PrimitiveTopology']]],
-  ['tryingtoconnect_119',['TryingToConnect',['../namespace_multiplayer.html#a5633532d8cd8f85929332c1f82fe679aa3e9aa29a6d731687493b8b3cbe8bbc61',1,'Multiplayer']]],
-  ['tube_120',['Tube',['../class_lighting_1_1_light_context.html#a89ba4e0e100389f0bd12352823d527c8ad70188f9e47cbdf2c73e82661025bcd1',1,'Lighting::LightContext']]],
-  ['tuesday_121',['Tuesday',['../class_base_1_1_calendar_time_base.html#a4a142889ee8ae09d44542b7a36a5b73ea793ba5a4b41d7d17a38dfd96d706716d',1,'Base::CalendarTimeBase']]],
-  ['twobutton_122',['TwoButton',['../class_base_1_1_game_pad_base.html#a364b53e009f2d1eb27f011f9df99e188aa7d9916eac5b46947e205055351530d2',1,'Base::GamePadBase']]],
-  ['typecount_123',['TYPECOUNT',['../class_ti_xml_node.html#a836eded4920ab9e9ef28496f48cd95a2a8334037fb3fe05c67d6110975b38a8bf',1,'TiXmlNode']]]
+  ['triggerstatus_5fenter_119',['TriggerStatus_Enter',['../namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918da0c789b749fa906f7f7254be70d574c60',1,'Physics']]],
+  ['triggerstatus_5fexit_120',['TriggerStatus_Exit',['../namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918da3866d9065cca9f34889096c6b29d9d20',1,'Physics']]],
+  ['triggerstatus_5finvalid_121',['TriggerStatus_Invalid',['../namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918da8339f95c7f7fb70128f7362349b80b9b',1,'Physics']]],
+  ['tryingtoconnect_122',['TryingToConnect',['../namespace_multiplayer.html#a5633532d8cd8f85929332c1f82fe679aa3e9aa29a6d731687493b8b3cbe8bbc61',1,'Multiplayer']]],
+  ['tube_123',['Tube',['../class_lighting_1_1_light_context.html#a89ba4e0e100389f0bd12352823d527c8ad70188f9e47cbdf2c73e82661025bcd1',1,'Lighting::LightContext']]],
+  ['tuesday_124',['Tuesday',['../class_base_1_1_calendar_time_base.html#a4a142889ee8ae09d44542b7a36a5b73ea793ba5a4b41d7d17a38dfd96d706716d',1,'Base::CalendarTimeBase']]],
+  ['twobutton_125',['TwoButton',['../class_base_1_1_game_pad_base.html#a364b53e009f2d1eb27f011f9df99e188aa7d9916eac5b46947e205055351530d2',1,'Base::GamePadBase']]],
+  ['typecount_126',['TYPECOUNT',['../class_ti_xml_node.html#a836eded4920ab9e9ef28496f48cd95a2a8334037fb3fe05c67d6110975b38a8bf',1,'TiXmlNode']]]
 ];

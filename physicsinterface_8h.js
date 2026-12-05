@@ -17,6 +17,7 @@ var physicsinterface_8h =
     [ "Physics::Constraint", "struct_physics_1_1_constraint.html", "struct_physics_1_1_constraint" ],
     [ "Physics::Aggregate", "struct_physics_1_1_aggregate.html", "struct_physics_1_1_aggregate" ],
     [ "Physics::ContactEvent", "struct_physics_1_1_contact_event.html", "struct_physics_1_1_contact_event" ],
+    [ "Physics::TriggerEvent", "struct_physics_1_1_trigger_event.html", "struct_physics_1_1_trigger_event" ],
     [ "Physics::CharacterCreateInfo", "struct_physics_1_1_character_create_info.html", "struct_physics_1_1_character_create_info" ],
     [ "Physics::CharacterCreateInfo::CapsuleInfo", "struct_physics_1_1_character_create_info_1_1_capsule_info.html", "struct_physics_1_1_character_create_info_1_1_capsule_info" ],
     [ "Physics::CharacterCreateInfo::BoxInfo", "struct_physics_1_1_character_create_info_1_1_box_info.html", "struct_physics_1_1_character_create_info_1_1_box_info" ],
@@ -27,6 +28,7 @@ var physicsinterface_8h =
     [ "Physics::CharacterCollision", "namespace_physics.html#a069b2bc96207046ed3fc8d45f7e7a912", null ],
     [ "Physics::CharacterHitCallbackType", "namespace_physics.html#a2473d1dfc1ed953e54e46c790f190f46", null ],
     [ "Physics::EventCallbackType", "namespace_physics.html#aec146a67924686f56d93c0b669414d1d", null ],
+    [ "Physics::TriggerEventCallbackType", "namespace_physics.html#adabd905800564dc5d95020894ab7fe8b", null ],
     [ "Physics::UpdateFunctionType", "namespace_physics.html#ac4be4935a750e3efb636ec09c8724869", null ],
     [ "Physics::ActorType", "namespace_physics.html#a303c363e8dc20be9dd9232685b2e81e3", [
       [ "Physics::Static", "namespace_physics.html#a303c363e8dc20be9dd9232685b2e81e3a02e521a19b147e35cf3f7d189a5b02fc", null ],
@@ -48,6 +50,11 @@ var physicsinterface_8h =
       [ "Physics::Down", "namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1af5260d31d0a3d55a6a748b0af0fe1ff5", null ],
       [ "Physics::CharacterCollisionBitsMax", "namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1a91c47bab0930a83b7f984bd4f3117aee", null ]
     ] ],
+    [ "Physics::TriggerStatus", "namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918d", [
+      [ "Physics::TriggerStatus_Invalid", "namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918da8339f95c7f7fb70128f7362349b80b9b", null ],
+      [ "Physics::TriggerStatus_Enter", "namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918da0c789b749fa906f7f7254be70d574c60", null ],
+      [ "Physics::TriggerStatus_Exit", "namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918da3866d9065cca9f34889096c6b29d9d20", null ]
+    ] ],
     [ "Physics::CreateActorInstance", "namespace_physics.html#a8f1ea1beffae9b6cdca84f0a1ff080d4", null ],
     [ "Physics::CreateScene", "namespace_physics.html#ae73f5a76a7de9f0607733be67e604fe8", null ],
     [ "Physics::DestroyActorInstance", "namespace_physics.html#ab23ccb60b91a7e41592288f856e68ef2", null ],
@@ -62,6 +69,7 @@ var physicsinterface_8h =
     [ "Physics::SetOnSleepCallback", "namespace_physics.html#a9af299c4259dad92ae554d3a2c2a8b79", null ],
     [ "Physics::SetOnWakeCallback", "namespace_physics.html#ac9faf5b2dec3610772037a5bff6b639f", null ],
     [ "Physics::SetPhysicsMaterial", "namespace_physics.html#ae2ac4d01d9f2cd314c02e4ddabfa789f", null ],
+    [ "Physics::SetTriggerEventCallback", "namespace_physics.html#ac0943223be880323969737a3e5caee48", null ],
     [ "Physics::Setup", "namespace_physics.html#a940b47bed35103b34f9c3652b4c7c53a", null ],
     [ "Physics::ShutDown", "namespace_physics.html#a53923e58ea149e8f8e4466431ff849e5", null ],
     [ "Physics::Step", "namespace_physics.html#ad19e742e5717c4534cfe183afe7029d1", null ],
