@@ -40,6 +40,7 @@ var hierarchy =
     [ "Lighting::[struct].combineState", "struct_lighting_1_1_0fstruct_0e_8combine_state.html", null ],
     [ "Decals::[struct].decalState", "struct_decals_1_1_0fstruct_0e_8decal_state.html", null ],
     [ "PostEffects::[struct].dofState", "struct_post_effects_1_1_0fstruct_0e_8dof_state.html", null ],
+    [ "GraphicsFeature::[struct].environmentState", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html", null ],
     [ "Graphics::[struct].envState", "struct_graphics_1_1_0fstruct_0e_8env_state.html", null ],
     [ "GI::DDGIOptions::[struct].flags", "struct_g_i_1_1_d_d_g_i_options_1_1_0fstruct_0e_8flags.html", null ],
     [ "Fog::[struct].fogState", "struct_fog_1_1_0fstruct_0e_8fog_state.html", null ],
@@ -179,65 +180,65 @@ var hierarchy =
       [ "Util::TrivialArray< TYPE >", "class_util_1_1_trivial_array.html", null ]
     ] ],
     [ "Util::Array&lt; const MaterialTemplatesGPULang::Entry * &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, const MaterialTemplatesGPULang::Entry * >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, const MaterialTemplatesGPULang::Entry * >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; CoreGraphics::MeshId &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, CoreGraphics::MeshId >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, CoreGraphics::MeshId >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; CoreGraphics::PrimitiveGroup &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, CoreGraphics::PrimitiveGroup >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, CoreGraphics::PrimitiveGroup >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; float &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, float >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, float >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; IndexT &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, IndexT >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, IndexT >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; INTERFACE_TYPE &gt;", "class_util_1_1_array.html", [
       [ "Util::PinnedArray< 0xFFFF, INTERFACE_TYPE >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Materials::MaterialId &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, Materials::MaterialId >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, Materials::MaterialId >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Math::bbox &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, Math::bbox >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, Math::bbox >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Math::mat4 &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, Math::mat4 >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, Math::mat4 >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Models::ModelContext::NodeInstanceState &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, Models::ModelContext::NodeInstanceState >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, Models::ModelContext::NodeInstanceState >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Models::ModelNode * &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, Models::ModelNode * >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, Models::ModelNode * >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Models::NodeType &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, Models::NodeType >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, Models::NodeType >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; NodeInstanceFlags &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, NodeInstanceFlags >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, NodeInstanceFlags >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Threading::ThreadId &gt;", "class_util_1_1_array.html", [
       [ "Util::PinnedArray< MAX_ALLOCS, Threading::ThreadId >", "class_util_1_1_pinned_array.html", null ],
       [ "Util::PinnedArray< 0xFFFF, Threading::ThreadId >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; uint32_t &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, uint32_t >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, uint32_t >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; uint64_t &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, uint64_t >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, uint64_t >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Util::FixedArray&lt; BYTE &gt; &gt;", "class_util_1_1_array.html", [
       [ "Util::PinnedArray< 0xFFF, Util::FixedArray< BYTE > >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Util::Tuple&lt; float, float &gt; &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, Util::Tuple< float, float > >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, Util::Tuple< float, float > >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; Util::Tuple&lt; uint32_t, uint32_t &gt; &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, Util::Tuple< uint32_t, uint32_t > >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, Util::Tuple< uint32_t, uint32_t > >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::Array&lt; void * &gt;", "class_util_1_1_array.html", [
-      [ "Util::PinnedArray< 0xFFFF, void * >", "class_util_1_1_pinned_array.html", null ]
+      [ "Util::PinnedArray< MaxNodeInstances, void * >", "class_util_1_1_pinned_array.html", null ]
     ] ],
     [ "Util::ArrayAllocator&lt; TYPES &gt;", "class_util_1_1_array_allocator.html", null ],
     [ "Util::ArrayAllocator&lt; TYPES... &gt;", "class_util_1_1_array_allocator.html", [
@@ -789,6 +790,7 @@ var hierarchy =
     [ "Heap", "class_memory_1_1_heap.html", null ],
     [ "Physics::HeightFieldInput", "struct_physics_1_1_height_field_input.html", null ],
     [ "Navigation::Build::HeightFieldSource", "struct_navigation_1_1_build_1_1_height_field_source.html", null ],
+    [ "Fog::VolumetricFogContext::HeightFog", "struct_fog_1_1_volumetric_fog_context_1_1_height_fog.html", null ],
     [ "Nebula.HotReload", "class_nebula_1_1_hot_reload.html", null ],
     [ "Nebula.HotReloadManager", "class_nebula_1_1_hot_reload_manager.html", null ],
     [ "Nebula.HotReloadState", "class_nebula_1_1_hot_reload_state.html", null ],

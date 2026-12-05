@@ -116,8 +116,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_rml_ui_1
 
 <p><code>#include &lt;<a class="el" href="rmluicontext_8h_source.html">rmluicontext.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p><a class="el" href="namespace_graphics.html" title="Implements the shader server used by Vulkan.">Graphics</a> context plugin for <a class="el" href="namespace_rml_ui.html">RmlUi</a> (<a href="https://github.com/mikke89/RmlUi">https://github.com/mikke89/RmlUi</a>), an HTML/CSS style UI library and the successor of libRocket. </p>
-<p>Owns the <a class="el" href="namespace_rml_ui.html">RmlUi</a> core, a single Rml::Context the size of the main window, renders it in the <a class="el" href="namespace_static_u_i.html" title="Static UI Context.">StaticUI</a> subgraph of the default frame script and composites the result in <a class="el" href="namespace_static_u_i.html" title="Static UI Context.">StaticUI</a> To Backbuffer.</p>
+<div class="textblock"><p><a class="el" href="namespace_graphics.html" title="Implements the shader server used by Vulkan.">Graphics</a> context plugin for <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> (<a href="https://github.com/mikke89/RmlUi">https://github.com/mikke89/RmlUi</a>), an HTML/CSS style UI library and the successor of libRocket. </p>
+<p>Owns the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> core, a single Rml::Context the size of the main window, renders it in the <a class="el" href="namespace_static_u_i.html" title="Static UI Context.">StaticUI</a> subgraph of the default frame script and composites the result in <a class="el" href="namespace_static_u_i.html" title="Static UI Context.">StaticUI</a> To Backbuffer.</p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
 </div>
 <p>Inherits <a class="el" href="class_graphics_1_1_graphics_context.html">Graphics::GraphicsContext</a>.</p>
@@ -137,23 +137,23 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a37de1ab777767bb9216cc7d13d0eac67" id="r_a37de1ab777767bb9216cc7d13d0eac67"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a37de1ab777767bb9216cc7d13d0eac67">Create</a> ()</td></tr>
-<tr class="memdesc:a37de1ab777767bb9216cc7d13d0eac67"><td class="mdescLeft">&#160;</td><td class="mdescRight">create context, initializes <a class="el" href="namespace_rml_ui.html">RmlUi</a>  <br /></td></tr>
+<tr class="memdesc:a37de1ab777767bb9216cc7d13d0eac67"><td class="mdescLeft">&#160;</td><td class="mdescRight">create context, initializes <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>  <br /></td></tr>
 <tr class="memitem:a05b7c7db7d4edd44848e0bde7981bb26" id="r_a05b7c7db7d4edd44848e0bde7981bb26"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a05b7c7db7d4edd44848e0bde7981bb26">Discard</a> ()</td></tr>
-<tr class="memdesc:a05b7c7db7d4edd44848e0bde7981bb26"><td class="mdescLeft">&#160;</td><td class="mdescRight">discard context, shuts <a class="el" href="namespace_rml_ui.html">RmlUi</a> down  <br /></td></tr>
+<tr class="memdesc:a05b7c7db7d4edd44848e0bde7981bb26"><td class="mdescLeft">&#160;</td><td class="mdescRight">discard context, shuts <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> down  <br /></td></tr>
 <tr class="memitem:aac384ab55de9578a4b532489d92dd11d" id="r_aac384ab55de9578a4b532489d92dd11d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aac384ab55de9578a4b532489d92dd11d">FrameUpdate</a> (const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
-<tr class="memdesc:aac384ab55de9578a4b532489d92dd11d"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the <a class="el" href="namespace_rml_ui.html">RmlUi</a> context, call before logic each frame  <br /></td></tr>
+<tr class="memdesc:aac384ab55de9578a4b532489d92dd11d"><td class="mdescLeft">&#160;</td><td class="mdescRight">update the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> context, call before logic each frame  <br /></td></tr>
 <tr class="memitem:a5d5bb29d6d8ac9f066eea2aa1c45d4a7" id="r_a5d5bb29d6d8ac9f066eea2aa1c45d4a7"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a5d5bb29d6d8ac9f066eea2aa1c45d4a7">LoadFontFace</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;path, bool fallback=false)</td></tr>
 <tr class="memdesc:a5d5bb29d6d8ac9f066eea2aa1c45d4a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">load a font face (ttf, otf...), fallback faces are used for glyphs missing from other faces  <br /></td></tr>
 <tr class="memitem:aac6077cbf858b89f5eac32f317c5d737" id="r_aac6077cbf858b89f5eac32f317c5d737"><td class="memItemLeft">static Rml::ElementDocument *&#160;</td><td class="memItemRight"><a class="el" href="#aac6077cbf858b89f5eac32f317c5d737">LoadDocument</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;path)</td></tr>
 <tr class="memdesc:aac6077cbf858b89f5eac32f317c5d737"><td class="mdescLeft">&#160;</td><td class="mdescRight">load a document (rml) into the context, it is hidden until Show() is called on it  <br /></td></tr>
 <tr class="memitem:a0c0339997e3501cf6963f2db09005815" id="r_a0c0339997e3501cf6963f2db09005815"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a0c0339997e3501cf6963f2db09005815">CloseDocument</a> (Rml::ElementDocument *document)</td></tr>
-<tr class="memdesc:a0c0339997e3501cf6963f2db09005815"><td class="mdescLeft">&#160;</td><td class="mdescRight">close a document, does nothing once the context is discarded (<a class="el" href="namespace_rml_ui.html">RmlUi</a> has destroyed all documents then)  <br /></td></tr>
+<tr class="memdesc:a0c0339997e3501cf6963f2db09005815"><td class="mdescLeft">&#160;</td><td class="mdescRight">close a document, does nothing once the context is discarded (<a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> has destroyed all documents then)  <br /></td></tr>
 <tr class="memitem:ad52bcd06ae55813b2effced24ae6dec2" id="r_ad52bcd06ae55813b2effced24ae6dec2"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ad52bcd06ae55813b2effced24ae6dec2">IsActive</a> ()</td></tr>
-<tr class="memdesc:ad52bcd06ae55813b2effced24ae6dec2"><td class="mdescLeft">&#160;</td><td class="mdescRight">check if <a class="el" href="namespace_rml_ui.html">RmlUi</a> is running, it is shut down before features attached after GraphicsFeatureUnit deactivate  <br /></td></tr>
+<tr class="memdesc:ad52bcd06ae55813b2effced24ae6dec2"><td class="mdescLeft">&#160;</td><td class="mdescRight">check if <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> is running, it is shut down before features attached after GraphicsFeatureUnit deactivate  <br /></td></tr>
 <tr class="memitem:a08301c625e1ac71bf2d9ab469f55f222" id="r_a08301c625e1ac71bf2d9ab469f55f222"><td class="memItemLeft">static Rml::Context *&#160;</td><td class="memItemRight"><a class="el" href="#a08301c625e1ac71bf2d9ab469f55f222">GetContext</a> ()</td></tr>
-<tr class="memdesc:a08301c625e1ac71bf2d9ab469f55f222"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the <a class="el" href="namespace_rml_ui.html">RmlUi</a> context, for data models, events and direct element access  <br /></td></tr>
+<tr class="memdesc:a08301c625e1ac71bf2d9ab469f55f222"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> context, for data models, events and direct element access  <br /></td></tr>
 <tr class="memitem:a57b657b3871e16716412ed70c88f454a" id="r_a57b657b3871e16716412ed70c88f454a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a57b657b3871e16716412ed70c88f454a">SetDebuggerVisible</a> (bool visible)</td></tr>
-<tr class="memdesc:a57b657b3871e16716412ed70c88f454a"><td class="mdescLeft">&#160;</td><td class="mdescRight">show or hide the <a class="el" href="namespace_rml_ui.html">RmlUi</a> visual debugger  <br /></td></tr>
+<tr class="memdesc:a57b657b3871e16716412ed70c88f454a"><td class="mdescLeft">&#160;</td><td class="mdescRight">show or hide the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> visual debugger  <br /></td></tr>
 <tr class="memitem:a0ea6b4e48037af13875f55c0bd553fd7" id="r_a0ea6b4e48037af13875f55c0bd553fd7"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a0ea6b4e48037af13875f55c0bd553fd7">IsDebuggerVisible</a> ()</td></tr>
 <tr class="memdesc:a0ea6b4e48037af13875f55c0bd553fd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">check if the debugger is visible  <br /></td></tr>
 <tr class="memitem:af5e867ab8eb7b0d5efc98e8628c3576e" id="r_af5e867ab8eb7b0d5efc98e8628c3576e"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#af5e867ab8eb7b0d5efc98e8628c3576e">ProcessInput</a> (const <a class="el" href="class_input_1_1_input_event.html">Input::InputEvent</a> &amp;inputEvent)</td></tr>
@@ -276,7 +276,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>close a document, does nothing once the context is discarded (<a class="el" href="namespace_rml_ui.html">RmlUi</a> has destroyed all documents then) </p>
+<p>close a document, does nothing once the context is discarded (<a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> has destroyed all documents then) </p>
 
 </div>
 </div>
@@ -303,7 +303,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>create context, initializes <a class="el" href="namespace_rml_ui.html">RmlUi</a> </p>
+<p>create context, initializes <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> </p>
 
 </div>
 </div>
@@ -330,7 +330,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>discard context, shuts <a class="el" href="namespace_rml_ui.html">RmlUi</a> down </p>
+<p>discard context, shuts <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> down </p>
 
 </div>
 </div>
@@ -357,7 +357,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>update the <a class="el" href="namespace_rml_ui.html">RmlUi</a> context, call before logic each frame </p>
+<p>update the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> context, call before logic each frame </p>
 
 </div>
 </div>
@@ -384,7 +384,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>get the <a class="el" href="namespace_rml_ui.html">RmlUi</a> context, for data models, events and direct element access </p>
+<p>get the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> context, for data models, events and direct element access </p>
 
 </div>
 </div>
@@ -411,7 +411,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>check if <a class="el" href="namespace_rml_ui.html">RmlUi</a> is running, it is shut down before features attached after GraphicsFeatureUnit deactivate </p>
+<p>check if <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> is running, it is shut down before features attached after GraphicsFeatureUnit deactivate </p>
 
 </div>
 </div>
@@ -591,7 +591,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>forward an input event, returns true if the UI consumed it </p>
-<p><a class="el" href="namespace_rml_ui.html">RmlUi</a>'s Process* calls return true when the event was NOT consumed. </p>
+<p><a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>'s Process* calls return true when the event was NOT consumed. </p>
 
 </div>
 </div>
@@ -659,7 +659,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>show or hide the <a class="el" href="namespace_rml_ui.html">RmlUi</a> visual debugger </p>
+<p>show or hide the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> visual debugger </p>
 
 </div>
 </div>

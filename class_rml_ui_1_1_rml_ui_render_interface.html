@@ -116,9 +116,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_rml_ui_1
 
 <p><code>#include &lt;<a class="el" href="rmluirenderinterface_8h_source.html">rmluirenderinterface.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Implements the <a class="el" href="namespace_rml_ui.html">RmlUi</a> render interface on top of <a class="el" href="namespace_core_graphics.html" title="Acceleration structures are used to enable ray tracing on the GPU by dividing the scene into a BVH.">CoreGraphics</a>, modelled on <a class="el" href="namespace_rml_ui.html">RmlUi</a>'s GL3 reference renderer. </p>
-<p><a class="el" href="namespace_rml_ui.html">RmlUi</a> renders into its own offscreen targets in the <a class="el" href="namespace_static_u_i.html" title="Static UI Context.">StaticUI</a> subgraph, outside of any frame script pass, so the renderer can switch targets for layers and filters. Every target shares one stencil buffer, which holds the clip masks. The result is composited onto the color buffer in the <a class="el" href="namespace_static_u_i.html" title="Static UI Context.">StaticUI</a> To Backbuffer subgraph (Present).</p>
-<p>The targets are unorm RGBA8 and all blending happens with premultiplied alpha in sRGB space, which is what <a class="el" href="namespace_rml_ui.html">RmlUi</a>'s reference renderers do. Present converts to linear for the sRGB color buffer.</p>
+<div class="textblock"><p>Implements the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> render interface on top of <a class="el" href="namespace_core_graphics.html" title="Acceleration structures are used to enable ray tracing on the GPU by dividing the scene into a BVH.">CoreGraphics</a>, modelled on <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>'s GL3 reference renderer. </p>
+<p><a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> renders into its own offscreen targets in the <a class="el" href="namespace_static_u_i.html" title="Static UI Context.">StaticUI</a> subgraph, outside of any frame script pass, so the renderer can switch targets for layers and filters. Every target shares one stencil buffer, which holds the clip masks. The result is composited onto the color buffer in the <a class="el" href="namespace_static_u_i.html" title="Static UI Context.">StaticUI</a> To Backbuffer subgraph (Present).</p>
+<p>The targets are unorm RGBA8 and all blending happens with premultiplied alpha in sRGB space, which is what <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>'s reference renderers do. Present converts to linear for the sRGB color buffer.</p>
 <p>Supported: geometry, textures, scissor, transforms, clip masks, layers, filters (opacity, blur, drop-shadow, color matrices, mask-image), gradient shaders and render-to-texture (box-shadow).</p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
 </div>
@@ -157,23 +157,23 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac9fe2b43871b046fe55466d1da2094e0" id="r_ac9fe2b43871b046fe55466d1da2094e0"><td class="memItemLeft">Rml::TextureHandle&#160;</td><td class="memItemRight"><a class="el" href="#ac9fe2b43871b046fe55466d1da2094e0">LoadTexture</a> (Rml::Vector2i &amp;textureDimensions, const Rml::String &amp;source) override</td></tr>
 <tr class="memdesc:ac9fe2b43871b046fe55466d1da2094e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sources containing a URN of type tex (folder:file:tex) go through the resource server, anything else is read as an image file (png, tga, jpg...).  <br /></td></tr>
 <tr class="memitem:a38ca6bb21ef42ea6527434b27dbfe8f4" id="r_a38ca6bb21ef42ea6527434b27dbfe8f4"><td class="memItemLeft">Rml::TextureHandle&#160;</td><td class="memItemRight"><a class="el" href="#a38ca6bb21ef42ea6527434b27dbfe8f4">GenerateTexture</a> (Rml::Span&lt; const Rml::byte &gt; source, Rml::Vector2i sourceDimensions) override</td></tr>
-<tr class="memdesc:a38ca6bb21ef42ea6527434b27dbfe8f4"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_rml_ui.html">RmlUi</a> hands over premultiplied RGBA8 (font atlases, gradients...), which is what the renderer works with.  <br /></td></tr>
+<tr class="memdesc:a38ca6bb21ef42ea6527434b27dbfe8f4"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> hands over premultiplied RGBA8 (font atlases, gradients...), which is what the renderer works with.  <br /></td></tr>
 <tr class="memitem:adfd172e5d94b5c24df672fb81c4415cb" id="r_adfd172e5d94b5c24df672fb81c4415cb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adfd172e5d94b5c24df672fb81c4415cb">ReleaseTexture</a> (Rml::TextureHandle texture) override</td></tr>
 <tr class="memitem:a903fb54df663b424fa5c55fac43e4ca4" id="r_a903fb54df663b424fa5c55fac43e4ca4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a903fb54df663b424fa5c55fac43e4ca4">EnableScissorRegion</a> (bool enable) override</td></tr>
 <tr class="memitem:a16c1c475b1e07862a0d7e529e375ccb5" id="r_a16c1c475b1e07862a0d7e529e375ccb5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a16c1c475b1e07862a0d7e529e375ccb5">SetScissorRegion</a> (Rml::Rectanglei region) override</td></tr>
 <tr class="memitem:ac772f88cee5e34a89e5126d32b8ea869" id="r_ac772f88cee5e34a89e5126d32b8ea869"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac772f88cee5e34a89e5126d32b8ea869">EnableClipMask</a> (bool enable) override</td></tr>
 <tr class="memitem:a6563f8edb0f08c1941f219a759a15f8a" id="r_a6563f8edb0f08c1941f219a759a15f8a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6563f8edb0f08c1941f219a759a15f8a">RenderToClipMask</a> (Rml::ClipMaskOperation operation, Rml::CompiledGeometryHandle geometry, Rml::Vector2f translation) override</td></tr>
-<tr class="memdesc:a6563f8edb0f08c1941f219a759a15f8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same scheme as <a class="el" href="namespace_rml_ui.html">RmlUi</a>'s GL3 renderer: Set clears the stencil and writes 1, SetInverse clears to 1 and writes 0, Intersect increments.  <br /></td></tr>
+<tr class="memdesc:a6563f8edb0f08c1941f219a759a15f8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same scheme as <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>'s GL3 renderer: Set clears the stencil and writes 1, SetInverse clears to 1 and writes 0, Intersect increments.  <br /></td></tr>
 <tr class="memitem:a0a2074131afba57bd0687de4ba8a1346" id="r_a0a2074131afba57bd0687de4ba8a1346"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0a2074131afba57bd0687de4ba8a1346">SetTransform</a> (const Rml::Matrix4f *transform) override</td></tr>
-<tr class="memdesc:a0a2074131afba57bd0687de4ba8a1346"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_rml_ui.html">RmlUi</a> matrices are column major with translation in elements 12-14, which is the memory layout of <a class="el" href="struct_math_1_1mat4.html" title="A 4x4 single point precision float matrix.">Math::mat4</a>.  <br /></td></tr>
+<tr class="memdesc:a0a2074131afba57bd0687de4ba8a1346"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> matrices are column major with translation in elements 12-14, which is the memory layout of <a class="el" href="struct_math_1_1mat4.html" title="A 4x4 single point precision float matrix.">Math::mat4</a>.  <br /></td></tr>
 <tr class="memitem:a5696f78d3597d547e02da5854bb8fa0d" id="r_a5696f78d3597d547e02da5854bb8fa0d"><td class="memItemLeft">Rml::LayerHandle&#160;</td><td class="memItemRight"><a class="el" href="#a5696f78d3597d547e02da5854bb8fa0d">PushLayer</a> () override</td></tr>
 <tr class="memitem:a1535c4400626f699d81d62c924bf76e1" id="r_a1535c4400626f699d81d62c924bf76e1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1535c4400626f699d81d62c924bf76e1">CompositeLayers</a> (Rml::LayerHandle source, Rml::LayerHandle destination, Rml::BlendMode blendMode, Rml::Span&lt; const Rml::CompiledFilterHandle &gt; filters) override</td></tr>
 <tr class="memitem:af901b5a9419d24d5a83807484c427eba" id="r_af901b5a9419d24d5a83807484c427eba"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af901b5a9419d24d5a83807484c427eba">PopLayer</a> () override</td></tr>
 <tr class="memitem:a92e1321ba159dc418875821799975a69" id="r_a92e1321ba159dc418875821799975a69"><td class="memItemLeft">Rml::TextureHandle&#160;</td><td class="memItemRight"><a class="el" href="#a92e1321ba159dc418875821799975a69">SaveLayerAsTexture</a> () override</td></tr>
-<tr class="memdesc:a92e1321ba159dc418875821799975a69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the scissor region of the top layer into a new texture, used by <a class="el" href="namespace_rml_ui.html">RmlUi</a> for box-shadow.  <br /></td></tr>
+<tr class="memdesc:a92e1321ba159dc418875821799975a69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies the scissor region of the top layer into a new texture, used by <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> for box-shadow.  <br /></td></tr>
 <tr class="memitem:adc1aec0165c1773cdfd73a30aaa5a9a4" id="r_adc1aec0165c1773cdfd73a30aaa5a9a4"><td class="memItemLeft">Rml::CompiledFilterHandle&#160;</td><td class="memItemRight"><a class="el" href="#adc1aec0165c1773cdfd73a30aaa5a9a4">SaveLayerAsMaskImage</a> () override</td></tr>
 <tr class="memitem:a981e62357718ed30117385d27bf3e985" id="r_a981e62357718ed30117385d27bf3e985"><td class="memItemLeft">Rml::CompiledFilterHandle&#160;</td><td class="memItemRight"><a class="el" href="#a981e62357718ed30117385d27bf3e985">CompileFilter</a> (const Rml::String &amp;name, const Rml::Dictionary &amp;parameters) override</td></tr>
-<tr class="memdesc:a981e62357718ed30117385d27bf3e985"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filter parameters as in <a class="el" href="namespace_rml_ui.html">RmlUi</a>'s GL3 renderer.  <br /></td></tr>
+<tr class="memdesc:a981e62357718ed30117385d27bf3e985"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filter parameters as in <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>'s GL3 renderer.  <br /></td></tr>
 <tr class="memitem:a70e70578322f1a72d8548e614b76db20" id="r_a70e70578322f1a72d8548e614b76db20"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a70e70578322f1a72d8548e614b76db20">ReleaseFilter</a> (Rml::CompiledFilterHandle filter) override</td></tr>
 <tr class="memitem:a88972fe493f3943c339c2d73e523f55c" id="r_a88972fe493f3943c339c2d73e523f55c"><td class="memItemLeft">Rml::CompiledShaderHandle&#160;</td><td class="memItemRight"><a class="el" href="#a88972fe493f3943c339c2d73e523f55c">CompileShader</a> (const Rml::String &amp;name, const Rml::Dictionary &amp;parameters) override</td></tr>
 <tr class="memdesc:a88972fe493f3943c339c2d73e523f55c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Linear, radial and conic gradients (repeating or not).  <br /></td></tr>
@@ -505,7 +505,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Filter parameters as in <a class="el" href="namespace_rml_ui.html">RmlUi</a>'s GL3 renderer. </p>
+<p>Filter parameters as in <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>'s GL3 renderer. </p>
 
 </div>
 </div>
@@ -1080,7 +1080,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p><a class="el" href="namespace_rml_ui.html">RmlUi</a> hands over premultiplied RGBA8 (font atlases, gradients...), which is what the renderer works with. </p>
+<p><a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> hands over premultiplied RGBA8 (font atlases, gradients...), which is what the renderer works with. </p>
 
 </div>
 </div>
@@ -1353,7 +1353,7 @@ Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>gaussian blur, sourceDestination keeps the result </p>
-<p>Port of <a class="el" href="namespace_rml_ui.html">RmlUi</a>'s GL3 blur: downscale by halving for large sigmas, then a separable gaussian, then upscale back into the window. </p>
+<p>Port of <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>'s GL3 blur: downscale by halving for large sigmas, then a separable gaussian, then upscale back into the window. </p>
 
 </div>
 </div>
@@ -1462,7 +1462,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Same scheme as <a class="el" href="namespace_rml_ui.html">RmlUi</a>'s GL3 renderer: Set clears the stencil and writes 1, SetInverse clears to 1 and writes 0, Intersect increments. </p>
+<p>Same scheme as <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>'s GL3 renderer: Set clears the stencil and writes 1, SetInverse clears to 1 and writes 0, Intersect increments. </p>
 <p>Draws then test for equality with stencilTestValue. </p>
 
 </div>
@@ -1515,7 +1515,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Copies the scissor region of the top layer into a new texture, used by <a class="el" href="namespace_rml_ui.html">RmlUi</a> for box-shadow. </p>
+<p>Copies the scissor region of the top layer into a new texture, used by <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> for box-shadow. </p>
 
 </div>
 </div>
@@ -1594,7 +1594,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p><a class="el" href="namespace_rml_ui.html">RmlUi</a> matrices are column major with translation in elements 12-14, which is the memory layout of <a class="el" href="struct_math_1_1mat4.html" title="A 4x4 single point precision float matrix.">Math::mat4</a>. </p>
+<p><a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> matrices are column major with translation in elements 12-14, which is the memory layout of <a class="el" href="struct_math_1_1mat4.html" title="A 4x4 single point precision float matrix.">Math::mat4</a>. </p>
 
 </div>
 </div>

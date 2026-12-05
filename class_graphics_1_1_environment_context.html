@@ -143,6 +143,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:afbace756e3ffc00c03c63b9386498854"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> intensity of bloom effect.  <br /></td></tr>
 <tr class="memitem:af1306ca9d615427092d4a9a0efd4ddcf" id="r_af1306ca9d615427092d4a9a0efd4ddcf"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#af1306ca9d615427092d4a9a0efd4ddcf">GetBloomIntensity</a> ()</td></tr>
 <tr class="memdesc:af1306ca9d615427092d4a9a0efd4ddcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">current bloom intensity  <br /></td></tr>
+<tr class="memitem:a5c158e397d0855eac22c69e1c7b80919" id="r_a5c158e397d0855eac22c69e1c7b80919"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a5c158e397d0855eac22c69e1c7b80919">SetSkyLight</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;scale)</td></tr>
+<tr class="memdesc:a5c158e397d0855eac22c69e1c7b80919"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the scale of the ambient light and reflections from the sky, there are none by default  <br /></td></tr>
+<tr class="memitem:a4bb5ae1190798d6cd7759958d2ae9050" id="r_a4bb5ae1190798d6cd7759958d2ae9050"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4bb5ae1190798d6cd7759958d2ae9050">GetSkyLight</a> ()</td></tr>
+<tr class="memdesc:a4bb5ae1190798d6cd7759958d2ae9050"><td class="mdescLeft">&#160;</td><td class="mdescRight">current scale of the ambient light  <br /></td></tr>
 <tr class="memitem:a5c5f0ed64012b881e5162e604b7c6d0e" id="r_a5c5f0ed64012b881e5162e604b7c6d0e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a5c5f0ed64012b881e5162e604b7c6d0e">SetMaxLuminance</a> (const float maxLuminance)</td></tr>
 <tr class="memdesc:a5c5f0ed64012b881e5162e604b7c6d0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the maximum allowed luminance by the eye adaptation  <br /></td></tr>
 <tr class="memitem:a20c9b3d0f13fa03b0f29dd82326beb26" id="r_a20c9b3d0f13fa03b0f29dd82326beb26"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a20c9b3d0f13fa03b0f29dd82326beb26">SetNumEnvironmentMips</a> (const int mips)</td></tr>
@@ -269,6 +273,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>current bloom intensity </p>
+
+</div>
+</div>
+<a id="a4bb5ae1190798d6cd7759958d2ae9050" name="a4bb5ae1190798d6cd7759958d2ae9050"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bb5ae1190798d6cd7759958d2ae9050">&#9670;&#160;</a></span>GetSkyLight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> Graphics::EnvironmentContext::GetSkyLight </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>current scale of the ambient light </p>
 
 </div>
 </div>
@@ -516,6 +547,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> new material for the skybox. </p>
+
+</div>
+</div>
+<a id="a5c158e397d0855eac22c69e1c7b80919" name="a5c158e397d0855eac22c69e1c7b80919"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c158e397d0855eac22c69e1c7b80919">&#9670;&#160;</a></span>SetSkyLight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Graphics::EnvironmentContext::SetSkyLight </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>scale</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the scale of the ambient light and reflections from the sky, there are none by default </p>
 
 </div>
 </div>

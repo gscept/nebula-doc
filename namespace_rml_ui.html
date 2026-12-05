@@ -113,7 +113,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_rml_
   <div class="headertitle"><div class="title">RmlUi Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p><a class="el" href="rmluiapi_8h.html">rmlui/nsharp/rmluiapi.h</a> </p>
+<p>The <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> addon as a C boundary for the managed runtime (nsharp). The C# side is <a class="el" href="namespace_nebula_1_1_ui.html">Nebula.Ui</a> in the NebulaUi assembly.</p>
+<p>Documents and elements cross the boundary as 64 bit handles: a slot index and a generation. A handle to an element <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> has destroyed reads as invalid instead of pointing at freed memory, so a script can hold on to an element across frames. Check it with RmlUiElementIsValid, every other call asserts on a destroyed element.</p>
+<p>Strings go in as UTF-8. Functions that return a string write it into a caller buffer and return the length it needs without the terminator, so the caller can retry with a larger buffer.</p>
+<p><a class="el" href="class_threading_1_1_event.html">Event</a> listeners and data events call back into managed code through a function pointer and an opaque user value (a GCHandle on the managed side). The release callback is called once <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> drops the listener, which is when the managed side frees its handle.</p>
+<p>(C) 2026 Individual contributors, see AUTHORS file </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:Api" id="r_Api"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html">Api</a></td></tr>
@@ -122,15 +129,15 @@ Namespaces</h2></td></tr>
 Classes</h2></td></tr>
 <tr class="memitem:ComponentBinding" id="r_ComponentBinding"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_rml_ui_1_1_component_binding.html">ComponentBinding</a></td></tr>
 <tr class="memitem:RmlUiContext" id="r_RmlUiContext"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_rml_ui_1_1_rml_ui_context.html">RmlUiContext</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_graphics.html" title="Implements the shader server used by Vulkan.">Graphics</a> context plugin for <a class="el" href="namespace_rml_ui.html">RmlUi</a> (<a href="https://github.com/mikke89/RmlUi">https://github.com/mikke89/RmlUi</a>), an HTML/CSS style UI library and the successor of libRocket.  <a href="class_rml_ui_1_1_rml_ui_context.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_graphics.html" title="Implements the shader server used by Vulkan.">Graphics</a> context plugin for <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> (<a href="https://github.com/mikke89/RmlUi">https://github.com/mikke89/RmlUi</a>), an HTML/CSS style UI library and the successor of libRocket.  <a href="class_rml_ui_1_1_rml_ui_context.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RmlUiFileInterface" id="r_RmlUiFileInterface"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_rml_ui_1_1_rml_ui_file_interface.html">RmlUiFileInterface</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Routes <a class="el" href="namespace_rml_ui.html">RmlUi</a> file access through the nebula <a class="el" href="class_i_o_1_1_io_server.html" title="The central server object of the IO subsystem offers the following services:">IoServer</a>, so assigns and archives work in documents, style sheets and fonts.  <a href="class_rml_ui_1_1_rml_ui_file_interface.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Routes <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> file access through the nebula <a class="el" href="class_i_o_1_1_io_server.html" title="The central server object of the IO subsystem offers the following services:">IoServer</a>, so assigns and archives work in documents, style sheets and fonts.  <a href="class_rml_ui_1_1_rml_ui_file_interface.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RmlUiInputHandler" id="r_RmlUiInputHandler"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_rml_ui_1_1_rml_ui_input_handler.html">RmlUiInputHandler</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forwards nebula input events to the <a class="el" href="namespace_rml_ui.html">RmlUi</a> context.  <a href="class_rml_ui_1_1_rml_ui_input_handler.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forwards nebula input events to the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> context.  <a href="class_rml_ui_1_1_rml_ui_input_handler.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RmlUiRenderInterface" id="r_RmlUiRenderInterface"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_rml_ui_1_1_rml_ui_render_interface.html">RmlUiRenderInterface</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implements the <a class="el" href="namespace_rml_ui.html">RmlUi</a> render interface on top of <a class="el" href="namespace_core_graphics.html" title="Acceleration structures are used to enable ray tracing on the GPU by dividing the scene into a BVH.">CoreGraphics</a>, modelled on <a class="el" href="namespace_rml_ui.html">RmlUi</a>'s GL3 reference renderer.  <a href="class_rml_ui_1_1_rml_ui_render_interface.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implements the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> render interface on top of <a class="el" href="namespace_core_graphics.html" title="Acceleration structures are used to enable ray tracing on the GPU by dividing the scene into a BVH.">CoreGraphics</a>, modelled on <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>'s GL3 reference renderer.  <a href="class_rml_ui_1_1_rml_ui_render_interface.html#details">More...</a><br /></td></tr>
 <tr class="memitem:RmlUiSystemInterface" id="r_RmlUiSystemInterface"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_rml_ui_1_1_rml_ui_system_interface.html">RmlUiSystemInterface</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Time, logging, clipboard and path handling for <a class="el" href="namespace_rml_ui.html">RmlUi</a>.  <a href="class_rml_ui_1_1_rml_ui_system_interface.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Time, logging, clipboard and path handling for <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a>.  <a href="class_rml_ui_1_1_rml_ui_system_interface.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -146,7 +153,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a5cb24e7a3cdd4d458aee539da6631362" id="r_a5cb24e7a3cdd4d458aee539da6631362"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5cb24e7a3cdd4d458aee539da6631362">UpdateComponentBindings</a> ()</td></tr>
 <tr class="memdesc:a5cb24e7a3cdd4d458aee539da6631362"><td class="mdescLeft">&#160;</td><td class="mdescRight">mark all bound variables dirty, called every frame by <a class="el" href="class_rml_ui_1_1_rml_ui_context.html" title="Graphics context plugin for RmlUi (https://github.com/mikke89/RmlUi), an HTML/CSS style UI library an...">RmlUiContext</a>  <br /></td></tr>
 <tr class="memitem:a81aabab5a5929fb353df7b9fa68d70e8" id="r_a81aabab5a5929fb353df7b9fa68d70e8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a81aabab5a5929fb353df7b9fa68d70e8">DiscardComponentBindings</a> ()</td></tr>
-<tr class="memdesc:a81aabab5a5929fb353df7b9fa68d70e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">release all bindings and type definitions, called when <a class="el" href="namespace_rml_ui.html">RmlUi</a> shuts down  <br /></td></tr>
+<tr class="memdesc:a81aabab5a5929fb353df7b9fa68d70e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">release all bindings and type definitions, called when <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> shuts down  <br /></td></tr>
 <tr class="memitem:a895a421402835d7da49f7fda4f35eab6" id="r_a895a421402835d7da49f7fda4f35eab6"><td class="memTemplParams" colspan="2">template&lt;typename COMPONENT&gt; </td></tr>
 <tr class="memitem:a895a421402835d7da49f7fda4f35eab6 template"><td class="memItemLeft"><a class="el" href="struct_rml_ui_1_1_component_binding.html">ComponentBinding</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a895a421402835d7da49f7fda4f35eab6">BindComponent</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;model, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;name, <a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
 <tr class="memdesc:a895a421402835d7da49f7fda4f35eab6"><td class="mdescLeft">&#160;</td><td class="mdescRight">bind a component of an entity as variable 'name' of an existing data model  <br /></td></tr>
@@ -292,7 +299,7 @@ template&lt;typename COMPONENT&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>release all bindings and type definitions, called when <a class="el" href="namespace_rml_ui.html">RmlUi</a> shuts down </p>
+<p>release all bindings and type definitions, called when <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> shuts down </p>
 
 </div>
 </div>

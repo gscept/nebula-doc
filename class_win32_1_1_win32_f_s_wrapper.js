@@ -1,6 +1,7 @@
 var class_win32_1_1_win32_f_s_wrapper =
 [
     [ "Handle", "class_win32_1_1_win32_f_s_wrapper.html#a65745e2470667ae925c19cba1d1b4e15", null ],
+    [ "CatchMappedFileFaults", "class_win32_1_1_win32_f_s_wrapper.html#afb19208f9ce833aa72aaec3e072bcc13", null ],
     [ "CloseFile", "class_win32_1_1_win32_f_s_wrapper.html#ae180463d0a8670ebd3297384e420517a", null ],
     [ "ConvertToWidePath", "class_win32_1_1_win32_f_s_wrapper.html#a59e3ed91591ec2aedceaf0ebc55255ea", null ],
     [ "CreateDirectory", "class_win32_1_1_win32_f_s_wrapper.html#ab49a54deb7027b48d6529a139093d216", null ],
@@ -19,6 +20,7 @@ var class_win32_1_1_win32_f_s_wrapper =
     [ "GetFileWriteTime", "class_win32_1_1_win32_f_s_wrapper.html#a502b72456e1ec67396a61bb2b2323a03", null ],
     [ "GetHomeDirectory", "class_win32_1_1_win32_f_s_wrapper.html#ad488bbc2e0113d94728153df00e416ba", null ],
     [ "GetIOInfo", "class_win32_1_1_win32_f_s_wrapper.html#ab20b694481e2d31c48d9e1498c24ae51", null ],
+    [ "GetMappedFileFaults", "class_win32_1_1_win32_f_s_wrapper.html#af52d385e6321a47f5320728cfe8d361c", null ],
     [ "GetProgramsDirectory", "class_win32_1_1_win32_f_s_wrapper.html#a64792329705feb9ef3ac9203d8d56300", null ],
     [ "GetTempDirectory", "class_win32_1_1_win32_f_s_wrapper.html#aedef67e29dc3e149ee6898df2dfe519d", null ],
     [ "GetUserDirectory", "class_win32_1_1_win32_f_s_wrapper.html#a9199235528dfa37c66d23e6906fe9078", null ],
@@ -27,7 +29,7 @@ var class_win32_1_1_win32_f_s_wrapper =
     [ "IsReadOnly", "class_win32_1_1_win32_f_s_wrapper.html#a2b83c93be73fa49257a5498346f4913d", null ],
     [ "ListDirectories", "class_win32_1_1_win32_f_s_wrapper.html#a8bfeb54f3d5b2fe11b118716098baa9e", null ],
     [ "ListFiles", "class_win32_1_1_win32_f_s_wrapper.html#a62eb05d50f8d88b1c9cbf0028ac56769", null ],
-    [ "Map", "class_win32_1_1_win32_f_s_wrapper.html#a66f8d9e7066b6b5b914c76d717e5ba59", null ],
+    [ "Map", "class_win32_1_1_win32_f_s_wrapper.html#a252c80ec99605f97b7eb5411c007300c", null ],
     [ "MoveFile", "class_win32_1_1_win32_f_s_wrapper.html#aac933514a16a4b4cfe57859f90f423e1", null ],
     [ "OpenFile", "class_win32_1_1_win32_f_s_wrapper.html#a7b3b23ff4c5c438ace31d96977bfbf29", null ],
     [ "Read", "class_win32_1_1_win32_f_s_wrapper.html#a0b442a86d7a3f4d3f7b3d5ba7826a781", null ],
@@ -37,6 +39,6 @@ var class_win32_1_1_win32_f_s_wrapper =
     [ "SetFileWriteTime", "class_win32_1_1_win32_f_s_wrapper.html#a2474dce5a680f83bc5b71287361fc235", null ],
     [ "SetReadOnly", "class_win32_1_1_win32_f_s_wrapper.html#a37fee4fb443cb298a334d8a17febaa8d", null ],
     [ "Tell", "class_win32_1_1_win32_f_s_wrapper.html#a31eef267335d05a0d4828d0d8894115f", null ],
-    [ "Unmap", "class_win32_1_1_win32_f_s_wrapper.html#a96b7e790ea8158d9cc1c53372c711989", null ],
+    [ "Unmap", "class_win32_1_1_win32_f_s_wrapper.html#afa222e9fc7b368d412d738c4ad774c37", null ],
     [ "Write", "class_win32_1_1_win32_f_s_wrapper.html#ad27abdd157105d19e93db4de3ef90f8d", null ]
 ];

@@ -48,6 +48,8 @@ var class_models_1_1_model_context =
     [ "completionEvent", "class_models_1_1_model_context.html#ab98964ed68726e1a4addd432c37d4d85", null ],
     [ "ConstantsUpdateCounter", "class_models_1_1_model_context.html#af5286b08dafd44e73799f0d4036deb94", null ],
     [ "materialInstanceContexts", "class_models_1_1_model_context.html#a25f99440a57c168461ea307ade608744", null ],
+    [ "MaxNodeInstances", "class_models_1_1_model_context.html#a9691f4236d33ad109c18062bfe714de8", null ],
+    [ "MaxNodeRanges", "class_models_1_1_model_context.html#a63e4a0ddeb86257154eabe47103411ba", null ],
     [ "modelContextAllocator", "class_models_1_1_model_context.html#ae2126922f5ae32fe69c073e1cef146d3", null ],
     [ "NodeInstances", "class_models_1_1_model_context.html#a0dc7d4539f59ad8b0a4ad87758d0ba4b", null ],
     [ "RenderInstanceAllocator", "class_models_1_1_model_context.html#a88d571a083d0ebb8096a6cd2696845fa", null ],

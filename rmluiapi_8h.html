@@ -113,20 +113,14 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('rmluiapi_8h.ht
   <div class="headertitle"><div class="title">rmluiapi.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>The <a class="el" href="namespace_rml_ui.html">RmlUi</a> addon as a C boundary for the managed runtime (nsharp). </p>
-<p>The C# side is <a class="el" href="namespace_nebula_1_1_ui.html">Nebula.Ui</a> in the NebulaUi assembly.</p>
-<p>Documents and elements cross the boundary as 64 bit handles: a slot index and a generation. A handle to an element <a class="el" href="namespace_rml_ui.html">RmlUi</a> has destroyed reads as invalid instead of pointing at freed memory, so a script can hold on to an element across frames. Check it with RmlUiElementIsValid, every other call asserts on a destroyed element.</p>
-<p>Strings go in as UTF-8. Functions that return a string write it into a caller buffer and return the length it needs without the terminator, so the caller can retry with a larger buffer.</p>
-<p><a class="el" href="class_threading_1_1_event.html">Event</a> listeners and data events call back into managed code through a function pointer and an opaque user value (a GCHandle on the managed side). The release callback is called once <a class="el" href="namespace_rml_ui.html">RmlUi</a> drops the listener, which is when the managed side frees its handle.</p>
-<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
-</div><div class="textblock"><code>#include &quot;<a class="el" href="nsconfig_8h_source.html">nsharp/nsconfig.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="nsconfig_8h_source.html">nsharp/nsconfig.h</a>&quot;</code><br />
 </div>
 <p><a href="rmluiapi_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:RmlUi" id="r_RmlUi"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui.html">RmlUi</a></td></tr>
+<tr class="memdesc:namespace_rml_ui"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="rmluiapi_8h.html">rmlui/nsharp/rmluiapi.h</a> <br /></td></tr>
 <tr class="memitem:RmlUi_3A_3AApi" id="r_RmlUi_3A_3AApi"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html">RmlUi::Api</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
@@ -134,7 +128,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:afdddb8bdd2ed13f8bd4ddf365c34ae18" id="r_afdddb8bdd2ed13f8bd4ddf365c34ae18"><td class="memItemLeft">typedef void(*)&#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html#afdddb8bdd2ed13f8bd4ddf365c34ae18">RmlUi::Api::EventCallback</a>(intptr_t userData, uint64_t currentElement, uint64_t targetElement)</td></tr>
 <tr class="memdesc:afdddb8bdd2ed13f8bd4ddf365c34ae18"><td class="mdescLeft">&#160;</td><td class="mdescRight">called for an event, with the element the listener is on and the element the event started at  <br /></td></tr>
 <tr class="memitem:a3762c55ec208cf02b02b619b0ea372de" id="r_a3762c55ec208cf02b02b619b0ea372de"><td class="memItemLeft">typedef void(*)&#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html#a3762c55ec208cf02b02b619b0ea372de">RmlUi::Api::ReleaseCallback</a>(intptr_t userData)</td></tr>
-<tr class="memdesc:a3762c55ec208cf02b02b619b0ea372de"><td class="mdescLeft">&#160;</td><td class="mdescRight">called once <a class="el" href="namespace_rml_ui.html">RmlUi</a> drops a listener  <br /></td></tr>
+<tr class="memdesc:a3762c55ec208cf02b02b619b0ea372de"><td class="mdescLeft">&#160;</td><td class="mdescRight">called once <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> drops a listener  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -149,9 +143,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ac023303ed338dcc4d3847217ceee31bc" id="r_ac023303ed338dcc4d3847217ceee31bc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html#ac023303ed338dcc4d3847217ceee31bc">RmlUi::Api::RmlUiDocumentClose</a> (uint64_t document)</td></tr>
 <tr class="memdesc:ac023303ed338dcc4d3847217ceee31bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">close a document, its elements become invalid  <br /></td></tr>
 <tr class="memitem:a12d09ca79aa1f6bdaf3546a55e9b0769" id="r_a12d09ca79aa1f6bdaf3546a55e9b0769"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html#a12d09ca79aa1f6bdaf3546a55e9b0769">RmlUi::Api::RmlUiIsActive</a> ()</td></tr>
-<tr class="memdesc:a12d09ca79aa1f6bdaf3546a55e9b0769"><td class="mdescLeft">&#160;</td><td class="mdescRight">check if <a class="el" href="namespace_rml_ui.html">RmlUi</a> is running. At shutdown it stops before scripts unload  <br /></td></tr>
+<tr class="memdesc:a12d09ca79aa1f6bdaf3546a55e9b0769"><td class="mdescLeft">&#160;</td><td class="mdescRight">check if <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> is running. At shutdown it stops before scripts unload  <br /></td></tr>
 <tr class="memitem:abc048c3f05f5f6a89dc0d47fb9bc62bf" id="r_abc048c3f05f5f6a89dc0d47fb9bc62bf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html#abc048c3f05f5f6a89dc0d47fb9bc62bf">RmlUi::Api::RmlUiSetDebuggerVisible</a> (bool visible)</td></tr>
-<tr class="memdesc:abc048c3f05f5f6a89dc0d47fb9bc62bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">show or hide the <a class="el" href="namespace_rml_ui.html">RmlUi</a> debugger  <br /></td></tr>
+<tr class="memdesc:abc048c3f05f5f6a89dc0d47fb9bc62bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">show or hide the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> debugger  <br /></td></tr>
 <tr class="memitem:a7275e11d3bcda8eaf5e0a23b2e50c571" id="r_a7275e11d3bcda8eaf5e0a23b2e50c571"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html#a7275e11d3bcda8eaf5e0a23b2e50c571">RmlUi::Api::RmlUiElementIsValid</a> (uint64_t element)</td></tr>
 <tr class="memdesc:a7275e11d3bcda8eaf5e0a23b2e50c571"><td class="mdescLeft">&#160;</td><td class="mdescRight">check if a handle still refers to a live element  <br /></td></tr>
 <tr class="memitem:ac30842f9d38770661b97ebd05ba2a901" id="r_ac30842f9d38770661b97ebd05ba2a901"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html#ac30842f9d38770661b97ebd05ba2a901">RmlUi::Api::RmlUiElementGetElementById</a> (uint64_t element, const char *id)</td></tr>
@@ -197,7 +191,7 @@ Functions</h2></td></tr>
 <tr class="memitem:af87eee270fab1c5c2e497b63a25f3ac8" id="r_af87eee270fab1c5c2e497b63a25f3ac8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html#af87eee270fab1c5c2e497b63a25f3ac8">RmlUi::Api::RmlUiDirtyVariable</a> (const char *model, const char *name)</td></tr>
 <tr class="memdesc:af87eee270fab1c5c2e497b63a25f3ac8"><td class="mdescLeft">&#160;</td><td class="mdescRight">mark a data model variable dirty so views update  <br /></td></tr>
 <tr class="memitem:a096d4cbb3aadcb50b9565df207a4060d" id="r_a096d4cbb3aadcb50b9565df207a4060d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_rml_ui_1_1_api.html#a096d4cbb3aadcb50b9565df207a4060d">RmlUi::Api::DiscardHandles</a> ()</td></tr>
-<tr class="memdesc:a096d4cbb3aadcb50b9565df207a4060d"><td class="mdescLeft">&#160;</td><td class="mdescRight">drop all handles and listeners, called when <a class="el" href="namespace_rml_ui.html">RmlUi</a> shuts down  <br /></td></tr>
+<tr class="memdesc:a096d4cbb3aadcb50b9565df207a4060d"><td class="mdescLeft">&#160;</td><td class="mdescRight">drop all handles and listeners, called when <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> shuts down  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

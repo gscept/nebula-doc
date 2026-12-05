@@ -12,6 +12,7 @@ var struct_graphics_1_1_0fstruct_0e_8env_state =
     [ "r_show_env_params", "struct_graphics_1_1_0fstruct_0e_8env_state.html#a9964025838d14be67010e27100a402ab", null ],
     [ "saturation", "struct_graphics_1_1_0fstruct_0e_8env_state.html#aed2cab25981e32f85a8ab7b898b4320c", null ],
     [ "skyBoxEntity", "struct_graphics_1_1_0fstruct_0e_8env_state.html#a0e320db4c36ce40689fe8d6117cdbfeb", null ],
+    [ "skyLight", "struct_graphics_1_1_0fstruct_0e_8env_state.html#aba73414c2cc56221a25b73bfdc96aeeb", null ],
     [ "skyTurbidity", "struct_graphics_1_1_0fstruct_0e_8env_state.html#aecf7af8bb512cc8fe897e583944d42b6", null ],
     [ "sunEntity", "struct_graphics_1_1_0fstruct_0e_8env_state.html#a7badc2e7ad06d34cbbc07f78f041b60a", null ]
 ];

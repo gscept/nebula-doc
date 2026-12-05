@@ -39,7 +39,7 @@ var class_characters_1_1_character_context =
     [ "SetTrackTimeFactor", "class_characters_1_1_character_context.html#a575a32e320fd01998c9ad9d0c487cce1", null ],
     [ "SetTrackWeight", "class_characters_1_1_character_context.html#a182dbf1f68f7b4f18f4168c76a310888", null ],
     [ "Setup", "class_characters_1_1_character_context.html#a57f98e9792227e1efabc85b846f2c766", null ],
-    [ "SetupFromModel", "class_characters_1_1_character_context.html#a54e7fe8dfc2bf134e4db8a58fa2e879c", null ],
+    [ "SetupFromModel", "class_characters_1_1_character_context.html#aaa0eec313a206eb7414bf4a34acdb1f0", null ],
     [ "StopAllTracks", "class_characters_1_1_character_context.html#aa74e38fe8676fcc89b4050bf663d38d1", null ],
     [ "StopTrack", "class_characters_1_1_character_context.html#ac2d1c3c5785dfef3a05ce6193d94fd0d", null ],
     [ "UpdateAnimations", "class_characters_1_1_character_context.html#afdd5d688933e5e7ce92e22c55e241be0", null ],

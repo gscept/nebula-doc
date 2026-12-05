@@ -118,6 +118,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_fog_1_1_
 
 <p>Inherits <a class="el" href="class_graphics_1_1_graphics_context.html">Graphics::GraphicsContext</a>.</p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:HeightFog" id="r_HeightFog"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_fog_1_1_volumetric_fog_context_1_1_height_fog.html">HeightFog</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
 Private Types</h2></td></tr>
 <tr class="memitem:ac270b37b647f631af021b08228e0176a" id="r_ac270b37b647f631af021b08228e0176a"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#ac270b37b647f631af021b08228e0176a">FogVolumeType</a> { <a class="el" href="#ac270b37b647f631af021b08228e0176aaa24b14fb51f1f5593408805e569712a6">BoxVolume</a>
@@ -178,6 +182,10 @@ Static Private Member Functions</h2></td></tr>
 <tr class="memdesc:affe9a59fc39629430e3d9696bb639eaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get global particle turbidity.  <br /></td></tr>
 <tr class="memitem:a1d6231e7f9647dbe7f9b78ba1329a61b" id="r_a1d6231e7f9647dbe7f9b78ba1329a61b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1d6231e7f9647dbe7f9b78ba1329a61b">SetGlobalFogTurbidity</a> (float turbidity)</td></tr>
 <tr class="memdesc:a1d6231e7f9647dbe7f9b78ba1329a61b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set global particle turbidity.  <br /></td></tr>
+<tr class="memitem:ac04bbf45fe40a89b40faf31d004c94ac" id="r_ac04bbf45fe40a89b40faf31d004c94ac"><td class="memItemLeft">static const <a class="el" href="struct_fog_1_1_volumetric_fog_context_1_1_height_fog.html">HeightFog</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ac04bbf45fe40a89b40faf31d004c94ac">GetGlobalHeightFog</a> ()</td></tr>
+<tr class="memdesc:ac04bbf45fe40a89b40faf31d004c94ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get global height fog.  <br /></td></tr>
+<tr class="memitem:a7442711cd90dce4f57f6aaf8534a8461" id="r_a7442711cd90dce4f57f6aaf8534a8461"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7442711cd90dce4f57f6aaf8534a8461">SetGlobalHeightFog</a> (const <a class="el" href="struct_fog_1_1_volumetric_fog_context_1_1_height_fog.html">HeightFog</a> &amp;fog)</td></tr>
+<tr class="memdesc:a7442711cd90dce4f57f6aaf8534a8461"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set global height fog.  <br /></td></tr>
 <tr class="memitem:a8050075393d237d143d609e560146cec" id="r_a8050075393d237d143d609e560146cec"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8050075393d237d143d609e560146cec">UpdateFogVolumes</a> (const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
 <tr class="memdesc:a8050075393d237d143d609e560146cec"><td class="mdescLeft">&#160;</td><td class="mdescRight">prepare light lists  <br /></td></tr>
 <tr class="memitem:acd04f482da5c03b2addf8808dc26df23" id="r_acd04f482da5c03b2addf8808dc26df23"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#acd04f482da5c03b2addf8808dc26df23">RenderUI</a> (const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
@@ -575,6 +583,33 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="ac04bbf45fe40a89b40faf31d004c94ac" name="ac04bbf45fe40a89b40faf31d004c94ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac04bbf45fe40a89b40faf31d004c94ac">&#9670;&#160;</a></span>GetGlobalHeightFog()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_fog_1_1_volumetric_fog_context_1_1_height_fog.html">VolumetricFogContext::HeightFog</a> &amp; Fog::VolumetricFogContext::GetGlobalHeightFog </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get global height fog. </p>
+
+</div>
+</div>
 <a id="a4b935911f8d10a056c8c823bf421fd33" name="a4b935911f8d10a056c8c823bf421fd33"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4b935911f8d10a056c8c823bf421fd33">&#9670;&#160;</a></span>GetTransform()</h2>
 
@@ -769,6 +804,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Set global particle turbidity. </p>
+
+</div>
+</div>
+<a id="a7442711cd90dce4f57f6aaf8534a8461" name="a7442711cd90dce4f57f6aaf8534a8461"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7442711cd90dce4f57f6aaf8534a8461">&#9670;&#160;</a></span>SetGlobalHeightFog()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Fog::VolumetricFogContext::SetGlobalHeightFog </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_fog_1_1_volumetric_fog_context_1_1_height_fog.html">HeightFog</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fog</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set global height fog. </p>
 
 </div>
 </div>

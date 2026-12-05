@@ -1,5 +1,17 @@
 var NAVTREEINDEX55 =
 {
+"class_math_1_1polar.html#a11a1311383a5cca57e7a4b1bf0586c31":[8,0,46,22,7],
+"class_math_1_1polar.html#a11a1311383a5cca57e7a4b1bf0586c31":[9,0,42,22,7],
+"class_math_1_1polar.html#a18f56c3ad5aa752e4024c2c226cecc4a":[8,0,46,22,6],
+"class_math_1_1polar.html#a18f56c3ad5aa752e4024c2c226cecc4a":[9,0,42,22,6],
+"class_math_1_1polar.html#a4ef0221cc7321580136f560e710cecdd":[8,0,46,22,1],
+"class_math_1_1polar.html#a4ef0221cc7321580136f560e710cecdd":[9,0,42,22,1],
+"class_math_1_1polar.html#a9471edb98017676a4baeeecf3b8b57b6":[8,0,46,22,10],
+"class_math_1_1polar.html#a9471edb98017676a4baeeecf3b8b57b6":[9,0,42,22,10],
+"class_math_1_1polar.html#a98090159828578d4e9f260f9249f59ba":[8,0,46,22,0],
+"class_math_1_1polar.html#a98090159828578d4e9f260f9249f59ba":[9,0,42,22,0],
+"class_math_1_1polar.html#aa9236a86823b1ad7052744a1a3baf383":[8,0,46,22,4],
+"class_math_1_1polar.html#aa9236a86823b1ad7052744a1a3baf383":[9,0,42,22,4],
 "class_math_1_1polar.html#adaaea7358d28f0853d44a266bd561059":[8,0,46,22,5],
 "class_math_1_1polar.html#adaaea7358d28f0853d44a266bd561059":[9,0,42,22,5],
 "class_math_1_1polar.html#ae6bc023536a4d34c600db46de0515560":[8,0,46,22,3],
@@ -237,17 +249,5 @@ var NAVTREEINDEX55 =
 "class_mem_db_1_1_database.html#ad3c0fdcc531f33f8580cfc6dbe138c73":[8,0,47,4,2],
 "class_mem_db_1_1_database.html#ad3c0fdcc531f33f8580cfc6dbe138c73":[9,0,43,4,2],
 "class_mem_db_1_1_database.html#ae384dc8b0186d9c7b300dddbe3de034c":[8,0,47,4,12],
-"class_mem_db_1_1_database.html#ae384dc8b0186d9c7b300dddbe3de034c":[9,0,43,4,12],
-"class_mem_db_1_1_database.html#ae54b26d573e445e204b82e2ac286e2bf":[8,0,47,4,11],
-"class_mem_db_1_1_database.html#ae54b26d573e445e204b82e2ac286e2bf":[9,0,43,4,11],
-"class_mem_db_1_1_database.html#aea445cf0c4d0a0808d11adb02fee79df":[8,0,47,4,1],
-"class_mem_db_1_1_database.html#aea445cf0c4d0a0808d11adb02fee79df":[9,0,43,4,1],
-"class_mem_db_1_1_database.html#af1f4030ccd015c9788d6dc650aaed646":[8,0,47,4,0],
-"class_mem_db_1_1_database.html#af1f4030ccd015c9788d6dc650aaed646":[9,0,43,4,0],
-"class_mem_db_1_1_database.html#afaf976702d698e02f531e87cb759c056":[8,0,47,4,8],
-"class_mem_db_1_1_database.html#afaf976702d698e02f531e87cb759c056":[9,0,43,4,8],
-"class_mem_db_1_1_filter_set.html":[8,0,47,6],
-"class_mem_db_1_1_filter_set.html":[9,0,43,6],
-"class_mem_db_1_1_filter_set.html#a3e2f08871a76e69407737d1f9113796c":[8,0,47,6,8],
-"class_mem_db_1_1_filter_set.html#a3e2f08871a76e69407737d1f9113796c":[9,0,43,6,8]
+"class_mem_db_1_1_database.html#ae384dc8b0186d9c7b300dddbe3de034c":[9,0,43,4,12]
 };

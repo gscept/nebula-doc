@@ -73,7 +73,7 @@ var searchData=
   ['dictionary_3c_20models_3a_3amodelnode_20_2a_2c_20models_3a_3amodelcontext_3a_3amaterialinstancecontext_20_3e_70',['Dictionary&lt; Models::ModelNode *, Models::ModelContext::MaterialInstanceContext &gt;',['../class_util_1_1_dictionary.html',1,'Util']]],
   ['dictionary_3c_20rml_3a_3afilehandle_2c_20ptr_3c_20io_3a_3astream_20_3e_20_3e_71',['Dictionary&lt; Rml::FileHandle, Ptr&lt; IO::Stream &gt; &gt;',['../class_util_1_1_dictionary.html',1,'Util']]],
   ['dictionary_3c_20size_5ft_2c_20ptr_3c_20io_3a_3afilestream_20_3e_20_3e_72',['Dictionary&lt; size_t, Ptr&lt; IO::FileStream &gt; &gt;',['../class_util_1_1_dictionary.html',1,'Util']]],
-  ['dictionary_3c_20terrain_3a_3atilecacheentry_2c_20terrain_3a_3atexturetilecache_3a_3anode_20_2a_20_3e_73',['Dictionary&lt; Terrain::TileCacheEntry, Terrain::TextureTileCache::Node * &gt;',['../class_util_1_1_dictionary.html',1,'Util']]],
+  ['dictionary_3c_20terrain_3a_3atilecacheentry_2c_20indext_20_3e_73',['Dictionary&lt; Terrain::TileCacheEntry, IndexT &gt;',['../class_util_1_1_dictionary.html',1,'Util']]],
   ['dictionary_3c_20uint_2c_20uint_20_3e_74',['Dictionary&lt; uint, uint &gt;',['../class_util_1_1_dictionary.html',1,'Util']]],
   ['dictionary_3c_20uint32_5ft_2c_20sizet_20_3e_75',['Dictionary&lt; uint32_t, SizeT &gt;',['../class_util_1_1_dictionary.html',1,'Util']]],
   ['dictionary_3c_20uint32_5ft_2c_20uint32_5ft_20_3e_76',['Dictionary&lt; uint32_t, uint32_t &gt;',['../class_util_1_1_dictionary.html',1,'Util']]],

@@ -37,7 +37,7 @@ var searchData=
   ['keyvaluepair_3c_20models_3a_3amodelnode_20_2a_2c_20models_3a_3amodelcontext_3a_3amaterialinstancecontext_20_3e_34',['KeyValuePair&lt; Models::ModelNode *, Models::ModelContext::MaterialInstanceContext &gt;',['../class_util_1_1_key_value_pair.html',1,'Util']]],
   ['keyvaluepair_3c_20rml_3a_3afilehandle_2c_20ptr_3c_20io_3a_3astream_20_3e_20_3e_35',['KeyValuePair&lt; Rml::FileHandle, Ptr&lt; IO::Stream &gt; &gt;',['../class_util_1_1_key_value_pair.html',1,'Util']]],
   ['keyvaluepair_3c_20size_5ft_2c_20ptr_3c_20io_3a_3afilestream_20_3e_20_3e_36',['KeyValuePair&lt; size_t, Ptr&lt; IO::FileStream &gt; &gt;',['../class_util_1_1_key_value_pair.html',1,'Util']]],
-  ['keyvaluepair_3c_20terrain_3a_3atilecacheentry_2c_20terrain_3a_3atexturetilecache_3a_3anode_20_2a_20_3e_37',['KeyValuePair&lt; Terrain::TileCacheEntry, Terrain::TextureTileCache::Node * &gt;',['../class_util_1_1_key_value_pair.html',1,'Util']]],
+  ['keyvaluepair_3c_20terrain_3a_3atilecacheentry_2c_20indext_20_3e_37',['KeyValuePair&lt; Terrain::TileCacheEntry, IndexT &gt;',['../class_util_1_1_key_value_pair.html',1,'Util']]],
   ['keyvaluepair_3c_20uint_2c_20uint_20_3e_38',['KeyValuePair&lt; uint, uint &gt;',['../class_util_1_1_key_value_pair.html',1,'Util']]],
   ['keyvaluepair_3c_20uint32_5ft_2c_20sizet_20_3e_39',['KeyValuePair&lt; uint32_t, SizeT &gt;',['../class_util_1_1_key_value_pair.html',1,'Util']]],
   ['keyvaluepair_3c_20uint32_5ft_2c_20uint32_5ft_20_3e_40',['KeyValuePair&lt; uint32_t, uint32_t &gt;',['../class_util_1_1_key_value_pair.html',1,'Util']]],

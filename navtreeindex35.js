@@ -1,5 +1,9 @@
 var NAVTREEINDEX35 =
 {
+"class_game_1_1_world.html#a316c6f9f0764f6ceea7fc0f8e70e8a5f":[9,0,23,38,44],
+"class_game_1_1_world.html#a370138d32f53e93e3e5c102a72c00525":[8,0,25,39,41],
+"class_game_1_1_world.html#a370138d32f53e93e3e5c102a72c00525":[9,0,23,38,41],
+"class_game_1_1_world.html#a378eb9df8d52747f407e2f695d04fc34":[8,0,25,39,67],
 "class_game_1_1_world.html#a378eb9df8d52747f407e2f695d04fc34":[9,0,23,38,67],
 "class_game_1_1_world.html#a3889eabba423e5cbe3883a40644a790e":[8,0,25,39,49],
 "class_game_1_1_world.html#a3889eabba423e5cbe3883a40644a790e":[9,0,23,38,49],
@@ -245,9 +249,5 @@ var NAVTREEINDEX35 =
 "class_graphics_1_1_camera_context.html#ae263bcc50793ae142a8dc9f03f2ab2fa":[8,0,29,4,18],
 "class_graphics_1_1_camera_context.html#ae263bcc50793ae142a8dc9f03f2ab2fa":[9,0,27,4,18],
 "class_graphics_1_1_camera_context.html#ae2eecb2f6c7946c313043e30005423e0":[8,0,29,4,5],
-"class_graphics_1_1_camera_context.html#ae2eecb2f6c7946c313043e30005423e0":[9,0,27,4,5],
-"class_graphics_1_1_camera_context.html#af4632fe8f4fd4234be1b78b9f83f4ea4":[8,0,29,4,10],
-"class_graphics_1_1_camera_context.html#af4632fe8f4fd4234be1b78b9f83f4ea4":[9,0,27,4,10],
-"class_graphics_1_1_camera_settings.html":[8,0,29,5],
-"class_graphics_1_1_camera_settings.html":[9,0,27,5]
+"class_graphics_1_1_camera_context.html#ae2eecb2f6c7946c313043e30005423e0":[9,0,27,4,5]
 };

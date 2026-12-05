@@ -134,10 +134,14 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad27abdd157105d19e93db4de3ef90f8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">write to a file  <br /></td></tr>
 <tr class="memitem:a0b442a86d7a3f4d3f7b3d5ba7826a781" id="r_a0b442a86d7a3f4d3f7b3d5ba7826a781"><td class="memItemLeft">static <a class="el" href="class_i_o_1_1_stream.html#a769f9b8e1ddb980e3b79b1f3502c7545">IO::Stream::Size</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0b442a86d7a3f4d3f7b3d5ba7826a781">Read</a> (<a class="el" href="#a65745e2470667ae925c19cba1d1b4e15">Handle</a> h, void *buf, <a class="el" href="class_i_o_1_1_stream.html#a769f9b8e1ddb980e3b79b1f3502c7545">IO::Stream::Size</a> numBytes)</td></tr>
 <tr class="memdesc:a0b442a86d7a3f4d3f7b3d5ba7826a781"><td class="mdescLeft">&#160;</td><td class="mdescRight">read from a file  <br /></td></tr>
-<tr class="memitem:a66f8d9e7066b6b5b914c76d717e5ba59" id="r_a66f8d9e7066b6b5b914c76d717e5ba59"><td class="memItemLeft">static char *&#160;</td><td class="memItemRight"><a class="el" href="#a66f8d9e7066b6b5b914c76d717e5ba59">Map</a> (<a class="el" href="#a65745e2470667ae925c19cba1d1b4e15">Handle</a> h, <a class="el" href="class_i_o_1_1_stream.html#abb8e00d30e5ca5b456466fdeb563e67e">IO::Stream::AccessMode</a> accessMode, <a class="el" href="#a65745e2470667ae925c19cba1d1b4e15">Handle</a> &amp;mappedHandle)</td></tr>
-<tr class="memdesc:a66f8d9e7066b6b5b914c76d717e5ba59"><td class="mdescLeft">&#160;</td><td class="mdescRight">map file to virtual memory  <br /></td></tr>
-<tr class="memitem:a96b7e790ea8158d9cc1c53372c711989" id="r_a96b7e790ea8158d9cc1c53372c711989"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a96b7e790ea8158d9cc1c53372c711989">Unmap</a> (<a class="el" href="#a65745e2470667ae925c19cba1d1b4e15">Handle</a> mapHandle, char *buf)</td></tr>
-<tr class="memdesc:a96b7e790ea8158d9cc1c53372c711989"><td class="mdescLeft">&#160;</td><td class="mdescRight">unmap file  <br /></td></tr>
+<tr class="memitem:a252c80ec99605f97b7eb5411c007300c" id="r_a252c80ec99605f97b7eb5411c007300c"><td class="memItemLeft">static char *&#160;</td><td class="memItemRight"><a class="el" href="#a252c80ec99605f97b7eb5411c007300c">Map</a> (<a class="el" href="#a65745e2470667ae925c19cba1d1b4e15">Handle</a> h, <a class="el" href="class_i_o_1_1_stream.html#abb8e00d30e5ca5b456466fdeb563e67e">IO::Stream::AccessMode</a> accessMode, <a class="el" href="class_i_o_1_1_stream.html#a769f9b8e1ddb980e3b79b1f3502c7545">IO::Stream::Size</a> &amp;mappedSize)</td></tr>
+<tr class="memdesc:a252c80ec99605f97b7eb5411c007300c"><td class="mdescLeft">&#160;</td><td class="mdescRight">map file to virtual memory, the mapping stays valid when the file is closed  <br /></td></tr>
+<tr class="memitem:afa222e9fc7b368d412d738c4ad774c37" id="r_afa222e9fc7b368d412d738c4ad774c37"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afa222e9fc7b368d412d738c4ad774c37">Unmap</a> (char *buf, <a class="el" href="class_i_o_1_1_stream.html#a769f9b8e1ddb980e3b79b1f3502c7545">IO::Stream::Size</a> mappedSize)</td></tr>
+<tr class="memdesc:afa222e9fc7b368d412d738c4ad774c37"><td class="mdescLeft">&#160;</td><td class="mdescRight">unmap file  <br /></td></tr>
+<tr class="memitem:afb19208f9ce833aa72aaec3e072bcc13" id="r_afb19208f9ce833aa72aaec3e072bcc13"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afb19208f9ce833aa72aaec3e072bcc13">CatchMappedFileFaults</a> ()</td></tr>
+<tr class="memdesc:afb19208f9ce833aa72aaec3e072bcc13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows refuses to shrink a mapped file, so there is nothing to catch.  <br /></td></tr>
+<tr class="memitem:af52d385e6321a47f5320728cfe8d361c" id="r_af52d385e6321a47f5320728cfe8d361c"><td class="memItemLeft">static <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#af52d385e6321a47f5320728cfe8d361c">GetMappedFileFaults</a> ()</td></tr>
+<tr class="memdesc:af52d385e6321a47f5320728cfe8d361c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Windows refuses to shrink a mapped file, so there are no faults.  <br /></td></tr>
 <tr class="memitem:a1b4f663da70957abbf1e1b79321035ba" id="r_a1b4f663da70957abbf1e1b79321035ba"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1b4f663da70957abbf1e1b79321035ba">Seek</a> (<a class="el" href="#a65745e2470667ae925c19cba1d1b4e15">Handle</a> h, <a class="el" href="class_i_o_1_1_stream.html#afae972c99743017844bca86c4bd85f18">IO::Stream::Offset</a> offset, <a class="el" href="class_i_o_1_1_stream.html#a0cb62c5f7ee6d4f0a39cbdd14a535f65">IO::Stream::SeekOrigin</a> orig)</td></tr>
 <tr class="memdesc:a1b4f663da70957abbf1e1b79321035ba"><td class="mdescLeft">&#160;</td><td class="mdescRight">seek in a file  <br /></td></tr>
 <tr class="memitem:a31eef267335d05a0d4828d0d8894115f" id="r_a31eef267335d05a0d4828d0d8894115f"><td class="memItemLeft">static <a class="el" href="class_i_o_1_1_stream.html#a5f0ed31e47ffa399d3b98c8a50c294ac">IO::Stream::Position</a>&#160;</td><td class="memItemRight"><a class="el" href="#a31eef267335d05a0d4828d0d8894115f">Tell</a> (<a class="el" href="#a65745e2470667ae925c19cba1d1b4e15">Handle</a> h)</td></tr>
@@ -222,6 +226,33 @@ Static Private Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="afb19208f9ce833aa72aaec3e072bcc13" name="afb19208f9ce833aa72aaec3e072bcc13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb19208f9ce833aa72aaec3e072bcc13">&#9670;&#160;</a></span>CatchMappedFileFaults()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Win32::Win32FSWrapper::CatchMappedFileFaults </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Windows refuses to shrink a mapped file, so there is nothing to catch. </p>
+
+</div>
+</div>
 <a id="ae180463d0a8670ebd3297384e420517a" name="ae180463d0a8670ebd3297384e420517a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae180463d0a8670ebd3297384e420517a">&#9670;&#160;</a></span>CloseFile()</h2>
 
@@ -736,6 +767,33 @@ Static Private Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="af52d385e6321a47f5320728cfe8d361c" name="af52d385e6321a47f5320728cfe8d361c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af52d385e6321a47f5320728cfe8d361c">&#9670;&#160;</a></span>GetMappedFileFaults()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> Win32::Win32FSWrapper::GetMappedFileFaults </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Windows refuses to shrink a mapped file, so there are no faults. </p>
+
+</div>
+</div>
 <a id="a64792329705feb9ef3ac9203d8d56300" name="a64792329705feb9ef3ac9203d8d56300"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a64792329705feb9ef3ac9203d8d56300">&#9670;&#160;</a></span>GetProgramsDirectory()</h2>
 
@@ -967,8 +1025,8 @@ Static Private Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a66f8d9e7066b6b5b914c76d717e5ba59" name="a66f8d9e7066b6b5b914c76d717e5ba59"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a66f8d9e7066b6b5b914c76d717e5ba59">&#9670;&#160;</a></span>Map()</h2>
+<a id="a252c80ec99605f97b7eb5411c007300c" name="a252c80ec99605f97b7eb5411c007300c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a252c80ec99605f97b7eb5411c007300c">&#9670;&#160;</a></span>Map()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -989,7 +1047,7 @@ Static Private Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="#a65745e2470667ae925c19cba1d1b4e15">Handle</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mappedHandle</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="class_i_o_1_1_stream.html#a769f9b8e1ddb980e3b79b1f3502c7545">IO::Stream::Size</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mappedSize</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -999,7 +1057,7 @@ Static Private Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>map file to virtual memory </p>
+<p>map file to virtual memory, the mapping stays valid when the file is closed </p>
 
 </div>
 </div>
@@ -1307,8 +1365,8 @@ Static Private Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a96b7e790ea8158d9cc1c53372c711989" name="a96b7e790ea8158d9cc1c53372c711989"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a96b7e790ea8158d9cc1c53372c711989">&#9670;&#160;</a></span>Unmap()</h2>
+<a id="afa222e9fc7b368d412d738c4ad774c37" name="afa222e9fc7b368d412d738c4ad774c37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa222e9fc7b368d412d738c4ad774c37">&#9670;&#160;</a></span>Unmap()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1319,12 +1377,12 @@ Static Private Member Functions</h2></td></tr>
         <tr>
           <td class="memname">void Win32::Win32FSWrapper::Unmap </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="#a65745e2470667ae925c19cba1d1b4e15">Handle</a></td>          <td class="paramname"><span class="paramname"><em>mapHandle</em></span>, </td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>buf</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>buf</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="class_i_o_1_1_stream.html#a769f9b8e1ddb980e3b79b1f3502c7545">IO::Stream::Size</a></td>          <td class="paramname"><span class="paramname"><em>mappedSize</em></span>&#160;)</td>
         </tr>
       </table>
   </td>

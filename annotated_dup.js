@@ -515,6 +515,7 @@ var annotated_dup =
       [ "ViewId", "struct_graphics_1_1_view_id.html", null ]
     ] ],
     [ "GraphicsFeature", "namespace_graphics_feature.html", [
+      [ "[struct].environmentState", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state" ],
       [ "CameraManager", "class_graphics_feature_1_1_camera_manager.html", "class_graphics_feature_1_1_camera_manager" ],
       [ "GraphicsFeatureUnit", "class_graphics_feature_1_1_graphics_feature_unit.html", "class_graphics_feature_1_1_graphics_feature_unit" ],
       [ "GraphicsManager", "class_graphics_feature_1_1_graphics_manager.html", "class_graphics_feature_1_1_graphics_manager" ]

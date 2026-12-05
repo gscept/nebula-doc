@@ -21,6 +21,6 @@ var class_i_o_1_1_file_stream =
     [ "Unmap", "class_i_o_1_1_file_stream.html#a23512403b067c56fddd168ecb64fb213", null ],
     [ "Write", "class_i_o_1_1_file_stream.html#a07aa31b89598bd146fc09c8b8f21cc28", null ],
     [ "handle", "class_i_o_1_1_file_stream.html#a7a0d598ef1cae25c03f935e242947721", null ],
-    [ "mapHandle", "class_i_o_1_1_file_stream.html#a6a59c2eb82aeafff0eba5c36ebd1cd22", null ],
-    [ "mappedContent", "class_i_o_1_1_file_stream.html#a92f24d4da79c13e31c0aa6c75153dd2d", null ]
+    [ "mappedContent", "class_i_o_1_1_file_stream.html#a92f24d4da79c13e31c0aa6c75153dd2d", null ],
+    [ "mappedSize", "class_i_o_1_1_file_stream.html#a85348e7fcd7282cb020804e0b2035015", null ]
 ];

@@ -1,5 +1,6 @@
 var class_fog_1_1_volumetric_fog_context =
 [
+    [ "HeightFog", "struct_fog_1_1_volumetric_fog_context_1_1_height_fog.html", "struct_fog_1_1_volumetric_fog_context_1_1_height_fog" ],
     [ "FogBoxVolumeAllocator", "class_fog_1_1_volumetric_fog_context.html#aeba61fad3488d1a4e8e805c3fa514fdc", null ],
     [ "FogGenericVolumeAllocator", "class_fog_1_1_volumetric_fog_context.html#a22c3de5e1015546afeaa0f9d04faa114", null ],
     [ "FogSphereVolumeAllocator", "class_fog_1_1_volumetric_fog_context.html#a86cf471ecc7a1ccd9bafe8b59c9bb318", null ],
@@ -14,6 +15,7 @@ var class_fog_1_1_volumetric_fog_context =
     [ "Discard", "class_fog_1_1_volumetric_fog_context.html#a83835690ea84a8abeaf88bb7658459c8", null ],
     [ "GetGlobalFogAbsorption", "class_fog_1_1_volumetric_fog_context.html#adb54e4ab24a9855c14a7053cde1b35c1", null ],
     [ "GetGlobalFogTurbidity", "class_fog_1_1_volumetric_fog_context.html#affe9a59fc39629430e3d9696bb639eaf", null ],
+    [ "GetGlobalHeightFog", "class_fog_1_1_volumetric_fog_context.html#ac04bbf45fe40a89b40faf31d004c94ac", null ],
     [ "GetTransform", "class_fog_1_1_volumetric_fog_context.html#a4b935911f8d10a056c8c823bf421fd33", null ],
     [ "RenderUI", "class_fog_1_1_volumetric_fog_context.html#acd04f482da5c03b2addf8808dc26df23", null ],
     [ "SetAbsorption", "class_fog_1_1_volumetric_fog_context.html#a64bb9fbd4ae4bb3c9aaa5dadc1b19ccc", null ],
@@ -21,6 +23,7 @@ var class_fog_1_1_volumetric_fog_context =
     [ "SetGlobalAbsorption", "class_fog_1_1_volumetric_fog_context.html#adf5236a17ea56d1cfea8950fb837ce64", null ],
     [ "SetGlobalFogAbsorption", "class_fog_1_1_volumetric_fog_context.html#a8b0692625eb3046800271e3a7f6198dd", null ],
     [ "SetGlobalFogTurbidity", "class_fog_1_1_volumetric_fog_context.html#a1d6231e7f9647dbe7f9b78ba1329a61b", null ],
+    [ "SetGlobalHeightFog", "class_fog_1_1_volumetric_fog_context.html#a7442711cd90dce4f57f6aaf8534a8461", null ],
     [ "SetGlobalTurbidity", "class_fog_1_1_volumetric_fog_context.html#a736a7c3a9b562ac285631c12085dae50", null ],
     [ "SetSpherePosition", "class_fog_1_1_volumetric_fog_context.html#a7999ad511c0dfae79f0d5933776fdff9", null ],
     [ "SetSphereRadius", "class_fog_1_1_volumetric_fog_context.html#a93f3cfe63197f79517175a28048f2c66", null ],

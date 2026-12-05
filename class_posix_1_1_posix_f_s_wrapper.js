@@ -1,6 +1,7 @@
 var class_posix_1_1_posix_f_s_wrapper =
 [
     [ "Handle", "class_posix_1_1_posix_f_s_wrapper.html#a2f383e248aa6806d5228ca374dc47098", null ],
+    [ "CatchMappedFileFaults", "class_posix_1_1_posix_f_s_wrapper.html#a93d9ca54b5168e4db0c0b5d263ec9ab2", null ],
     [ "CloseFile", "class_posix_1_1_posix_f_s_wrapper.html#abee31d7ba2bbbb49d4d5744ae9f5de51", null ],
     [ "CreateDirectory", "class_posix_1_1_posix_f_s_wrapper.html#a036c4e7efabae2e2896bfc6497d61960", null ],
     [ "CreateTemporaryFilename", "class_posix_1_1_posix_f_s_wrapper.html#a35e55eb101edd1d44162966caebfd4bf", null ],
@@ -17,6 +18,7 @@ var class_posix_1_1_posix_f_s_wrapper =
     [ "GetFileWriteTime", "class_posix_1_1_posix_f_s_wrapper.html#a338d4d7c2f676b8a29b7797673247325", null ],
     [ "GetHomeDirectory", "class_posix_1_1_posix_f_s_wrapper.html#ae9569650a58ed9fbf7e02801ad8b993d", null ],
     [ "GetIOInfo", "class_posix_1_1_posix_f_s_wrapper.html#aa1eaf566ddac74ecc36db0cc41f0990d", null ],
+    [ "GetMappedFileFaults", "class_posix_1_1_posix_f_s_wrapper.html#ab499a21db2f8ce2db9f7d556d439ceb2", null ],
     [ "GetTempDirectory", "class_posix_1_1_posix_f_s_wrapper.html#a6a95c690c524f3a21ed72e0b5adc93aa", null ],
     [ "GetUserDirectory", "class_posix_1_1_posix_f_s_wrapper.html#a3ffda6d4de32f01a1dff4f94bd3a9f01", null ],
     [ "IsDeviceName", "class_posix_1_1_posix_f_s_wrapper.html#a5decf66ebac1d9f45a187c3604c70fa3", null ],
@@ -24,7 +26,7 @@ var class_posix_1_1_posix_f_s_wrapper =
     [ "IsReadOnly", "class_posix_1_1_posix_f_s_wrapper.html#a611b4ef9a7cf8390aa78292b6a276b0b", null ],
     [ "ListDirectories", "class_posix_1_1_posix_f_s_wrapper.html#a4ab0c6d2a1873f35c5d8b16a5053132c", null ],
     [ "ListFiles", "class_posix_1_1_posix_f_s_wrapper.html#acf8fa1a22b55cc36ca0b4022bbfa4d19", null ],
-    [ "Map", "class_posix_1_1_posix_f_s_wrapper.html#a133c80813fb3a9c684ba00a85dab1dda", null ],
+    [ "Map", "class_posix_1_1_posix_f_s_wrapper.html#ac900f148e0954e0d81c0ff465cc8517a", null ],
     [ "MoveFile", "class_posix_1_1_posix_f_s_wrapper.html#ab98b6eb098aa0a7a3f6318161c8a3f3e", null ],
     [ "OpenFile", "class_posix_1_1_posix_f_s_wrapper.html#a5b6b4836b2ab83807a1f99215ed39032", null ],
     [ "Read", "class_posix_1_1_posix_f_s_wrapper.html#a3ac055a9208641cef13a02cebd171032", null ],
@@ -34,6 +36,6 @@ var class_posix_1_1_posix_f_s_wrapper =
     [ "SetFileWriteTime", "class_posix_1_1_posix_f_s_wrapper.html#a3eaea0cea7906647b2b5edcfe1922d50", null ],
     [ "SetReadOnly", "class_posix_1_1_posix_f_s_wrapper.html#a51f5973ae8eeb6df7b9256f962db33d0", null ],
     [ "Tell", "class_posix_1_1_posix_f_s_wrapper.html#a22e816cad5b4c621469ca091d9896acd", null ],
-    [ "Unmap", "class_posix_1_1_posix_f_s_wrapper.html#ab80376dc468db9a665b5ff8a9264ecf2", null ],
+    [ "Unmap", "class_posix_1_1_posix_f_s_wrapper.html#a18390a38536ceb013b611145495cc525", null ],
     [ "Write", "class_posix_1_1_posix_f_s_wrapper.html#a4620d557821fc8ddcc7a7dc15da894d3", null ]
 ];
