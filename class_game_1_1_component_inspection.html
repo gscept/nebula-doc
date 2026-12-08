@@ -149,6 +149,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a8503f3611c93a4b25a10260e095e7983"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set how resource fields are drawn, the editor sets one that picks assets. Null draws them as text.  <br /></td></tr>
 <tr class="memitem:a9f97e5724d2c075f9749d25dd7f53fbe" id="r_a9f97e5724d2c075f9749d25dd7f53fbe"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9f97e5724d2c075f9749d25dd7f53fbe">DrawResourceField</a> (<a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> owner, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component, const char *field, const char *resourceType, void *data, bool *commit)</td></tr>
 <tr class="memdesc:a9f97e5724d2c075f9749d25dd7f53fbe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a field that holds a resource, a field of type resource or one that names a resourceType.  <br /></td></tr>
+<tr class="memitem:ab69679a8eb0d50b8c48fd79b7a5a9967" id="r_ab69679a8eb0d50b8c48fd79b7a5a9967"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ab69679a8eb0d50b8c48fd79b7a5a9967">HasRange</a> (double min, double max, double step)</td></tr>
+<tr class="memdesc:ab69679a8eb0d50b8c48fd79b7a5a9967"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if a field gives a min, max or step, the bounds and step as the IDL traits hold them.  <br /></td></tr>
+<tr class="memitem:aa73dfb3e9305219aa873b9dea07a25a0" id="r_aa73dfb3e9305219aa873b9dea07a25a0"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa73dfb3e9305219aa873b9dea07a25a0">DrawRangedField</a> (ImGuiDataType type, int count, void *data, double min, double max, double step, bool *commit)</td></tr>
+<tr class="memdesc:aa73dfb3e9305219aa873b9dea07a25a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a number or vector field held to a range, each of its count components is of the ImGui data type.  <br /></td></tr>
 <tr class="memitem:a92effc583d68adb3dc9661df7e3f1c15" id="r_a92effc583d68adb3dc9661df7e3f1c15"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a92effc583d68adb3dc9661df7e3f1c15">IsResourceField</a> (const char *fieldTypename, const char *resourceType)</td></tr>
 <tr class="memdesc:a92effc583d68adb3dc9661df7e3f1c15"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if a field of this type name and resource type holds a resource.  <br /></td></tr>
 </table><table class="memberdecls">
@@ -321,6 +325,64 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="aa73dfb3e9305219aa873b9dea07a25a0" name="aa73dfb3e9305219aa873b9dea07a25a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa73dfb3e9305219aa873b9dea07a25a0">&#9670;&#160;</a></span>DrawRangedField()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Game::ComponentInspection::DrawRangedField </td>
+          <td>(</td>
+          <td class="paramtype">ImGuiDataType</td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>count</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>step</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *</td>          <td class="paramname"><span class="paramname"><em>commit</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Draw a number or vector field held to a range, each of its count components is of the ImGui data type. </p>
+<p>Every component is held to the same bounds.</p>
+<p>Without a step a float field that is bounded on both sides drags through its range in a few hundred pixels, ImGui's speed of one per pixel would cross a range of 0 to 1 in a single pixel </p>
+
+</div>
+</div>
 <a id="a9f97e5724d2c075f9749d25dd7f53fbe" name="a9f97e5724d2c075f9749d25dd7f53fbe"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9f97e5724d2c075f9749d25dd7f53fbe">&#9670;&#160;</a></span>DrawResourceField()</h2>
 
@@ -402,6 +464,43 @@ Static Private Attributes</h2></td></tr>
 
 <p>Get the custom draw function of a field, null if it has none. </p>
 <p>Few fields are overridden, a linear search is cheaper than a lookup structure. </p>
+
+</div>
+</div>
+<a id="ab69679a8eb0d50b8c48fd79b7a5a9967" name="ab69679a8eb0d50b8c48fd79b7a5a9967"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab69679a8eb0d50b8c48fd79b7a5a9967">&#9670;&#160;</a></span>HasRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Game::ComponentInspection::HasRange </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>min</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>max</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>step</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>True if a field gives a min, max or step, the bounds and step as the IDL traits hold them. </p>
+<p>The IDL writes a bound a field does not give as the largest double and a step it does not give as zero. </p>
 
 </div>
 </div>

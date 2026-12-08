@@ -8,7 +8,8 @@ var searchData=
   ['antiquewhite_5',['AntiqueWhite',['../struct_nebula_1_1_color.html#ad03adbf87fc2db7269ea5bff179ebc51',1,'Nebula::Color']]],
   ['aqua_6',['Aqua',['../struct_nebula_1_1_color.html#a92bbe0c9f52cf341ff1192f01861a250',1,'Nebula::Color']]],
   ['aquamarine_7',['Aquamarine',['../struct_nebula_1_1_color.html#aac968f920f68176931276214b4877001',1,'Nebula::Color']]],
-  ['assembly_8',['Assembly',['../class_nebula_1_1_game_plugin_context.html#a4e3cf2e682790fef54e0425269d89686',1,'Nebula::GamePluginContext']]],
-  ['availablesteps_9',['AvailableSteps',['../class_nebula_1_1_game_1_1_time_source.html#a112b716d28a7001d9d7036a84229f974',1,'Nebula::Game::TimeSource']]],
-  ['azure_10',['Azure',['../struct_nebula_1_1_color.html#abbdd64b17630501dcac53dfc44a59ea2',1,'Nebula::Color']]]
+  ['aspectratio_8',['AspectRatio',['../class_graphics_feature_1_1_window.html#a0fbf895933482655c510e1d177761392',1,'GraphicsFeature::Window']]],
+  ['assembly_9',['Assembly',['../class_nebula_1_1_game_plugin_context.html#a4e3cf2e682790fef54e0425269d89686',1,'Nebula::GamePluginContext']]],
+  ['availablesteps_10',['AvailableSteps',['../class_nebula_1_1_game_1_1_time_source.html#a112b716d28a7001d9d7036a84229f974',1,'Nebula::Game::TimeSource']]],
+  ['azure_11',['Azure',['../struct_nebula_1_1_color.html#abbdd64b17630501dcac53dfc44a59ea2',1,'Nebula::Color']]]
 ];

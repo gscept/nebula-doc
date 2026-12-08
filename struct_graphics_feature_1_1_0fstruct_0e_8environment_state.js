@@ -2,6 +2,8 @@ var struct_graphics_feature_1_1_0fstruct_0e_8environment_state =
 [
     [ "active", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html#a8730deea6d908988e98ae041ed3ce5e9", null ],
     [ "counter", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html#a1407cc2d369b22a0808e8b220ae5f8b2", null ],
+    [ "exposure", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html#a8795109f49f9deec5efb64a66f4d9912", null ],
+    [ "filmicToneMapping", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html#a10481fb3ce96f09af10acaa397e5c223", null ],
     [ "fogColor", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html#a2401ecb739b89283c335d66cc71356c9", null ],
     [ "fogTurbidity", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html#a0b87cc07338b707cc6d3eb5196a48b68", null ],
     [ "heightFog", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html#a9f2aa16df8d4be525d139e54eff90727", null ],

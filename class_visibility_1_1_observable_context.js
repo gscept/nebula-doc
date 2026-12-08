@@ -8,5 +8,6 @@ var class_visibility_1_1_observable_context =
     [ "Setup", "class_visibility_1_1_observable_context.html#a9f26e4f65112ecdab4c76989578d15a3", null ],
     [ "Models::ModelContext", "class_visibility_1_1_observable_context.html#aac7d2bce836049fdd614c263886ccdd1", null ],
     [ "ObserverContext", "class_visibility_1_1_observable_context.html#aa747929850d5410b9d36ea0eb29ab96d", null ],
+    [ "layoutVersion", "class_visibility_1_1_observable_context.html#a2002abbaa9bd20c689f863bb2a22a95b", null ],
     [ "observableAllocator", "class_visibility_1_1_observable_context.html#a76f65bd1fc8f38d10a7cbbdb864026a7", null ]
 ];

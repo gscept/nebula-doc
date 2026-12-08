@@ -1,17 +1,5 @@
 var NAVTREEINDEX105 =
 {
-"class_win32_1_1_win32_heap.html#abf194bed03a48a919735eba2c1948d88":[9,0,77,12,7],
-"class_win32_1_1_win32_heap.html#ac77984b825299896067eeaea5ced8f62":[8,0,90,12,2],
-"class_win32_1_1_win32_heap.html#ac77984b825299896067eeaea5ced8f62":[9,0,77,12,2],
-"class_win32_1_1_win32_interlocked.html":[9,0,204],
-"class_win32_1_1_win32_ip_address.html":[8,0,90,13],
-"class_win32_1_1_win32_ip_address.html":[9,0,77,13],
-"class_win32_1_1_win32_ip_address.html#a07cc48d535f6a4a7435a66db48511c9c":[8,0,90,13,8],
-"class_win32_1_1_win32_ip_address.html#a07cc48d535f6a4a7435a66db48511c9c":[9,0,77,13,8],
-"class_win32_1_1_win32_ip_address.html#a09e1fe4b625b96514f06e4f1580ab8f3":[8,0,90,13,16],
-"class_win32_1_1_win32_ip_address.html#a09e1fe4b625b96514f06e4f1580ab8f3":[9,0,77,13,16],
-"class_win32_1_1_win32_ip_address.html#a1f5174bc6d97e6516252030840f77fa5":[8,0,90,13,2],
-"class_win32_1_1_win32_ip_address.html#a1f5174bc6d97e6516252030840f77fa5":[9,0,77,13,2],
 "class_win32_1_1_win32_ip_address.html#a2175e00d3c8d4eb84abb2fb2eb97bfd3":[8,0,90,13,15],
 "class_win32_1_1_win32_ip_address.html#a2175e00d3c8d4eb84abb2fb2eb97bfd3":[9,0,77,13,15],
 "class_win32_1_1_win32_ip_address.html#a357beb63ee1f969e07287c483d788ff8":[8,0,90,13,21],
@@ -249,5 +237,17 @@ var NAVTREEINDEX105 =
 "class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a5f836ed1fc72aa3458fdc856362b1a79":[8,0,90,19,0,2],
 "class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a5f836ed1fc72aa3458fdc856362b1a79":[9,0,77,19,0,2],
 "class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a648670481be69c2cd43f97d2a6460fc9":[8,0,90,19,0,6],
-"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a648670481be69c2cd43f97d2a6460fc9":[9,0,77,19,0,6]
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a648670481be69c2cd43f97d2a6460fc9":[9,0,77,19,0,6],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a6dc0c7ba2175d39b0fa083883e9c271c":[8,0,90,19,0,23],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a6dc0c7ba2175d39b0fa083883e9c271c":[9,0,77,19,0,23],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a6ebbd2c6fb3132380af4ca26dfa560b1":[8,0,90,19,0,34],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a6ebbd2c6fb3132380af4ca26dfa560b1":[9,0,77,19,0,34],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a97b719a4ac68b61d526b6f6517469ad4":[8,0,90,19,0,29],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a97b719a4ac68b61d526b6f6517469ad4":[9,0,77,19,0,29],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a9ad90287385b85c9236012445c3cdaa1":[8,0,90,19,0,39],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a9ad90287385b85c9236012445c3cdaa1":[9,0,77,19,0,39],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5aa471ec8c99e18aa8f5d01fa27585a795":[8,0,90,19,0,26],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5aa471ec8c99e18aa8f5d01fa27585a795":[9,0,77,19,0,26],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5aa8dcd56d0877914527884f639f5f3c7e":[8,0,90,19,0,32],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5aa8dcd56d0877914527884f639f5f3c7e":[9,0,77,19,0,32]
 };

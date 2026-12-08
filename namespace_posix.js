@@ -30,6 +30,7 @@ var namespace_posix =
     [ "__ImplementClass", "namespace_posix.html#a16574665b5fe886e2c86958cf51abf71", null ],
     [ "ClosePipe", "namespace_posix.html#aa0a4c5208422694441be9e9dc3b01f97", null ],
     [ "CloseStreams", "namespace_posix.html#a9c71512551f811f45406d29f10e2a6b3", null ],
+    [ "GetHomePath", "namespace_posix.html#ad1913601adc950232b3c4368a000d3d8", null ],
     [ "GetSettingsJson", "namespace_posix.html#ab42975ec56b08f2f1e902d2611feb663", null ],
     [ "Launch", "namespace_posix.html#a6e38aa5df446be776408638203a1ad9e", null ],
     [ "operator!=", "namespace_posix.html#ae092e2b58efbc313132c6c234dcccb88", null ],

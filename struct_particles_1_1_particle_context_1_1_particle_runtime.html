@@ -113,71 +113,29 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_particl
   <div class="headertitle"><div class="title">Particles::ParticleContext::ParticleRuntime Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>the effect's state </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a5d06564a4d632a2b1eded253202eb007" id="r_a5d06564a4d632a2b1eded253202eb007"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5d06564a4d632a2b1eded253202eb007">stepTime</a></td></tr>
-<tr class="memitem:a7f66ab06831a0c5023f3567882913374" id="r_a7f66ab06831a0c5023f3567882913374"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7f66ab06831a0c5023f3567882913374">prevEmissionTime</a></td></tr>
-<tr class="memitem:aa1746f47c3fd89c54bf26c9578b3357c" id="r_aa1746f47c3fd89c54bf26c9578b3357c"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa1746f47c3fd89c54bf26c9578b3357c">emissionStartTimeOffset</a></td></tr>
-<tr class="memitem:a9c7d6d4b1c51213705c0c60ca6f7a75b" id="r_a9c7d6d4b1c51213705c0c60ca6f7a75b"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9c7d6d4b1c51213705c0c60ca6f7a75b">emissionCounter</a>: 30</td></tr>
-<tr class="memitem:a1fc455008f34174e5710e41186806597" id="r_a1fc455008f34174e5710e41186806597"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1fc455008f34174e5710e41186806597">initial</a>: 1</td></tr>
-<tr class="memitem:a89eba88322a80e5cf4070585d1611a0a" id="r_a89eba88322a80e5cf4070585d1611a0a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a89eba88322a80e5cf4070585d1611a0a">playing</a>: 1</td></tr>
-<tr class="memitem:a1b4969fbfe2f885a3afa1de53d1b8ed9" id="r_a1b4969fbfe2f885a3afa1de53d1b8ed9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1b4969fbfe2f885a3afa1de53d1b8ed9">stopping</a>: 1</td></tr>
-<tr class="memitem:afd5440acf14bc3a5ec0bd3016bf6e6ab" id="r_afd5440acf14bc3a5ec0bd3016bf6e6ab"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afd5440acf14bc3a5ec0bd3016bf6e6ab">stopped</a>: 1</td></tr>
-<tr class="memitem:aac8b3cddfe20fd68b4858a43eebda27b" id="r_aac8b3cddfe20fd68b4858a43eebda27b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aac8b3cddfe20fd68b4858a43eebda27b">restarting</a>: 1</td></tr>
-<tr class="memitem:a24480789f3129b6eacb86e62de1d4a07" id="r_a24480789f3129b6eacb86e62de1d4a07"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a24480789f3129b6eacb86e62de1d4a07">firstFrame</a>: 1</td></tr>
+<tr class="memitem:a5d06564a4d632a2b1eded253202eb007" id="r_a5d06564a4d632a2b1eded253202eb007"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5d06564a4d632a2b1eded253202eb007">stepTime</a> = 0.0</td></tr>
+<tr class="memdesc:a5d06564a4d632a2b1eded253202eb007"><td class="mdescLeft">&#160;</td><td class="mdescRight">the frame time the effect was last stepped to  <br /></td></tr>
+<tr class="memitem:a72dd11a3d711ab1577159cc59636bc98" id="r_a72dd11a3d711ab1577159cc59636bc98"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a72dd11a3d711ab1577159cc59636bc98">time</a> = 0.0f</td></tr>
+<tr class="memdesc:a72dd11a3d711ab1577159cc59636bc98"><td class="mdescLeft">&#160;</td><td class="mdescRight">seconds the effect has played, at its speed  <br /></td></tr>
+<tr class="memitem:a846e33ea2da8959c14c1c472e59d2927" id="r_a846e33ea2da8959c14c1c472e59d2927"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a846e33ea2da8959c14c1c472e59d2927">speed</a> = 1.0f</td></tr>
+<tr class="memitem:a89eba88322a80e5cf4070585d1611a0a" id="r_a89eba88322a80e5cf4070585d1611a0a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a89eba88322a80e5cf4070585d1611a0a">playing</a> = false</td></tr>
+<tr class="memitem:a1b4969fbfe2f885a3afa1de53d1b8ed9" id="r_a1b4969fbfe2f885a3afa1de53d1b8ed9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1b4969fbfe2f885a3afa1de53d1b8ed9">stopping</a> = false</td></tr>
+<tr class="memitem:a568e85601807f8d3183a900bb9ef82e6" id="r_a568e85601807f8d3183a900bb9ef82e6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a568e85601807f8d3183a900bb9ef82e6">hidden</a> = false</td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a9c7d6d4b1c51213705c0c60ca6f7a75b" name="a9c7d6d4b1c51213705c0c60ca6f7a75b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9c7d6d4b1c51213705c0c60ca6f7a75b">&#9670;&#160;</a></span>emissionCounter</h2>
+<a id="a568e85601807f8d3183a900bb9ef82e6" name="a568e85601807f8d3183a900bb9ef82e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a568e85601807f8d3183a900bb9ef82e6">&#9670;&#160;</a></span>hidden</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> Particles::ParticleContext::ParticleRuntime::emissionCounter</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa1746f47c3fd89c54bf26c9578b3357c" name="aa1746f47c3fd89c54bf26c9578b3357c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa1746f47c3fd89c54bf26c9578b3357c">&#9670;&#160;</a></span>emissionStartTimeOffset</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> Particles::ParticleContext::ParticleRuntime::emissionStartTimeOffset</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a24480789f3129b6eacb86e62de1d4a07" name="a24480789f3129b6eacb86e62de1d4a07"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a24480789f3129b6eacb86e62de1d4a07">&#9670;&#160;</a></span>firstFrame</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool Particles::ParticleContext::ParticleRuntime::firstFrame</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a1fc455008f34174e5710e41186806597" name="a1fc455008f34174e5710e41186806597"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1fc455008f34174e5710e41186806597">&#9670;&#160;</a></span>initial</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool Particles::ParticleContext::ParticleRuntime::initial</td>
+          <td class="memname">bool Particles::ParticleContext::ParticleRuntime::hidden = false</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -191,35 +149,21 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool Particles::ParticleContext::ParticleRuntime::playing</td>
+          <td class="memname">bool Particles::ParticleContext::ParticleRuntime::playing = false</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a7f66ab06831a0c5023f3567882913374" name="a7f66ab06831a0c5023f3567882913374"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7f66ab06831a0c5023f3567882913374">&#9670;&#160;</a></span>prevEmissionTime</h2>
+<a id="a846e33ea2da8959c14c1c472e59d2927" name="a846e33ea2da8959c14c1c472e59d2927"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a846e33ea2da8959c14c1c472e59d2927">&#9670;&#160;</a></span>speed</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> Particles::ParticleContext::ParticleRuntime::prevEmissionTime</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aac8b3cddfe20fd68b4858a43eebda27b" name="aac8b3cddfe20fd68b4858a43eebda27b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aac8b3cddfe20fd68b4858a43eebda27b">&#9670;&#160;</a></span>restarting</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool Particles::ParticleContext::ParticleRuntime::restarting</td>
+          <td class="memname">float Particles::ParticleContext::ParticleRuntime::speed = 1.0f</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -233,24 +177,12 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> Particles::ParticleContext::ParticleRuntime::stepTime</td>
+          <td class="memname"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> Particles::ParticleContext::ParticleRuntime::stepTime = 0.0</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="afd5440acf14bc3a5ec0bd3016bf6e6ab" name="afd5440acf14bc3a5ec0bd3016bf6e6ab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afd5440acf14bc3a5ec0bd3016bf6e6ab">&#9670;&#160;</a></span>stopped</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool Particles::ParticleContext::ParticleRuntime::stopped</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
+<p>the frame time the effect was last stepped to </p>
 
 </div>
 </div>
@@ -261,10 +193,26 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool Particles::ParticleContext::ParticleRuntime::stopping</td>
+          <td class="memname">bool Particles::ParticleContext::ParticleRuntime::stopping = false</td>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a72dd11a3d711ab1577159cc59636bc98" name="a72dd11a3d711ab1577159cc59636bc98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72dd11a3d711ab1577159cc59636bc98">&#9670;&#160;</a></span>time</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Particles::ParticleContext::ParticleRuntime::time = 0.0f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>seconds the effect has played, at its speed </p>
 
 </div>
 </div>

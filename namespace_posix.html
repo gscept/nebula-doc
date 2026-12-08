@@ -176,6 +176,8 @@ Functions</h2></td></tr>
 <tr class="memitem:ae092e2b58efbc313132c6c234dcccb88" id="r_ae092e2b58efbc313132c6c234dcccb88"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae092e2b58efbc313132c6c234dcccb88">operator!=</a> (const <a class="el" href="class_posix_1_1_posix_file_time.html">PosixFileTime</a> &amp;a, const <a class="el" href="class_posix_1_1_posix_file_time.html">PosixFileTime</a> &amp;b)</td></tr>
 <tr class="memitem:ad6d2599b9b4b7871683daa833cb6ad22" id="r_ad6d2599b9b4b7871683daa833cb6ad22"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad6d2599b9b4b7871683daa833cb6ad22">operator&gt;</a> (const <a class="el" href="class_posix_1_1_posix_file_time.html">PosixFileTime</a> &amp;a, const <a class="el" href="class_posix_1_1_posix_file_time.html">PosixFileTime</a> &amp;b)</td></tr>
 <tr class="memitem:adf86f6d7dc7b52904df46312f4967200" id="r_adf86f6d7dc7b52904df46312f4967200"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#adf86f6d7dc7b52904df46312f4967200">operator&lt;</a> (const <a class="el" href="class_posix_1_1_posix_file_time.html">PosixFileTime</a> &amp;a, const <a class="el" href="class_posix_1_1_posix_file_time.html">PosixFileTime</a> &amp;b)</td></tr>
+<tr class="memitem:ad1913601adc950232b3c4368a000d3d8" id="r_ad1913601adc950232b3c4368a000d3d8"><td class="memItemLeft">static const char *&#160;</td><td class="memItemRight"><a class="el" href="#ad1913601adc950232b3c4368a000d3d8">GetHomePath</a> ()</td></tr>
+<tr class="memdesc:ad1913601adc950232b3c4368a000d3d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the current user's home directory: $HOME, or the passwd entry if HOME is unset or empty.  <br /></td></tr>
 <tr class="memitem:ac74961a87ae2fde940501a66a3e9b09e" id="r_ac74961a87ae2fde940501a66a3e9b09e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac74961a87ae2fde940501a66a3e9b09e">__ImplementClass</a> (<a class="el" href="class_posix_1_1_posix_socket.html">Posix::PosixSocket</a>, 'WSCK', <a class="el" href="class_core_1_1_ref_counted.html">Core::RefCounted</a>)</td></tr>
 <tr class="memitem:ad8cb8176123c5db4512edd7afe19f624" id="r_ad8cb8176123c5db4512edd7afe19f624"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad8cb8176123c5db4512edd7afe19f624">SetNonBlocking</a> (int fd)</td></tr>
 <tr class="memdesc:ad8cb8176123c5db4512edd7afe19f624"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> a pipe read end to nonblocking so polling process output never stalls.  <br /></td></tr>
@@ -341,6 +343,34 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad1913601adc950232b3c4368a000d3d8" name="ad1913601adc950232b3c4368a000d3d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1913601adc950232b3c4368a000d3d8">&#9670;&#160;</a></span>GetHomePath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * Posix::GetHomePath </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns the current user's home directory: $HOME, or the passwd entry if HOME is unset or empty. </p>
+<p>Returns nullptr if neither is available. </p>
 
 </div>
 </div>

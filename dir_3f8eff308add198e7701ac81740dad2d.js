@@ -7,5 +7,7 @@ var dir_3f8eff308add198e7701ac81740dad2d =
     [ "navmeshasset.cc", "navmeshasset_8cc.html", "navmeshasset_8cc" ],
     [ "navmeshasset.h", "navmeshasset_8h.html", "navmeshasset_8h" ],
     [ "navmeshbuilder.cc", "navmeshbuilder_8cc.html", "navmeshbuilder_8cc" ],
-    [ "navmeshbuilder.h", "navmeshbuilder_8h.html", "navmeshbuilder_8h" ]
+    [ "navmeshbuilder.h", "navmeshbuilder_8h.html", "navmeshbuilder_8h" ],
+    [ "tilecachenavmesh.cc", "tilecachenavmesh_8cc.html", null ],
+    [ "tilecachenavmesh.h", "tilecachenavmesh_8h.html", "tilecachenavmesh_8h" ]
 ];

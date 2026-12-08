@@ -87,10 +87,13 @@ var searchData=
   ['criticalsection_2eh_84',['criticalsection.h',['../criticalsection_8h.html',1,'']]],
   ['curlhttpclient_2ecc_85',['curlhttpclient.cc',['../curlhttpclient_8cc.html',1,'']]],
   ['curlhttpclient_2eh_86',['curlhttpclient.h',['../curlhttpclient_8h.html',1,'']]],
-  ['curves_2ecc_87',['curves.cc',['../curves_8cc.html',1,'']]],
-  ['curves_2eh_88',['curves.h',['../curves_8h.html',1,'']]],
-  ['curvetype_2ecc_89',['curvetype.cc',['../curvetype_8cc.html',1,'']]],
-  ['curvetype_2eh_90',['curvetype.h',['../curvetype_8h.html',1,'']]],
-  ['cvar_2ecc_91',['cvar.cc',['../cvar_8cc.html',1,'']]],
-  ['cvar_2eh_92',['cvar.h',['../cvar_8h.html',1,'']]]
+  ['cursor_2ecs_87',['Cursor.cs',['../_cursor_8cs.html',1,'']]],
+  ['cursorapi_2ecc_88',['cursorapi.cc',['../cursorapi_8cc.html',1,'']]],
+  ['cursorapi_2eh_89',['cursorapi.h',['../cursorapi_8h.html',1,'']]],
+  ['curves_2ecc_90',['curves.cc',['../curves_8cc.html',1,'']]],
+  ['curves_2eh_91',['curves.h',['../curves_8h.html',1,'']]],
+  ['curvetype_2ecc_92',['curvetype.cc',['../curvetype_8cc.html',1,'']]],
+  ['curvetype_2eh_93',['curvetype.h',['../curvetype_8h.html',1,'']]],
+  ['cvar_2ecc_94',['cvar.cc',['../cvar_8cc.html',1,'']]],
+  ['cvar_2eh_95',['cvar.h',['../cvar_8h.html',1,'']]]
 ];

@@ -115,11 +115,20 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_navi
 <div class="contents">
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Queries on a loaded navmesh. </p>
+<p><a class="el" href="namespace_navigation_feature_1_1_script_api.html">NavigationFeature::ScriptApi</a>.</p>
 <p>Points are found on the surface of a navmesh, paths follow it from one point to another. A navmesh is picked with <a class="el" href="#aee25424acf6872f6c6022324b25c32f7" title="the first loaded navmesh in the world baked for an agent kind, invalid if there is none">NavigationFeature::FindNavMesh</a>, by the agent kind it was baked for.</p>
 <p>A filter decides which polygons a query may use, and what walking on each area costs. The default filter has the costs of the area table and lets every polygon with a flag through, a polygon of an area without flags is never used.</p>
 <p>Every navmesh has one Detour query, the functions run on the game thread only.</p>
+<p>Obstacles change a navmesh baked with a tile cache: a cylinder or a box, turned around the vertical axis only, is cut out of its surface, kept the agent radius away like the walls of the bake. The tiles it touches are rebuilt at the start of a frame, so queries and agents see it from then on. Agents whose path ran through it search a new one. A navmesh takes up to 64 obstacle changes between two frames, and as many obstacles as its work file allows. The obstacles of a navmesh are gone when it is reloaded.</p>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file</dd></dl>
+<p>The script facing side of the navigation feature: moving NavAgents.</p>
+<p>Compiled as an object library the app puts into its executable, like the physics feature's script api, so [DllImport("__Internal")] finds the entry points.</p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:ScriptApi" id="r_ScriptApi"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_navigation_feature_1_1_script_api.html">ScriptApi</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:ActiveNavMesh" id="r_ActiveNavMesh"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_feature_1_1_active_nav_mesh.html">ActiveNavMesh</a></td></tr>
@@ -128,11 +137,18 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">what the feature unit's debug draw and the free functions reach into  <a href="struct_navigation_feature_1_1_agent_access.html#details">More...</a><br /></td></tr>
 <tr class="memitem:AgentManager" id="r_AgentManager"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_navigation_feature_1_1_agent_manager.html">AgentManager</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves the entities with a NavAgent component over the navmeshes of the level.  <a href="class_navigation_feature_1_1_agent_manager.html#details">More...</a><br /></td></tr>
+<tr class="memitem:Navigation" id="r_Navigation"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_navigation_feature_1_1_navigation.html">Navigation</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves entities with a NavAgent component over the navmesh of their agent kind.  <a href="class_navigation_feature_1_1_navigation.html#details">More...</a><br /></td></tr>
 <tr class="memitem:NavigationFeatureUnit" id="r_NavigationFeatureUnit"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_navigation_feature_1_1_navigation_feature_unit.html">NavigationFeatureUnit</a></td></tr>
 <tr class="memitem:NavigationManager" id="r_NavigationManager"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_navigation_feature_1_1_navigation_manager.html">NavigationManager</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keeps the navmeshes of the level loaded.  <a href="class_navigation_feature_1_1_navigation_manager.html#details">More...</a><br /></td></tr>
 <tr class="memitem:NavPath" id="r_NavPath"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_feature_1_1_nav_path.html">NavPath</a></td></tr>
 <tr class="memitem:QueryFilter" id="r_QueryFilter"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_feature_1_1_query_filter.html">QueryFilter</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr class="memitem:a803cf115a0ed26b71c8ce1c0899d48d9" id="r_a803cf115a0ed26b71c8ce1c0899d48d9"><td class="memItemLeft">typedef uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a></td></tr>
+<tr class="memdesc:a803cf115a0ed26b71c8ce1c0899d48d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">an obstacle on a tile cache navmesh, 0 is none  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -155,6 +171,27 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="#a432cb248fc1fda57e8ca38755651161cad7c8c85bf79bbe1b7188497c32c3b0ca">Failed</a>
 <br />
  }</td></tr>
+<tr class="memitem:a77c33c592206f17aad133ccf8a0300cf" id="r_a77c33c592206f17aad133ccf8a0300cf"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a77c33c592206f17aad133ccf8a0300cf">MoveState</a> { <br />
+&#160;&#160;<a class="el" href="#a77c33c592206f17aad133ccf8a0300cfae599161956d626eda4cb0a5ffb85271c">Idle</a> = 0
+, <a class="el" href="#a77c33c592206f17aad133ccf8a0300cfadefe967ad0373b2274fc298f19125ca7">Moving</a> = 1
+, <a class="el" href="#a77c33c592206f17aad133ccf8a0300cfa168d3e51452f6d8988f75ed882e74eb6">Arrived</a> = 2
+, <a class="el" href="#a77c33c592206f17aad133ccf8a0300cfa4bed942140642650ca78039de000796a">Unreachable</a> = 3
+, <br />
+&#160;&#160;<a class="el" href="#a77c33c592206f17aad133ccf8a0300cfad7c8c85bf79bbe1b7188497c32c3b0ca">Failed</a> = 4
+, <a class="el" href="#a77c33c592206f17aad133ccf8a0300cfa642c8178d01f7f8c64c2256400e56433">NoNavMesh</a> = 5
+<br />
+ }</td></tr>
+<tr class="memdesc:a77c33c592206f17aad133ccf8a0300cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a NavAgent is doing, <a class="el" href="#a77c33c592206f17aad133ccf8a0300cf">NavigationFeature.MoveState</a>.  <a href="#a77c33c592206f17aad133ccf8a0300cf">More...</a><br /></td></tr>
+<tr class="memitem:a432cb248fc1fda57e8ca38755651161c" id="r_a432cb248fc1fda57e8ca38755651161c"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a432cb248fc1fda57e8ca38755651161c">PathStatus</a> { <br />
+&#160;&#160;<a class="el" href="#a432cb248fc1fda57e8ca38755651161ca5d695cc28c6a7ea955162fbdd0ae42b9">Found</a> = 0
+, <a class="el" href="#a432cb248fc1fda57e8ca38755651161ca44ffd38a6dea695cbe2b34efdcc6cf27">Partial</a> = 1
+, <a class="el" href="#a432cb248fc1fda57e8ca38755651161caf5cea8e63c8b2bb41ee7e25ee91a7dd2">NoStart</a> = 2
+, <a class="el" href="#a432cb248fc1fda57e8ca38755651161caac1cd8612879e6b8d26657e73ebcb80c">NoEnd</a> = 3
+, <br />
+&#160;&#160;<a class="el" href="#a432cb248fc1fda57e8ca38755651161cad7c8c85bf79bbe1b7188497c32c3b0ca">Failed</a> = 4
+<br />
+ }</td></tr>
+<tr class="memdesc:a432cb248fc1fda57e8ca38755651161c"><td class="mdescLeft">&#160;</td><td class="mdescRight">How a path search ended, <a class="el" href="#a432cb248fc1fda57e8ca38755651161c">NavigationFeature.PathStatus</a>.  <a href="#a432cb248fc1fda57e8ca38755651161c">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -189,6 +226,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ae81fd9a5936d25b96dec8818b6fc59e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">what the agent is doing, Idle if the entity has no NavAgent  <br /></td></tr>
 <tr class="memitem:a3595b2962787707290bf4fa0b748b990" id="r_a3595b2962787707290bf4fa0b748b990"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3595b2962787707290bf4fa0b748b990">GetAgentVelocity</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
 <tr class="memdesc:a3595b2962787707290bf4fa0b748b990"><td class="mdescLeft">&#160;</td><td class="mdescRight">the velocity the crowd moves the agent with, zero if it isn't moving  <br /></td></tr>
+<tr class="memitem:a39a2e338a90c93841956eb8f67f52aa5" id="r_a39a2e338a90c93841956eb8f67f52aa5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a39a2e338a90c93841956eb8f67f52aa5">SetAgentMaxSpeed</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, float maxSpeed)</td></tr>
+<tr class="memdesc:a39a2e338a90c93841956eb8f67f52aa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The crowd only reads the NavAgent when the agent joins it, so the speed is put in both.  <br /></td></tr>
 <tr class="memitem:a4d54dfe5f7f8c70293ea1711dff22826" id="r_a4d54dfe5f7f8c70293ea1711dff22826"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_math_1_1point.html">Math::point</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4d54dfe5f7f8c70293ea1711dff22826">GetAgentCorners</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
 <tr class="memdesc:a4d54dfe5f7f8c70293ea1711dff22826"><td class="mdescLeft">&#160;</td><td class="mdescRight">the corners of the path ahead of the agent, the next few the crowd steers by  <br /></td></tr>
 <tr class="memitem:a24d3d74badb240993844f0b3e365877f" id="r_a24d3d74badb240993844f0b3e365877f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a24d3d74badb240993844f0b3e365877f">DrawAgents</a> ()</td></tr>
@@ -226,6 +265,17 @@ Functions</h2></td></tr>
 <tr class="memdesc:a00b1317e23ff5c9b51343e9a40e774aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the cost of an area by name, false if the area table has no such area  <br /></td></tr>
 <tr class="memitem:afb91b956e4e65232c87480935181d98e" id="r_afb91b956e4e65232c87480935181d98e"><td class="memItemLeft">static dtQueryFilter&#160;</td><td class="memItemRight"><a class="el" href="#afb91b956e4e65232c87480935181d98e">ToDetour</a> (const <a class="el" href="struct_navigation_feature_1_1_query_filter.html">QueryFilter</a> *filter)</td></tr>
 <tr class="memitem:a43472f453c1c4e4775c13bf33ea65635" id="r_a43472f453c1c4e4775c13bf33ea65635"><td class="memItemLeft">static dtNavMeshQuery *&#160;</td><td class="memItemRight"><a class="el" href="#a43472f453c1c4e4775c13bf33ea65635">GetQuery</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh)</td></tr>
+<tr class="memitem:a4be6a80913ff0ded37aaaf842ea4783f" id="r_a4be6a80913ff0ded37aaaf842ea4783f"><td class="memItemLeft">static <a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Navigation::Build::TileCacheNavMesh</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a4be6a80913ff0ded37aaaf842ea4783f">GetTileCache</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh)</td></tr>
+<tr class="memitem:a6fa13410949bc2ebf3b05e15b18086b4" id="r_a6fa13410949bc2ebf3b05e15b18086b4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6fa13410949bc2ebf3b05e15b18086b4">HasTileCache</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh)</td></tr>
+<tr class="memdesc:a6fa13410949bc2ebf3b05e15b18086b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">true if the navmesh was baked with a tile cache, only those take obstacles  <br /></td></tr>
+<tr class="memitem:ab6217379538e95de112817fd4405f126" id="r_ab6217379538e95de112817fd4405f126"><td class="memItemLeft"><a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab6217379538e95de112817fd4405f126">AddCylinderObstacle</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;base, float radius, float height)</td></tr>
+<tr class="memdesc:ab6217379538e95de112817fd4405f126"><td class="mdescLeft">&#160;</td><td class="mdescRight">cut a vertical cylinder standing on base out of the surface. Returns 0 if the navmesh has no tile cache or no room for it  <br /></td></tr>
+<tr class="memitem:a4aeaf4bddd5329f219df096934ee70a8" id="r_a4aeaf4bddd5329f219df096934ee70a8"><td class="memItemLeft"><a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4aeaf4bddd5329f219df096934ee70a8">AddBoxObstacle</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;center, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, float yRotation)</td></tr>
+<tr class="memdesc:a4aeaf4bddd5329f219df096934ee70a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">cut a box out of the surface, turned by yRotation radians around the vertical axis. Returns 0 if the navmesh has no tile cache or no room for it  <br /></td></tr>
+<tr class="memitem:a27b14666cb9e9d7de4d2b0fd4b4bb6e1" id="r_a27b14666cb9e9d7de4d2b0fd4b4bb6e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a27b14666cb9e9d7de4d2b0fd4b4bb6e1">RemoveObstacle</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, <a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a> obstacle)</td></tr>
+<tr class="memdesc:a27b14666cb9e9d7de4d2b0fd4b4bb6e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">give the surface under an obstacle back. Returns false if there is no such obstacle or no room for the change this frame  <br /></td></tr>
+<tr class="memitem:ab1c2f614ccc175b95cdb6d4db6208624" id="r_ab1c2f614ccc175b95cdb6d4db6208624"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab1c2f614ccc175b95cdb6d4db6208624">ObstaclesUpToDate</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh)</td></tr>
+<tr class="memdesc:ab1c2f614ccc175b95cdb6d4db6208624"><td class="mdescLeft">&#160;</td><td class="mdescRight">true when the surface has every obstacle change, false while tiles wait to be rebuilt  <br /></td></tr>
 <tr class="memitem:ace71bce67626ca041995a6796980c35b" id="r_ace71bce67626ca041995a6796980c35b"><td class="memItemLeft">static <a class="el" href="struct_math_1_1point.html">Math::point</a>&#160;</td><td class="memItemRight"><a class="el" href="#ace71bce67626ca041995a6796980c35b">ToPoint</a> (const float *v)</td></tr>
 <tr class="memitem:a477142ccde3faac794d9aa4b7f055106" id="r_a477142ccde3faac794d9aa4b7f055106"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a477142ccde3faac794d9aa4b7f055106">SearchExtents</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh)</td></tr>
 <tr class="memdesc:a477142ccde3faac794d9aa4b7f055106"><td class="mdescLeft">&#160;</td><td class="mdescRight">half the size of the box points are looked for in, from the agent kind of the navmesh  <br /></td></tr>
@@ -255,9 +305,56 @@ Variables</h2></td></tr>
 <tr class="memitem:aece260af29dc9c8ab9b5f35db3d205ab" id="r_aece260af29dc9c8ab9b5f35db3d205ab"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#aece260af29dc9c8ab9b5f35db3d205ab">MaxPathPolys</a> = 512</td></tr>
 <tr class="memitem:a7abce7977636b6103e75c4bdc4d39174" id="r_a7abce7977636b6103e75c4bdc4d39174"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a7abce7977636b6103e75c4bdc4d39174">MaxPathPoints</a> = 512</td></tr>
 </table>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="a803cf115a0ed26b71c8ce1c0899d48d9" name="a803cf115a0ed26b71c8ce1c0899d48d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a803cf115a0ed26b71c8ce1c0899d48d9">&#9670;&#160;</a></span>ObstacleId</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef uint32_t <a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">NavigationFeature::ObstacleId</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>an obstacle on a tile cache navmesh, 0 is none </p>
+
+</div>
+</div>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="a77c33c592206f17aad133ccf8a0300cf" name="a77c33c592206f17aad133ccf8a0300cf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a77c33c592206f17aad133ccf8a0300cf">&#9670;&#160;</a></span>MoveState</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a77c33c592206f17aad133ccf8a0300cf">&#9670;&#160;</a></span>MoveState <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a77c33c592206f17aad133ccf8a0300cf">NavigationFeature.MoveState</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>What a NavAgent is doing, <a class="el" href="#a77c33c592206f17aad133ccf8a0300cf">NavigationFeature.MoveState</a>. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a77c33c592206f17aad133ccf8a0300cfae599161956d626eda4cb0a5ffb85271c" name="a77c33c592206f17aad133ccf8a0300cfae599161956d626eda4cb0a5ffb85271c"></a>Idle&#160;</td><td class="fielddoc"><p>No target. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a77c33c592206f17aad133ccf8a0300cfadefe967ad0373b2274fc298f19125ca7" name="a77c33c592206f17aad133ccf8a0300cfadefe967ad0373b2274fc298f19125ca7"></a>Moving&#160;</td><td class="fielddoc"><p>Walking to the target. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a77c33c592206f17aad133ccf8a0300cfa168d3e51452f6d8988f75ed882e74eb6" name="a77c33c592206f17aad133ccf8a0300cfa168d3e51452f6d8988f75ed882e74eb6"></a>Arrived&#160;</td><td class="fielddoc"><p>At the target. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a77c33c592206f17aad133ccf8a0300cfa4bed942140642650ca78039de000796a" name="a77c33c592206f17aad133ccf8a0300cfa4bed942140642650ca78039de000796a"></a>Unreachable&#160;</td><td class="fielddoc"><p>The target can't be reached, the agent stopped at the closest point it can reach. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a77c33c592206f17aad133ccf8a0300cfad7c8c85bf79bbe1b7188497c32c3b0ca" name="a77c33c592206f17aad133ccf8a0300cfad7c8c85bf79bbe1b7188497c32c3b0ca"></a>Failed&#160;</td><td class="fielddoc"><p>There is no navmesh near the target, or the agent isn't on its navmesh. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a77c33c592206f17aad133ccf8a0300cfa642c8178d01f7f8c64c2256400e56433" name="a77c33c592206f17aad133ccf8a0300cfa642c8178d01f7f8c64c2256400e56433"></a>NoNavMesh&#160;</td><td class="fielddoc"><p>There is a target, but no navmesh is loaded for the agent kind yet. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a77c33c592206f17aad133ccf8a0300cf" name="a77c33c592206f17aad133ccf8a0300cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77c33c592206f17aad133ccf8a0300cf">&#9670;&#160;</a></span>MoveState <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -293,7 +390,35 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a432cb248fc1fda57e8ca38755651161c" name="a432cb248fc1fda57e8ca38755651161c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a432cb248fc1fda57e8ca38755651161c">&#9670;&#160;</a></span>PathStatus</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a432cb248fc1fda57e8ca38755651161c">&#9670;&#160;</a></span>PathStatus <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a432cb248fc1fda57e8ca38755651161c">NavigationFeature.PathStatus</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>How a path search ended, <a class="el" href="#a432cb248fc1fda57e8ca38755651161c">NavigationFeature.PathStatus</a>. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a432cb248fc1fda57e8ca38755651161ca5d695cc28c6a7ea955162fbdd0ae42b9" name="a432cb248fc1fda57e8ca38755651161ca5d695cc28c6a7ea955162fbdd0ae42b9"></a>Found&#160;</td><td class="fielddoc"><p>The path reaches the end. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a432cb248fc1fda57e8ca38755651161ca44ffd38a6dea695cbe2b34efdcc6cf27" name="a432cb248fc1fda57e8ca38755651161ca44ffd38a6dea695cbe2b34efdcc6cf27"></a>Partial&#160;</td><td class="fielddoc"><p>The end can't be reached, the path ends at the point closest to it. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a432cb248fc1fda57e8ca38755651161caf5cea8e63c8b2bb41ee7e25ee91a7dd2" name="a432cb248fc1fda57e8ca38755651161caf5cea8e63c8b2bb41ee7e25ee91a7dd2"></a>NoStart&#160;</td><td class="fielddoc"><p>There is no navmesh surface near the start. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a432cb248fc1fda57e8ca38755651161caac1cd8612879e6b8d26657e73ebcb80c" name="a432cb248fc1fda57e8ca38755651161caac1cd8612879e6b8d26657e73ebcb80c"></a>NoEnd&#160;</td><td class="fielddoc"><p>There is no navmesh surface near the end. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a432cb248fc1fda57e8ca38755651161cad7c8c85bf79bbe1b7188497c32c3b0ca" name="a432cb248fc1fda57e8ca38755651161cad7c8c85bf79bbe1b7188497c32c3b0ca"></a>Failed&#160;</td><td class="fielddoc"><p>The navmesh isn't loaded, or the search failed. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a432cb248fc1fda57e8ca38755651161c" name="a432cb248fc1fda57e8ca38755651161c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a432cb248fc1fda57e8ca38755651161c">&#9670;&#160;</a></span>PathStatus <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -456,6 +581,72 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4aeaf4bddd5329f219df096934ee70a8" name="a4aeaf4bddd5329f219df096934ee70a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4aeaf4bddd5329f219df096934ee70a8">&#9670;&#160;</a></span>AddBoxObstacle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a> NavigationFeature::AddBoxObstacle </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>yRotation</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>cut a box out of the surface, turned by yRotation radians around the vertical axis. Returns 0 if the navmesh has no tile cache or no room for it </p>
+
+</div>
+</div>
+<a id="ab6217379538e95de112817fd4405f126" name="ab6217379538e95de112817fd4405f126"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6217379538e95de112817fd4405f126">&#9670;&#160;</a></span>AddCylinderObstacle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a> NavigationFeature::AddCylinderObstacle </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>base</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>height</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>cut a vertical cylinder standing on base out of the surface. Returns 0 if the navmesh has no tile cache or no room for it </p>
 
 </div>
 </div>
@@ -1015,6 +1206,50 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a4be6a80913ff0ded37aaaf842ea4783f" name="a4be6a80913ff0ded37aaaf842ea4783f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4be6a80913ff0ded37aaaf842ea4783f">&#9670;&#160;</a></span>GetTileCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Navigation::Build::TileCacheNavMesh</a> * NavigationFeature::GetTileCache </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6fa13410949bc2ebf3b05e15b18086b4" name="a6fa13410949bc2ebf3b05e15b18086b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6fa13410949bc2ebf3b05e15b18086b4">&#9670;&#160;</a></span>HasTileCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature::HasTileCache </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true if the navmesh was baked with a tile cache, only those take obstacles </p>
+
+</div>
+</div>
 <a id="a379054ee55742902d3699ef756c5f854" name="a379054ee55742902d3699ef756c5f854"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a379054ee55742902d3699ef756c5f854">&#9670;&#160;</a></span>IsNavMeshLoaded()</h2>
 
@@ -1134,6 +1369,25 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab1c2f614ccc175b95cdb6d4db6208624" name="ab1c2f614ccc175b95cdb6d4db6208624"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1c2f614ccc175b95cdb6d4db6208624">&#9670;&#160;</a></span>ObstaclesUpToDate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature::ObstaclesUpToDate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true when the surface has every obstacle change, false while tiles wait to be rebuilt </p>
 
 </div>
 </div>
@@ -1365,6 +1619,29 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a27b14666cb9e9d7de4d2b0fd4b4bb6e1" name="a27b14666cb9e9d7de4d2b0fd4b4bb6e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27b14666cb9e9d7de4d2b0fd4b4bb6e1">&#9670;&#160;</a></span>RemoveObstacle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature::RemoveObstacle </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a></td>          <td class="paramname"><span class="paramname"><em>obstacle</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>give the surface under an obstacle back. Returns false if there is no such obstacle or no room for the change this frame </p>
+
+</div>
+</div>
 <a id="acf8db598e8ae9eb2eefb70e3413a6393" name="acf8db598e8ae9eb2eefb70e3413a6393"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acf8db598e8ae9eb2eefb70e3413a6393">&#9670;&#160;</a></span>RenderUI()</h2>
 
@@ -1454,6 +1731,35 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The whole path to the target, handed to the crowd as the agent's corridor. </p>
+
+</div>
+</div>
+<a id="a39a2e338a90c93841956eb8f67f52aa5" name="a39a2e338a90c93841956eb8f67f52aa5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39a2e338a90c93841956eb8f67f52aa5">&#9670;&#160;</a></span>SetAgentMaxSpeed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NavigationFeature::SetAgentMaxSpeed </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxSpeed</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The crowd only reads the NavAgent when the agent joins it, so the speed is put in both. </p>
+<p>change how fast the agent walks, in its NavAgent and in the crowd it walks in </p>
 
 </div>
 </div>

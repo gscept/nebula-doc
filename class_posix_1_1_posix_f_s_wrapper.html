@@ -194,6 +194,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a6a95c690c524f3a21ed72e0b5adc93aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">get path to the current user's temp directory (for temp: standard assign)  <br /></td></tr>
 <tr class="memitem:ae9569650a58ed9fbf7e02801ad8b993d" id="r_ae9569650a58ed9fbf7e02801ad8b993d"><td class="memItemLeft">static <a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae9569650a58ed9fbf7e02801ad8b993d">GetHomeDirectory</a> ()</td></tr>
 <tr class="memdesc:ae9569650a58ed9fbf7e02801ad8b993d"><td class="mdescLeft">&#160;</td><td class="mdescRight">get path to the current application directory (for home: standard assign)  <br /></td></tr>
+<tr class="memitem:ae442d49c4df7b5d9b302f2843cb0ea4a" id="r_ae442d49c4df7b5d9b302f2843cb0ea4a"><td class="memItemLeft">static <a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae442d49c4df7b5d9b302f2843cb0ea4a">GetAppDataDirectory</a> ()</td></tr>
+<tr class="memdesc:ae442d49c4df7b5d9b302f2843cb0ea4a"><td class="mdescLeft">&#160;</td><td class="mdescRight">get path to the current user's appdata directory (for appdata: standard assign)  <br /></td></tr>
 <tr class="memitem:adbbc9173b6739e438feaa4d6cfd198dc" id="r_adbbc9173b6739e438feaa4d6cfd198dc"><td class="memItemLeft">static <a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#adbbc9173b6739e438feaa4d6cfd198dc">GetBinDirectory</a> ()</td></tr>
 <tr class="memdesc:adbbc9173b6739e438feaa4d6cfd198dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">get path to the current bin directory (for bin: standard assign)  <br /></td></tr>
 <tr class="memitem:a920e230a0bde0c3a6e1de5b59c3db8d6" id="r_a920e230a0bde0c3a6e1de5b59c3db8d6"><td class="memItemLeft">static <a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a920e230a0bde0c3a6e1de5b59c3db8d6">GetCurrentDirectory</a> ()</td></tr>
@@ -496,6 +498,35 @@ Static Public Member Functions</h2></td></tr>
 
 <p>flush a file </p>
 <p>Flush unwritten data to file. </p>
+
+</div>
+</div>
+<a id="ae442d49c4df7b5d9b302f2843cb0ea4a" name="ae442d49c4df7b5d9b302f2843cb0ea4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae442d49c4df7b5d9b302f2843cb0ea4a">&#9670;&#160;</a></span>GetAppDataDirectory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_string.html">String</a> Posix::PosixFSWrapper::GetAppDataDirectory </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>get path to the current user's appdata directory (for appdata: standard assign) </p>
+<p>Get path to the current user's appdata directory (for appdata: standard assign).</p>
+<p>Follows the XDG base directory spec: $XDG_DATA_HOME, else ~/.local/share. Like on Windows, this is the per-user root, not an application subfolder. </p>
 
 </div>
 </div>

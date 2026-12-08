@@ -5,7 +5,7 @@ var class_visibility_1_1_observer_context =
     [ "VisibilityBatchCommand", "struct_visibility_1_1_observer_context_1_1_visibility_batch_command.html", "struct_visibility_1_1_observer_context_1_1_visibility_batch_command" ],
     [ "VisibilityDrawList", "struct_visibility_1_1_observer_context_1_1_visibility_draw_list.html", "struct_visibility_1_1_observer_context_1_1_visibility_draw_list" ],
     [ "ModelAllocId", "class_visibility_1_1_observer_context.html#a2826542dcf2bbe0eab6ce6f2f26fd534", null ],
-    [ "ObserverAllocator", "class_visibility_1_1_observer_context.html#af7b1cbea9fb9e3c332d1e739f7a08655", null ],
+    [ "ObserverAllocator", "class_visibility_1_1_observer_context.html#a2e2a4c85af77ca44dcb762ad96e32d31", null ],
     [ "VisibilityResultArray", "class_visibility_1_1_observer_context.html#a02c2e0dab20ecdae6b4a088c3f7f62de", null ],
     [ "__DeclareContext", "class_visibility_1_1_observer_context.html#a2767d302bd5c61d6df3b2fd020c7d7bc", null ],
     [ "Alloc", "class_visibility_1_1_observer_context.html#a3eb34557887055f9dea1f2b7279e5219", null ],

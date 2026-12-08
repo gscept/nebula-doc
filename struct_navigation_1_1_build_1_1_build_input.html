@@ -135,6 +135,10 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a705dce4432c0bd30405073419ef20589" id="r_a705dce4432c0bd30405073419ef20589"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_navigation_1_1_build_1_1_area_volume.html">AreaVolume</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a705dce4432c0bd30405073419ef20589">areas</a></td></tr>
 <tr class="memitem:ad7801e733b2e67a5097cdf6e0e4aea2d" id="r_ad7801e733b2e67a5097cdf6e0e4aea2d"><td class="memItemLeft">unsigned short&#160;</td><td class="memItemRight"><a class="el" href="#ad7801e733b2e67a5097cdf6e0e4aea2d">areaFlags</a> [64]</td></tr>
 <tr class="memdesc:ad7801e733b2e67a5097cdf6e0e4aea2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detour polygon flags of every area id.  <br /></td></tr>
+<tr class="memitem:a736835521f9fea763a8354efdc39fe23" id="r_a736835521f9fea763a8354efdc39fe23"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a736835521f9fea763a8354efdc39fe23">tileCache</a> = false</td></tr>
+<tr class="memdesc:a736835521f9fea763a8354efdc39fe23"><td class="mdescLeft">&#160;</td><td class="mdescRight">build tile cache layers instead of tiles, see <a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">TileCacheNavMesh</a>  <br /></td></tr>
+<tr class="memitem:af2ce821d429941a46bc08358c9e9a7e7" id="r_af2ce821d429941a46bc08358c9e9a7e7"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af2ce821d429941a46bc08358c9e9a7e7">maxObstacles</a> = 256</td></tr>
+<tr class="memdesc:af2ce821d429941a46bc08358c9e9a7e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">obstacles a tile cache can hold at once  <br /></td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a0601236063b24c7bdf0e05e2652d6070" name="a0601236063b24c7bdf0e05e2652d6070"></a>
@@ -237,6 +241,22 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="af2ce821d429941a46bc08358c9e9a7e7" name="af2ce821d429941a46bc08358c9e9a7e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2ce821d429941a46bc08358c9e9a7e7">&#9670;&#160;</a></span>maxObstacles</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Navigation::Build::BuildInput::maxObstacles = 256</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>obstacles a tile cache can hold at once </p>
+
+</div>
+</div>
 <a id="a2ffabeeef64e5f602e37754164dc636f" name="a2ffabeeef64e5f602e37754164dc636f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2ffabeeef64e5f602e37754164dc636f">&#9670;&#160;</a></span>meshes</h2>
 
@@ -262,6 +282,22 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a736835521f9fea763a8354efdc39fe23" name="a736835521f9fea763a8354efdc39fe23"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a736835521f9fea763a8354efdc39fe23">&#9670;&#160;</a></span>tileCache</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Navigation::Build::BuildInput::tileCache = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>build tile cache layers instead of tiles, see <a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">TileCacheNavMesh</a> </p>
 
 </div>
 </div>

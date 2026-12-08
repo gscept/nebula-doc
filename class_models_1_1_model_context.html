@@ -190,6 +190,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a99732ad2ffc936aeab1e932a80ee625e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get model node instance states.  <br /></td></tr>
 <tr class="memitem:a860b03bd9e8d8999d4e170ddff9d3a83" id="r_a860b03bd9e8d8999d4e170ddff9d3a83"><td class="memItemLeft">static const <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a>&#160;</td><td class="memItemRight"><a class="el" href="#a860b03bd9e8d8999d4e170ddff9d3a83">GetModelStageMask</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
 <tr class="memdesc:a860b03bd9e8d8999d4e170ddff9d3a83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get stage for model.  <br /></td></tr>
+<tr class="memitem:a39c7c28abdb2cd45a09139b0b5705bd5" id="r_a39c7c28abdb2cd45a09139b0b5705bd5"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a39c7c28abdb2cd45a09139b0b5705bd5">GetModelRenderableRangeAndStageMask</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, <a class="el" href="struct_models_1_1_node_instance_range.html">NodeInstanceRange</a> &amp;range, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> &amp;stageMask)</td></tr>
+<tr class="memdesc:a39c7c28abdb2cd45a09139b0b5705bd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the renderable range and the stage of a model with a single entity lookup. Returns false for an entity the context doesn't know.  <br /></td></tr>
+<tr class="memitem:a8f059c20ca976400d4414aecc60a2411" id="r_a8f059c20ca976400d4414aecc60a2411"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a8f059c20ca976400d4414aecc60a2411">GetNodeLayoutVersion</a> ()</td></tr>
+<tr class="memdesc:a8f059c20ca976400d4414aecc60a2411"><td class="mdescLeft">&#160;</td><td class="mdescRight">A number that changes whenever a model's renderable range or stage changes, so visibility can keep its node list between frames.  <br /></td></tr>
 <tr class="memitem:aae2e541d11e23e83f67f4755324c89f7" id="r_aae2e541d11e23e83f67f4755324c89f7"><td class="memItemLeft">static const <a class="el" href="struct_models_1_1_node_instance_range.html">NodeInstanceRange</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aae2e541d11e23e83f67f4755324c89f7">GetModelTransformableRange</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
 <tr class="memdesc:aae2e541d11e23e83f67f4755324c89f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get model node instance transformables.  <br /></td></tr>
 <tr class="memitem:aec8c8b50ef1f20162a4830cb3f560b6e" id="r_aec8c8b50ef1f20162a4830cb3f560b6e"><td class="memItemLeft">static const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_models_1_1_model_context_1_1_node_instance_state.html">NodeInstanceState</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aec8c8b50ef1f20162a4830cb3f560b6e">GetModelRenderableStates</a> ()</td></tr>
@@ -240,6 +244,8 @@ Private Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
 <tr class="memitem:a418e234819c6d6133693a61e603cedc8" id="r_a418e234819c6d6133693a61e603cedc8"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a418e234819c6d6133693a61e603cedc8">SetupModel</a> (<a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> gfxId, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, const std::function&lt; void()&gt; &amp;finishedCallback, const <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> stageMask, Resources::ResourceId mid)</td></tr>
+<tr class="memitem:a2a1b3d889204732e5ef1094d025ea71b" id="r_a2a1b3d889204732e5ef1094d025ea71b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a2a1b3d889204732e5ef1094d025ea71b">NodeLayoutChanged</a> ()</td></tr>
+<tr class="memdesc:a2a1b3d889204732e5ef1094d025ea71b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bump the node layout version, see GetNodeLayoutVersion.  <br /></td></tr>
 <tr class="memitem:af546a3bb75df322233d7f01808cb083c" id="r_af546a3bb75df322233d7f01808cb083c"><td class="memItemLeft">static <a class="el" href="struct_graphics_1_1_context_entity_id.html">Graphics::ContextEntityId</a>&#160;</td><td class="memItemRight"><a class="el" href="#af546a3bb75df322233d7f01808cb083c">Alloc</a> ()</td></tr>
 <tr class="memdesc:af546a3bb75df322233d7f01808cb083c"><td class="mdescLeft">&#160;</td><td class="mdescRight">allocate a new slice for this context  <br /></td></tr>
 <tr class="memitem:a8c49aec6aeb448b2a09cc011734b683f" id="r_a8c49aec6aeb448b2a09cc011734b683f"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8c49aec6aeb448b2a09cc011734b683f">Dealloc</a> (<a class="el" href="struct_graphics_1_1_context_entity_id.html">Graphics::ContextEntityId</a> id)</td></tr>
@@ -250,6 +256,7 @@ Static Private Attributes</h2></td></tr>
 <tr class="memitem:a0dc7d4539f59ad8b0a4ad87758d0ba4b" id="r_a0dc7d4539f59ad8b0a4ad87758d0ba4b"><td class="memItemLeft">static <a class="el" href="struct_models_1_1_model_context_1_1_model_instance.html">ModelInstance</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0dc7d4539f59ad8b0a4ad87758d0ba4b">NodeInstances</a></td></tr>
 <tr class="memitem:a10cc0e23c6513ca617a86c18e69e70db" id="r_a10cc0e23c6513ca617a86c18e69e70db"><td class="memItemLeft">static <a class="el" href="class_memory_1_1_range_allocator.html">Memory::RangeAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a10cc0e23c6513ca617a86c18e69e70db">TransformInstanceAllocator</a></td></tr>
 <tr class="memitem:a88d571a083d0ebb8096a6cd2696845fa" id="r_a88d571a083d0ebb8096a6cd2696845fa"><td class="memItemLeft">static <a class="el" href="class_memory_1_1_range_allocator.html">Memory::RangeAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a88d571a083d0ebb8096a6cd2696845fa">RenderInstanceAllocator</a></td></tr>
+<tr class="memitem:adbb7270e9d06d427d4c4bbd31a0108cc" id="r_adbb7270e9d06d427d4c4bbd31a0108cc"><td class="memItemLeft">static int volatile&#160;</td><td class="memItemRight"><a class="el" href="#adbb7270e9d06d427d4c4bbd31a0108cc">NodeLayoutVersion</a> = 0</td></tr>
 <tr class="memitem:ae2126922f5ae32fe69c073e1cef146d3" id="r_ae2126922f5ae32fe69c073e1cef146d3"><td class="memItemLeft">static <a class="el" href="#a98e67a9ddfac622b7f24c8c115da7d77">ModelContextAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae2126922f5ae32fe69c073e1cef146d3">modelContextAllocator</a></td></tr>
 <tr class="memitem:a25f99440a57c168461ea307ade608744" id="r_a25f99440a57c168461ea307ade608744"><td class="memItemLeft">static <a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; <a class="el" href="class_models_1_1_model_node.html">Models::ModelNode</a> *, <a class="el" href="struct_models_1_1_model_context_1_1_material_instance_context.html">MaterialInstanceContext</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a25f99440a57c168461ea307ade608744">materialInstanceContexts</a></td></tr>
 <tr class="memitem:ab98964ed68726e1a4addd432c37d4d85" id="r_ab98964ed68726e1a4addd432c37d4d85"><td class="memItemLeft">static <a class="el" href="class_threading_1_1_event.html">Threading::Event</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab98964ed68726e1a4addd432c37d4d85">completionEvent</a></td></tr>
@@ -807,12 +814,48 @@ Additional Inherited Members</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>Get model node instance states. </p>
+
+</div>
+</div>
+<a id="a39c7c28abdb2cd45a09139b0b5705bd5" name="a39c7c28abdb2cd45a09139b0b5705bd5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39c7c28abdb2cd45a09139b0b5705bd5">&#9670;&#160;</a></span>GetModelRenderableRangeAndStageMask()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Models::ModelContext::GetModelRenderableRangeAndStageMask </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_models_1_1_node_instance_range.html">NodeInstanceRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>range</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>stageMask</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the renderable range and the stage of a model with a single entity lookup. Returns false for an entity the context doesn't know. </p>
 
 </div>
 </div>
@@ -888,7 +931,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -982,6 +1025,33 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a8f059c20ca976400d4414aecc60a2411" name="a8f059c20ca976400d4414aecc60a2411"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f059c20ca976400d4414aecc60a2411">&#9670;&#160;</a></span>GetNodeLayoutVersion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Models::ModelContext::GetNodeLayoutVersion </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A number that changes whenever a model's renderable range or stage changes, so visibility can keep its node list between frames. </p>
+
+</div>
+</div>
 <a id="a1271eb3d53efb0be17bfbcaed3e77486" name="a1271eb3d53efb0be17bfbcaed3e77486"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1271eb3d53efb0be17bfbcaed3e77486">&#9670;&#160;</a></span>GetTransform() <span class="overload">[1/2]</span></h2>
 
@@ -1060,6 +1130,34 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Get if model is loaded. </p>
+
+</div>
+</div>
+<a id="a2a1b3d889204732e5ef1094d025ea71b" name="a2a1b3d889204732e5ef1094d025ea71b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a1b3d889204732e5ef1094d025ea71b">&#9670;&#160;</a></span>NodeLayoutChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Models::ModelContext::NodeLayoutChanged </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Bump the node layout version, see GetNodeLayoutVersion. </p>
+<p>A model's setup can finish in a resource callback, so the counter is bumped atomically. </p>
 
 </div>
 </div>
@@ -1732,6 +1830,28 @@ Additional Inherited Members</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="struct_models_1_1_model_context_1_1_model_instance.html">ModelContext::ModelInstance</a> Models::ModelContext::NodeInstances</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adbb7270e9d06d427d4c4bbd31a0108cc" name="adbb7270e9d06d427d4c4bbd31a0108cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbb7270e9d06d427d4c4bbd31a0108cc">&#9670;&#160;</a></span>NodeLayoutVersion</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int volatile Models::ModelContext::NodeLayoutVersion = 0</td>
         </tr>
       </table>
   </td>

@@ -1,7 +1,7 @@
 var dir_4f80d4cd264d30aadf39ed6745d9cc46 =
 [
-    [ "application.cc", "addons_2nsharp_2api_2application_8cc.html", null ],
-    [ "application.h", "addons_2nsharp_2api_2application_8h.html", null ],
+    [ "application.cc", "addons_2nsharp_2api_2application_8cc.html", "addons_2nsharp_2api_2application_8cc" ],
+    [ "application.h", "addons_2nsharp_2api_2application_8h.html", "addons_2nsharp_2api_2application_8h" ],
     [ "audio.cc", "audio_8cc.html", null ],
     [ "audio.h", "audio_8h.html", null ],
     [ "game.cc", "game_8cc.html", "game_8cc" ],

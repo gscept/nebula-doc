@@ -41,6 +41,7 @@ var namespace_visibility =
     [ "__ImplementEnumBitOperators", "namespace_visibility.html#ab0f4d39e1ef7b9e376271c96ab7eb43d", null ],
     [ "QuadtreeInjectFunction", "namespace_visibility.html#a29b6c9fc80332e720048debfa9981fb4", null ],
     [ "QuadtreeResolveFunction", "namespace_visibility.html#a870740731b013f784b58043a6d554171", null ],
+    [ "ResizeVisibilityResults", "namespace_visibility.html#a0e44fb858ec328387a7e83ba1d6fd76c", null ],
     [ "VisibilityDependencyJob", "namespace_visibility.html#a7a6755d868caaaea3e74a98ac83f1b3b", null ],
     [ "VisibilityDrawListUpdateJob", "namespace_visibility.html#a7c40333f5fd1a488b1523d90b6673e5f", null ],
     [ "ObservableState", "namespace_visibility.html#a2677f63ab4271b71df144d85091d1a68", null ],

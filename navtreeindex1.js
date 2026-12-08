@@ -1,5 +1,11 @@
 var NAVTREEINDEX1 =
 {
+"_world_8cs.html":[10,0,0,0,10,3,0,18],
+"accelerationstructure_8h.html":[10,0,0,7,5,8],
+"accelerationstructure_8h_source.html":[10,0,0,7,5,8],
+"accessmode_8h.html":[10,0,0,0,0,0],
+"accessmode_8h_source.html":[10,0,0,0,0,0],
+"actionmap_8cc.html":[10,0,0,4,0,2],
 "actionmap_8h.html":[10,0,0,4,0,3],
 "actionmap_8h_source.html":[10,0,0,4,0,3],
 "actorcontext_8cc.html":[10,0,0,6,0,1],
@@ -35,6 +41,9 @@ var NAVTREEINDEX1 =
 "animation_8cc.html":[10,0,0,7,4,1],
 "animation_8h.html":[10,0,0,7,4,2],
 "animation_8h_source.html":[10,0,0,7,4,2],
+"animationapi_8cc.html":[10,0,0,0,4,2,1],
+"animationapi_8h.html":[10,0,0,0,4,2,2],
+"animationapi_8h_source.html":[10,0,0,0,4,2,2],
 "animationloader_8cc.html":[10,0,0,7,4,3],
 "animationloader_8h.html":[10,0,0,7,4,4],
 "animationloader_8h_source.html":[10,0,0,7,4,4],
@@ -240,14 +249,5 @@ var NAVTREEINDEX1 =
 "attributedefinition_8h.html#ac0e02f33516adc497981a78e524788ca":[10,0,0,0,0,6,72],
 "attributedefinition_8h.html#ac1c131648d9697f7e9aaed640f7115d9":[10,0,0,0,0,6,10],
 "attributedefinition_8h.html#ac68548a8852ba381dc31717043ca75fd":[10,0,0,0,0,6,14],
-"attributedefinition_8h.html#ace1a941da275e37fd42ff95afd3ab211":[10,0,0,0,0,6,3],
-"attributedefinition_8h.html#acebac369a1dac4521206758cf9d925f7":[10,0,0,0,0,6,70],
-"attributedefinition_8h.html#ad15c8bea2a0f39a243da5e4c9b2c78e3":[10,0,0,0,0,6,60],
-"attributedefinition_8h.html#ad853a1d4dcd00754d5c410435aa210aa":[10,0,0,0,0,6,78],
-"attributedefinition_8h.html#adb71769fcff23fbac303681f3d9319da":[10,0,0,0,0,6,65],
-"attributedefinition_8h.html#adc50a7eec79d7e1469b5576d135d98d0":[10,0,0,0,0,6,6],
-"attributedefinition_8h.html#ae29b417615bb1f7084eac00e27a01d2a":[10,0,0,0,0,6,75],
-"attributedefinition_8h.html#ae2f761962da4777ac7bf752a59e28f75":[10,0,0,0,0,6,27],
-"attributedefinition_8h.html#ae5ab5ca94bb1c63902c8f791b16dae1e":[10,0,0,0,0,6,35],
-"attributedefinition_8h.html#aecca83ae8f49104820462dc85e683a39":[10,0,0,0,0,6,5]
+"attributedefinition_8h.html#ace1a941da275e37fd42ff95afd3ab211":[10,0,0,0,0,6,3]
 };

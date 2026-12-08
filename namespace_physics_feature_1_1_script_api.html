@@ -137,6 +137,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a566236df8df19667dbf06772257a81c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">An impulse at a point also gives the body angular velocity, which is why this goes through the extension rather than the body.  <br /></td></tr>
 <tr class="memitem:af3a0cd58e9cc8338bd590b71d2154894" id="r_af3a0cd58e9cc8338bd590b71d2154894"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af3a0cd58e9cc8338bd590b71d2154894">Physics_AddTorque</a> (uint32_t actorId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> torque)</td></tr>
 <tr class="memitem:ae699a797c0a8deb0287a258a56804f6b" id="r_ae699a797c0a8deb0287a258a56804f6b"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae699a797c0a8deb0287a258a56804f6b">Physics_GetSceneForWorld</a> (uint32_t worldId)</td></tr>
+<tr class="memitem:a1926d3ecce913fcb18f2c99ff4144b61" id="r_a1926d3ecce913fcb18f2c99ff4144b61"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1926d3ecce913fcb18f2c99ff4144b61">FlushPendingBuilds</a> ()</td></tr>
+<tr class="memdesc:a1926d3ecce913fcb18f2c99ff4144b61"><td class="mdescLeft">&#160;</td><td class="mdescRight">A query has to see the colliders that are queued but not built yet.  <br /></td></tr>
 <tr class="memitem:a8eade431d68f0be7f4855dff39678576" id="r_a8eade431d68f0be7f4855dff39678576"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8eade431d68f0be7f4855dff39678576">CopyHit</a> (const <a class="el" href="struct_physics_1_1_raycast_hit.html">Physics::RaycastHit</a> &amp;hit, PhysicsFeature::RaycastHit *outHit)</td></tr>
 <tr class="memdesc:a8eade431d68f0be7f4855dff39678576"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write a hit into the buffer the managed side owns.  <br /></td></tr>
 <tr class="memitem:a2daa06b3fecce5629541a46b1e65a81a" id="r_a2daa06b3fecce5629541a46b1e65a81a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a2daa06b3fecce5629541a46b1e65a81a">CopyShapeCastHit</a> (const <a class="el" href="struct_physics_1_1_shape_cast_hit.html">Physics::ShapeCastHit</a> &amp;hit, PhysicsFeature::ShapeCastHit *outHit)</td></tr>
@@ -289,6 +291,34 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1926d3ecce913fcb18f2c99ff4144b61" name="a1926d3ecce913fcb18f2c99ff4144b61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1926d3ecce913fcb18f2c99ff4144b61">&#9670;&#160;</a></span>FlushPendingBuilds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::ScriptApi::FlushPendingBuilds </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A query has to see the colliders that are queued but not built yet. </p>
+<p>Scripts mostly query from OnFrame, which runs before the physics frame that drains the queue, so without this a level that was just loaded has no ground for the whole first frame, and a body created this frame cannot be hit </p>
 
 </div>
 </div>

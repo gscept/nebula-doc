@@ -19,6 +19,7 @@ var struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info =
     [ "shaderSet", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#a6174ce97d836b2be352e9ef495ed5fab", null ],
     [ "systemResourceTable", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#a6c7a9ad95fbb8610c8d2cc4b56ef462b", null ],
     [ "systemUniforms", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#af4ec079bdf6d7597adf80848ea2e5b3c", null ],
+    [ "terrain", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#a56f43e54d4e8c8bc2f35368a75f87d61", null ],
     [ "worldSizeX", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#ad178e0f81e9800c4bcde3aff5da953b3", null ],
     [ "worldSizeZ", "struct_vegetation_1_1_vegetation_context_1_1_vegetation_instance_info.html#ab321a6b955bd1b7abd13d82d20f7d388", null ]
 ];

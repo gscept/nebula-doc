@@ -1,10 +1,33 @@
 var namespace_graphics_feature =
 [
+    [ "ScriptApi", "namespace_graphics_feature_1_1_script_api.html", [
+      [ "Anim_GetClipDuration", "namespace_graphics_feature_1_1_script_api.html#ad77ebb030767930c1319e71d2ce0ed0c", null ],
+      [ "Anim_GetFiredEvents", "namespace_graphics_feature_1_1_script_api.html#a62e69c2cb9ceff2ba5ea1c1d9ae7975e", null ],
+      [ "Anim_IsCharacter", "namespace_graphics_feature_1_1_script_api.html#af9a82480ca179edcceaf86db4bd86a38", null ],
+      [ "Anim_PlayClip", "namespace_graphics_feature_1_1_script_api.html#a9f7e85d41673210fba960b88e18d6b04", null ],
+      [ "Anim_StopTrack", "namespace_graphics_feature_1_1_script_api.html#a0394ca1618648595533b43f1fd694c9b", null ],
+      [ "CharacterOf", "namespace_graphics_feature_1_1_script_api.html#aae8b179a3326b60df7985f0acd92590a", null ],
+      [ "Cursor_SetImage", "namespace_graphics_feature_1_1_script_api.html#a54ef6a4d72d582a2622df03c0d1afd60", null ],
+      [ "Model_SetVisible", "namespace_graphics_feature_1_1_script_api.html#a53bee3a0618021cc626c309f5957da78", null ],
+      [ "Window_GetSize", "namespace_graphics_feature_1_1_script_api.html#acead06e32d06c04ed1c9858e88e7b005", null ],
+      [ "Window_IsFullscreen", "namespace_graphics_feature_1_1_script_api.html#a182cd95d81b0f8bfde60810f246a5a36", null ],
+      [ "Window_Resize", "namespace_graphics_feature_1_1_script_api.html#a50556b1dbe22f5b219d7b9267814a2f0", null ],
+      [ "Window_SetFullscreen", "namespace_graphics_feature_1_1_script_api.html#a9a4d8712dc464d2a0adce703e0cfe6a9", null ]
+    ] ],
     [ "[struct].environmentState", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html", "struct_graphics_feature_1_1_0fstruct_0e_8environment_state" ],
+    [ "Animation", "class_graphics_feature_1_1_animation.html", "class_graphics_feature_1_1_animation" ],
     [ "CameraManager", "class_graphics_feature_1_1_camera_manager.html", "class_graphics_feature_1_1_camera_manager" ],
+    [ "Cursor", "class_graphics_feature_1_1_cursor.html", "class_graphics_feature_1_1_cursor" ],
     [ "GraphicsFeatureUnit", "class_graphics_feature_1_1_graphics_feature_unit.html", "class_graphics_feature_1_1_graphics_feature_unit" ],
     [ "GraphicsManager", "class_graphics_feature_1_1_graphics_manager.html", "class_graphics_feature_1_1_graphics_manager" ],
+    [ "Models", "class_graphics_feature_1_1_models.html", "class_graphics_feature_1_1_models" ],
+    [ "Window", "class_graphics_feature_1_1_window.html", "class_graphics_feature_1_1_window" ],
     [ "ViewHandle", "namespace_graphics_feature.html#a26fd20dda0cc6c82de211f9331bcf323", null ],
+    [ "EnqueueMode", "namespace_graphics_feature.html#ab1a1c9d9e2dfb793296d37bce3fd7a80", [
+      [ "Append", "namespace_graphics_feature.html#ab1a1c9d9e2dfb793296d37bce3fd7a80a3ac4692f3935a49a0b243eecf529faa9", null ],
+      [ "Replace", "namespace_graphics_feature.html#ab1a1c9d9e2dfb793296d37bce3fd7a80a0ebe6df8a3ac338e0512acc741823fdb", null ],
+      [ "IgnoreIfSame", "namespace_graphics_feature.html#ab1a1c9d9e2dfb793296d37bce3fd7a80a8dfde436c96883549a60b63da270fcb7", null ]
+    ] ],
     [ "__ImplementClass", "namespace_graphics_feature.html#ad84f5a1b1151e73e31361ffbf3ce086c", null ],
     [ "__ImplementClass", "namespace_graphics_feature.html#a0e37119a5f3524e85ac78818906fc13a", null ],
     [ "__ImplementClass", "namespace_graphics_feature.html#a0582dcbf4a3ffc8dace2fd718d19956a", null ],
@@ -17,6 +40,7 @@ var namespace_graphics_feature =
     [ "DeregisterEnvironment", "namespace_graphics_feature.html#a2c497ecac897e3223a9a73f7bbde133b", null ],
     [ "DeregisterLight", "namespace_graphics_feature.html#a91f0367616e0ee630b36f8f8536904a7", null ],
     [ "DeregisterModelEntity", "namespace_graphics_feature.html#a3970d9c01daef3582c895e23b0702add", null ],
+    [ "DeregisterParticleEntity", "namespace_graphics_feature.html#aba3335750398cbc438664f5b20ee52b1", null ],
     [ "DeregisterTerrain", "namespace_graphics_feature.html#a115e305d8b9e4bd6c080ac8efbbe5529", null ],
     [ "ReadTerrainFile", "namespace_graphics_feature.html#abca6cb2ba544ede900f7a55e5da0f797", null ],
     [ "RegisterModelEntity", "namespace_graphics_feature.html#af041d812c3753b9644539c3768eb1c5b", null ],

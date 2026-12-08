@@ -113,7 +113,32 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('addons_2nsharp
   <div class="headertitle"><div class="title">application.h</div></div>
 </div><!--header-->
 <div class="contents">
-<a href="addons_2nsharp_2api_2application_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<a href="addons_2nsharp_2api_2application_8h.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="nsconfig_8h.html">nsharp/nsconfig.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_scripting.html">Scripting</a></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_scripting_1_1_api.html">Api</a></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>{</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><a class="code hl_define" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> <span class="keywordtype">int</span> <a class="code hl_function" href="namespace_scripting_1_1_api.html#aeb5b414474e6385d75677b16c317cbe4">IoResolvePath</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* uri, <span class="keywordtype">char</span>* buffer, <span class="keywordtype">int</span> bufferSize);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><a class="code hl_define" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> <span class="keywordtype">bool</span> <a class="code hl_function" href="namespace_scripting_1_1_api.html#a1ea6c9f9f5a6ea7c6438b52c41662d28">CVarSetInt</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* name, <span class="keywordtype">int</span> value);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>} <span class="comment">// namespace Api</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>} <span class="comment">// namespace Scripting</span></div>
+<div class="ttc" id="anamespace_scripting_1_1_api_html"><div class="ttname"><a href="namespace_scripting_1_1_api.html">Scripting::Api</a></div><div class="ttdef"><b>Definition</b> application.cc:14</div></div>
+<div class="ttc" id="anamespace_scripting_1_1_api_html_a1ea6c9f9f5a6ea7c6438b52c41662d28"><div class="ttname"><a href="namespace_scripting_1_1_api.html#a1ea6c9f9f5a6ea7c6438b52c41662d28">Scripting::Api::CVarSetInt</a></div><div class="ttdeci">bool CVarSetInt(const char *name, int value)</div><div class="ttdoc">Set an integer console variable by name, for example r_debug.</div><div class="ttdef"><b>Definition</b> application.cc:40</div></div>
+<div class="ttc" id="anamespace_scripting_1_1_api_html_aeb5b414474e6385d75677b16c317cbe4"><div class="ttname"><a href="namespace_scripting_1_1_api.html#aeb5b414474e6385d75677b16c317cbe4">Scripting::Api::IoResolvePath</a></div><div class="ttdeci">int IoResolvePath(const char *uri, char *buffer, int bufferSize)</div><div class="ttdoc">Resolve the assigns of a path (&quot;proj:work/data/tables/game.json&quot;) into a local file system path,...</div><div class="ttdef"><b>Definition</b> application.cc:20</div></div>
+<div class="ttc" id="anamespace_scripting_html"><div class="ttname"><a href="namespace_scripting.html">Scripting</a></div><div class="ttdef"><b>Definition</b> application.cc:12</div></div>
+<div class="ttc" id="ansconfig_8h_html"><div class="ttname"><a href="nsconfig_8h.html">nsconfig.h</a></div></div>
+<div class="ttc" id="ansconfig_8h_html_ab5bbd4f827236b0a685fcd0d673d4157"><div class="ttname"><a href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a></div><div class="ttdeci">#define NEBULA_EXPORT</div><div class="ttdef"><b>Definition</b> nsconfig.h:6</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

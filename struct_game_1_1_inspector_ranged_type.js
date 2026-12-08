@@ -1,0 +1,5 @@
+var struct_game_1_1_inspector_ranged_type =
+[
+    [ "count", "struct_game_1_1_inspector_ranged_type.html#a60866c2059c31a4210a17c071911937b", null ],
+    [ "type", "struct_game_1_1_inspector_ranged_type.html#a730a5ec5df5ed8267fd91cecb74ca58a", null ]
+];

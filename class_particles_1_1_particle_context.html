@@ -115,14 +115,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_particle
 <div class="contents">
 
 <p><code>#include &lt;<a class="el" href="particlecontext_8h_source.html">particlecontext.h</a>&gt;</code></p>
-
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Plays particle effects. </p>
+<p>An entity is given an effect, and once that is loaded it is registered with the model context, a node per emitter, so the emitters are drawn and culled like a model's nodes, and moved by the model's transform.</p>
+<p>Each frame the emitters emit on the main thread and step their particles in jobs, then the particles are written into the frame's vertices as sprites. Every emitter has its own clock, so it starts after its delay, loops over its duration and fires its bursts on its own.</p>
+<p>An effect the editor changed is swapped in at the start of a frame, by ApplyChanges, before anything reads it, and the instances of it are set up again.</p>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2018-2026 Individual contributors, see AUTHORS file </dd></dl>
+</div>
 <p>Inherits <a class="el" href="class_graphics_1_1_graphics_context.html">Graphics::GraphicsContext</a>.</p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:ParticleRuntime" id="r_ParticleRuntime"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a></td></tr>
-<tr class="memitem:ParticleJobOutput" id="r_ParticleJobOutput"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_job_output.html">ParticleJobOutput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">the effect's state  <a href="struct_particles_1_1_particle_context_1_1_particle_runtime.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ParticleSystemRuntime" id="r_ParticleSystemRuntime"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">an emitter of the effect  <a href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
@@ -135,7 +142,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab92684444fb00bae40ab4e282dedab41" id="r_ab92684444fb00bae40ab4e282dedab41"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab92684444fb00bae40ab4e282dedab41">ParticleContext</a> ()</td></tr>
 <tr class="memdesc:ab92684444fb00bae40ab4e282dedab41"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
 <tr class="memitem:a69beffb36d85bc5391b96154b845d2e2" id="r_a69beffb36d85bc5391b96154b845d2e2"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a69beffb36d85bc5391b96154b845d2e2">~ParticleContext</a> ()</td></tr>
-<tr class="memdesc:a69beffb36d85bc5391b96154b845d2e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">destrucotr  <br /></td></tr>
+<tr class="memdesc:a69beffb36d85bc5391b96154b845d2e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">destructor  <br /></td></tr>
 <tr class="inherit_header pub_methods_class_graphics_1_1_graphics_context"><td colspan="2">Public Member Functions inherited from <a class="el" href="class_graphics_1_1_graphics_context.html">Graphics::GraphicsContext</a></td></tr>
 <tr class="memitem:a7486c477e3ea17a4e129e438a43e80f8 pub_methods_class_graphics_1_1_graphics_context" id="r_a7486c477e3ea17a4e129e438a43e80f8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_graphics_1_1_graphics_context.html#a7486c477e3ea17a4e129e438a43e80f8">GraphicsContext</a> ()</td></tr>
 <tr class="memdesc:a7486c477e3ea17a4e129e438a43e80f8 pub_methods_class_graphics_1_1_graphics_context"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
@@ -146,16 +153,26 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a166e3a1ebb60ed851f895d4c0d5aaa18" id="r_a166e3a1ebb60ed851f895d4c0d5aaa18"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a166e3a1ebb60ed851f895d4c0d5aaa18">Create</a> ()</td></tr>
 <tr class="memdesc:a166e3a1ebb60ed851f895d4c0d5aaa18"><td class="mdescLeft">&#160;</td><td class="mdescRight">create particle context  <br /></td></tr>
-<tr class="memitem:a1124b1f5a4aee280295978a93c95fa5c" id="r_a1124b1f5a4aee280295978a93c95fa5c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1124b1f5a4aee280295978a93c95fa5c">Setup</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> &amp;particleResource, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> stageMask=Graphics::ALL_STAGE_MASK)</td></tr>
-<tr class="memdesc:a1124b1f5a4aee280295978a93c95fa5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">setup particle context on model  <br /></td></tr>
+<tr class="memitem:ae302a5b328c7925d007184c040baa440" id="r_ae302a5b328c7925d007184c040baa440"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae302a5b328c7925d007184c040baa440">Setup</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;particleResource, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> stageMask=Graphics::ALL_STAGE_MASK, const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;transform=<a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>())</td></tr>
+<tr class="memdesc:ae302a5b328c7925d007184c040baa440"><td class="mdescLeft">&#160;</td><td class="mdescRight">load an effect for the entity.  <br /></td></tr>
 <tr class="memitem:acad038212e8e1df77e03449611d75e81" id="r_acad038212e8e1df77e03449611d75e81"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#acad038212e8e1df77e03449611d75e81">ShowParticle</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
 <tr class="memdesc:acad038212e8e1df77e03449611d75e81"><td class="mdescLeft">&#160;</td><td class="mdescRight">show particle based on index fetched from GetParticleId  <br /></td></tr>
 <tr class="memitem:a696eeeba6ca677d6122b66c495816cf9" id="r_a696eeeba6ca677d6122b66c495816cf9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a696eeeba6ca677d6122b66c495816cf9">HideParticle</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
 <tr class="memdesc:a696eeeba6ca677d6122b66c495816cf9"><td class="mdescLeft">&#160;</td><td class="mdescRight">hide particle  <br /></td></tr>
 <tr class="memitem:ae85a44e5762aa392a097a7b4b24a3443" id="r_ae85a44e5762aa392a097a7b4b24a3443"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae85a44e5762aa392a097a7b4b24a3443">Play</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="#aa87312d492932b13f5658631fb5edc42">PlayMode</a> mode)</td></tr>
-<tr class="memdesc:ae85a44e5762aa392a097a7b4b24a3443"><td class="mdescLeft">&#160;</td><td class="mdescRight">start playing particle  <br /></td></tr>
+<tr class="memdesc:ae85a44e5762aa392a097a7b4b24a3443"><td class="mdescLeft">&#160;</td><td class="mdescRight">start playing the effect, from its start  <br /></td></tr>
 <tr class="memitem:a7405e70294fabad33410685f74a933e3" id="r_a7405e70294fabad33410685f74a933e3"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7405e70294fabad33410685f74a933e3">Stop</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
-<tr class="memdesc:a7405e70294fabad33410685f74a933e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">stop playing a particle  <br /></td></tr>
+<tr class="memdesc:a7405e70294fabad33410685f74a933e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">stop emitting, the particles that are out live on  <br /></td></tr>
+<tr class="memitem:a4895eff4aff86207426003ed60767587" id="r_a4895eff4aff86207426003ed60767587"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4895eff4aff86207426003ed60767587">SetSpeed</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, float speed)</td></tr>
+<tr class="memdesc:a4895eff4aff86207426003ed60767587"><td class="mdescLeft">&#160;</td><td class="mdescRight">how fast the effect plays, 1 in real time and 0 holds it  <br /></td></tr>
+<tr class="memitem:a71b8233fd86244e618a4c1ae48477025" id="r_a71b8233fd86244e618a4c1ae48477025"><td class="memItemLeft">static <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a71b8233fd86244e618a4c1ae48477025">GetNumParticles</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
+<tr class="memdesc:a71b8233fd86244e618a4c1ae48477025"><td class="mdescLeft">&#160;</td><td class="mdescRight">the particles drawn of the effect in the last frame  <br /></td></tr>
+<tr class="memitem:abfa86ab994461cc289c451f4a1f43c7a" id="r_abfa86ab994461cc289c451f4a1f43c7a"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#abfa86ab994461cc289c451f4a1f43c7a">IsReady</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
+<tr class="memdesc:abfa86ab994461cc289c451f4a1f43c7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">true once the effect is loaded and the entity set up with it  <br /></td></tr>
+<tr class="memitem:a9e6172481a24322c62bee2d41604c208" id="r_a9e6172481a24322c62bee2d41604c208"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9e6172481a24322c62bee2d41604c208">SetStageMask</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> stageMask)</td></tr>
+<tr class="memdesc:a9e6172481a24322c62bee2d41604c208"><td class="mdescLeft">&#160;</td><td class="mdescRight">the stages the effect is drawn in  <br /></td></tr>
+<tr class="memitem:a0e1a8ee4386589af5c37686f4cb2743c" id="r_a0e1a8ee4386589af5c37686f4cb2743c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a0e1a8ee4386589af5c37686f4cb2743c">ApplyChanges</a> (const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
+<tr class="memdesc:a0e1a8ee4386589af5c37686f4cb2743c"><td class="mdescLeft">&#160;</td><td class="mdescRight">swap in effects that were replaced and move their instances to them, before the frame's work starts  <br /></td></tr>
 <tr class="memitem:aba9c9d7679d646a2576386c73399f673" id="r_aba9c9d7679d646a2576386c73399f673"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aba9c9d7679d646a2576386c73399f673">UpdateParticles</a> (const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
 <tr class="memdesc:aba9c9d7679d646a2576386c73399f673"><td class="mdescLeft">&#160;</td><td class="mdescRight">start particle updating when frame starts  <br /></td></tr>
 <tr class="memitem:a00c4869e3b9c2b2f082fb0e093629343" id="r_a00c4869e3b9c2b2f082fb0e093629343"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a00c4869e3b9c2b2f082fb0e093629343">OnPrepareView</a> (const <a class="el" href="struct_graphics_1_1_view_id.html">Graphics::ViewId</a> view, const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
@@ -187,9 +204,10 @@ Private Types</h2></td></tr>
 , <a class="el" href="#a5e19f5568830a695f75321ef99e8800da67a08f1a1a334408e504c01ab14c8be6">Runtime</a>
 , <br />
 &#160;&#160;<a class="el" href="#a5e19f5568830a695f75321ef99e8800da9b58cced9ef95a73673d3249a1af95fa">ModelContextId</a>
+, <a class="el" href="#a5e19f5568830a695f75321ef99e8800dad02f0b362ef999d7685e5d92412306c8">Stages</a>
 <br />
  }</td></tr>
-<tr class="memitem:aa29fb3811a8a32e199c36a96fb4a1226" id="r_aa29fb3811a8a32e199c36a96fb4a1226"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="struct_particles_1_1_particle_resource_id.html">Particles::ParticleResourceId</a>, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &gt;, <a class="el" href="struct_graphics_1_1_context_entity_id.html">Graphics::ContextEntityId</a>, <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a>, <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa29fb3811a8a32e199c36a96fb4a1226">ParticleContextAllocator</a></td></tr>
+<tr class="memitem:a38be9c311743a180b13ea78297049a70" id="r_a38be9c311743a180b13ea78297049a70"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; Resources::ResourceId, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &gt;, <a class="el" href="struct_graphics_1_1_context_entity_id.html">Graphics::ContextEntityId</a>, <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a>, <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a>, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a38be9c311743a180b13ea78297049a70">ParticleContextAllocator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -197,12 +215,22 @@ Private Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
-<tr class="memitem:a61d6f4f5ca6aa986d262a7607f2d8f75" id="r_a61d6f4f5ca6aa986d262a7607f2d8f75"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a61d6f4f5ca6aa986d262a7607f2d8f75">EmitParticles</a> (<a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;rt, <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;srt, float stepTime)</td></tr>
-<tr class="memdesc:a61d6f4f5ca6aa986d262a7607f2d8f75"><td class="mdescLeft">&#160;</td><td class="mdescRight">internal function for emitting new particles  <br /></td></tr>
-<tr class="memitem:ac78c6cd0fed4c9e0a017f8a221bab899" id="r_ac78c6cd0fed4c9e0a017f8a221bab899"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ac78c6cd0fed4c9e0a017f8a221bab899">EmitParticle</a> (<a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;rt, <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;srt, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> sampleIndex, float initialAge)</td></tr>
-<tr class="memdesc:ac78c6cd0fed4c9e0a017f8a221bab899"><td class="mdescLeft">&#160;</td><td class="mdescRight">internal function for emitting single particle  <br /></td></tr>
-<tr class="memitem:a529f58da7d2644bfbd64d91c88bdab20" id="r_a529f58da7d2644bfbd64d91c88bdab20"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a529f58da7d2644bfbd64d91c88bdab20">RunParticleStep</a> (<a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;rt, <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;srt, float stepTime, bool generateVtxList)</td></tr>
-<tr class="memdesc:a529f58da7d2644bfbd64d91c88bdab20"><td class="mdescLeft">&#160;</td><td class="mdescRight">internal function to emit a job for updating particles  <br /></td></tr>
+<tr class="memitem:a0d6c0552a02bf816ac454d80431a3d08" id="r_a0d6c0552a02bf816ac454d80431a3d08"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a0d6c0552a02bf816ac454d80431a3d08">SetupSystems</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;transform)</td></tr>
+<tr class="memdesc:a0d6c0552a02bf816ac454d80431a3d08"><td class="mdescLeft">&#160;</td><td class="mdescRight">register the entity with the model and visibility contexts, a node per emitter of its effect  <br /></td></tr>
+<tr class="memitem:a8e09447913e1bb17094cb262cd512ef9" id="r_a8e09447913e1bb17094cb262cd512ef9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8e09447913e1bb17094cb262cd512ef9">DiscardSystems</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
+<tr class="memdesc:a8e09447913e1bb17094cb262cd512ef9"><td class="mdescLeft">&#160;</td><td class="mdescRight">take the entity out of the model and visibility contexts and let go of its emitters  <br /></td></tr>
+<tr class="memitem:a3e83eeb6f39c426ca0381ab7ff8790b8" id="r_a3e83eeb6f39c426ca0381ab7ff8790b8"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3e83eeb6f39c426ca0381ab7ff8790b8">ResetSystem</a> (<a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;srt)</td></tr>
+<tr class="memdesc:a3e83eeb6f39c426ca0381ab7ff8790b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">start an emitter's clock over  <br /></td></tr>
+<tr class="memitem:a3b4c855a07b70d086074891180abafd8" id="r_a3b4c855a07b70d086074891180abafd8"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3b4c855a07b70d086074891180abafd8">EmitParticles</a> (<a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;srt, float stepTime, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;emitterVelocity)</td></tr>
+<tr class="memdesc:a3b4c855a07b70d086074891180abafd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">emit what an emitter emits in a time step  <br /></td></tr>
+<tr class="memitem:a3485a1d73fa1a74ef28b6588dc85ae58" id="r_a3485a1d73fa1a74ef28b6588dc85ae58"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3485a1d73fa1a74ef28b6588dc85ae58">EmitParticle</a> (<a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;srt, float initialAge, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;emitterVelocity)</td></tr>
+<tr class="memdesc:a3485a1d73fa1a74ef28b6588dc85ae58"><td class="mdescLeft">&#160;</td><td class="mdescRight">emit one particle  <br /></td></tr>
+<tr class="memitem:a708d6c97dd9012b7f292627aa4d50b5a" id="r_a708d6c97dd9012b7f292627aa4d50b5a"><td class="memItemLeft">static <a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a>&#160;</td><td class="memItemRight"><a class="el" href="#a708d6c97dd9012b7f292627aa4d50b5a">StepUniforms</a> (const <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;rt, const <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;srt)</td></tr>
+<tr class="memdesc:a708d6c97dd9012b7f292627aa4d50b5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">what the particle step of an emitter needs  <br /></td></tr>
+<tr class="memitem:ad1e5a3f691c5018315b2d255d05fa38f" id="r_ad1e5a3f691c5018315b2d255d05fa38f"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad1e5a3f691c5018315b2d255d05fa38f">RunParticleStep</a> (const <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;rt, <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;srt, float stepTime)</td></tr>
+<tr class="memdesc:ad1e5a3f691c5018315b2d255d05fa38f"><td class="mdescLeft">&#160;</td><td class="mdescRight">queue a job stepping an emitter's particles in the frame's sequence  <br /></td></tr>
+<tr class="memitem:a333b640040866f7eed039ac5c88c0b06" id="r_a333b640040866f7eed039ac5c88c0b06"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a333b640040866f7eed039ac5c88c0b06">Prewarm</a> (const <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;rt, <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;srt)</td></tr>
+<tr class="memdesc:a333b640040866f7eed039ac5c88c0b06"><td class="mdescLeft">&#160;</td><td class="mdescRight">run the emitter's prewarm time at once, before its first frame  <br /></td></tr>
 <tr class="memitem:a20129122e7e50d5fda10e6088c8b114d" id="r_a20129122e7e50d5fda10e6088c8b114d"><td class="memItemLeft">static <a class="el" href="struct_graphics_1_1_context_entity_id.html">Graphics::ContextEntityId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a20129122e7e50d5fda10e6088c8b114d">Alloc</a> ()</td></tr>
 <tr class="memdesc:a20129122e7e50d5fda10e6088c8b114d"><td class="mdescLeft">&#160;</td><td class="mdescRight">allocate a new slice for this context  <br /></td></tr>
 <tr class="memitem:adb9fb44eead6fab0a87b3373da3e1f10" id="r_adb9fb44eead6fab0a87b3373da3e1f10"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#adb9fb44eead6fab0a87b3373da3e1f10">Dealloc</a> (<a class="el" href="struct_graphics_1_1_context_entity_id.html">Graphics::ContextEntityId</a> id)</td></tr>
@@ -210,7 +238,7 @@ Static Private Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Static Private Attributes</h2></td></tr>
-<tr class="memitem:a59fe7110ee2b1b1aca1f05f9b11c2e48" id="r_a59fe7110ee2b1b1aca1f05f9b11c2e48"><td class="memItemLeft">static <a class="el" href="#aa29fb3811a8a32e199c36a96fb4a1226">ParticleContextAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a59fe7110ee2b1b1aca1f05f9b11c2e48">particleContextAllocator</a></td></tr>
+<tr class="memitem:a59fe7110ee2b1b1aca1f05f9b11c2e48" id="r_a59fe7110ee2b1b1aca1f05f9b11c2e48"><td class="memItemLeft">static <a class="el" href="#a38be9c311743a180b13ea78297049a70">ParticleContextAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a59fe7110ee2b1b1aca1f05f9b11c2e48">particleContextAllocator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -221,8 +249,8 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a07a3787fb69d5d6e5340462ca571dc40 pro_static_methods_class_graphics_1_1_graphics_context template"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="class_graphics_1_1_graphics_context.html#a07a3787fb69d5d6e5340462ca571dc40">InternalDefragment</a> (ID_ALLOCATOR &amp;allocator, <a class="el" href="struct_graphics_1_1_graphics_context_state.html">Graphics::GraphicsContextState</a> &amp;&amp;state)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
-<a id="aa29fb3811a8a32e199c36a96fb4a1226" name="aa29fb3811a8a32e199c36a96fb4a1226"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa29fb3811a8a32e199c36a96fb4a1226">&#9670;&#160;</a></span>ParticleContextAllocator</h2>
+<a id="a38be9c311743a180b13ea78297049a70" name="a38be9c311743a180b13ea78297049a70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38be9c311743a180b13ea78297049a70">&#9670;&#160;</a></span>ParticleContextAllocator</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -231,7 +259,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="struct_particles_1_1_particle_resource_id.html">Particles::ParticleResourceId</a>, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a>&gt;, <a class="el" href="struct_graphics_1_1_context_entity_id.html">Graphics::ContextEntityId</a>, <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a>, <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> &gt; <a class="el" href="#aa29fb3811a8a32e199c36a96fb4a1226">Particles::ParticleContext::ParticleContextAllocator</a></td>
+          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; Resources::ResourceId, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a>&gt;, <a class="el" href="struct_graphics_1_1_context_entity_id.html">Graphics::ContextEntityId</a>, <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a>, <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a>, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> &gt; <a class="el" href="#a38be9c311743a180b13ea78297049a70">Particles::ParticleContext::ParticleContextAllocator</a></td>
         </tr>
       </table>
   </td>
@@ -269,6 +297,7 @@ Additional Inherited Members</h2></td></tr>
 <tr><td class="fieldname"><a id="a5e19f5568830a695f75321ef99e8800da0e459ed2adc6e975320eee87a3cae8f8" name="a5e19f5568830a695f75321ef99e8800da0e459ed2adc6e975320eee87a3cae8f8"></a>ModelId&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5e19f5568830a695f75321ef99e8800da67a08f1a1a334408e504c01ab14c8be6" name="a5e19f5568830a695f75321ef99e8800da67a08f1a1a334408e504c01ab14c8be6"></a>Runtime&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5e19f5568830a695f75321ef99e8800da9b58cced9ef95a73673d3249a1af95fa" name="a5e19f5568830a695f75321ef99e8800da9b58cced9ef95a73673d3249a1af95fa"></a>ModelContextId&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a5e19f5568830a695f75321ef99e8800dad02f0b362ef999d7685e5d92412306c8" name="a5e19f5568830a695f75321ef99e8800dad02f0b362ef999d7685e5d92412306c8"></a>Stages&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -334,7 +363,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>destrucotr </p>
+<p>destructor </p>
 
 </div>
 </div>
@@ -391,6 +420,35 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a0e1a8ee4386589af5c37686f4cb2743c" name="a0e1a8ee4386589af5c37686f4cb2743c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e1a8ee4386589af5c37686f4cb2743c">&#9670;&#160;</a></span>ApplyChanges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::ParticleContext::ApplyChanges </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>swap in effects that were replaced and move their instances to them, before the frame's work starts </p>
+<p>Runs before the model context's transform jobs, so the models can be made again.</p>
+<p>An effect that has the same emitters with the same materials keeps its particles and clocks, its emitters just behave the new way, so an edit shows while it is dragged. Any other change makes the instance again, and its emitters start over. </p>
+
+</div>
+</div>
 <a id="a166e3a1ebb60ed851f895d4c0d5aaa18" name="a166e3a1ebb60ed851f895d4c0d5aaa18"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a166e3a1ebb60ed851f895d4c0d5aaa18">&#9670;&#160;</a></span>Create()</h2>
 
@@ -436,17 +494,46 @@ Additional Inherited Members</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
 <p>deallocate a slice </p>
+<p>The model and visibility registrations are the owner's to take back, the context only lets go of what it made: the per frame meshes and the effect.</p>
+<p>A slot is used again as it was left, so it is reset here. </p>
 
 </div>
 </div>
-<a id="ac78c6cd0fed4c9e0a017f8a221bab899" name="ac78c6cd0fed4c9e0a017f8a221bab899"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac78c6cd0fed4c9e0a017f8a221bab899">&#9670;&#160;</a></span>EmitParticle()</h2>
+<a id="a8e09447913e1bb17094cb262cd512ef9" name="a8e09447913e1bb17094cb262cd512ef9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e09447913e1bb17094cb262cd512ef9">&#9670;&#160;</a></span>DiscardSystems()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::ParticleContext::DiscardSystems </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>take the entity out of the model and visibility contexts and let go of its emitters </p>
+
+</div>
+</div>
+<a id="a3485a1d73fa1a74ef28b6588dc85ae58" name="a3485a1d73fa1a74ef28b6588dc85ae58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3485a1d73fa1a74ef28b6588dc85ae58">&#9670;&#160;</a></span>EmitParticle()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -457,22 +544,17 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">void Particles::ParticleContext::EmitParticle </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rt</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>srt</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>sampleIndex</em></span>, </td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>initialAge</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>initialAge</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>emitterVelocity</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -482,12 +564,13 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>internal function for emitting single particle </p>
+<p>emit one particle </p>
+<p>A particle starts with values picked from the emitter's ranges, at a place on its shape, and is moved into the world by the emitter's transform. </p>
 
 </div>
 </div>
-<a id="a61d6f4f5ca6aa986d262a7607f2d8f75" name="a61d6f4f5ca6aa986d262a7607f2d8f75"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a61d6f4f5ca6aa986d262a7607f2d8f75">&#9670;&#160;</a></span>EmitParticles()</h2>
+<a id="a3b4c855a07b70d086074891180abafd8" name="a3b4c855a07b70d086074891180abafd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b4c855a07b70d086074891180abafd8">&#9670;&#160;</a></span>EmitParticles()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -498,17 +581,17 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">void Particles::ParticleContext::EmitParticles </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rt</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
           <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>srt</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>stepTime</em></span>&#160;)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>stepTime</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>emitterVelocity</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -518,7 +601,35 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>internal function for emitting new particles </p>
+<p>emit what an emitter emits in a time step </p>
+<p>Emissions are walked through the step in pieces that end where a loop does, so a burst fires in the loop it belongs to and the spawn rate is read where the time is. </p>
+
+</div>
+</div>
+<a id="a71b8233fd86244e618a4c1ae48477025" name="a71b8233fd86244e618a4c1ae48477025"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71b8233fd86244e618a4c1ae48477025">&#9670;&#160;</a></span>GetNumParticles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> Particles::ParticleContext::GetNumParticles </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the particles drawn of the effect in the last frame </p>
 
 </div>
 </div>
@@ -657,6 +768,33 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="abfa86ab994461cc289c451f4a1f43c7a" name="abfa86ab994461cc289c451f4a1f43c7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfa86ab994461cc289c451f4a1f43c7a">&#9670;&#160;</a></span>IsReady()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Particles::ParticleContext::IsReady </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>true once the effect is loaded and the entity set up with it </p>
+
+</div>
+</div>
 <a id="a00c4869e3b9c2b2f082fb0e093629343" name="a00c4869e3b9c2b2f082fb0e093629343"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a00c4869e3b9c2b2f082fb0e093629343">&#9670;&#160;</a></span>OnPrepareView()</h2>
 
@@ -742,12 +880,72 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>start playing particle </p>
+<p>start playing the effect, from its start </p>
+<p>Play works before the effect is loaded, the emitters start when it is. </p>
 
 </div>
 </div>
-<a id="a529f58da7d2644bfbd64d91c88bdab20" name="a529f58da7d2644bfbd64d91c88bdab20"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a529f58da7d2644bfbd64d91c88bdab20">&#9670;&#160;</a></span>RunParticleStep()</h2>
+<a id="a333b640040866f7eed039ac5c88c0b06" name="a333b640040866f7eed039ac5c88c0b06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a333b640040866f7eed039ac5c88c0b06">&#9670;&#160;</a></span>Prewarm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::ParticleContext::Prewarm </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>srt</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>run the emitter's prewarm time at once, before its first frame </p>
+<p>The prewarm is run in coarse steps on the calling thread, so the emitter is in full swing when it is first drawn. </p>
+
+</div>
+</div>
+<a id="a3e83eeb6f39c426ca0381ab7ff8790b8" name="a3e83eeb6f39c426ca0381ab7ff8790b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e83eeb6f39c426ca0381ab7ff8790b8">&#9670;&#160;</a></span>ResetSystem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::ParticleContext::ResetSystem </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>srt</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>start an emitter's clock over </p>
+
+</div>
+</div>
+<a id="ad1e5a3f691c5018315b2d255d05fa38f" name="ad1e5a3f691c5018315b2d255d05fa38f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1e5a3f691c5018315b2d255d05fa38f">&#9670;&#160;</a></span>RunParticleStep()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -758,7 +956,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">void Particles::ParticleContext::RunParticleStep </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rt</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rt</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -768,12 +966,7 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>stepTime</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>generateVtxList</em></span>&#160;)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>stepTime</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -783,12 +976,74 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>internal function to emit a job for updating particles </p>
+<p>queue a job stepping an emitter's particles in the frame's sequence </p>
 
 </div>
 </div>
-<a id="a1124b1f5a4aee280295978a93c95fa5c" name="a1124b1f5a4aee280295978a93c95fa5c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1124b1f5a4aee280295978a93c95fa5c">&#9670;&#160;</a></span>Setup()</h2>
+<a id="a4895eff4aff86207426003ed60767587" name="a4895eff4aff86207426003ed60767587"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4895eff4aff86207426003ed60767587">&#9670;&#160;</a></span>SetSpeed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::ParticleContext::SetSpeed </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>speed</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>how fast the effect plays, 1 in real time and 0 holds it </p>
+
+</div>
+</div>
+<a id="a9e6172481a24322c62bee2d41604c208" name="a9e6172481a24322c62bee2d41604c208"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e6172481a24322c62bee2d41604c208">&#9670;&#160;</a></span>SetStageMask()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::ParticleContext::SetStageMask </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a></td>          <td class="paramname"><span class="paramname"><em>stageMask</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the stages the effect is drawn in </p>
+
+</div>
+</div>
+<a id="ae302a5b328c7925d007184c040baa440" name="ae302a5b328c7925d007184c040baa440"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae302a5b328c7925d007184c040baa440">&#9670;&#160;</a></span>Setup()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -804,12 +1059,17 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>particleResource</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="class_i_o_1_1_path.html">IO::Path</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>particleResource</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a></td>          <td class="paramname"><span class="paramname"><em>stageMask</em></span><span class="paramdefsep"> = </span><span class="paramdefval">Graphics::ALL_STAGE_MASK</span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a></td>          <td class="paramname"><span class="paramname"><em>stageMask</em></span><span class="paramdefsep"> = </span><span class="paramdefval">Graphics::ALL_STAGE_MASK</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>transform</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>()</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -819,7 +1079,41 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>setup particle context on model </p>
+<p>load an effect for the entity. </p>
+<p>Once it is loaded the entity is registered with the model and visibility contexts, at the given world transform </p>
+
+</div>
+</div>
+<a id="a0d6c0552a02bf816ac454d80431a3d08" name="a0d6c0552a02bf816ac454d80431a3d08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d6c0552a02bf816ac454d80431a3d08">&#9670;&#160;</a></span>SetupSystems()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::ParticleContext::SetupSystems </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>transform</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>register the entity with the model and visibility contexts, a node per emitter of its effect </p>
+<p>The emitters are drawn as nodes of a model made for the entity, each with its emitter's material.</p>
+<p>The mesh is a container, the frame's particle vertices are put in it each frame. </p>
 
 </div>
 </div>
@@ -850,6 +1144,37 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a708d6c97dd9012b7f292627aa4d50b5a" name="a708d6c97dd9012b7f292627aa4d50b5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a708d6c97dd9012b7f292627aa4d50b5a">&#9670;&#160;</a></span>StepUniforms()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a> Particles::ParticleContext::StepUniforms </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_runtime.html">ParticleRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rt</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_particle_context_1_1_particle_system_runtime.html">ParticleSystemRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>srt</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>what the particle step of an emitter needs </p>
+
+</div>
+</div>
 <a id="a7405e70294fabad33410685f74a933e3" name="a7405e70294fabad33410685f74a933e3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7405e70294fabad33410685f74a933e3">&#9670;&#160;</a></span>Stop()</h2>
 
@@ -873,7 +1198,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>stop playing a particle </p>
+<p>stop emitting, the particles that are out live on </p>
 
 </div>
 </div>
@@ -964,7 +1289,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#aa29fb3811a8a32e199c36a96fb4a1226">ParticleContext::ParticleContextAllocator</a> Particles::ParticleContext::particleContextAllocator</td>
+          <td class="memname"><a class="el" href="#a38be9c311743a180b13ea78297049a70">ParticleContext::ParticleContextAllocator</a> Particles::ParticleContext::particleContextAllocator</td>
         </tr>
       </table>
   </td>

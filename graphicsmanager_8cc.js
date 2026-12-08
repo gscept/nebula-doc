@@ -7,6 +7,7 @@ var graphicsmanager_8cc =
     [ "GraphicsFeature::DeregisterEnvironment", "namespace_graphics_feature.html#a2c497ecac897e3223a9a73f7bbde133b", null ],
     [ "GraphicsFeature::DeregisterLight", "namespace_graphics_feature.html#a91f0367616e0ee630b36f8f8536904a7", null ],
     [ "GraphicsFeature::DeregisterModelEntity", "namespace_graphics_feature.html#a3970d9c01daef3582c895e23b0702add", null ],
+    [ "GraphicsFeature::DeregisterParticleEntity", "namespace_graphics_feature.html#aba3335750398cbc438664f5b20ee52b1", null ],
     [ "GraphicsFeature::DeregisterTerrain", "namespace_graphics_feature.html#a115e305d8b9e4bd6c080ac8efbbe5529", null ],
     [ "Game::ComponentDrawFuncT< GraphicsFeature::AreaLightShape >", "graphicsmanager_8cc.html#a586fa374a7fa662c24e1e1c5097c4ca8", null ],
     [ "IO::JsonReader::Get< Graphics::GraphicsEntityId >", "graphicsmanager_8cc.html#a612dbaba526f0b21cb57e40ff782b31a", null ],

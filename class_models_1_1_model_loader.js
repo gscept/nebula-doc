@@ -13,7 +13,6 @@ var class_models_1_1_model_loader =
     [ "Characters::CharacterContext", "class_models_1_1_model_loader.html#a7adc1e27d899837c8ae7d800fe31bf63", null ],
     [ "CharacterSkinNode", "class_models_1_1_model_loader.html#a5086e9b11bed51eb1a08b21bc2a8caa2", null ],
     [ "Models::ModelContext", "class_models_1_1_model_loader.html#aac7d2bce836049fdd614c263886ccdd1", null ],
-    [ "ParticleSystemNode", "class_models_1_1_model_loader.html#a774dfed92a81951944a28ba290053894", null ],
     [ "PrimitiveNode", "class_models_1_1_model_loader.html#a9031deb034ffe534efaa2576df1a933f", null ],
     [ "Visibility::VisibilityContext", "class_models_1_1_model_loader.html#afcd02de640c0f91236cd2e1c8c62cc30", null ],
     [ "nodeConstructors", "class_models_1_1_model_loader.html#a7634a58867a0dfbc0350dc72de7f6173", null ]

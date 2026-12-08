@@ -29,12 +29,13 @@ var searchData=
   ['win32thread_26',['Win32Thread',['../class_win32_1_1_win32_thread.html',1,'Win32']]],
   ['win32threadbarrier_27',['Win32ThreadBarrier',['../class_win32_1_1_win32_thread_barrier.html',1,'Win32']]],
   ['win32timer_28',['Win32Timer',['../class_win32_1_1_win32_timer.html',1,'Win32']]],
-  ['windowcreateinfo_29',['WindowCreateInfo',['../struct_core_graphics_1_1_window_create_info.html',1,'CoreGraphics']]],
-  ['windowid_30',['WindowId',['../struct_core_graphics_1_1_window_id.html',1,'CoreGraphics']]],
-  ['winthreadid_31',['WinThreadId',['../class_win32_1_1_win_thread_id.html',1,'']]],
-  ['world_32',['World',['../class_game_1_1_world.html',1,'Game::World'],['../class_nebula_1_1_game_1_1_world.html',1,'Nebula.Game.World']]],
-  ['worldhash_33',['WorldHash',['../struct_game_1_1_world_hash.html',1,'Game']]],
-  ['worldmeshes_34',['WorldMeshes',['../struct_navigation_1_1_build_1_1_world_meshes.html',1,'Navigation::Build']]],
-  ['writeinfo_35',['WriteInfo',['../struct_vulkan_1_1_write_info.html',1,'Vulkan']]],
-  ['writer_36',['Writer',['../class_db_1_1_writer.html',1,'Db']]]
+  ['window_29',['Window',['../class_graphics_feature_1_1_window.html',1,'GraphicsFeature']]],
+  ['windowcreateinfo_30',['WindowCreateInfo',['../struct_core_graphics_1_1_window_create_info.html',1,'CoreGraphics']]],
+  ['windowid_31',['WindowId',['../struct_core_graphics_1_1_window_id.html',1,'CoreGraphics']]],
+  ['winthreadid_32',['WinThreadId',['../class_win32_1_1_win_thread_id.html',1,'']]],
+  ['world_33',['World',['../class_game_1_1_world.html',1,'Game::World'],['../class_nebula_1_1_game_1_1_world.html',1,'Nebula.Game.World']]],
+  ['worldhash_34',['WorldHash',['../struct_game_1_1_world_hash.html',1,'Game']]],
+  ['worldmeshes_35',['WorldMeshes',['../struct_navigation_1_1_build_1_1_world_meshes.html',1,'Navigation::Build']]],
+  ['writeinfo_36',['WriteInfo',['../struct_vulkan_1_1_write_info.html',1,'Vulkan']]],
+  ['writer_37',['Writer',['../class_db_1_1_writer.html',1,'Db']]]
 ];

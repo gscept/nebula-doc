@@ -126,6 +126,8 @@ Functions</h2></td></tr>
 <tr class="memitem:aa871baa711e7f7e229097861d228dc81" id="r_aa871baa711e7f7e229097861d228dc81"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa871baa711e7f7e229097861d228dc81">__ImplementClass</a> (<a class="el" href="class_base_game_feature_1_1_base_game_feature_unit.html">BaseGameFeature::BaseGameFeatureUnit</a>, 'GAGF', <a class="el" href="class_game_1_1_feature_unit.html">Game::FeatureUnit</a>)</td></tr>
 <tr class="memitem:a48651ab75185bf7432735e71666924ea" id="r_a48651ab75185bf7432735e71666924ea"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a48651ab75185bf7432735e71666924ea">__ImplementSingleton</a> (<a class="el" href="class_base_game_feature_1_1_base_game_feature_unit.html">BaseGameFeatureUnit</a>)</td></tr>
 <tr class="memitem:a7f3f97f04b2d5d90e6f1506d236a6e2e" id="r_a7f3f97f04b2d5d90e6f1506d236a6e2e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7f3f97f04b2d5d90e6f1506d236a6e2e">__ImplementClass</a> (<a class="el" href="class_base_game_feature_1_1_level_parser.html">BaseGameFeature::LevelParser</a>, 'LVPR', <a class="el" href="class_core_1_1_ref_counted.html">Core::RefCounted</a>)</td></tr>
+<tr class="memitem:aef60368e341f62654c1d54c06e452ff7" id="r_aef60368e341f62654c1d54c06e452ff7"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aef60368e341f62654c1d54c06e452ff7">InstantiatePrefab</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, const <a class="el" href="class_i_o_1_1_u_r_i.html">IO::URI</a> &amp;path, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;position, const <a class="el" href="struct_math_1_1quat.html">Math::quat</a> &amp;orientation)</td></tr>
+<tr class="memdesc:aef60368e341f62654c1d54c06e452ff7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Load a prefab file into the world.  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="aa871baa711e7f7e229097861d228dc81" name="aa871baa711e7f7e229097861d228dc81"></a>
@@ -194,6 +196,40 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="aef60368e341f62654c1d54c06e452ff7" name="aef60368e341f62654c1d54c06e452ff7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef60368e341f62654c1d54c06e452ff7">&#9670;&#160;</a></span>InstantiatePrefab()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> &gt; BaseGameFeature::InstantiatePrefab </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_i_o_1_1_u_r_i.html">IO::URI</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1quat.html">Math::quat</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Load a prefab file into the world. </p>
+<p>Its root entities (those without a parent) are moved by the given transform: a root stored at the prefab's origin lands on position, turned by orientation. Returns every entity created, the roots first; empty if the file can't be read. </p>
 
 </div>
 </div>

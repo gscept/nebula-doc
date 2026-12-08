@@ -20,6 +20,7 @@ var agentmanager_8cc =
     [ "NavigationFeature::OnNavMeshReloaded", "namespace_navigation_feature.html#ac4363b553956e9df7eaaebf051798cc2", null ],
     [ "NavigationFeature::RequestTarget", "namespace_navigation_feature.html#a7c445861f4b45dd685a1f3c6e5b256ce", null ],
     [ "NavigationFeature::SearchPath", "namespace_navigation_feature.html#a02c926d8419e14bac9baf67d8c8aaf2c", null ],
+    [ "NavigationFeature::SetAgentMaxSpeed", "namespace_navigation_feature.html#a39a2e338a90c93841956eb8f67f52aa5", null ],
     [ "NavigationFeature::SetMoveTarget", "namespace_navigation_feature.html#aa731fb98349679c2902c24b30c6571eb", null ],
     [ "NavigationFeature::StopAgent", "namespace_navigation_feature.html#a9c7c60f1594c0f9231bd1fd9d946685d", null ],
     [ "NavigationFeature::StopMoving", "namespace_navigation_feature.html#a2bbb78ccb263903e8673f7747cd49b82", null ],

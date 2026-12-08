@@ -1,7 +1,7 @@
 var searchData=
 [
   ['i_0',['I',['../class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a02045cf40aa299b4b53ba225063e9482',1,'Input::Key::I'],['../namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80add7536794b63bf90eccfd37f9b147d7f',1,'Nebula.Game.I']]],
-  ['idle_1',['Idle',['../class_nebula_1_1_game_1_1_action_queue.html#a86b1ede596e9b3ee1304dba5b05cef45ae599161956d626eda4cb0a5ffb85271c',1,'Nebula.Game.ActionQueue.Idle'],['../namespace_navigation_feature.html#a77c33c592206f17aad133ccf8a0300cfae599161956d626eda4cb0a5ffb85271c',1,'NavigationFeature::Idle']]],
+  ['idle_1',['Idle',['../class_nebula_1_1_game_1_1_action_queue.html#a86b1ede596e9b3ee1304dba5b05cef45ae599161956d626eda4cb0a5ffb85271c',1,'Nebula.Game.ActionQueue.Idle'],['../namespace_navigation_feature.html#a77c33c592206f17aad133ccf8a0300cfae599161956d626eda4cb0a5ffb85271c',1,'NavigationFeature::Idle'],['../namespace_navigation_feature.html#a77c33c592206f17aad133ccf8a0300cfae599161956d626eda4cb0a5ffb85271c',1,'NavigationFeature.Idle']]],
   ['igfd_5ffilestyle_5fnone_2',['IGFD_FileStyle_None',['../_im_gui_file_dialog_8h.html#a3bc690e9ec2a47e628c39cf981c11df8ac34028d2c676af849e6d933149f674a2',1,'ImGuiFileDialog.h']]],
   ['igfd_5ffilestylebycontainedinfullname_3',['IGFD_FileStyleByContainedInFullName',['../_im_gui_file_dialog_8h.html#a3bc690e9ec2a47e628c39cf981c11df8a800b53e839b7fba9325f911f970eb173',1,'ImGuiFileDialog.h']]],
   ['igfd_5ffilestylebyextention_4',['IGFD_FileStyleByExtention',['../_im_gui_file_dialog_8h.html#a3bc690e9ec2a47e628c39cf981c11df8a7b074ef8f5c8d3510bee4506fb1468b6',1,'ImGuiFileDialog.h']]],
@@ -13,7 +13,7 @@ var searchData=
   ['igfd_5fresultmode_5fkeepinputfile_10',['IGFD_ResultMode_KeepInputFile',['../_im_gui_file_dialog_8h.html#a7c85c587f97bfcdbafd1666905e67647ad1e095bb7bd129ec5c529b4dbeacca87',1,'ImGuiFileDialog.h']]],
   ['igfd_5fresultmode_5foverwritefileext_11',['IGFD_ResultMode_OverwriteFileExt',['../_im_gui_file_dialog_8h.html#a7c85c587f97bfcdbafd1666905e67647ac04e782da17a58b8260f14c4069a8a48',1,'ImGuiFileDialog.h']]],
   ['ignoreifplaying_12',['IgnoreIfPlaying',['../class_particles_1_1_particle_context.html#aa87312d492932b13f5658631fb5edc42a10a095f239902af7aecbaa483c76ffc0',1,'Particles::ParticleContext']]],
-  ['ignoreifsame_13',['IgnoreIfSame',['../namespace_characters.html#ae4ad265a7161cf04bbaee511c95ae613ad341542e1f38c5e70845977233564931',1,'Characters']]],
+  ['ignoreifsame_13',['IgnoreIfSame',['../namespace_characters.html#ae4ad265a7161cf04bbaee511c95ae613ad341542e1f38c5e70845977233564931',1,'Characters::IgnoreIfSame'],['../namespace_graphics_feature.html#ab1a1c9d9e2dfb793296d37bce3fd7a80a8dfde436c96883549a60b63da270fcb7',1,'GraphicsFeature.IgnoreIfSame']]],
   ['ignoreifsameclipactive_14',['IgnoreIfSameClipActive',['../class_animation_1_1_anim_job_enqueue_mode.html#afab7dadb2a0f95d69394d2eabc1375f0a7adf9c895b87e3ebfa07471dcda7ce72',1,'Animation::AnimJobEnqueueMode']]],
   ['ignoreifsameexcltagactive_15',['IgnoreIfSameExclTagActive',['../class_animation_1_1_anim_job_enqueue_mode.html#afab7dadb2a0f95d69394d2eabc1375f0aae6daadf434e5132be0590c6ef612c9c',1,'Animation::AnimJobEnqueueMode']]],
   ['image_16',['Image',['../class_http_1_1_html_element.html#ae196ece680a077d1deb56fbb6f9da9e9a99b2e4b6fedf30516f2329a1006434c6',1,'Http::HtmlElement::Image'],['../namespace_vulkan.html#a3c80e942c4c9c4bf6a0587f0c943db1eabe53a0541a6d36f6ecb879fa2c584b08',1,'Vulkan::Image']]],

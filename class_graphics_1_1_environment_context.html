@@ -149,6 +149,16 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a4bb5ae1190798d6cd7759958d2ae9050"><td class="mdescLeft">&#160;</td><td class="mdescRight">current scale of the ambient light  <br /></td></tr>
 <tr class="memitem:a5c5f0ed64012b881e5162e604b7c6d0e" id="r_a5c5f0ed64012b881e5162e604b7c6d0e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a5c5f0ed64012b881e5162e604b7c6d0e">SetMaxLuminance</a> (const float maxLuminance)</td></tr>
 <tr class="memdesc:a5c5f0ed64012b881e5162e604b7c6d0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the maximum allowed luminance by the eye adaptation  <br /></td></tr>
+<tr class="memitem:a7375b10f13eef6fdcf803a1bef09fcf0" id="r_a7375b10f13eef6fdcf803a1bef09fcf0"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a7375b10f13eef6fdcf803a1bef09fcf0">GetMaxLuminance</a> ()</td></tr>
+<tr class="memdesc:a7375b10f13eef6fdcf803a1bef09fcf0"><td class="mdescLeft">&#160;</td><td class="mdescRight">the maximum allowed luminance by the eye adaptation  <br /></td></tr>
+<tr class="memitem:a2ec60a80299b677cfdc32c4a63ee7f9e" id="r_a2ec60a80299b677cfdc32c4a63ee7f9e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a2ec60a80299b677cfdc32c4a63ee7f9e">SetExposure</a> (const float exposure)</td></tr>
+<tr class="memdesc:a2ec60a80299b677cfdc32c4a63ee7f9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">set a fixed exposure, what the scene's light is multiplied with before tone mapping. 0 adapts to the scene  <br /></td></tr>
+<tr class="memitem:aa70599a5d7edf3f5871fe1c9220bc987" id="r_aa70599a5d7edf3f5871fe1c9220bc987"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#aa70599a5d7edf3f5871fe1c9220bc987">GetExposure</a> ()</td></tr>
+<tr class="memdesc:aa70599a5d7edf3f5871fe1c9220bc987"><td class="mdescLeft">&#160;</td><td class="mdescRight">the fixed exposure, 0 when the eye adapts  <br /></td></tr>
+<tr class="memitem:af15acec9d143c8a402adf030c60da31e" id="r_af15acec9d143c8a402adf030c60da31e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#af15acec9d143c8a402adf030c60da31e">SetFilmicToneMapping</a> (const bool filmic)</td></tr>
+<tr class="memdesc:af15acec9d143c8a402adf030c60da31e"><td class="mdescLeft">&#160;</td><td class="mdescRight">tone map with a filmic curve per channel, which burns bright colours to white, rather than compressing the luminance  <br /></td></tr>
+<tr class="memitem:a8f514035947d8670a91191c47bd58cb6" id="r_a8f514035947d8670a91191c47bd58cb6"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a8f514035947d8670a91191c47bd58cb6">GetFilmicToneMapping</a> ()</td></tr>
+<tr class="memdesc:a8f514035947d8670a91191c47bd58cb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">whether the tone mapping is filmic  <br /></td></tr>
 <tr class="memitem:a20c9b3d0f13fa03b0f29dd82326beb26" id="r_a20c9b3d0f13fa03b0f29dd82326beb26"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a20c9b3d0f13fa03b0f29dd82326beb26">SetNumEnvironmentMips</a> (const int mips)</td></tr>
 <tr class="memdesc:a20c9b3d0f13fa03b0f29dd82326beb26"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the number of global environment mips  <br /></td></tr>
 </table><table class="memberdecls">
@@ -273,6 +283,87 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>current bloom intensity </p>
+
+</div>
+</div>
+<a id="aa70599a5d7edf3f5871fe1c9220bc987" name="aa70599a5d7edf3f5871fe1c9220bc987"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa70599a5d7edf3f5871fe1c9220bc987">&#9670;&#160;</a></span>GetExposure()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Graphics::EnvironmentContext::GetExposure </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the fixed exposure, 0 when the eye adapts </p>
+
+</div>
+</div>
+<a id="a8f514035947d8670a91191c47bd58cb6" name="a8f514035947d8670a91191c47bd58cb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f514035947d8670a91191c47bd58cb6">&#9670;&#160;</a></span>GetFilmicToneMapping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Graphics::EnvironmentContext::GetFilmicToneMapping </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>whether the tone mapping is filmic </p>
+
+</div>
+</div>
+<a id="a7375b10f13eef6fdcf803a1bef09fcf0" name="a7375b10f13eef6fdcf803a1bef09fcf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7375b10f13eef6fdcf803a1bef09fcf0">&#9670;&#160;</a></span>GetMaxLuminance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Graphics::EnvironmentContext::GetMaxLuminance </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the maximum allowed luminance by the eye adaptation </p>
 
 </div>
 </div>
@@ -408,6 +499,60 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> intensity of bloom effect. </p>
+
+</div>
+</div>
+<a id="a2ec60a80299b677cfdc32c4a63ee7f9e" name="a2ec60a80299b677cfdc32c4a63ee7f9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ec60a80299b677cfdc32c4a63ee7f9e">&#9670;&#160;</a></span>SetExposure()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Graphics::EnvironmentContext::SetExposure </td>
+          <td>(</td>
+          <td class="paramtype">const float</td>          <td class="paramname"><span class="paramname"><em>exposure</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set a fixed exposure, what the scene's light is multiplied with before tone mapping. 0 adapts to the scene </p>
+
+</div>
+</div>
+<a id="af15acec9d143c8a402adf030c60da31e" name="af15acec9d143c8a402adf030c60da31e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af15acec9d143c8a402adf030c60da31e">&#9670;&#160;</a></span>SetFilmicToneMapping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Graphics::EnvironmentContext::SetFilmicToneMapping </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>filmic</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>tone map with a filmic curve per channel, which burns bright colours to white, rather than compressing the luminance </p>
 
 </div>
 </div>

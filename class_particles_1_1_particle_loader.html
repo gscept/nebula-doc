@@ -124,6 +124,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a2c9cbb2693534fcd8fae969d097c0034"><td class="mdescLeft">&#160;</td><td class="mdescRight">setup resource loader, initiates the placeholder and error resources if valid, so don't forget to run!  <br /></td></tr>
 <tr class="memitem:a32c401926e9cb37232f790f58aa8ac85" id="r_a32c401926e9cb37232f790f58aa8ac85"><td class="memItemLeft"><a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_init_output.html">ResourceInitOutput</a>&#160;</td><td class="memItemRight"><a class="el" href="#a32c401926e9cb37232f790f58aa8ac85">InitializeResource</a> (const <a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_load_job.html">ResourceLoadJob</a> &amp;job, const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;stream) override</td></tr>
 <tr class="memdesc:a32c401926e9cb37232f790f58aa8ac85"><td class="mdescLeft">&#160;</td><td class="mdescRight">update reserved resource, the info struct is loader dependent (overload to implement resource deallocation, remember to set resource state!)  <br /></td></tr>
+<tr class="memitem:acb8ae50916d6ba5234eb264bb0d99fd4" id="r_acb8ae50916d6ba5234eb264bb0d99fd4"><td class="memItemLeft"><a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_init_output.html">ResourceInitOutput</a>&#160;</td><td class="memItemRight"><a class="el" href="#acb8ae50916d6ba5234eb264bb0d99fd4">ReinitializeResource</a> (const <a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_load_job.html">ResourceLoadJob</a> &amp;job, const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;stream) override</td></tr>
+<tr class="memdesc:acb8ae50916d6ba5234eb264bb0d99fd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">load an effect again, it replaces the loaded one from the next frame on  <br /></td></tr>
 <tr class="inherit_header pub_methods_class_resources_1_1_resource_loader"><td colspan="2">Public Member Functions inherited from <a class="el" href="class_resources_1_1_resource_loader.html">Resources::ResourceLoader</a></td></tr>
 <tr class="memitem:a65c3c0ef0a3f49120507d39893cf14a3 pub_methods_class_resources_1_1_resource_loader" id="r_a65c3c0ef0a3f49120507d39893cf14a3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_resources_1_1_resource_loader.html#a65c3c0ef0a3f49120507d39893cf14a3">ResourceLoader</a> ()</td></tr>
 <tr class="memdesc:a65c3c0ef0a3f49120507d39893cf14a3 pub_methods_class_resources_1_1_resource_loader"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
@@ -211,8 +213,6 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memdesc:a96292e114f5f1791ab5fcd2184fc4632 pro_methods_class_resources_1_1_resource_loader"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update loader internal state.  <br /></td></tr>
 <tr class="memitem:ab22e674f9e9469a0e0cc68a425e3a9d5 pro_methods_class_resources_1_1_resource_loader" id="r_ab22e674f9e9469a0e0cc68a425e3a9d5"><td class="memItemLeft">virtual <a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_stream_output.html">ResourceStreamOutput</a>&#160;</td><td class="memItemRight"><a class="el" href="class_resources_1_1_resource_loader.html#ab22e674f9e9469a0e0cc68a425e3a9d5">StreamResource</a> (const <a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_load_job.html">ResourceLoadJob</a> &amp;job)</td></tr>
 <tr class="memdesc:ab22e674f9e9469a0e0cc68a425e3a9d5 pro_methods_class_resources_1_1_resource_loader"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stream resource.  <br /></td></tr>
-<tr class="memitem:aa53e0ddf45085720636a87a276564708 pro_methods_class_resources_1_1_resource_loader" id="r_aa53e0ddf45085720636a87a276564708"><td class="memItemLeft">virtual <a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_init_output.html">ResourceInitOutput</a>&#160;</td><td class="memItemRight"><a class="el" href="class_resources_1_1_resource_loader.html#aa53e0ddf45085720636a87a276564708">ReinitializeResource</a> (const <a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_load_job.html">ResourceLoadJob</a> &amp;job, const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;stream)</td></tr>
-<tr class="memdesc:aa53e0ddf45085720636a87a276564708 pro_methods_class_resources_1_1_resource_loader"><td class="mdescLeft">&#160;</td><td class="mdescRight">perform a reload  <br /></td></tr>
 <tr class="memitem:ac7e42faa3d0c7fa6a3d42ec636969bcc pro_methods_class_resources_1_1_resource_loader" id="r_ac7e42faa3d0c7fa6a3d42ec636969bcc"><td class="memItemLeft">virtual <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="class_resources_1_1_resource_loader.html#ac7e42faa3d0c7fa6a3d42ec636969bcc">LodMask</a> (const <a class="el" href="struct_resources_1_1_resource_loader_1_1___stream_data.html">_StreamData</a> &amp;stream, float lod, bool async) const</td></tr>
 <tr class="memdesc:ac7e42faa3d0c7fa6a3d42ec636969bcc pro_methods_class_resources_1_1_resource_loader"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create load mask based on LOD. This will be used to determine if the resoure is fully loaded.  <br /></td></tr>
 <tr class="memitem:a6ba54d3e45afcab7cbecbc8cd89c3f2a pro_methods_class_resources_1_1_resource_loader" id="r_a6ba54d3e45afcab7cbecbc8cd89c3f2a"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="class_resources_1_1_resource_loader.html#a6ba54d3e45afcab7cbecbc8cd89c3f2a">RequestLOD</a> (const <a class="el" href="namespace_ids.html#aa0d7db4adc4f444ebea663b861bfcd1c">Ids::Id32</a> entry, float lod) const</td></tr>
@@ -330,6 +330,40 @@ Additional Inherited Members</h2></td></tr>
 <p>update reserved resource, the info struct is loader dependent (overload to implement resource deallocation, remember to set resource state!) </p>
 
 <p>Implements <a class="el" href="class_resources_1_1_resource_loader.html#a956fc11446f705037a93ce8ba09bfe3c">Resources::ResourceLoader</a>.</p>
+
+</div>
+</div>
+<a id="acb8ae50916d6ba5234eb264bb0d99fd4" name="acb8ae50916d6ba5234eb264bb0d99fd4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb8ae50916d6ba5234eb264bb0d99fd4">&#9670;&#160;</a></span>ReinitializeResource()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_init_output.html">Resources::ResourceLoader::ResourceInitOutput</a> Particles::ParticleLoader::ReinitializeResource </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_resources_1_1_resource_loader_1_1_resource_load_job.html">ResourceLoadJob</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>job</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>load an effect again, it replaces the loaded one from the next frame on </p>
+<p>The instances of the effect are set up again when the new one is swapped in. </p>
+
+<p>Reimplemented from <a class="el" href="class_resources_1_1_resource_loader.html#aa53e0ddf45085720636a87a276564708">Resources::ResourceLoader</a>.</p>
 
 </div>
 </div>

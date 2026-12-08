@@ -1,5 +1,14 @@
 var NAVTREEINDEX8 =
 {
+"class_attr_1_1_float_attr_id.html#a32d018ea840747285f28ebe9ec3ae0ed":[8,0,2,20,0],
+"class_attr_1_1_float_attr_id.html#a32d018ea840747285f28ebe9ec3ae0ed":[9,0,2,20,0],
+"class_attr_1_1_float_attr_id.html#aa211e9ef99e7946360e55d44eae8054d":[8,0,2,20,4],
+"class_attr_1_1_float_attr_id.html#aa211e9ef99e7946360e55d44eae8054d":[9,0,2,20,4],
+"class_attr_1_1_float_attr_id.html#ad212bd40664e6efbb2af00c90d39694c":[8,0,2,20,3],
+"class_attr_1_1_float_attr_id.html#ad212bd40664e6efbb2af00c90d39694c":[9,0,2,20,3],
+"class_attr_1_1_float_attr_id.html#aead341ee4fcaff276194f50f8930dbe5":[8,0,2,20,2],
+"class_attr_1_1_float_attr_id.html#aead341ee4fcaff276194f50f8930dbe5":[9,0,2,20,2],
+"class_attr_1_1_float_type_class.html":[8,0,2,21],
 "class_attr_1_1_float_type_class.html":[9,0,2,21],
 "class_attr_1_1_guid_array_type_class.html":[8,0,2,22],
 "class_attr_1_1_guid_array_type_class.html":[9,0,2,22],
@@ -240,14 +249,5 @@ var NAVTREEINDEX8 =
 "class_audio_1_1_audio_server.html#ad5747bfc02dbc49729fb9f93325845b5":[8,0,3,2,5],
 "class_audio_1_1_audio_server.html#ad5747bfc02dbc49729fb9f93325845b5":[9,0,3,2,5],
 "class_audio_1_1_audio_server.html#ad6f3d6921d3234dd20225e072cdcddcd":[8,0,3,2,4],
-"class_audio_1_1_audio_server.html#ad6f3d6921d3234dd20225e072cdcddcd":[9,0,3,2,4],
-"class_audio_1_1_audio_server.html#ad763c75a7c80ad07637cb9fb398726e6":[8,0,3,2,9],
-"class_audio_1_1_audio_server.html#ad763c75a7c80ad07637cb9fb398726e6":[9,0,3,2,9],
-"class_audio_1_1_audio_server.html#aeb1209b524ab4d1bc07f9638e893d7c2":[8,0,3,2,3],
-"class_audio_1_1_audio_server.html#aeb1209b524ab4d1bc07f9638e893d7c2":[9,0,3,2,3],
-"class_audio_1_1_audio_server.html#aecf985b037aa2f579f5b6ec0681e0a90":[8,0,3,2,2],
-"class_audio_1_1_audio_server.html#aecf985b037aa2f579f5b6ec0681e0a90":[9,0,3,2,2],
-"class_audio_feature_1_1_audio_feature_unit.html":[8,0,4,0],
-"class_audio_feature_1_1_audio_feature_unit.html":[9,0,4,0],
-"class_audio_feature_1_1_audio_feature_unit.html#a13030d41cf249cad8fcdce234cd0ad02":[8,0,4,0,5]
+"class_audio_1_1_audio_server.html#ad6f3d6921d3234dd20225e072cdcddcd":[9,0,3,2,4]
 };

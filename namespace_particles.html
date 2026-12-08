@@ -114,111 +114,126 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_part
 </div><!--header-->
 <div class="contents">
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p><a class="el" href="struct_particles_1_1_particle.html" title="The particle structure holds the current state of a single particle and common data for particle-job ...">Particle</a> context controls playing and enabling/disabling of particle attrs inside a model. </p>
-<p>A ParticleResource contains the data for a particle effect, such as attrs and meshes.</p>
-<p>The loader for particle effects.</p>
-<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2018-2020 Individual contributors, see AUTHORS file</dd>
-<dd>
-(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
+<div class="textblock"><p>The loader for particle effects. </p>
+<p>A ParticleResource is a loaded particle effect: per emitter its description, where it sits in the effect and its material.</p>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file</dd></dl>
+<p>An effect is replaced while the editor edits it, and when its file is loaded again. The new one is made from a buffer right away, and swapped in at the start of the next frame, when nothing reads the old one, and the effect's instances are set up again with it.</p>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:_5Bstruct_5D_2Estate" id="r__5Bstruct_5D_2Estate"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_0fstruct_0e_8state.html">[struct].state</a></td></tr>
-<tr class="memitem:EmitterAttrs" id="r_EmitterAttrs"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_particles_1_1_emitter_attrs.html">EmitterAttrs</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A container for particle emitter attributes.  <a href="class_particles_1_1_emitter_attrs.html#details">More...</a><br /></td></tr>
-<tr class="memitem:EmitterMesh" id="r_EmitterMesh"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_particles_1_1_emitter_mesh.html">EmitterMesh</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An emitter mesh holds positions and normals for particle emission.  <a href="class_particles_1_1_emitter_mesh.html#details">More...</a><br /></td></tr>
-<tr class="memitem:EnvelopeCurve" id="r_EnvelopeCurve"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_particles_1_1_envelope_curve.html">EnvelopeCurve</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">An Attack/Sustain/Release envelope curve class with optional sine/cosine modulation.  <a href="class_particles_1_1_envelope_curve.html#details">More...</a><br /></td></tr>
-<tr class="memitem:EnvelopeSampleBuffer" id="r_EnvelopeSampleBuffer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_particles_1_1_envelope_sample_buffer.html">EnvelopeSampleBuffer</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A lookup table for pre-sampled envelope curves.  <a href="class_particles_1_1_envelope_sample_buffer.html#details">More...</a><br /></td></tr>
+<tr class="memitem:EmitterBurst" id="r_EmitterBurst"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_emitter_burst.html">EmitterBurst</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">particles emitted at once  <a href="struct_particles_1_1_emitter_burst.html#details">More...</a><br /></td></tr>
+<tr class="memitem:EmitterDesc" id="r_EmitterDesc"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">How an emitter of a particle effect behaves, made from the emitter in the effect's file.  <a href="struct_particles_1_1_emitter_desc.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Particle" id="r_Particle"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle.html">Particle</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The particle structure holds the current state of a single particle and common data for particle-job and nebula3 particle system.  <a href="struct_particles_1_1_particle.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The state of one particle, and what the particle step job is given.  <a href="struct_particles_1_1_particle.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ParticleContext" id="r_ParticleContext"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_particles_1_1_particle_context.html">ParticleContext</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plays particle effects.  <a href="class_particles_1_1_particle_context.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ParticleEmitters" id="r_ParticleEmitters"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a></td></tr>
-<tr class="memitem:ParticleJobContext" id="r_ParticleJobContext"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_job_context.html">ParticleJobContext</a></td></tr>
 <tr class="memitem:ParticleJobSliceOutputData" id="r_ParticleJobSliceOutputData"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_job_slice_output_data.html">ParticleJobSliceOutputData</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">what a step leaves for drawing  <a href="struct_particles_1_1_particle_job_slice_output_data.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ParticleJobUniformData" id="r_ParticleJobUniformData"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">what a particle step needs of its emitter, in world space  <a href="struct_particles_1_1_particle_job_uniform_data.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ParticleLoader" id="r_ParticleLoader"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_particles_1_1_particle_loader.html">ParticleLoader</a></td></tr>
 <tr class="memitem:ParticleResourceId" id="r_ParticleResourceId"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_resource_id.html">ParticleResourceId</a></td></tr>
+<tr class="memitem:PendingRebuild" id="r_PendingRebuild"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_pending_rebuild.html">PendingRebuild</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">an effect that was replaced, swapped in at the start of the next frame  <a href="struct_particles_1_1_pending_rebuild.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ValueRange" id="r_ValueRange"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_value_range.html">ValueRange</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">a value picked between two for each particle  <a href="struct_particles_1_1_value_range.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:a6b7774555eac24d3d4fee976940eceff" id="r_a6b7774555eac24d3d4fee976940eceff"><td class="memItemLeft">typedef unsigned int&#160;</td><td class="memItemRight"><a class="el" href="#a6b7774555eac24d3d4fee976940eceff">JOB_ID</a></td></tr>
-<tr class="memitem:a97c26170398a5cbf672f235b3c21d403" id="r_a97c26170398a5cbf672f235b3c21d403"><td class="memItemLeft">typedef Base::ParticleRenderInfoBase&#160;</td><td class="memItemRight"><a class="el" href="#a97c26170398a5cbf672f235b3c21d403">ParticleRenderInfo</a></td></tr>
 <tr class="memitem:a0d31d61ec21c5b6be76b6e072dc3df27" id="r_a0d31d61ec21c5b6be76b6e072dc3df27"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0xFFFF, <a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0d31d61ec21c5b6be76b6e072dc3df27">ParticleResourceAllocator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:ad7c92b692c30981e324d6ad493301758" id="r_ad7c92b692c30981e324d6ad493301758"><td class="memItemLeft"><a class="el" href="#ad7c92b692c30981e324d6ad493301758">enum </a>&#160;</td><td class="memItemRight">{ <a class="el" href="#ad7c92b692c30981e324d6ad493301758ab0855b4e6be43e8a77683d312bfbe4c7">ParticleResource_Resource</a>
+<tr class="memitem:a75b53bea41bd1049096a555b5fd38c66" id="r_a75b53bea41bd1049096a555b5fd38c66"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a75b53bea41bd1049096a555b5fd38c66">OverLifeChannel</a> { <br />
+&#160;&#160;<a class="el" href="#a75b53bea41bd1049096a555b5fd38c66a9c7ec3a7d96e8e8164ae0a2cbac1fe77">OverLife_Red</a> = 0
+, <a class="el" href="#a75b53bea41bd1049096a555b5fd38c66a06b1b1bc7978b7f0b9dffc5690acd495">OverLife_Green</a>
+, <a class="el" href="#a75b53bea41bd1049096a555b5fd38c66ab6e54ac2fc5356cb666510516439e63a">OverLife_Blue</a>
+, <a class="el" href="#a75b53bea41bd1049096a555b5fd38c66aa75e424bdcd71504f36d54a70451b2a5">OverLife_Alpha</a>
+, <br />
+&#160;&#160;<a class="el" href="#a75b53bea41bd1049096a555b5fd38c66a317ff7c3c13f6d37552b5e8fdd255eda">OverLife_SizeX</a>
+, <a class="el" href="#a75b53bea41bd1049096a555b5fd38c66ad5962111253a28c06ed6be3ce301c38e">OverLife_SizeY</a>
+, <a class="el" href="#a75b53bea41bd1049096a555b5fd38c66a6bd48f058ee32d68f826bade3ddf2232">OverLife_Velocity</a>
+, <a class="el" href="#a75b53bea41bd1049096a555b5fd38c66a532ad56c48f4064217fb53400ecd3cb5">OverLife_RotationRate</a>
+, <br />
+&#160;&#160;<a class="el" href="#a75b53bea41bd1049096a555b5fd38c66aabb71ed2c5e442d4e26d07d5ca02d9fe">OverLife_Frame</a>
+, <a class="el" href="#a75b53bea41bd1049096a555b5fd38c66af8e8bc39fd4a4c7f484209dba90b48a5">NumOverLifeChannels</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a75b53bea41bd1049096a555b5fd38c66"><td class="mdescLeft">&#160;</td><td class="mdescRight">the curves sampled per particle age, in the order of a row of the over life table  <a href="#a75b53bea41bd1049096a555b5fd38c66">More...</a><br /></td></tr>
+<tr class="memitem:ad7c92b692c30981e324d6ad493301758" id="r_ad7c92b692c30981e324d6ad493301758"><td class="memItemLeft"><a class="el" href="#ad7c92b692c30981e324d6ad493301758">enum </a>&#160;</td><td class="memItemRight">{ <a class="el" href="#ad7c92b692c30981e324d6ad493301758acc1c4751f805d68c49d377b45dabef00">ParticleResource_Emitters</a>
  }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:ae24f2a23ff0ca1580252d2a9e1aeab73" id="r_ae24f2a23ff0ca1580252d2a9e1aeab73"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ae24f2a23ff0ca1580252d2a9e1aeab73">EvaluateCurve</a> (const Render::ParticleCurveKey *keys, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> numKeys, float t, float defaultValue)</td></tr>
+<tr class="memdesc:ae24f2a23ff0ca1580252d2a9e1aeab73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keys are in time order.  <br /></td></tr>
+<tr class="memitem:a42b36bca97b7d87148a32e82d24be201" id="r_a42b36bca97b7d87148a32e82d24be201"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a42b36bca97b7d87148a32e82d24be201">SampleCurve</a> (const Render::ParticleCurve *curve, float defaultValue, float *out, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> stride)</td></tr>
+<tr class="memitem:a707fbfcee4528d4e95b1a201f5f6f55d" id="r_a707fbfcee4528d4e95b1a201f5f6f55d"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a707fbfcee4528d4e95b1a201f5f6f55d">HasKeys</a> (const Render::ParticleCurve *curve)</td></tr>
+<tr class="memitem:a27c0298adc6911a29152c28d60c0ae93" id="r_a27c0298adc6911a29152c28d60c0ae93"><td class="memItemLeft">static <a class="el" href="struct_particles_1_1_value_range.html">ValueRange</a>&#160;</td><td class="memItemRight"><a class="el" href="#a27c0298adc6911a29152c28d60c0ae93">Range</a> (const Render::ParticleRange *range, float scale=1.0f)</td></tr>
+<tr class="memitem:af1a4d29d95dca35bb40d10d5e0d4c609" id="r_af1a4d29d95dca35bb40d10d5e0d4c609"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#af1a4d29d95dca35bb40d10d5e0d4c609">Vec3</a> (const Flat::Vec3 *v, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;defaultValue)</td></tr>
+<tr class="memitem:a95c9bb4b982e32213ec613891e990162" id="r_a95c9bb4b982e32213ec613891e990162"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a95c9bb4b982e32213ec613891e990162">Direction</a> (const Flat::Vec3 *v, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;defaultValue)</td></tr>
+<tr class="memitem:af10067fbf09fd77e680013c29ccaa2ca" id="r_af10067fbf09fd77e680013c29ccaa2ca"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af10067fbf09fd77e680013c29ccaa2ca">EmitterDescSetup</a> (<a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;desc, const Render::ParticleEmitter *emitter)</td></tr>
+<tr class="memdesc:af10067fbf09fd77e680013c29ccaa2ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">make the description of an emitter in an effect file  <br /></td></tr>
+<tr class="memitem:a69cc697f2ff4518a4d7ac21edc9c0c27" id="r_a69cc697f2ff4518a4d7ac21edc9c0c27"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a69cc697f2ff4518a4d7ac21edc9c0c27">EmitterDescOverLife</a> (const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;desc, float relAge, float *out)</td></tr>
+<tr class="memdesc:a69cc697f2ff4518a4d7ac21edc9c0c27"><td class="mdescLeft">&#160;</td><td class="mdescRight">the over life values for a particle's age, 0..1, between the table's rows, NumOverLifeChannels of them into out  <br /></td></tr>
+<tr class="memitem:a1903bbb4d36f5add55c2e7e5026d3cbe" id="r_a1903bbb4d36f5add55c2e7e5026d3cbe"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a1903bbb4d36f5add55c2e7e5026d3cbe">EmitterDescSpawnRate</a> (const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;desc, float relTime)</td></tr>
+<tr class="memdesc:a1903bbb4d36f5add55c2e7e5026d3cbe"><td class="mdescLeft">&#160;</td><td class="mdescRight">the spawn rate at a time of the duration, 0..1  <br /></td></tr>
 <tr class="memitem:a1db36c23bd8d5a3c6e7c7d8291674732" id="r_a1db36c23bd8d5a3c6e7c7d8291674732"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1db36c23bd8d5a3c6e7c7d8291674732">__ImplementContext</a> (<a class="el" href="class_particles_1_1_particle_context.html">ParticleContext</a>, <a class="el" href="class_particles_1_1_particle_context.html#a59fe7110ee2b1b1aca1f05f9b11c2e48">ParticleContext::particleContextAllocator</a>)</td></tr>
-<tr class="memitem:ace829e02062074ed61297f19cd4e3f30" id="r_ace829e02062074ed61297f19cd4e3f30"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ace829e02062074ed61297f19cd4e3f30">JobStep</a> (const <a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a> *perSystemUniforms, const float stepTime, unsigned int numParticles, const <a class="el" href="struct_particles_1_1_particle.html">Particle</a> *particles_input, <a class="el" href="struct_particles_1_1_particle.html">Particle</a> *particles_output, <a class="el" href="struct_particles_1_1_particle.html">Particle</a> *livingParticles, <a class="el" href="struct_particles_1_1_particle_job_slice_output_data.html">ParticleJobSliceOutputData</a> *sliceOutput)</td></tr>
-<tr class="memitem:aac6f7feb079adb563be3300d33af7760" id="r_aac6f7feb079adb563be3300d33af7760"><td class="memItemLeft">const float *&#160;</td><td class="memItemRight"><a class="el" href="#aac6f7feb079adb563be3300d33af7760">LookupEnvelopeSamples</a> (const float sampleBuffer[<a class="el" href="#a374692d43bfc5f8fbda6cedb68e21583">ParticleSystemNumEnvelopeSamples</a> *<a class="el" href="class_particles_1_1_emitter_attrs.html#aeefa58badb0252b30380969a6fe9d8d9acd0ae1faee09d3cd343f87a239172fb7">EmitterAttrs::NumEnvelopeAttrs</a>], <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> sampleIndex)</td></tr>
-<tr class="memdesc:aac6f7feb079adb563be3300d33af7760"><td class="mdescLeft">&#160;</td><td class="mdescRight">NOTE: JobStepAndVlist does the same as JobStep, but it also generates the vertex list.  <br /></td></tr>
-<tr class="memitem:a9f62cb49a7bb1d8af1c3e70cc3397e88" id="r_a9f62cb49a7bb1d8af1c3e70cc3397e88"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9f62cb49a7bb1d8af1c3e70cc3397e88">UpdateBbox</a> (const <a class="el" href="struct_math_1_1vec4.html">vec4</a> &amp;v, <a class="el" href="struct_math_1_1vec4.html">vec4</a> &amp;min, <a class="el" href="struct_math_1_1vec4.html">vec4</a> &amp;max)</td></tr>
-<tr class="memdesc:a9f62cb49a7bb1d8af1c3e70cc3397e88"><td class="mdescLeft">&#160;</td><td class="mdescRight">update bounding box (min, max) with vector v  <br /></td></tr>
-<tr class="memitem:a25345a24450b7aa807d5e06742fb68ca" id="r_a25345a24450b7aa807d5e06742fb68ca"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a25345a24450b7aa807d5e06742fb68ca">ParticleStep</a> (const <a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a> *perSystemUniforms, const float stepTime, const <a class="el" href="struct_particles_1_1_particle.html">Particle</a> &amp;in, <a class="el" href="struct_particles_1_1_particle.html">Particle</a> &amp;out, <a class="el" href="struct_particles_1_1_particle_job_slice_output_data.html">ParticleJobSliceOutputData</a> *sliceOutput)</td></tr>
-<tr class="memdesc:a25345a24450b7aa807d5e06742fb68ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">integrate the particle state with a given time-step, retursn true if input particle is valid  <br /></td></tr>
-<tr class="memitem:a25292140df89ba68be7e72a9d3676abf" id="r_a25292140df89ba68be7e72a9d3676abf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a25292140df89ba68be7e72a9d3676abf">JobStep</a> (const <a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a> *perSystemUniforms, const float stepTime, unsigned int numParticles, const <a class="el" href="struct_particles_1_1_particle.html">Particle</a> *particles_input, <a class="el" href="struct_particles_1_1_particle.html">Particle</a> *particles_output, <a class="el" href="struct_particles_1_1_particle_job_slice_output_data.html">ParticleJobSliceOutputData</a> *sliceOutput)</td></tr>
-<tr class="memdesc:a25292140df89ba68be7e72a9d3676abf"><td class="mdescLeft">&#160;</td><td class="mdescRight">update particle system step  <br /></td></tr>
+<tr class="memitem:ab1edbd7dbd1a9a66c1d10a8be3f8471a" id="r_ab1edbd7dbd1a9a66c1d10a8be3f8471a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab1edbd7dbd1a9a66c1d10a8be3f8471a">JobStep</a> (const <a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a> *uniforms, const float stepTime, unsigned int numParticles, const <a class="el" href="struct_particles_1_1_particle.html">Particle</a> *particles_input, <a class="el" href="struct_particles_1_1_particle.html">Particle</a> *particles_output, <a class="el" href="struct_particles_1_1_particle.html">Particle</a> *livingParticles, <a class="el" href="struct_particles_1_1_particle_job_slice_output_data.html">ParticleJobSliceOutputData</a> *sliceOutput)</td></tr>
+<tr class="memdesc:ab1edbd7dbd1a9a66c1d10a8be3f8471a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Step every particle and gather the ones left to draw.  <br /></td></tr>
+<tr class="memitem:ab5536431c3dc5318923af4e885051dc5" id="r_ab5536431c3dc5318923af4e885051dc5"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab5536431c3dc5318923af4e885051dc5">RandomDirection</a> ()</td></tr>
+<tr class="memdesc:ab5536431c3dc5318923af4e885051dc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">A random direction, evenly spread over the sphere.  <br /></td></tr>
+<tr class="memitem:ab93100fe90414808496f2158c047a8da" id="r_ab93100fe90414808496f2158c047a8da"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab93100fe90414808496f2158c047a8da">Perpendiculars</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;dir, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;outTangent, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;outBitangent)</td></tr>
+<tr class="memdesc:ab93100fe90414808496f2158c047a8da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Two directions at right angles to a direction and to each other.  <br /></td></tr>
+<tr class="memitem:a4f2d171a24bb0c56c7d1b7aec0ca3f97" id="r_a4f2d171a24bb0c56c7d1b7aec0ca3f97"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4f2d171a24bb0c56c7d1b7aec0ca3f97">DirectionOffAxis</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;axis, float angle)</td></tr>
+<tr class="memdesc:a4f2d171a24bb0c56c7d1b7aec0ca3f97"><td class="mdescLeft">&#160;</td><td class="mdescRight">A direction at an angle off an axis, around it at random.  <br /></td></tr>
+<tr class="memitem:a4646c35e024c9afd46e04abd6db77bad" id="r_a4646c35e024c9afd46e04abd6db77bad"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a4646c35e024c9afd46e04abd6db77bad">Pick</a> (const <a class="el" href="struct_particles_1_1_value_range.html">ValueRange</a> &amp;range)</td></tr>
+<tr class="memitem:a4e035bef2a832fd15a0cad8ce4b6a4b5" id="r_a4e035bef2a832fd15a0cad8ce4b6a4b5"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4e035bef2a832fd15a0cad8ce4b6a4b5">SampleShape</a> (const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;desc, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;outPosition, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;outNormal)</td></tr>
+<tr class="memdesc:a4e035bef2a832fd15a0cad8ce4b6a4b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a particle starts in the emitter's space, and the shape's normal there.  <br /></td></tr>
+<tr class="memitem:aa7c6a7c7d9f63ef465102cc5a0b28540" id="r_aa7c6a7c7d9f63ef465102cc5a0b28540"><td class="memItemLeft">__forceinline float&#160;</td><td class="memItemRight"><a class="el" href="#aa7c6a7c7d9f63ef465102cc5a0b28540">LatticeValue</a> (int x, int y, int z)</td></tr>
+<tr class="memdesc:aa7c6a7c7d9f63ef465102cc5a0b28540"><td class="mdescLeft">&#160;</td><td class="mdescRight">A value between -1 and 1 for a point of the integer lattice.  <br /></td></tr>
+<tr class="memitem:a14acd8d274a5d546b1722a51e4c241c6" id="r_a14acd8d274a5d546b1722a51e4c241c6"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a14acd8d274a5d546b1722a51e4c241c6">ValueNoise</a> (float x, float y, float z)</td></tr>
+<tr class="memdesc:a14acd8d274a5d546b1722a51e4c241c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Smooth value noise, the lattice values blended with a smoothstep.  <br /></td></tr>
+<tr class="memitem:a6fe5b6e8fd19f65ff402d8eeb4f9d11f" id="r_a6fe5b6e8fd19f65ff402d8eeb4f9d11f"><td class="memItemLeft">__forceinline <a class="el" href="struct_math_1_1vec4.html">vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6fe5b6e8fd19f65ff402d8eeb4f9d11f">FrameCoordinates</a> (const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;desc, float frame)</td></tr>
+<tr class="memdesc:a6fe5b6e8fd19f65ff402d8eeb4f9d11f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The texture coordinates of a frame of the sprite sheet.  <br /></td></tr>
+<tr class="memitem:a2661fd2af95c37681754c8a7b727e38d" id="r_a2661fd2af95c37681754c8a7b727e38d"><td class="memItemLeft">__forceinline <a class="el" href="struct_math_1_1vec4.html">vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2661fd2af95c37681754c8a7b727e38d">BlendedFrames</a> (const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;desc, float frame)</td></tr>
+<tr class="memdesc:a2661fd2af95c37681754c8a7b727e38d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The two frames a sprite cross fades between and how far it is from the first to the second.  <br /></td></tr>
+<tr class="memitem:a7ecbaefb5890cc360aa1595105b713f1" id="r_a7ecbaefb5890cc360aa1595105b713f1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7ecbaefb5890cc360aa1595105b713f1">ParticleStep</a> (const <a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a> *uniforms, const float stepTime, const <a class="el" href="struct_particles_1_1_particle.html">Particle</a> &amp;in, <a class="el" href="struct_particles_1_1_particle.html">Particle</a> &amp;out, <a class="el" href="struct_particles_1_1_particle_job_slice_output_data.html">ParticleJobSliceOutputData</a> *sliceOutput)</td></tr>
+<tr class="memdesc:a7ecbaefb5890cc360aa1595105b713f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move a particle on by a time step.  <br /></td></tr>
 <tr class="memitem:a9939d39ff7554def5e5973d7c92254c6" id="r_a9939d39ff7554def5e5973d7c92254c6"><td class="memItemLeft">const <a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a9939d39ff7554def5e5973d7c92254c6">ParticleResourceGetEmitters</a> (const <a class="el" href="struct_particles_1_1_particle_resource_id.html">ParticleResourceId</a> id)</td></tr>
-<tr class="memdesc:a9939d39ff7554def5e5973d7c92254c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get attrs.  <br /></td></tr>
-<tr class="memitem:a6417df91ab80f261812aef18d98fe56f" id="r_a6417df91ab80f261812aef18d98fe56f"><td class="memItemLeft"><a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a6417df91ab80f261812aef18d98fe56f">ParticleResourceGetMutableEmitters</a> (const <a class="el" href="struct_particles_1_1_particle_resource_id.html">ParticleResourceId</a> id)</td></tr>
+<tr class="memdesc:a9939d39ff7554def5e5973d7c92254c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">the emitters of a loaded effect  <br /></td></tr>
+<tr class="memitem:a0226bfb308ca9ff774609231d4b48263" id="r_a0226bfb308ca9ff774609231d4b48263"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0226bfb308ca9ff774609231d4b48263">ParticleEmittersSetup</a> (<a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &amp;out, const void *buffer, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> size, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;outError)</td></tr>
+<tr class="memdesc:a0226bfb308ca9ff774609231d4b48263"><td class="mdescLeft">&#160;</td><td class="mdescRight">make the emitters of an effect file, loading their materials with the tag. Returns false and says why for a buffer that is not an effect  <br /></td></tr>
+<tr class="memitem:a4cb97ca7b786c5ebb9383538f6b8d8e9" id="r_a4cb97ca7b786c5ebb9383538f6b8d8e9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4cb97ca7b786c5ebb9383538f6b8d8e9">ParticleEmittersDiscard</a> (<a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &amp;emitters)</td></tr>
+<tr class="memdesc:a4cb97ca7b786c5ebb9383538f6b8d8e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">let go of the materials the emitters loaded  <br /></td></tr>
+<tr class="memitem:acdff83b0c419e829a2e43701cc96aa87" id="r_acdff83b0c419e829a2e43701cc96aa87"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acdff83b0c419e829a2e43701cc96aa87">ParticleResourceReplace</a> (const Resources::ResourceId id, const void *buffer, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> size, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;tag, <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;outError)</td></tr>
+<tr class="memdesc:acdff83b0c419e829a2e43701cc96aa87"><td class="mdescLeft">&#160;</td><td class="mdescRight">The editor edits, and a file is loaded again, while the frame's particle jobs read the effect, so the new one waits.  <br /></td></tr>
+<tr class="memitem:a3c721238d6a52dfc8b6679cfdaa9482d" id="r_a3c721238d6a52dfc8b6679cfdaa9482d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3c721238d6a52dfc8b6679cfdaa9482d">ParticleResourceApplyReplacements</a> (const std::function&lt; void(const Resources::ResourceId, const <a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &amp;)&gt; &amp;replaced)</td></tr>
+<tr class="memdesc:a3c721238d6a52dfc8b6679cfdaa9482d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The old emitters are let go of after the instances moved to the new ones, so the materials both use stay loaded.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a9f16a7aaf58455ec6a0036af160546f5" id="r_a9f16a7aaf58455ec6a0036af160546f5"><td class="memItemLeft">static const char *&#160;</td><td class="memItemRight"><a class="el" href="#a9f16a7aaf58455ec6a0036af160546f5">FloatAttrNames</a> []</td></tr>
-<tr class="memitem:a9485c700e29f165ad77783f66a651ba3" id="r_a9485c700e29f165ad77783f66a651ba3"><td class="memItemLeft">static const char *&#160;</td><td class="memItemRight"><a class="el" href="#a9485c700e29f165ad77783f66a651ba3">BoolAttrNames</a> []</td></tr>
-<tr class="memitem:a5be54a7087cc199a040ae87fda081e33" id="r_a5be54a7087cc199a040ae87fda081e33"><td class="memItemLeft">static const char *&#160;</td><td class="memItemRight"><a class="el" href="#a5be54a7087cc199a040ae87fda081e33">IntAttrNames</a> []</td></tr>
-<tr class="memitem:ab5369e31ff852b4657b2a3d3cf067f66" id="r_ab5369e31ff852b4657b2a3d3cf067f66"><td class="memItemLeft">static const char *&#160;</td><td class="memItemRight"><a class="el" href="#ab5369e31ff852b4657b2a3d3cf067f66">Float4AttrNames</a> []</td></tr>
-<tr class="memitem:a9fa6ec71180f949da8e27f9d88ef6c7d" id="r_a9fa6ec71180f949da8e27f9d88ef6c7d"><td class="memItemLeft">static const char *&#160;</td><td class="memItemRight"><a class="el" href="#a9fa6ec71180f949da8e27f9d88ef6c7d">EnvelopeAttrNames</a> []</td></tr>
-<tr class="memitem:a374692d43bfc5f8fbda6cedb68e21583" id="r_a374692d43bfc5f8fbda6cedb68e21583"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a374692d43bfc5f8fbda6cedb68e21583">ParticleSystemNumEnvelopeSamples</a> = 192</td></tr>
-<tr class="memdesc:a374692d43bfc5f8fbda6cedb68e21583"><td class="mdescLeft">&#160;</td><td class="mdescRight">number of samples in envelope curves  <br /></td></tr>
+<tr class="memitem:ae8aacff81aad29f4fe382bde1aae9fb6" id="r_ae8aacff81aad29f4fe382bde1aae9fb6"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae8aacff81aad29f4fe382bde1aae9fb6">NumCurveSamples</a> = 128</td></tr>
+<tr class="memdesc:ae8aacff81aad29f4fe382bde1aae9fb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">samples per curve  <br /></td></tr>
 <tr class="memitem:a8965f021c236ba0417be69c04a037d87" id="r_a8965f021c236ba0417be69c04a037d87"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8965f021c236ba0417be69c04a037d87">MaxNumRenderedParticles</a> = 65535</td></tr>
-<tr class="memitem:a7bc1b3acc3ce6ebcdaa30f277fd7a4f2" id="r_a7bc1b3acc3ce6ebcdaa30f277fd7a4f2"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7bc1b3acc3ce6ebcdaa30f277fd7a4f2">ParticleJobInputElementSize</a> = sizeof(<a class="el" href="struct_particles_1_1_particle.html">Particle</a>)</td></tr>
-<tr class="memitem:a5d2d33e6de7e0c3ee9105f365fdbb297" id="r_a5d2d33e6de7e0c3ee9105f365fdbb297"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5d2d33e6de7e0c3ee9105f365fdbb297">ParticleJobInputMaxElementsPerSlice</a> = JobMaxSliceSize / <a class="el" href="#a7bc1b3acc3ce6ebcdaa30f277fd7a4f2">ParticleJobInputElementSize</a></td></tr>
-<tr class="memitem:aaea2ff66268e4a391d46c31608be94d3" id="r_aaea2ff66268e4a391d46c31608be94d3"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#aaea2ff66268e4a391d46c31608be94d3">ParticleJobInputSliceSize</a> = <a class="el" href="#a5d2d33e6de7e0c3ee9105f365fdbb297">ParticleJobInputMaxElementsPerSlice</a> * <a class="el" href="#a7bc1b3acc3ce6ebcdaa30f277fd7a4f2">ParticleJobInputElementSize</a></td></tr>
-<tr class="memitem:aa2d0f9ec985a20ca75122393dfeb61cd" id="r_aa2d0f9ec985a20ca75122393dfeb61cd"><td class="memItemLeft">const <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa2d0f9ec985a20ca75122393dfeb61cd">DefaultStepTime</a> = 1.0f / 60.0f</td></tr>
-<tr class="memitem:a13118ac718cf9cbeebd90706e60504fa" id="r_a13118ac718cf9cbeebd90706e60504fa"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>&#160;</td><td class="memItemRight"><a class="el" href="#a13118ac718cf9cbeebd90706e60504fa">StepTime</a> = 1.0f / 60.0f</td></tr>
-<tr class="memitem:a7125210008927ab9e5a8ba9e167d2b5f" id="r_a7125210008927ab9e5a8ba9e167d2b5f"><td class="memItemLeft">const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7125210008927ab9e5a8ba9e167d2b5f">ParticleContextNumEnvelopeSamples</a> = 192</td></tr>
+<tr class="memitem:a63a096267c2a7c75e570aa95193b1fd3" id="r_a63a096267c2a7c75e570aa95193b1fd3"><td class="memItemLeft">static const float&#160;</td><td class="memItemRight"><a class="el" href="#a63a096267c2a7c75e570aa95193b1fd3">PrewarmStepTime</a> = 1.0f / 30.0f</td></tr>
+<tr class="memdesc:a63a096267c2a7c75e570aa95193b1fd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">the step the prewarm runs in  <br /></td></tr>
+<tr class="memitem:a09d13f79b00136e9b7b9092daebde819" id="r_a09d13f79b00136e9b7b9092daebde819"><td class="memItemLeft">static const <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>&#160;</td><td class="memItemRight"><a class="el" href="#a09d13f79b00136e9b7b9092daebde819">MaxStepTime</a> = 0.5</td></tr>
+<tr class="memdesc:a09d13f79b00136e9b7b9092daebde819"><td class="mdescLeft">&#160;</td><td class="mdescRight">a frame that took longer than this is stepped as if it took this long  <br /></td></tr>
 <tr class="memitem:a6d6c32c7d0532be27303a3f50dc417e5" id="r_a6d6c32c7d0532be27303a3f50dc417e5"><td class="memItemLeft"><a class="el" href="struct_threading_1_1_interlocked_1_1_atomic_counter.html">Threading::Interlocked::AtomicCounter</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6d6c32c7d0532be27303a3f50dc417e5">allSystemsCompleteCounter</a> = 0</td></tr>
 <tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_particles_1_1_0fstruct_0e_8state.html">struct </a>&#160;</td><td class="memItemRight"><a class="el" href="#a28e3f80b30db55e60e3d93cc0b5eeea3">state</a></td></tr>
 <tr class="memitem:a00a322f26d7d6cd4fc00c813db7c7909" id="r_a00a322f26d7d6cd4fc00c813db7c7909"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_mesh_id.html">CoreGraphics::MeshId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a00a322f26d7d6cd4fc00c813db7c7909">DefaultEmitterMesh</a></td></tr>
 <tr class="memitem:abf4cbdecf1b2025e72d7eb04cd7c7729" id="r_abf4cbdecf1b2025e72d7eb04cd7c7729"><td class="memItemLeft"><a class="el" href="#a0d31d61ec21c5b6be76b6e072dc3df27">ParticleResourceAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#abf4cbdecf1b2025e72d7eb04cd7c7729">particleResourceAllocator</a></td></tr>
+<tr class="memitem:ac3a738ccb0bb8089c15918ac8cf78dbf" id="r_ac3a738ccb0bb8089c15918ac8cf78dbf"><td class="memItemLeft">static const char *const&#160;</td><td class="memItemRight"><a class="el" href="#ac3a738ccb0bb8089c15918ac8cf78dbf">DefaultParticleMaterial</a> = &quot;system:particle_unlit:mat&quot;</td></tr>
+<tr class="memdesc:ac3a738ccb0bb8089c15918ac8cf78dbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">the material an emitter without one is drawn with  <br /></td></tr>
+<tr class="memitem:adcab77f62a3fe72096b211939ab648f3" id="r_adcab77f62a3fe72096b211939ab648f3"><td class="memItemLeft">static <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_particles_1_1_pending_rebuild.html">PendingRebuild</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#adcab77f62a3fe72096b211939ab648f3">pendingReplacements</a></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
-<a id="a6b7774555eac24d3d4fee976940eceff" name="a6b7774555eac24d3d4fee976940eceff"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6b7774555eac24d3d4fee976940eceff">&#9670;&#160;</a></span>JOB_ID</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef unsigned int <a class="el" href="#a6b7774555eac24d3d4fee976940eceff">Particles::JOB_ID</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a97c26170398a5cbf672f235b3c21d403" name="a97c26170398a5cbf672f235b3c21d403"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97c26170398a5cbf672f235b3c21d403">&#9670;&#160;</a></span>ParticleRenderInfo</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef Base::ParticleRenderInfoBase <a class="el" href="#a97c26170398a5cbf672f235b3c21d403">Particles::ParticleRenderInfo</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="a0d31d61ec21c5b6be76b6e072dc3df27" name="a0d31d61ec21c5b6be76b6e072dc3df27"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0d31d61ec21c5b6be76b6e072dc3df27">&#9670;&#160;</a></span>ParticleResourceAllocator</h2>
 
@@ -246,7 +261,35 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad7c92b692c30981e324d6ad493301758ab0855b4e6be43e8a77683d312bfbe4c7" name="ad7c92b692c30981e324d6ad493301758ab0855b4e6be43e8a77683d312bfbe4c7"></a>ParticleResource_Resource&#160;</td><td class="fielddoc"></td></tr>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad7c92b692c30981e324d6ad493301758acc1c4751f805d68c49d377b45dabef00" name="ad7c92b692c30981e324d6ad493301758acc1c4751f805d68c49d377b45dabef00"></a>ParticleResource_Emitters&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a75b53bea41bd1049096a555b5fd38c66" name="a75b53bea41bd1049096a555b5fd38c66"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75b53bea41bd1049096a555b5fd38c66">&#9670;&#160;</a></span>OverLifeChannel</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a75b53bea41bd1049096a555b5fd38c66">Particles::OverLifeChannel</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the curves sampled per particle age, in the order of a row of the over life table </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66a9c7ec3a7d96e8e8164ae0a2cbac1fe77" name="a75b53bea41bd1049096a555b5fd38c66a9c7ec3a7d96e8e8164ae0a2cbac1fe77"></a>OverLife_Red&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66a06b1b1bc7978b7f0b9dffc5690acd495" name="a75b53bea41bd1049096a555b5fd38c66a06b1b1bc7978b7f0b9dffc5690acd495"></a>OverLife_Green&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66ab6e54ac2fc5356cb666510516439e63a" name="a75b53bea41bd1049096a555b5fd38c66ab6e54ac2fc5356cb666510516439e63a"></a>OverLife_Blue&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66aa75e424bdcd71504f36d54a70451b2a5" name="a75b53bea41bd1049096a555b5fd38c66aa75e424bdcd71504f36d54a70451b2a5"></a>OverLife_Alpha&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66a317ff7c3c13f6d37552b5e8fdd255eda" name="a75b53bea41bd1049096a555b5fd38c66a317ff7c3c13f6d37552b5e8fdd255eda"></a>OverLife_SizeX&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66ad5962111253a28c06ed6be3ce301c38e" name="a75b53bea41bd1049096a555b5fd38c66ad5962111253a28c06ed6be3ce301c38e"></a>OverLife_SizeY&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66a6bd48f058ee32d68f826bade3ddf2232" name="a75b53bea41bd1049096a555b5fd38c66a6bd48f058ee32d68f826bade3ddf2232"></a>OverLife_Velocity&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66a532ad56c48f4064217fb53400ecd3cb5" name="a75b53bea41bd1049096a555b5fd38c66a532ad56c48f4064217fb53400ecd3cb5"></a>OverLife_RotationRate&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66aabb71ed2c5e442d4e26d07d5ca02d9fe" name="a75b53bea41bd1049096a555b5fd38c66aabb71ed2c5e442d4e26d07d5ca02d9fe"></a>OverLife_Frame&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a75b53bea41bd1049096a555b5fd38c66af8e8bc39fd4a4c7f484209dba90b48a5" name="a75b53bea41bd1049096a555b5fd38c66af8e8bc39fd4a4c7f484209dba90b48a5"></a>NumOverLifeChannels&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -273,8 +316,249 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="ace829e02062074ed61297f19cd4e3f30" name="ace829e02062074ed61297f19cd4e3f30"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ace829e02062074ed61297f19cd4e3f30">&#9670;&#160;</a></span>JobStep() <span class="overload">[1/2]</span></h2>
+<a id="a2661fd2af95c37681754c8a7b727e38d" name="a2661fd2af95c37681754c8a7b727e38d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2661fd2af95c37681754c8a7b727e38d">&#9670;&#160;</a></span>BlendedFrames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">__forceinline <a class="el" href="struct_math_1_1vec4.html">vec4</a> Particles::BlendedFrames </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The two frames a sprite cross fades between and how far it is from the first to the second. </p>
+<p>The shader makes the texture coordinates from the frame indices. Frames per second go round from the last frame to the first, a frame over life stays at the last. </p>
+
+</div>
+</div>
+<a id="a95c9bb4b982e32213ec613891e990162" name="a95c9bb4b982e32213ec613891e990162"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95c9bb4b982e32213ec613891e990162">&#9670;&#160;</a></span>Direction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> Particles::Direction </td>
+          <td>(</td>
+          <td class="paramtype">const Flat::Vec3 *</td>          <td class="paramname"><span class="paramname"><em>v</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4f2d171a24bb0c56c7d1b7aec0ca3f97" name="a4f2d171a24bb0c56c7d1b7aec0ca3f97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f2d171a24bb0c56c7d1b7aec0ca3f97">&#9670;&#160;</a></span>DirectionOffAxis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> Particles::DirectionOffAxis </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>axis</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>angle</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A direction at an angle off an axis, around it at random. </p>
+
+</div>
+</div>
+<a id="a69cc697f2ff4518a4d7ac21edc9c0c27" name="a69cc697f2ff4518a4d7ac21edc9c0c27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69cc697f2ff4518a4d7ac21edc9c0c27">&#9670;&#160;</a></span>EmitterDescOverLife()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::EmitterDescOverLife </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>relAge</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float *</td>          <td class="paramname"><span class="paramname"><em>out</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the over life values for a particle's age, 0..1, between the table's rows, NumOverLifeChannels of them into out </p>
+
+</div>
+</div>
+<a id="af10067fbf09fd77e680013c29ccaa2ca" name="af10067fbf09fd77e680013c29ccaa2ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af10067fbf09fd77e680013c29ccaa2ca">&#9670;&#160;</a></span>EmitterDescSetup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::EmitterDescSetup </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Render::ParticleEmitter *</td>          <td class="paramname"><span class="paramname"><em>emitter</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>make the description of an emitter in an effect file </p>
+
+</div>
+</div>
+<a id="a1903bbb4d36f5add55c2e7e5026d3cbe" name="a1903bbb4d36f5add55c2e7e5026d3cbe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1903bbb4d36f5add55c2e7e5026d3cbe">&#9670;&#160;</a></span>EmitterDescSpawnRate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Particles::EmitterDescSpawnRate </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>relTime</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the spawn rate at a time of the duration, 0..1 </p>
+
+</div>
+</div>
+<a id="ae24f2a23ff0ca1580252d2a9e1aeab73" name="ae24f2a23ff0ca1580252d2a9e1aeab73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae24f2a23ff0ca1580252d2a9e1aeab73">&#9670;&#160;</a></span>EvaluateCurve()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Particles::EvaluateCurve </td>
+          <td>(</td>
+          <td class="paramtype">const Render::ParticleCurveKey *</td>          <td class="paramname"><span class="paramname"><em>keys</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>numKeys</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>t</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Keys are in time order. </p>
+<p>the value of a curve at t, the default when it has no keys</p>
+<p>Before the first key and after the last the curve keeps their value. A segment is shaped by the key it starts at: held, a straight line, or a cubic Hermite curve through the start key's out tangent and the end key's in tangent. </p>
+
+</div>
+</div>
+<a id="a6fe5b6e8fd19f65ff402d8eeb4f9d11f" name="a6fe5b6e8fd19f65ff402d8eeb4f9d11f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6fe5b6e8fd19f65ff402d8eeb4f9d11f">&#9670;&#160;</a></span>FrameCoordinates()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">__forceinline <a class="el" href="struct_math_1_1vec4.html">vec4</a> Particles::FrameCoordinates </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>frame</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The texture coordinates of a frame of the sprite sheet. </p>
+
+</div>
+</div>
+<a id="a707fbfcee4528d4e95b1a201f5f6f55d" name="a707fbfcee4528d4e95b1a201f5f6f55d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a707fbfcee4528d4e95b1a201f5f6f55d">&#9670;&#160;</a></span>HasKeys()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Particles::HasKeys </td>
+          <td>(</td>
+          <td class="paramtype">const Render::ParticleCurve *</td>          <td class="paramname"><span class="paramname"><em>curve</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab1edbd7dbd1a9a66c1d10a8be3f8471a" name="ab1edbd7dbd1a9a66c1d10a8be3f8471a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1edbd7dbd1a9a66c1d10a8be3f8471a">&#9670;&#160;</a></span>JobStep()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -325,72 +609,112 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>Step every particle and gather the ones left to draw. </p>
+
 </div>
 </div>
-<a id="a25292140df89ba68be7e72a9d3676abf" name="a25292140df89ba68be7e72a9d3676abf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a25292140df89ba68be7e72a9d3676abf">&#9670;&#160;</a></span>JobStep() <span class="overload">[2/2]</span></h2>
+<a id="aa7c6a7c7d9f63ef465102cc5a0b28540" name="aa7c6a7c7d9f63ef465102cc5a0b28540"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7c6a7c7d9f63ef465102cc5a0b28540">&#9670;&#160;</a></span>LatticeValue()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void Particles::JobStep </td>
+          <td class="memname">__forceinline float Particles::LatticeValue </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a> *</td>          <td class="paramname"><span class="paramname"><em>perSystemUniforms</em></span>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const float</td>          <td class="paramname"><span class="paramname"><em>stepTime</em></span>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>numParticles</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="struct_particles_1_1_particle.html">Particle</a> *</td>          <td class="paramname"><span class="paramname"><em>particles_input</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="struct_particles_1_1_particle.html">Particle</a> *</td>          <td class="paramname"><span class="paramname"><em>particles_output</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_job_slice_output_data.html">ParticleJobSliceOutputData</a> *</td>          <td class="paramname"><span class="paramname"><em>sliceOutput</em></span>&#160;)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>z</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>update particle system step </p>
+<p>A value between -1 and 1 for a point of the integer lattice. </p>
 
 </div>
 </div>
-<a id="aac6f7feb079adb563be3300d33af7760" name="aac6f7feb079adb563be3300d33af7760"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aac6f7feb079adb563be3300d33af7760">&#9670;&#160;</a></span>LookupEnvelopeSamples()</h2>
+<a id="a4cb97ca7b786c5ebb9383538f6b8d8e9" name="a4cb97ca7b786c5ebb9383538f6b8d8e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4cb97ca7b786c5ebb9383538f6b8d8e9">&#9670;&#160;</a></span>ParticleEmittersDiscard()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">__forceinline const float * Particles::LookupEnvelopeSamples </td>
+          <td class="memname">void Particles::ParticleEmittersDiscard </td>
           <td>(</td>
-          <td class="paramtype">const float</td>          <td class="paramname"><span class="paramname"><em>sampleBuffer</em></span>[ParticleSystemNumEnvelopeSamples *EmitterAttrs::NumEnvelopeAttrs], </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>emitters</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>sampleIndex</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>NOTE: JobStepAndVlist does the same as JobStep, but it also generates the vertex list. </p>
-<p>It could be in one function, but then we would always have to check a boolean value for each particle. Thats bad for the SPU, since it doesnt have any branch prediction, and it would have to throw away commands and fetch new commands from the program in each iteration lookup samples at index "sampleIndex" in sample-table </p>
+<p>let go of the materials the emitters loaded </p>
+
+</div>
+</div>
+<a id="a0226bfb308ca9ff774609231d4b48263" name="a0226bfb308ca9ff774609231d4b48263"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0226bfb308ca9ff774609231d4b48263">&#9670;&#160;</a></span>ParticleEmittersSetup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Particles::ParticleEmittersSetup </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>size</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>tag</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>outError</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>make the emitters of an effect file, loading their materials with the tag. Returns false and says why for a buffer that is not an effect </p>
+
+</div>
+</div>
+<a id="a3c721238d6a52dfc8b6679cfdaa9482d" name="a3c721238d6a52dfc8b6679cfdaa9482d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c721238d6a52dfc8b6679cfdaa9482d">&#9670;&#160;</a></span>ParticleResourceApplyReplacements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::ParticleResourceApplyReplacements </td>
+          <td>(</td>
+          <td class="paramtype">const std::function&lt; void(const Resources::ResourceId, const <a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &amp;)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>replaced</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The old emitters are let go of after the instances moved to the new ones, so the materials both use stay loaded. </p>
+<p>swap in the effects that were replaced, calling back for each with the emitters it had, so its instances move to the new ones </p>
 
 </div>
 </div>
@@ -409,37 +733,59 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Get attrs. </p>
+<p>the emitters of a loaded effect </p>
 
 </div>
 </div>
-<a id="a6417df91ab80f261812aef18d98fe56f" name="a6417df91ab80f261812aef18d98fe56f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6417df91ab80f261812aef18d98fe56f">&#9670;&#160;</a></span>ParticleResourceGetMutableEmitters()</h2>
+<a id="acdff83b0c419e829a2e43701cc96aa87" name="acdff83b0c419e829a2e43701cc96aa87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acdff83b0c419e829a2e43701cc96aa87">&#9670;&#160;</a></span>ParticleResourceReplace()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_particles_1_1_particle_emitters.html">ParticleEmitters</a> &amp; Particles::ParticleResourceGetMutableEmitters </td>
+          <td class="memname">bool Particles::ParticleResourceReplace </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_particles_1_1_particle_resource_id.html">ParticleResourceId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td class="paramtype">const Resources::ResourceId</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>size</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>tag</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>outError</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
+<p>The editor edits, and a file is loaded again, while the frame's particle jobs read the effect, so the new one waits. </p>
+<p>replace a loaded effect with the one in the buffer from the next frame on, loading its materials with the tag. Returns false and says why for a buffer that is not an effect </p>
+
 </div>
 </div>
-<a id="a25345a24450b7aa807d5e06742fb68ca" name="a25345a24450b7aa807d5e06742fb68ca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a25345a24450b7aa807d5e06742fb68ca">&#9670;&#160;</a></span>ParticleStep()</h2>
+<a id="a7ecbaefb5890cc360aa1595105b713f1" name="a7ecbaefb5890cc360aa1595105b713f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ecbaefb5890cc360aa1595105b713f1">&#9670;&#160;</a></span>ParticleStep()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">__forceinline void Particles::ParticleStep </td>
+          <td class="memname">void Particles::ParticleStep </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a> *</td>          <td class="paramname"><span class="paramname"><em>perSystemUniforms</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">ParticleJobUniformData</a> *</td>          <td class="paramname"><span class="paramname"><em>uniforms</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -464,35 +810,257 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>integrate the particle state with a given time-step, retursn true if input particle is valid </p>
+<p>Move a particle on by a time step. </p>
+<p>A particle that reaches the end of its life is left dead, with its age, so the step after this one leaves it out too. </p>
 
 </div>
 </div>
-<a id="a9f62cb49a7bb1d8af1c3e70cc3397e88" name="a9f62cb49a7bb1d8af1c3e70cc3397e88"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9f62cb49a7bb1d8af1c3e70cc3397e88">&#9670;&#160;</a></span>UpdateBbox()</h2>
+<a id="ab93100fe90414808496f2158c047a8da" name="ab93100fe90414808496f2158c047a8da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab93100fe90414808496f2158c047a8da">&#9670;&#160;</a></span>Perpendiculars()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::Perpendiculars </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>dir</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>outTangent</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>outBitangent</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Two directions at right angles to a direction and to each other. </p>
+
+</div>
+</div>
+<a id="a4646c35e024c9afd46e04abd6db77bad" name="a4646c35e024c9afd46e04abd6db77bad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4646c35e024c9afd46e04abd6db77bad">&#9670;&#160;</a></span>Pick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Particles::Pick </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_value_range.html">ValueRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>range</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab5536431c3dc5318923af4e885051dc5" name="ab5536431c3dc5318923af4e885051dc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5536431c3dc5318923af4e885051dc5">&#9670;&#160;</a></span>RandomDirection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> Particles::RandomDirection </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A random direction, evenly spread over the sphere. </p>
+
+</div>
+</div>
+<a id="a27c0298adc6911a29152c28d60c0ae93" name="a27c0298adc6911a29152c28d60c0ae93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27c0298adc6911a29152c28d60c0ae93">&#9670;&#160;</a></span>Range()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_particles_1_1_value_range.html">ValueRange</a> Particles::Range </td>
+          <td>(</td>
+          <td class="paramtype">const Render::ParticleRange *</td>          <td class="paramname"><span class="paramname"><em>range</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scale</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1.0f</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a42b36bca97b7d87148a32e82d24be201" name="a42b36bca97b7d87148a32e82d24be201"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42b36bca97b7d87148a32e82d24be201">&#9670;&#160;</a></span>SampleCurve()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::SampleCurve </td>
+          <td>(</td>
+          <td class="paramtype">const Render::ParticleCurve *</td>          <td class="paramname"><span class="paramname"><em>curve</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float *</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>stride</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4e035bef2a832fd15a0cad8ce4b6a4b5" name="a4e035bef2a832fd15a0cad8ce4b6a4b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e035bef2a832fd15a0cad8ce4b6a4b5">&#9670;&#160;</a></span>SampleShape()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Particles::SampleShape </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>outPosition</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>outNormal</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where a particle starts in the emitter's space, and the shape's normal there. </p>
+
+</div>
+</div>
+<a id="a14acd8d274a5d546b1722a51e4c241c6" name="a14acd8d274a5d546b1722a51e4c241c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14acd8d274a5d546b1722a51e4c241c6">&#9670;&#160;</a></span>ValueNoise()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">__forceinline void Particles::UpdateBbox </td>
+          <td class="memname">float Particles::ValueNoise </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span>, </td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_math_1_1vec4.html">vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>min</em></span>, </td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_math_1_1vec4.html">vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>max</em></span>&#160;)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>z</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>update bounding box (min, max) with vector v </p>
+<p>Smooth value noise, the lattice values blended with a smoothstep. </p>
+
+</div>
+</div>
+<a id="af1a4d29d95dca35bb40d10d5e0d4c609" name="af1a4d29d95dca35bb40d10d5e0d4c609"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1a4d29d95dca35bb40d10d5e0d4c609">&#9670;&#160;</a></span>Vec3()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> Particles::Vec3 </td>
+          <td>(</td>
+          <td class="paramtype">const Flat::Vec3 *</td>          <td class="paramname"><span class="paramname"><em>v</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -509,36 +1077,6 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="a9485c700e29f165ad77783f66a651ba3" name="a9485c700e29f165ad77783f66a651ba3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9485c700e29f165ad77783f66a651ba3">&#9670;&#160;</a></span>BoolAttrNames</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const char* Particles::BoolAttrNames[]</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">                                = </div>
-<div class="line">{</div>
-<div class="line">    <span class="stringliteral">&quot;Looping&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;StretchToStart&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;RenderOldestFirst&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;ViewAngleFade&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;Billboard&quot;</span>,</div>
-<div class="line">}</div>
-</div><!-- fragment -->
 </div>
 </div>
 <a id="a00a322f26d7d6cd4fc00c813db7c7909" name="a00a322f26d7d6cd4fc00c813db7c7909"></a>
@@ -563,22 +1101,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="aa2d0f9ec985a20ca75122393dfeb61cd" name="aa2d0f9ec985a20ca75122393dfeb61cd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa2d0f9ec985a20ca75122393dfeb61cd">&#9670;&#160;</a></span>DefaultStepTime</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">const <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> Particles::DefaultStepTime = 1.0f / 60.0f</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a9fa6ec71180f949da8e27f9d88ef6c7d" name="a9fa6ec71180f949da8e27f9d88ef6c7d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9fa6ec71180f949da8e27f9d88ef6c7d">&#9670;&#160;</a></span>EnvelopeAttrNames</h2>
+<a id="ac3a738ccb0bb8089c15918ac8cf78dbf" name="ac3a738ccb0bb8089c15918ac8cf78dbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3a738ccb0bb8089c15918ac8cf78dbf">&#9670;&#160;</a></span>DefaultParticleMaterial</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -587,7 +1111,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const char* Particles::EnvelopeAttrNames[]</td>
+          <td class="memname">const char* const Particles::DefaultParticleMaterial = &quot;system:particle_unlit:mat&quot;</td>
         </tr>
       </table>
   </td>
@@ -596,117 +1120,9 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">                                    = </div>
-<div class="line">{</div>
-<div class="line">    <span class="stringliteral">&quot;Red&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;Green&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;Blue&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;Alpha&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;EmissionFrequency&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;LifeTime&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;StartVelocity&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;RotationVelocity&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;Size&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;SpreadMin&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;SpreadMax&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;AirResistance&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;VelocityFactor&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;Mass&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;TimeManipulator&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;Alignment0&quot;</span></div>
-<div class="line">}</div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="ab5369e31ff852b4657b2a3d3cf067f66" name="ab5369e31ff852b4657b2a3d3cf067f66"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab5369e31ff852b4657b2a3d3cf067f66">&#9670;&#160;</a></span>Float4AttrNames</h2>
 
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const char* Particles::Float4AttrNames[]</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">                                  = </div>
-<div class="line">{</div>
-<div class="line">    <span class="stringliteral">&quot;WindDirection&quot;</span></div>
-<div class="line">}</div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a9f16a7aaf58455ec6a0036af160546f5" name="a9f16a7aaf58455ec6a0036af160546f5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9f16a7aaf58455ec6a0036af160546f5">&#9670;&#160;</a></span>FloatAttrNames</h2>
+<p>the material an emitter without one is drawn with </p>
 
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const char* Particles::FloatAttrNames[]</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">                                 = </div>
-<div class="line">{</div>
-<div class="line">    <span class="stringliteral">&quot;EmissionDuration&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;ActivityDistance&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;StartRotationMin&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;StartRotationMax&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;Gravity&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;ParticleStretch&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;VelocityRandomize&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;RotationRandomize&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;SizeRandomize&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;PrecalcTime&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;StartDelay&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;TextureTile&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;PhasesPerSecond&quot;</span>,</div>
-<div class="line">}</div>
-</div><!-- fragment -->
-</div>
-</div>
-<a id="a5be54a7087cc199a040ae87fda081e33" name="a5be54a7087cc199a040ae87fda081e33"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5be54a7087cc199a040ae87fda081e33">&#9670;&#160;</a></span>IntAttrNames</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const char* Particles::IntAttrNames[]</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<b>Initial value:</b><div class="fragment"><div class="line">                               = </div>
-<div class="line">{</div>
-<div class="line">    <span class="stringliteral">&quot;StretchDetail&quot;</span>,</div>
-<div class="line">    <span class="stringliteral">&quot;AnimPhases&quot;</span>,</div>
-<div class="line">}</div>
-</div><!-- fragment -->
 </div>
 </div>
 <a id="a8965f021c236ba0417be69c04a037d87" name="a8965f021c236ba0417be69c04a037d87"></a>
@@ -731,22 +1147,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a7125210008927ab9e5a8ba9e167d2b5f" name="a7125210008927ab9e5a8ba9e167d2b5f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7125210008927ab9e5a8ba9e167d2b5f">&#9670;&#160;</a></span>ParticleContextNumEnvelopeSamples</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> Particles::ParticleContextNumEnvelopeSamples = 192</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a7bc1b3acc3ce6ebcdaa30f277fd7a4f2" name="a7bc1b3acc3ce6ebcdaa30f277fd7a4f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7bc1b3acc3ce6ebcdaa30f277fd7a4f2">&#9670;&#160;</a></span>ParticleJobInputElementSize</h2>
+<a id="a09d13f79b00136e9b7b9092daebde819" name="a09d13f79b00136e9b7b9092daebde819"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09d13f79b00136e9b7b9092daebde819">&#9670;&#160;</a></span>MaxStepTime</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -755,7 +1157,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> Particles::ParticleJobInputElementSize = sizeof(<a class="el" href="struct_particles_1_1_particle.html">Particle</a>)</td>
+          <td class="memname">const <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> Particles::MaxStepTime = 0.5</td>
         </tr>
       </table>
   </td>
@@ -765,10 +1167,12 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
+<p>a frame that took longer than this is stepped as if it took this long </p>
+
 </div>
 </div>
-<a id="a5d2d33e6de7e0c3ee9105f365fdbb297" name="a5d2d33e6de7e0c3ee9105f365fdbb297"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5d2d33e6de7e0c3ee9105f365fdbb297">&#9670;&#160;</a></span>ParticleJobInputMaxElementsPerSlice</h2>
+<a id="ae8aacff81aad29f4fe382bde1aae9fb6" name="ae8aacff81aad29f4fe382bde1aae9fb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8aacff81aad29f4fe382bde1aae9fb6">&#9670;&#160;</a></span>NumCurveSamples</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -777,7 +1181,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> Particles::ParticleJobInputMaxElementsPerSlice = JobMaxSliceSize / <a class="el" href="#a7bc1b3acc3ce6ebcdaa30f277fd7a4f2">ParticleJobInputElementSize</a></td>
+          <td class="memname">const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> Particles::NumCurveSamples = 128</td>
         </tr>
       </table>
   </td>
@@ -787,27 +1191,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="aaea2ff66268e4a391d46c31608be94d3" name="aaea2ff66268e4a391d46c31608be94d3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaea2ff66268e4a391d46c31608be94d3">&#9670;&#160;</a></span>ParticleJobInputSliceSize</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> Particles::ParticleJobInputSliceSize = <a class="el" href="#a5d2d33e6de7e0c3ee9105f365fdbb297">ParticleJobInputMaxElementsPerSlice</a> * <a class="el" href="#a7bc1b3acc3ce6ebcdaa30f277fd7a4f2">ParticleJobInputElementSize</a></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
+<p>samples per curve </p>
 
 </div>
 </div>
@@ -825,8 +1209,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a374692d43bfc5f8fbda6cedb68e21583" name="a374692d43bfc5f8fbda6cedb68e21583"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a374692d43bfc5f8fbda6cedb68e21583">&#9670;&#160;</a></span>ParticleSystemNumEnvelopeSamples</h2>
+<a id="adcab77f62a3fe72096b211939ab648f3" name="adcab77f62a3fe72096b211939ab648f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcab77f62a3fe72096b211939ab648f3">&#9670;&#160;</a></span>pendingReplacements</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -835,7 +1219,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> Particles::ParticleSystemNumEnvelopeSamples = 192</td>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_particles_1_1_pending_rebuild.html">PendingRebuild</a>&gt; Particles::pendingReplacements</td>
         </tr>
       </table>
   </td>
@@ -845,7 +1229,29 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>number of samples in envelope curves </p>
+</div>
+</div>
+<a id="a63a096267c2a7c75e570aa95193b1fd3" name="a63a096267c2a7c75e570aa95193b1fd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63a096267c2a7c75e570aa95193b1fd3">&#9670;&#160;</a></span>PrewarmStepTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const float Particles::PrewarmStepTime = 1.0f / 30.0f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the step the prewarm runs in </p>
 
 </div>
 </div>
@@ -856,21 +1262,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">struct <a class="el" href="struct_particles_1_1_0fstruct_0e_8state.html">Particles::[struct].state</a> <a class="el" href="namespace_i_o.html#a6b03f551f726f1993ec05e966edd607d">Particles::state</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a13118ac718cf9cbeebd90706e60504fa" name="a13118ac718cf9cbeebd90706e60504fa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a13118ac718cf9cbeebd90706e60504fa">&#9670;&#160;</a></span>StepTime</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> Particles::StepTime = 1.0f / 60.0f</td>
+          <td class="memname">struct <a class="el" href="struct_particles_1_1_0fstruct_0e_8state.html">Particles::[struct].state</a> Particles::state</td>
         </tr>
       </table>
 </div><div class="memdoc">

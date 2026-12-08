@@ -11,6 +11,7 @@ var class_posix_1_1_posix_f_s_wrapper =
     [ "Eof", "class_posix_1_1_posix_f_s_wrapper.html#a956ba1966309555a34d85f62d202781f", null ],
     [ "FileExists", "class_posix_1_1_posix_f_s_wrapper.html#ab9c0705427743bf777870cbea2cde871", null ],
     [ "Flush", "class_posix_1_1_posix_f_s_wrapper.html#a0ba0459155b6dc8baba25d16843a3ff1", null ],
+    [ "GetAppDataDirectory", "class_posix_1_1_posix_f_s_wrapper.html#ae442d49c4df7b5d9b302f2843cb0ea4a", null ],
     [ "GetBinDirectory", "class_posix_1_1_posix_f_s_wrapper.html#adbbc9173b6739e438feaa4d6cfd198dc", null ],
     [ "GetCurrentDirectory", "class_posix_1_1_posix_f_s_wrapper.html#a920e230a0bde0c3a6e1de5b59c3db8d6", null ],
     [ "GetFileSize", "class_posix_1_1_posix_f_s_wrapper.html#a659f253188eae0d6b2ad6256fb3e1471", null ],

@@ -10,7 +10,6 @@ var namespace_models =
     [ "ModelNode", "class_models_1_1_model_node.html", "class_models_1_1_model_node" ],
     [ "ModelStreamingData", "struct_models_1_1_model_streaming_data.html", "struct_models_1_1_model_streaming_data" ],
     [ "NodeInstanceRange", "struct_models_1_1_node_instance_range.html", "struct_models_1_1_node_instance_range" ],
-    [ "ParticleSystemNode", "class_models_1_1_particle_system_node.html", "class_models_1_1_particle_system_node" ],
     [ "PrimitiveNode", "class_models_1_1_primitive_node.html", "class_models_1_1_primitive_node" ],
     [ "ShaderStateNode", "class_models_1_1_shader_state_node.html", "class_models_1_1_shader_state_node" ],
     [ "Take", "struct_models_1_1_take.html", "struct_models_1_1_take" ],
@@ -39,7 +38,6 @@ var namespace_models =
       [ "TransformNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790a30e947fd84de365a0256e280532bcc29", null ],
       [ "ShaderStateNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790af9a7e6ff04d670e7a252b50964afbdaf", null ],
       [ "PrimitiveNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790af3aa10824262cc37b6f8f0f382ff1553", null ],
-      [ "ParticleSystemNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790afa9c4ce080428a866b1afe403c991ca1", null ],
       [ "CharacterSkinNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790aae449a0de7f34f119cf82f8f7043b079", null ],
       [ "NumNodeTypes", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790a76fd296649f128b5956e0877c5214353", null ]
     ] ],

@@ -137,12 +137,17 @@ Classes</h2></td></tr>
 <tr class="memitem:MeshSource" id="r_MeshSource"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_mesh_source.html">MeshSource</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">triangle geometry placed in the world  <a href="struct_navigation_1_1_build_1_1_mesh_source.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Tile" id="r_Tile"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_tile.html">Tile</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">one tile of Detour data, as dtCreateNavMeshData produced it  <a href="struct_navigation_1_1_build_1_1_tile.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">one tile of Detour data, as dtCreateNavMeshData produced it, or one compressed tile cache layer  <a href="struct_navigation_1_1_build_1_1_tile.html#details">More...</a><br /></td></tr>
+<tr class="memitem:TileCacheLayer" id="r_TileCacheLayer"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_tile_cache_layer.html">TileCacheLayer</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">one compressed tile cache layer, as dtBuildTileCacheLayer produced it  <a href="struct_navigation_1_1_build_1_1_tile_cache_layer.html#details">More...</a><br /></td></tr>
+<tr class="memitem:TileCacheNavMesh" id="r_TileCacheNavMesh"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">TileCacheNavMesh</a></td></tr>
 <tr class="memitem:TileGrid" id="r_TileGrid"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_tile_grid.html">TileGrid</a></td></tr>
 <tr class="memitem:TileScratch" id="r_TileScratch"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_tile_scratch.html">TileScratch</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Owns the Recast intermediates of one tile.  <a href="struct_navigation_1_1_build_1_1_tile_scratch.html#details">More...</a><br /></td></tr>
 <tr class="memitem:WorldMeshes" id="r_WorldMeshes"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_world_meshes.html">WorldMeshes</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triangles of all mesh sources in world space, plus the tiles each triangle touches.  <a href="struct_navigation_1_1_build_1_1_world_meshes.html#details">More...</a><br /></td></tr>
+<tr class="memitem:ZlibTileCacheCompressor" id="r_ZlibTileCacheCompressor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_navigation_1_1_build_1_1_zlib_tile_cache_compressor.html">ZlibTileCacheCompressor</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">compresses tile cache layers with zlib  <a href="class_navigation_1_1_build_1_1_zlib_tile_cache_compressor.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -200,8 +205,13 @@ Functions</h2></td></tr>
 <tr class="memitem:a2f104cdf6fe8528dbedb5a139489ea9b" id="r_a2f104cdf6fe8528dbedb5a139489ea9b"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a2f104cdf6fe8528dbedb5a139489ea9b">WriteBakedNavMesh</a> (const <a class="el" href="class_i_o_1_1_u_r_i.html">IO::URI</a> &amp;exportFile, const NavMeshT &amp;description, const <a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">BuildOutput</a> &amp;output, uint64_t hash)</td></tr>
 <tr class="memitem:a1aae2096dfd239fbe26b59c740e816f5" id="r_a1aae2096dfd239fbe26b59c740e816f5"><td class="memItemLeft"><a class="el" href="#ad3c568a4613311ed2bf766b169a2a59b">BakeResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1aae2096dfd239fbe26b59c740e816f5">BakeNavMesh</a> (const <a class="el" href="class_i_o_1_1_u_r_i.html">IO::URI</a> &amp;workFile, const <a class="el" href="class_i_o_1_1_u_r_i.html">IO::URI</a> &amp;exportFile, bool force)</td></tr>
 <tr class="memdesc:a1aae2096dfd239fbe26b59c740e816f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">bake a work file to an export file, registers the default geometry loader if none is registered.  <br /></td></tr>
+<tr class="memitem:af65648bd7232727baf4bda4312200dfe" id="r_af65648bd7232727baf4bda4312200dfe"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af65648bd7232727baf4bda4312200dfe">IsTileCacheNavMesh</a> (const BakedNavMesh *baked)</td></tr>
+<tr class="memdesc:af65648bd7232727baf4bda4312200dfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">true if the baked navmesh holds tile cache layers, which CreateTileCacheNavMesh loads  <br /></td></tr>
+<tr class="memitem:aed529d9367c81602171257185ab1d371" id="r_aed529d9367c81602171257185ab1d371"><td class="memItemLeft">static dtNavMeshParams&#160;</td><td class="memItemRight"><a class="el" href="#aed529d9367c81602171257185ab1d371">BakedParams</a> (const BakedNavMesh *baked)</td></tr>
 <tr class="memitem:ac09421df939f86c573d89e59e3166fa9" id="r_ac09421df939f86c573d89e59e3166fa9"><td class="memItemLeft">dtNavMesh *&#160;</td><td class="memItemRight"><a class="el" href="#ac09421df939f86c573d89e59e3166fa9">CreateDetourNavMesh</a> (const BakedNavMesh *baked)</td></tr>
-<tr class="memdesc:ac09421df939f86c573d89e59e3166fa9"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a Detour navmesh from baked data, the tile data is copied. Free with dtFreeNavMesh  <br /></td></tr>
+<tr class="memdesc:ac09421df939f86c573d89e59e3166fa9"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a Detour navmesh from baked data, the tile data is copied. Free with dtFreeNavMesh. Null for a tile cache navmesh  <br /></td></tr>
+<tr class="memitem:a8cf475a8c4e042949a963b0978a75cd2" id="r_a8cf475a8c4e042949a963b0978a75cd2"><td class="memItemLeft"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">TileCacheNavMesh</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a8cf475a8c4e042949a963b0978a75cd2">CreateTileCacheNavMesh</a> (const BakedNavMesh *baked)</td></tr>
+<tr class="memdesc:a8cf475a8c4e042949a963b0978a75cd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a tile cache navmesh from baked data, the layers are copied and every tile is built. Null for a static navmesh  <br /></td></tr>
 <tr class="memitem:aa44f512c534539ee0b6b33f1c5bdacd0" id="r_aa44f512c534539ee0b6b33f1c5bdacd0"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa44f512c534539ee0b6b33f1c5bdacd0">TransformPoint</a> (const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;m, float x, float y, float z)</td></tr>
 <tr class="memitem:a27aee2c5b6c417799db4616abeea028e" id="r_a27aee2c5b6c417799db4616abeea028e"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a27aee2c5b6c417799db4616abeea028e">FlipsWinding</a> (const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;m)</td></tr>
 <tr class="memdesc:a27aee2c5b6c417799db4616abeea028e"><td class="mdescLeft">&#160;</td><td class="mdescRight">A mirroring transform turns the triangles over, Recast uses the winding to tell up from down.  <br /></td></tr>
@@ -216,12 +226,18 @@ Functions</h2></td></tr>
 <tr class="memdesc:a5a303914d52e060e9f5cf40463f27ae0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends the height field triangles which can touch the world space box to verts and tris.  <br /></td></tr>
 <tr class="memitem:a8c477b44cf97016d37a0c523bb668917" id="r_a8c477b44cf97016d37a0c523bb668917"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a8c477b44cf97016d37a0c523bb668917">RasterizeTriangles</a> (rcContext &amp;ctx, const rcConfig &amp;config, const float *verts, int vertCount, const int *tris, int triCount, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; unsigned char &gt; &amp;areas, rcHeightfield &amp;solid)</td></tr>
 <tr class="memdesc:a8c477b44cf97016d37a0c523bb668917"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marks walkable triangles and rasterizes them into the heightfield.  <br /></td></tr>
+<tr class="memitem:a7a67edf51180c2021cc27000af5eb174" id="r_a7a67edf51180c2021cc27000af5eb174"><td class="memItemLeft">static <a class="el" href="#ac215107cb7fb06e090eecc9f48e233a1">TileResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7a67edf51180c2021cc27000af5eb174">PrepareTile</a> (rcContext &amp;ctx, const <a class="el" href="struct_navigation_1_1_build_1_1_build_input.html">BuildInput</a> &amp;input, const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &gt; &amp;areaOrder, const rcConfig &amp;baseConfig, const <a class="el" href="struct_navigation_1_1_build_1_1_tile_grid.html">TileGrid</a> &amp;grid, const <a class="el" href="struct_navigation_1_1_build_1_1_world_meshes.html">WorldMeshes</a> &amp;meshes, int tx, int tz, rcConfig &amp;config, <a class="el" href="struct_navigation_1_1_build_1_1_tile_scratch.html">TileScratch</a> &amp;s, <a class="el" href="struct_navigation_1_1_build_1_1_build_stats.html">BuildStats</a> &amp;stats)</td></tr>
+<tr class="memdesc:a7a67edf51180c2021cc27000af5eb174"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rasterizes the geometry of a tile into a compact heightfield, eroded by the agent radius, with the area volumes marked.  <br /></td></tr>
 <tr class="memitem:a1c709efc11264d234de2c830c28effed" id="r_a1c709efc11264d234de2c830c28effed"><td class="memItemLeft">static <a class="el" href="#ac215107cb7fb06e090eecc9f48e233a1">TileResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1c709efc11264d234de2c830c28effed">BuildTile</a> (rcContext &amp;ctx, const <a class="el" href="struct_navigation_1_1_build_1_1_build_input.html">BuildInput</a> &amp;input, const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &gt; &amp;areaOrder, const rcConfig &amp;baseConfig, const <a class="el" href="struct_navigation_1_1_build_1_1_tile_grid.html">TileGrid</a> &amp;grid, const <a class="el" href="struct_navigation_1_1_build_1_1_world_meshes.html">WorldMeshes</a> &amp;meshes, int tx, int tz, <a class="el" href="struct_navigation_1_1_build_1_1_tile.html">Tile</a> &amp;tile, <a class="el" href="struct_navigation_1_1_build_1_1_build_stats.html">BuildStats</a> &amp;stats)</td></tr>
+<tr class="memitem:a981cb844f912abe3626923974b40c260" id="r_a981cb844f912abe3626923974b40c260"><td class="memItemLeft">static <a class="el" href="#ac215107cb7fb06e090eecc9f48e233a1">TileResult</a>&#160;</td><td class="memItemRight"><a class="el" href="#a981cb844f912abe3626923974b40c260">BuildTileLayers</a> (rcContext &amp;ctx, const <a class="el" href="struct_navigation_1_1_build_1_1_build_input.html">BuildInput</a> &amp;input, const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &gt; &amp;areaOrder, const rcConfig &amp;baseConfig, const <a class="el" href="struct_navigation_1_1_build_1_1_tile_grid.html">TileGrid</a> &amp;grid, const <a class="el" href="struct_navigation_1_1_build_1_1_world_meshes.html">WorldMeshes</a> &amp;meshes, int tx, int tz, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_navigation_1_1_build_1_1_tile.html">Tile</a> &gt; &amp;layers, <a class="el" href="struct_navigation_1_1_build_1_1_build_stats.html">BuildStats</a> &amp;stats)</td></tr>
+<tr class="memdesc:a981cb844f912abe3626923974b40c260"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the compressed tile cache layers of a tile, one per walkable surface above another.  <br /></td></tr>
 <tr class="memitem:a8b197b574007842fb4686e656db9634d" id="r_a8b197b574007842fb4686e656db9634d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8b197b574007842fb4686e656db9634d">SetupConfig</a> (const <a class="el" href="struct_navigation_1_1_build_1_1_build_input.html">BuildInput</a> &amp;input, int tileSize, rcConfig &amp;config)</td></tr>
 <tr class="memitem:abe6b76603614cc9c43a8f3d33e702f15" id="r_abe6b76603614cc9c43a8f3d33e702f15"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#abe6b76603614cc9c43a8f3d33e702f15">BuildNavMesh</a> (const <a class="el" href="struct_navigation_1_1_build_1_1_build_input.html">BuildInput</a> &amp;input, <a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">BuildOutput</a> &amp;output, <a class="el" href="struct_navigation_1_1_build_1_1_build_stats.html">BuildStats</a> *stats=nullptr)</td></tr>
 <tr class="memdesc:abe6b76603614cc9c43a8f3d33e702f15"><td class="mdescLeft">&#160;</td><td class="mdescRight">build the navmesh, returns false if nothing walkable was found or a tile failed  <br /></td></tr>
 <tr class="memitem:a623683f9c3037c0e1780de29b3f8bd98" id="r_a623683f9c3037c0e1780de29b3f8bd98"><td class="memItemLeft">dtNavMesh *&#160;</td><td class="memItemRight"><a class="el" href="#a623683f9c3037c0e1780de29b3f8bd98">CreateDetourNavMesh</a> (const <a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">BuildOutput</a> &amp;output)</td></tr>
-<tr class="memdesc:a623683f9c3037c0e1780de29b3f8bd98"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a Detour navmesh from built data, the tile data is copied. Free with dtFreeNavMesh  <br /></td></tr>
+<tr class="memdesc:a623683f9c3037c0e1780de29b3f8bd98"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a Detour navmesh from built data, the tile data is copied. Free with dtFreeNavMesh. Null for tile cache data  <br /></td></tr>
+<tr class="memitem:a886f6f0f9c330ea4867a97db878eca7c" id="r_a886f6f0f9c330ea4867a97db878eca7c"><td class="memItemLeft"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">TileCacheNavMesh</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a886f6f0f9c330ea4867a97db878eca7c">CreateTileCacheNavMesh</a> (const <a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">BuildOutput</a> &amp;output)</td></tr>
+<tr class="memdesc:a886f6f0f9c330ea4867a97db878eca7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a tile cache navmesh from built tile cache data, the layers are copied. Null for static data  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -231,11 +247,13 @@ Variables</h2></td></tr>
 <tr class="memdesc:a9fb17a1d53acf1bb04dba108bc27883b"><td class="mdescLeft">&#160;</td><td class="mdescRight">the table a project edits  <br /></td></tr>
 <tr class="memitem:a604670f33f6aa98a5dc948fe735aca10" id="r_a604670f33f6aa98a5dc948fe735aca10"><td class="memItemLeft">static constexpr unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#a604670f33f6aa98a5dc948fe735aca10">NoArea</a> = 0</td></tr>
 <tr class="memitem:aec84f162db1b5153add4a3c4acc3f0e0" id="r_aec84f162db1b5153add4a3c4acc3f0e0"><td class="memItemLeft">static constexpr unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#aec84f162db1b5153add4a3c4acc3f0e0">MaxAreas</a> = 64</td></tr>
-<tr class="memitem:ae1b03ebd2cdeb7a82f2e1005009ed52e" id="r_ae1b03ebd2cdeb7a82f2e1005009ed52e"><td class="memItemLeft">static constexpr uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae1b03ebd2cdeb7a82f2e1005009ed52e">BuilderVersion</a> = 1</td></tr>
+<tr class="memitem:ae1b03ebd2cdeb7a82f2e1005009ed52e" id="r_ae1b03ebd2cdeb7a82f2e1005009ed52e"><td class="memItemLeft">static constexpr uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae1b03ebd2cdeb7a82f2e1005009ed52e">BuilderVersion</a> = 2</td></tr>
 <tr class="memdesc:ae1b03ebd2cdeb7a82f2e1005009ed52e"><td class="mdescLeft">&#160;</td><td class="mdescRight">part of every input hash, bump it when the builder output changes for the same input  <br /></td></tr>
 <tr class="memitem:a393c2aeff43d9271766762e210e81baf" id="r_a393c2aeff43d9271766762e210e81baf"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a393c2aeff43d9271766762e210e81baf">MaxVertsPerPoly</a> = 6</td></tr>
 <tr class="memitem:a6ed1ddae33076c4330a3b3a4361350eb" id="r_a6ed1ddae33076c4330a3b3a4361350eb"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a6ed1ddae33076c4330a3b3a4361350eb">MinTileSize</a> = 8</td></tr>
 <tr class="memitem:aebf57b20cf00e0574d56e24a69a79475" id="r_aebf57b20cf00e0574d56e24a69a79475"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#aebf57b20cf00e0574d56e24a69a79475">MaxTileBits</a> = 14</td></tr>
+<tr class="memitem:a28b0ee249613e63411b3ffab7a42fced" id="r_a28b0ee249613e63411b3ffab7a42fced"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a28b0ee249613e63411b3ffab7a42fced">MaxTileCacheLayerSize</a> = 255</td></tr>
+<tr class="memdesc:a28b0ee249613e63411b3ffab7a42fced"><td class="mdescLeft">&#160;</td><td class="mdescRight">a tile cache layer stores its size in bytes, so a tile with its border can't be wider than this  <br /></td></tr>
 <tr class="memitem:a3c88f7418449c4e25d35ed9bcc163447" id="r_a3c88f7418449c4e25d35ed9bcc163447"><td class="memItemLeft">static constexpr float&#160;</td><td class="memItemRight"><a class="el" href="#a3c88f7418449c4e25d35ed9bcc163447">MaxStoredHeight</a> = 32767.0f</td></tr>
 <tr class="memdesc:a3c88f7418449c4e25d35ed9bcc163447"><td class="mdescLeft">&#160;</td><td class="mdescRight">physics stores height field samples as signed 16 bit, see <a class="el" href="namespace_physics.html#ac53563e313c26d28f56bf8f4df6cfce4" title="The samples are unsigned, 0 is the bottom of the field and 65535 is heightRange above it,...">Physics::CookHeightField</a>  <br /></td></tr>
 <tr class="memitem:ae17d158a6f3b4ed514d7903b2380c83d" id="r_ae17d158a6f3b4ed514d7903b2380c83d"><td class="memItemLeft">static constexpr unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#ae17d158a6f3b4ed514d7903b2380c83d">DefaultWalkableArea</a> = 63</td></tr>
@@ -359,6 +377,31 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Appends the height field triangles which can touch the world space box to verts and tris. </p>
+
+</div>
+</div>
+<a id="aed529d9367c81602171257185ab1d371" name="aed529d9367c81602171257185ab1d371"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed529d9367c81602171257185ab1d371">&#9670;&#160;</a></span>BakedParams()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtNavMeshParams Navigation::Build::BakedParams </td>
+          <td>(</td>
+          <td class="paramtype">const BakedNavMesh *</td>          <td class="paramname"><span class="paramname"><em>baked</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -511,6 +554,77 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a981cb844f912abe3626923974b40c260" name="a981cb844f912abe3626923974b40c260"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a981cb844f912abe3626923974b40c260">&#9670;&#160;</a></span>BuildTileLayers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ac215107cb7fb06e090eecc9f48e233a1">TileResult</a> Navigation::Build::BuildTileLayers </td>
+          <td>(</td>
+          <td class="paramtype">rcContext &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_navigation_1_1_build_1_1_build_input.html">BuildInput</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>input</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>areaOrder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const rcConfig &amp;</td>          <td class="paramname"><span class="paramname"><em>baseConfig</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_navigation_1_1_build_1_1_tile_grid.html">TileGrid</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>grid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_navigation_1_1_build_1_1_world_meshes.html">WorldMeshes</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>meshes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>tx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>tz</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_navigation_1_1_build_1_1_tile.html">Tile</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>layers</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_build_1_1_build_stats.html">BuildStats</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>stats</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Builds the compressed tile cache layers of a tile, one per walkable surface above another. </p>
+
+</div>
+</div>
 <a id="afe3c0467c9cbb07f5014d2a37fc898dd" name="afe3c0467c9cbb07f5014d2a37fc898dd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afe3c0467c9cbb07f5014d2a37fc898dd">&#9670;&#160;</a></span>ColliderTransform()</h2>
 
@@ -599,7 +713,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>create a Detour navmesh from baked data, the tile data is copied. Free with dtFreeNavMesh </p>
+<p>create a Detour navmesh from baked data, the tile data is copied. Free with dtFreeNavMesh. Null for a tile cache navmesh </p>
 
 </div>
 </div>
@@ -618,7 +732,45 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>create a Detour navmesh from built data, the tile data is copied. Free with dtFreeNavMesh </p>
+<p>create a Detour navmesh from built data, the tile data is copied. Free with dtFreeNavMesh. Null for tile cache data </p>
+
+</div>
+</div>
+<a id="a8cf475a8c4e042949a963b0978a75cd2" name="a8cf475a8c4e042949a963b0978a75cd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8cf475a8c4e042949a963b0978a75cd2">&#9670;&#160;</a></span>CreateTileCacheNavMesh() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">TileCacheNavMesh</a> * Navigation::Build::CreateTileCacheNavMesh </td>
+          <td>(</td>
+          <td class="paramtype">const BakedNavMesh *</td>          <td class="paramname"><span class="paramname"><em>baked</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>create a tile cache navmesh from baked data, the layers are copied and every tile is built. Null for a static navmesh </p>
+
+</div>
+</div>
+<a id="a886f6f0f9c330ea4867a97db878eca7c" name="a886f6f0f9c330ea4867a97db878eca7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a886f6f0f9c330ea4867a97db878eca7c">&#9670;&#160;</a></span>CreateTileCacheNavMesh() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">TileCacheNavMesh</a> * Navigation::Build::CreateTileCacheNavMesh </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">BuildOutput</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>output</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>create a tile cache navmesh from built tile cache data, the layers are copied. Null for static data </p>
 
 </div>
 </div>
@@ -785,6 +937,25 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>true if no two edges of the outline cross each other seen from above </p>
+
+</div>
+</div>
+<a id="af65648bd7232727baf4bda4312200dfe" name="af65648bd7232727baf4bda4312200dfe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af65648bd7232727baf4bda4312200dfe">&#9670;&#160;</a></span>IsTileCacheNavMesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Navigation::Build::IsTileCacheNavMesh </td>
+          <td>(</td>
+          <td class="paramtype">const BakedNavMesh *</td>          <td class="paramname"><span class="paramname"><em>baked</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true if the baked navmesh holds tile cache layers, which CreateTileCacheNavMesh loads </p>
 
 </div>
 </div>
@@ -958,6 +1129,83 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>where a point goes into an outline: the index of the edge closest to it seen from above, the point is inserted after that index, between the two outline points of the edge </p>
+
+</div>
+</div>
+<a id="a7a67edf51180c2021cc27000af5eb174" name="a7a67edf51180c2021cc27000af5eb174"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a67edf51180c2021cc27000af5eb174">&#9670;&#160;</a></span>PrepareTile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ac215107cb7fb06e090eecc9f48e233a1">TileResult</a> Navigation::Build::PrepareTile </td>
+          <td>(</td>
+          <td class="paramtype">rcContext &amp;</td>          <td class="paramname"><span class="paramname"><em>ctx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_navigation_1_1_build_1_1_build_input.html">BuildInput</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>input</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>areaOrder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const rcConfig &amp;</td>          <td class="paramname"><span class="paramname"><em>baseConfig</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_navigation_1_1_build_1_1_tile_grid.html">TileGrid</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>grid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_navigation_1_1_build_1_1_world_meshes.html">WorldMeshes</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>meshes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>tx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>tz</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">rcConfig &amp;</td>          <td class="paramname"><span class="paramname"><em>config</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_build_1_1_tile_scratch.html">TileScratch</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_build_1_1_build_stats.html">BuildStats</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>stats</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Rasterizes the geometry of a tile into a compact heightfield, eroded by the agent radius, with the area volumes marked. </p>
+<p>Both variants are built from it </p>
 
 </div>
 </div>
@@ -1571,7 +1819,7 @@ Variables</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">uint32_t Navigation::Build::BuilderVersion = 1</td>
+          <td class="memname">uint32_t Navigation::Build::BuilderVersion = 2</td>
         </tr>
       </table>
   </td>
@@ -1674,6 +1922,30 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a28b0ee249613e63411b3ffab7a42fced" name="a28b0ee249613e63411b3ffab7a42fced"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28b0ee249613e63411b3ffab7a42fced">&#9670;&#160;</a></span>MaxTileCacheLayerSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Navigation::Build::MaxTileCacheLayerSize = 255</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>a tile cache layer stores its size in bytes, so a tile with its border can't be wider than this </p>
 
 </div>
 </div>

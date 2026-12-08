@@ -12,6 +12,7 @@ var navmeshbuilder_8h =
     ] ],
     [ "Navigation::Build::BuildNavMesh", "namespace_navigation_1_1_build.html#abe6b76603614cc9c43a8f3d33e702f15", null ],
     [ "Navigation::Build::CreateDetourNavMesh", "namespace_navigation_1_1_build.html#a623683f9c3037c0e1780de29b3f8bd98", null ],
+    [ "Navigation::Build::CreateTileCacheNavMesh", "namespace_navigation_1_1_build.html#a886f6f0f9c330ea4867a97db878eca7c", null ],
     [ "Navigation::Build::SourceBounds", "namespace_navigation_1_1_build.html#ab86ba5bcd6bc7a5572f259b72f0ebe5f", null ],
     [ "Navigation::Build::DefaultWalkableArea", "namespace_navigation_1_1_build.html#ae17d158a6f3b4ed514d7903b2380c83d", null ]
 ];

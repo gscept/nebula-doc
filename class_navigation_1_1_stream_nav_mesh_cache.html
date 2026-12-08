@@ -128,6 +128,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a69bfb58836b9cf1c0a9dd89d3396b036"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the Detour navmesh, null if the resource failed to load  <br /></td></tr>
 <tr class="memitem:adc8fa6202b8274f7fd747d980cf71e00" id="r_adc8fa6202b8274f7fd747d980cf71e00"><td class="memItemLeft">dtNavMeshQuery *&#160;</td><td class="memItemRight"><a class="el" href="#adc8fa6202b8274f7fd747d980cf71e00">GetQuery</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">NavMeshId</a> id)</td></tr>
 <tr class="memdesc:adc8fa6202b8274f7fd747d980cf71e00"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the query on the navmesh, null if the resource failed to load  <br /></td></tr>
+<tr class="memitem:a13958ed90d0c1abac51f2d6b6c15b4e2" id="r_a13958ed90d0c1abac51f2d6b6c15b4e2"><td class="memItemLeft"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Build::TileCacheNavMesh</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a13958ed90d0c1abac51f2d6b6c15b4e2">GetTileCache</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">NavMeshId</a> id)</td></tr>
+<tr class="memdesc:a13958ed90d0c1abac51f2d6b6c15b4e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the tile cache of a navmesh baked with one, null for a static navmesh  <br /></td></tr>
+<tr class="memitem:af0b9665f3b2c32a4aeb6e129bd4d9529" id="r_af0b9665f3b2c32a4aeb6e129bd4d9529"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af0b9665f3b2c32a4aeb6e129bd4d9529">UpdateTileCaches</a> (float dt)</td></tr>
+<tr class="memdesc:af0b9665f3b2c32a4aeb6e129bd4d9529"><td class="mdescLeft">&#160;</td><td class="mdescRight">rebuild the tiles where obstacles changed, of every loaded tile cache navmesh. Not while crowds step  <br /></td></tr>
 <tr class="memitem:a510930d6da5e1705d8dd19638486178d" id="r_a510930d6da5e1705d8dd19638486178d"><td class="memItemLeft">const AgentT &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a510930d6da5e1705d8dd19638486178d">GetAgent</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">NavMeshId</a> id)</td></tr>
 <tr class="memdesc:a510930d6da5e1705d8dd19638486178d"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the agent kind the navmesh was baked for  <br /></td></tr>
 <tr class="memitem:a01254a9a089cfa3a20f97502c7031b6b" id="r_a01254a9a089cfa3a20f97502c7031b6b"><td class="memItemLeft">const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a01254a9a089cfa3a20f97502c7031b6b">GetName</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">NavMeshId</a> id)</td></tr>
@@ -210,10 +214,14 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
 Private Types</h2></td></tr>
-<tr class="memitem:aa95aae6c63fb9abea473b1e72b6474ca" id="r_aa95aae6c63fb9abea473b1e72b6474ca"><td class="memItemLeft"><a class="el" href="#aa95aae6c63fb9abea473b1e72b6474ca">enum </a>&#160;</td><td class="memItemRight">{ <a class="el" href="#aa95aae6c63fb9abea473b1e72b6474caaae76f387f72cd9f955a343b126102fca">Nav_Name</a>
+<tr class="memitem:aa95aae6c63fb9abea473b1e72b6474ca" id="r_aa95aae6c63fb9abea473b1e72b6474ca"><td class="memItemLeft"><a class="el" href="#aa95aae6c63fb9abea473b1e72b6474ca">enum </a>&#160;</td><td class="memItemRight">{ <br />
+&#160;&#160;<a class="el" href="#aa95aae6c63fb9abea473b1e72b6474caaae76f387f72cd9f955a343b126102fca">Nav_Name</a>
 , <a class="el" href="#aa95aae6c63fb9abea473b1e72b6474caa560a520e010fc8e0ac4de5c3f6216224">Nav_Mesh</a>
 , <a class="el" href="#aa95aae6c63fb9abea473b1e72b6474caa11bfb4b03dff0f56541ca20dbf73170d">Nav_Query</a>
-, <a class="el" href="#aa95aae6c63fb9abea473b1e72b6474caa5c94480a511fc6dadd4207180f85613c">Nav_Agent</a>
+, <a class="el" href="#aa95aae6c63fb9abea473b1e72b6474caa88b2bd899b70ecebeb2248a6d5245699">Nav_TileCache</a>
+, <br />
+&#160;&#160;<a class="el" href="#aa95aae6c63fb9abea473b1e72b6474caa5c94480a511fc6dadd4207180f85613c">Nav_Agent</a>
+<br />
  }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
@@ -225,12 +233,17 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:a626871f654ec99464f0466c543f7439e"><td class="mdescLeft">&#160;</td><td class="mdescRight">replace the navmesh of a loaded resource with the reloaded file  <br /></td></tr>
 <tr class="memitem:a2f717568d045bf99476227e4c4d910fb" id="r_a2f717568d045bf99476227e4c4d910fb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2f717568d045bf99476227e4c4d910fb">Unload</a> (const Resources::ResourceId id) override</td></tr>
 <tr class="memdesc:a2f717568d045bf99476227e4c4d910fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">unload resource  <br /></td></tr>
-<tr class="memitem:afd9ff9898bbd257322cc696b0a025979" id="r_afd9ff9898bbd257322cc696b0a025979"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afd9ff9898bbd257322cc696b0a025979">LoadNavMesh</a> (const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;stream, const char *name, dtNavMesh *&amp;navMesh, dtNavMeshQuery *&amp;query, AgentT &amp;agent)</td></tr>
-<tr class="memdesc:afd9ff9898bbd257322cc696b0a025979"><td class="mdescLeft">&#160;</td><td class="mdescRight">create the Detour navmesh and query from a baked navmesh file  <br /></td></tr>
+<tr class="memitem:ad374ded24112ea10e6a756daec0f6a35" id="r_ad374ded24112ea10e6a756daec0f6a35"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad374ded24112ea10e6a756daec0f6a35">LoadNavMesh</a> (const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;stream, const char *name, dtNavMesh *&amp;navMesh, dtNavMeshQuery *&amp;query, <a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Build::TileCacheNavMesh</a> *&amp;tileCache, AgentT &amp;agent)</td></tr>
+<tr class="memdesc:ad374ded24112ea10e6a756daec0f6a35"><td class="mdescLeft">&#160;</td><td class="mdescRight">create the Detour navmesh and query from a baked navmesh file, and the tile cache if it was baked with one  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Static Private Member Functions</h2></td></tr>
+<tr class="memitem:ae880f2a9f8196852403ccd5aacda9913" id="r_ae880f2a9f8196852403ccd5aacda9913"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae880f2a9f8196852403ccd5aacda9913">FreeNavMesh</a> (dtNavMesh *navMesh, dtNavMeshQuery *query, <a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Build::TileCacheNavMesh</a> *tileCache)</td></tr>
+<tr class="memdesc:ae880f2a9f8196852403ccd5aacda9913"><td class="mdescLeft">&#160;</td><td class="mdescRight">free a navmesh and its query, the tile cache owns its navmesh  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:a1402d03f76a55a936f1422618a306598" id="r_a1402d03f76a55a936f1422618a306598"><td class="memItemLeft"><a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0xff, <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a>, dtNavMesh *, dtNavMeshQuery *, AgentT &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1402d03f76a55a936f1422618a306598">allocator</a></td></tr>
+<tr class="memitem:a08d49a1b3e44bd0af6ef82adbcf2d2c1" id="r_a08d49a1b3e44bd0af6ef82adbcf2d2c1"><td class="memItemLeft"><a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0xff, <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a>, dtNavMesh *, dtNavMeshQuery *, <a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Build::TileCacheNavMesh</a> *, AgentT &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a08d49a1b3e44bd0af6ef82adbcf2d2c1">allocator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -327,6 +340,7 @@ Additional Inherited Members</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aa95aae6c63fb9abea473b1e72b6474caaae76f387f72cd9f955a343b126102fca" name="aa95aae6c63fb9abea473b1e72b6474caaae76f387f72cd9f955a343b126102fca"></a>Nav_Name&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa95aae6c63fb9abea473b1e72b6474caa560a520e010fc8e0ac4de5c3f6216224" name="aa95aae6c63fb9abea473b1e72b6474caa560a520e010fc8e0ac4de5c3f6216224"></a>Nav_Mesh&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa95aae6c63fb9abea473b1e72b6474caa11bfb4b03dff0f56541ca20dbf73170d" name="aa95aae6c63fb9abea473b1e72b6474caa11bfb4b03dff0f56541ca20dbf73170d"></a>Nav_Query&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="aa95aae6c63fb9abea473b1e72b6474caa88b2bd899b70ecebeb2248a6d5245699" name="aa95aae6c63fb9abea473b1e72b6474caa88b2bd899b70ecebeb2248a6d5245699"></a>Nav_TileCache&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa95aae6c63fb9abea473b1e72b6474caa5c94480a511fc6dadd4207180f85613c" name="aa95aae6c63fb9abea473b1e72b6474caa5c94480a511fc6dadd4207180f85613c"></a>Nav_Agent&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
@@ -424,6 +438,42 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="ae880f2a9f8196852403ccd5aacda9913" name="ae880f2a9f8196852403ccd5aacda9913"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae880f2a9f8196852403ccd5aacda9913">&#9670;&#160;</a></span>FreeNavMesh()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Navigation::StreamNavMeshCache::FreeNavMesh </td>
+          <td>(</td>
+          <td class="paramtype">dtNavMesh *</td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dtNavMeshQuery *</td>          <td class="paramname"><span class="paramname"><em>query</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Build::TileCacheNavMesh</a> *</td>          <td class="paramname"><span class="paramname"><em>tileCache</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>free a navmesh and its query, the tile cache owns its navmesh </p>
+
+</div>
+</div>
 <a id="a510930d6da5e1705d8dd19638486178d" name="a510930d6da5e1705d8dd19638486178d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a510930d6da5e1705d8dd19638486178d">&#9670;&#160;</a></span>GetAgent()</h2>
 
@@ -517,6 +567,25 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a13958ed90d0c1abac51f2d6b6c15b4e2" name="a13958ed90d0c1abac51f2d6b6c15b4e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13958ed90d0c1abac51f2d6b6c15b4e2">&#9670;&#160;</a></span>GetTileCache()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Build::TileCacheNavMesh</a> * Navigation::StreamNavMeshCache::GetTileCache </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>get the tile cache of a navmesh baked with one, null for a static navmesh </p>
+
+</div>
+</div>
 <a id="a1a6788332657f9fbc36433103b97d7bf" name="a1a6788332657f9fbc36433103b97d7bf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1a6788332657f9fbc36433103b97d7bf">&#9670;&#160;</a></span>InitializeResource()</h2>
 
@@ -550,8 +619,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="afd9ff9898bbd257322cc696b0a025979" name="afd9ff9898bbd257322cc696b0a025979"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afd9ff9898bbd257322cc696b0a025979">&#9670;&#160;</a></span>LoadNavMesh()</h2>
+<a id="ad374ded24112ea10e6a756daec0f6a35" name="ad374ded24112ea10e6a756daec0f6a35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad374ded24112ea10e6a756daec0f6a35">&#9670;&#160;</a></span>LoadNavMesh()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -582,6 +651,11 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Build::TileCacheNavMesh</a> *&amp;</td>          <td class="paramname"><span class="paramname"><em>tileCache</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">AgentT &amp;</td>          <td class="paramname"><span class="paramname"><em>agent</em></span>&#160;)</td>
         </tr>
       </table>
@@ -592,7 +666,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>create the Detour navmesh and query from a baked navmesh file </p>
+<p>create the Detour navmesh and query from a baked navmesh file, and the tile cache if it was baked with one </p>
 
 </div>
 </div>
@@ -659,9 +733,29 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="af0b9665f3b2c32a4aeb6e129bd4d9529" name="af0b9665f3b2c32a4aeb6e129bd4d9529"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0b9665f3b2c32a4aeb6e129bd4d9529">&#9670;&#160;</a></span>UpdateTileCaches()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Navigation::StreamNavMeshCache::UpdateTileCaches </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>dt</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>rebuild the tiles where obstacles changed, of every loaded tile cache navmesh. Not while crowds step </p>
+<p>A tile is rebuilt in well under a millisecond, MaxTilesPerUpdate keeps a burst of obstacles from stalling a frame, the rest follow in the next ones. </p>
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a1402d03f76a55a936f1422618a306598" name="a1402d03f76a55a936f1422618a306598"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1402d03f76a55a936f1422618a306598">&#9670;&#160;</a></span>allocator</h2>
+<a id="a08d49a1b3e44bd0af6ef82adbcf2d2c1" name="a08d49a1b3e44bd0af6ef82adbcf2d2c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08d49a1b3e44bd0af6ef82adbcf2d2c1">&#9670;&#160;</a></span>allocator</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -670,7 +764,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt;0xff, <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a>, dtNavMesh*, dtNavMeshQuery*, AgentT&gt; Navigation::StreamNavMeshCache::allocator</td>
+          <td class="memname"><a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt;0xff, <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a>, dtNavMesh*, dtNavMeshQuery*, <a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">Build::TileCacheNavMesh</a>*, AgentT&gt; Navigation::StreamNavMeshCache::allocator</td>
         </tr>
       </table>
   </td>

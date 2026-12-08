@@ -25,7 +25,6 @@ var model_8h =
       [ "Models::TransformNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790a30e947fd84de365a0256e280532bcc29", null ],
       [ "Models::ShaderStateNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790af9a7e6ff04d670e7a252b50964afbdaf", null ],
       [ "Models::PrimitiveNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790af3aa10824262cc37b6f8f0f382ff1553", null ],
-      [ "Models::ParticleSystemNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790afa9c4ce080428a866b1afe403c991ca1", null ],
       [ "Models::CharacterSkinNodeType", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790aae449a0de7f34f119cf82f8f7043b079", null ],
       [ "Models::NumNodeTypes", "namespace_models.html#af6d870409eb928dcad15db9ca58a3790a76fd296649f128b5956e0877c5214353", null ]
     ] ],

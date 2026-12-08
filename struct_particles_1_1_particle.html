@@ -116,26 +116,39 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_particl
 
 <p><code>#include &lt;<a class="el" href="particle_8h_source.html">particle.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>The particle structure holds the current state of a single particle and common data for particle-job and nebula3 particle system. </p>
+<div class="textblock"><p>The state of one particle, and what the particle step job is given. </p>
+<p>A particle keeps what it started with, its color, size and rotation rate, and what it is now, the start multiplied by the emitter's over life curves at its age. Positions and velocities are in world space.</p>
 <p>!! NOTE: this header is also included from job <a class="el" href="particlejob_8cc.html">particlejob.cc</a>, so only !! job-compliant headers can be included here</p>
-<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2008 Radon Labs GmbH (C) 2013-2020 Individual contributors, see AUTHORS file </dd></dl>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2008 Radon Labs GmbH (C) 2013-2026 Individual contributors, see AUTHORS file </dd></dl>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:ac25677b435eb7f415f9962d6cd6ceb23" id="r_ac25677b435eb7f415f9962d6cd6ceb23"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac25677b435eb7f415f9962d6cd6ceb23">position</a></td></tr>
-<tr class="memitem:a6b5050b47345a7ec9f89afa620727878" id="r_a6b5050b47345a7ec9f89afa620727878"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6b5050b47345a7ec9f89afa620727878">startPosition</a></td></tr>
 <tr class="memitem:a8023c403fb5c258a98e06100989b590c" id="r_a8023c403fb5c258a98e06100989b590c"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8023c403fb5c258a98e06100989b590c">stretchPosition</a></td></tr>
+<tr class="memdesc:a8023c403fb5c258a98e06100989b590c"><td class="mdescLeft">&#160;</td><td class="mdescRight">where a velocity facing sprite starts, behind the position  <br /></td></tr>
 <tr class="memitem:a897e064f1c82a0e9efb1ebe531f4d334" id="r_a897e064f1c82a0e9efb1ebe531f4d334"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a897e064f1c82a0e9efb1ebe531f4d334">velocity</a></td></tr>
 <tr class="memitem:aed9bebf99b14180ddcdd8aae9fd7b9be" id="r_aed9bebf99b14180ddcdd8aae9fd7b9be"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#aed9bebf99b14180ddcdd8aae9fd7b9be">uvMinMax</a></td></tr>
+<tr class="memdesc:aed9bebf99b14180ddcdd8aae9fd7b9be"><td class="mdescLeft">&#160;</td><td class="mdescRight">the sprite sheet frame: u and v of the top left, then of the bottom right  <br /></td></tr>
 <tr class="memitem:a042bdbcad077f293bcaa577caf71fe8a" id="r_a042bdbcad077f293bcaa577caf71fe8a"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a042bdbcad077f293bcaa577caf71fe8a">color</a></td></tr>
+<tr class="memitem:a3336505a45b3342bcf8ae207d57892ce" id="r_a3336505a45b3342bcf8ae207d57892ce"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3336505a45b3342bcf8ae207d57892ce">startColor</a></td></tr>
+<tr class="memitem:a24416cb00d77d4d9fad5d0eac5598a00" id="r_a24416cb00d77d4d9fad5d0eac5598a00"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a24416cb00d77d4d9fad5d0eac5598a00">startSizeX</a></td></tr>
+<tr class="memitem:acbcba2ca270b8604453b2100f2710d22" id="r_acbcba2ca270b8604453b2100f2710d22"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#acbcba2ca270b8604453b2100f2710d22">startSizeY</a></td></tr>
+<tr class="memitem:a29704a1530180a1fd7ccfb4a5bd8acbb" id="r_a29704a1530180a1fd7ccfb4a5bd8acbb"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a29704a1530180a1fd7ccfb4a5bd8acbb">sizeX</a></td></tr>
+<tr class="memitem:aac21caf974fd5c08672e1e5a3dfa937a" id="r_aac21caf974fd5c08672e1e5a3dfa937a"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aac21caf974fd5c08672e1e5a3dfa937a">sizeY</a></td></tr>
 <tr class="memitem:a8859f691c19da59ecba6ef4bb896f1fd" id="r_a8859f691c19da59ecba6ef4bb896f1fd"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a8859f691c19da59ecba6ef4bb896f1fd">rotation</a></td></tr>
-<tr class="memitem:af288fe0c47458a9bf88ab941865a6e17" id="r_af288fe0c47458a9bf88ab941865a6e17"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#af288fe0c47458a9bf88ab941865a6e17">rotationVariation</a></td></tr>
-<tr class="memitem:ae9f531e4b7aba206f03dd9ccd0fba30c" id="r_ae9f531e4b7aba206f03dd9ccd0fba30c"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ae9f531e4b7aba206f03dd9ccd0fba30c">size</a></td></tr>
-<tr class="memitem:a9ff4e1c3e066ac543d00c5a80cdb3213" id="r_a9ff4e1c3e066ac543d00c5a80cdb3213"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a9ff4e1c3e066ac543d00c5a80cdb3213">sizeVariation</a></td></tr>
+<tr class="memdesc:a8859f691c19da59ecba6ef4bb896f1fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">radians  <br /></td></tr>
+<tr class="memitem:ad7dab677a6321638f99e37a7e045db2e" id="r_ad7dab677a6321638f99e37a7e045db2e"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ad7dab677a6321638f99e37a7e045db2e">rotationRate</a></td></tr>
+<tr class="memdesc:ad7dab677a6321638f99e37a7e045db2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">radians per second  <br /></td></tr>
+<tr class="memitem:a984cf3ce4f054f767305ce27119b7b87" id="r_a984cf3ce4f054f767305ce27119b7b87"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a984cf3ce4f054f767305ce27119b7b87">mass</a></td></tr>
 <tr class="memitem:a3b4ddbb78541d77d75d4d1e8d86a652c" id="r_a3b4ddbb78541d77d75d4d1e8d86a652c"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a3b4ddbb78541d77d75d4d1e8d86a652c">oneDivLifeTime</a></td></tr>
 <tr class="memitem:ad4de69871f4bb5ab905ecee664b68441" id="r_ad4de69871f4bb5ab905ecee664b68441"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ad4de69871f4bb5ab905ecee664b68441">relAge</a></td></tr>
+<tr class="memdesc:ad4de69871f4bb5ab905ecee664b68441"><td class="mdescLeft">&#160;</td><td class="mdescRight">between 0 and 1, the particle is dead when it reaches 1  <br /></td></tr>
 <tr class="memitem:aeefe3f69c1724f56afc54bfbc3a502a2" id="r_aeefe3f69c1724f56afc54bfbc3a502a2"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aeefe3f69c1724f56afc54bfbc3a502a2">age</a></td></tr>
+<tr class="memdesc:aeefe3f69c1724f56afc54bfbc3a502a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">seconds  <br /></td></tr>
+<tr class="memitem:a255a754bef42a7e1c41b6aec2a0ce2cc" id="r_a255a754bef42a7e1c41b6aec2a0ce2cc"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a255a754bef42a7e1c41b6aec2a0ce2cc">startFrame</a></td></tr>
+<tr class="memdesc:a255a754bef42a7e1c41b6aec2a0ce2cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">the frame a random or timed sprite sheet starts at  <br /></td></tr>
 <tr class="memitem:a29874c0659c9472e37c751d4278432d4" id="r_a29874c0659c9472e37c751d4278432d4"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a29874c0659c9472e37c751d4278432d4">particleId</a></td></tr>
+<tr class="memdesc:a29874c0659c9472e37c751d4278432d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">differs per particle, for the vertex shader  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="aeefe3f69c1724f56afc54bfbc3a502a2" name="aeefe3f69c1724f56afc54bfbc3a502a2"></a>
@@ -150,6 +163,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>seconds </p>
+
 </div>
 </div>
 <a id="a042bdbcad077f293bcaa577caf71fe8a" name="a042bdbcad077f293bcaa577caf71fe8a"></a>
@@ -160,6 +175,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> Particles::Particle::color</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a984cf3ce4f054f767305ce27119b7b87" name="a984cf3ce4f054f767305ce27119b7b87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a984cf3ce4f054f767305ce27119b7b87">&#9670;&#160;</a></span>mass</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Particles::Particle::mass</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -192,6 +221,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>differs per particle, for the vertex shader </p>
+
 </div>
 </div>
 <a id="ac25677b435eb7f415f9962d6cd6ceb23" name="ac25677b435eb7f415f9962d6cd6ceb23"></a>
@@ -220,6 +251,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>between 0 and 1, the particle is dead when it reaches 1 </p>
+
 </div>
 </div>
 <a id="a8859f691c19da59ecba6ef4bb896f1fd" name="a8859f691c19da59ecba6ef4bb896f1fd"></a>
@@ -234,58 +267,106 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>radians </p>
+
 </div>
 </div>
-<a id="af288fe0c47458a9bf88ab941865a6e17" name="af288fe0c47458a9bf88ab941865a6e17"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af288fe0c47458a9bf88ab941865a6e17">&#9670;&#160;</a></span>rotationVariation</h2>
+<a id="ad7dab677a6321638f99e37a7e045db2e" name="ad7dab677a6321638f99e37a7e045db2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7dab677a6321638f99e37a7e045db2e">&#9670;&#160;</a></span>rotationRate</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float Particles::Particle::rotationVariation</td>
+          <td class="memname">float Particles::Particle::rotationRate</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>radians per second </p>
+
+</div>
+</div>
+<a id="a29704a1530180a1fd7ccfb4a5bd8acbb" name="a29704a1530180a1fd7ccfb4a5bd8acbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29704a1530180a1fd7ccfb4a5bd8acbb">&#9670;&#160;</a></span>sizeX</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Particles::Particle::sizeX</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ae9f531e4b7aba206f03dd9ccd0fba30c" name="ae9f531e4b7aba206f03dd9ccd0fba30c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9f531e4b7aba206f03dd9ccd0fba30c">&#9670;&#160;</a></span>size</h2>
+<a id="aac21caf974fd5c08672e1e5a3dfa937a" name="aac21caf974fd5c08672e1e5a3dfa937a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac21caf974fd5c08672e1e5a3dfa937a">&#9670;&#160;</a></span>sizeY</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float Particles::Particle::size</td>
+          <td class="memname">float Particles::Particle::sizeY</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a9ff4e1c3e066ac543d00c5a80cdb3213" name="a9ff4e1c3e066ac543d00c5a80cdb3213"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9ff4e1c3e066ac543d00c5a80cdb3213">&#9670;&#160;</a></span>sizeVariation</h2>
+<a id="a3336505a45b3342bcf8ae207d57892ce" name="a3336505a45b3342bcf8ae207d57892ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3336505a45b3342bcf8ae207d57892ce">&#9670;&#160;</a></span>startColor</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float Particles::Particle::sizeVariation</td>
+          <td class="memname"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> Particles::Particle::startColor</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a6b5050b47345a7ec9f89afa620727878" name="a6b5050b47345a7ec9f89afa620727878"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6b5050b47345a7ec9f89afa620727878">&#9670;&#160;</a></span>startPosition</h2>
+<a id="a255a754bef42a7e1c41b6aec2a0ce2cc" name="a255a754bef42a7e1c41b6aec2a0ce2cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a255a754bef42a7e1c41b6aec2a0ce2cc">&#9670;&#160;</a></span>startFrame</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> Particles::Particle::startPosition</td>
+          <td class="memname">float Particles::Particle::startFrame</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the frame a random or timed sprite sheet starts at </p>
+
+</div>
+</div>
+<a id="a24416cb00d77d4d9fad5d0eac5598a00" name="a24416cb00d77d4d9fad5d0eac5598a00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24416cb00d77d4d9fad5d0eac5598a00">&#9670;&#160;</a></span>startSizeX</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Particles::Particle::startSizeX</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acbcba2ca270b8604453b2100f2710d22" name="acbcba2ca270b8604453b2100f2710d22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbcba2ca270b8604453b2100f2710d22">&#9670;&#160;</a></span>startSizeY</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Particles::Particle::startSizeY</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -304,6 +385,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>where a velocity facing sprite starts, behind the position </p>
+
 </div>
 </div>
 <a id="aed9bebf99b14180ddcdd8aae9fd7b9be" name="aed9bebf99b14180ddcdd8aae9fd7b9be"></a>
@@ -317,6 +400,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>the sprite sheet frame: u and v of the top left, then of the bottom right </p>
 
 </div>
 </div>

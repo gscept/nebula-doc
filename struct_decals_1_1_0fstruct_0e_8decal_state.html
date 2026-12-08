@@ -126,8 +126,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_buffer_id.html">CoreGraphics::BufferId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a444a5ad5aeb563452f41834f5828ee37">clusterDecalsList</a></td></tr>
 <tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_buffer_id.html">CoreGraphics::BufferId</a>&#160;</td><td class="memItemRight"><a class="el" href="#af367944cdee1fb3231e5b3e39024e180">clusterPointDecals</a></td></tr>
 <tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_buffer_id.html">CoreGraphics::BufferId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad4300e241a557af9a4e72608de9f5d39">clusterSpotDecals</a></td></tr>
-<tr class="memitem:"><td class="memItemLeft">DecalsCluster::PBRDecal&#160;</td><td class="memItemRight"><a class="el" href="#a0362203151f07905c63bf21e333a8748">pbrDecals</a> [256]</td></tr>
-<tr class="memitem:"><td class="memItemLeft">DecalsCluster::EmissiveDecal&#160;</td><td class="memItemRight"><a class="el" href="#acdca04855443d22128d40db3dcb9c41b">emissiveDecals</a> [256]</td></tr>
+<tr class="memitem:"><td class="memItemLeft">DecalsCluster::DecalLists::STRUCT&#160;</td><td class="memItemRight"><a class="el" href="#af5e7c17e0e014857fa476d0f76cdebf0">lists</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae3f2d8409013cfd2a56b8c7a9beadcb0">warnedTooMany</a></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a6967daa1e072eab37c034b23fd9531c4" name="a6967daa1e072eab37c034b23fd9531c4"></a>
@@ -228,28 +228,14 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="acdca04855443d22128d40db3dcb9c41b" name="acdca04855443d22128d40db3dcb9c41b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acdca04855443d22128d40db3dcb9c41b">&#9670;&#160;</a></span>emissiveDecals</h2>
+<a id="af5e7c17e0e014857fa476d0f76cdebf0" name="af5e7c17e0e014857fa476d0f76cdebf0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5e7c17e0e014857fa476d0f76cdebf0">&#9670;&#160;</a></span>lists</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">DecalsCluster::EmissiveDecal <a class="el" href="struct_decals_1_1_0fstruct_0e_8decal_state.html">Decals::[struct].decalState</a>[256]</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a0362203151f07905c63bf21e333a8748" name="a0362203151f07905c63bf21e333a8748"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0362203151f07905c63bf21e333a8748">&#9670;&#160;</a></span>pbrDecals</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">DecalsCluster::PBRDecal <a class="el" href="struct_decals_1_1_0fstruct_0e_8decal_state.html">Decals::[struct].decalState</a>[256]</td>
+          <td class="memname">DecalsCluster::DecalLists::STRUCT <a class="el" href="struct_decals_1_1_0fstruct_0e_8decal_state.html">Decals::[struct].decalState</a> lists</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -292,6 +278,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">CoreGraphics::BufferSet <a class="el" href="struct_decals_1_1_0fstruct_0e_8decal_state.html">Decals::[struct].decalState</a> stagingClusterDecalsList</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae3f2d8409013cfd2a56b8c7a9beadcb0" name="ae3f2d8409013cfd2a56b8c7a9beadcb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3f2d8409013cfd2a56b8c7a9beadcb0">&#9670;&#160;</a></span>warnedTooMany</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="struct_decals_1_1_0fstruct_0e_8decal_state.html">Decals::[struct].decalState</a> warnedTooMany</td>
         </tr>
       </table>
 </div><div class="memdoc">

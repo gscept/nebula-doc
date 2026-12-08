@@ -125,6 +125,8 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:aeb7c718cfea081fea2d67f80e1dc1ba2"><td class="mdescLeft">&#160;</td><td class="mdescRight">how many agents the crowd was made for  <br /></td></tr>
 <tr class="memitem:a02c03481d590bb5882cb23f04aafee84" id="r_a02c03481d590bb5882cb23f04aafee84"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a02c03481d590bb5882cb23f04aafee84">grow</a> = false</td></tr>
 <tr class="memdesc:a02c03481d590bb5882cb23f04aafee84"><td class="mdescLeft">&#160;</td><td class="mdescRight">an agent didn't fit, the crowd is made again bigger with the next update  <br /></td></tr>
+<tr class="memitem:a286d058b5389df2789a89b4120180fbe" id="r_a286d058b5389df2789a89b4120180fbe"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a286d058b5389df2789a89b4120180fbe">mixedCosts</a> = false</td></tr>
+<tr class="memdesc:a286d058b5389df2789a89b4120180fbe"><td class="mdescLeft">&#160;</td><td class="mdescRight">the areas cost differently, the agents don't take the visibility shortcut, which ignores the costs  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="aeb7c718cfea081fea2d67f80e1dc1ba2" name="aeb7c718cfea081fea2d67f80e1dc1ba2"></a>
@@ -186,6 +188,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>the navmesh the crowd was made for, it is stale once the navmesh of the id is another </p>
+
+</div>
+</div>
+<a id="a286d058b5389df2789a89b4120180fbe" name="a286d058b5389df2789a89b4120180fbe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a286d058b5389df2789a89b4120180fbe">&#9670;&#160;</a></span>mixedCosts</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature::AgentManager::CrowdRecord::mixedCosts = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the areas cost differently, the agents don't take the visibility shortcut, which ignores the costs </p>
 
 </div>
 </div>

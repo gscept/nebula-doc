@@ -980,6 +980,7 @@ var namespace_core_graphics =
     [ "WindowPresent", "namespace_core_graphics.html#a465ce49286ae9195b77dbf67f349a761", null ],
     [ "WindowReposition", "namespace_core_graphics.html#a589c571bb24288458d0838e057aff7f7", null ],
     [ "WindowResize", "namespace_core_graphics.html#ada10787b447ee1f09860af2c923f0b85", null ],
+    [ "WindowSetCursorImage", "namespace_core_graphics.html#a071fe81b1c46ffc969b914ee963aef67", null ],
     [ "WindowSetCursorLocked", "namespace_core_graphics.html#ae100690893107c2f5bb23f6ecdfe7ff2", null ],
     [ "WindowSetCursorVisible", "namespace_core_graphics.html#ae2282a8c04cbcc013dc5f39ad0b34f14", null ],
     [ "WindowSetIcon", "namespace_core_graphics.html#a11ac968ab890284867c48593b25c009d", null ],

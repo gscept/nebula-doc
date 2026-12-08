@@ -122,8 +122,29 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_navigat
 Public Attributes</h2></td></tr>
 <tr class="memitem:ab2894fafbe1ec79d28086d91717215b9" id="r_ab2894fafbe1ec79d28086d91717215b9"><td class="memItemLeft">dtNavMeshParams&#160;</td><td class="memItemRight"><a class="el" href="#ab2894fafbe1ec79d28086d91717215b9">params</a></td></tr>
 <tr class="memitem:ac2c9d19a1a6fdf11d8ad893da899744f" id="r_ac2c9d19a1a6fdf11d8ad893da899744f"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_navigation_1_1_build_1_1_tile.html">Tile</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac2c9d19a1a6fdf11d8ad893da899744f">tiles</a></td></tr>
+<tr class="memdesc:ac2c9d19a1a6fdf11d8ad893da899744f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detour tiles, or with tileCache the compressed layers.  <br /></td></tr>
+<tr class="memitem:a538fc70f65b66fabbe8a7cab14075a46" id="r_a538fc70f65b66fabbe8a7cab14075a46"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a538fc70f65b66fabbe8a7cab14075a46">tileCache</a> = false</td></tr>
+<tr class="memitem:a2d0b86967335d7aebf3310bcae74045b" id="r_a2d0b86967335d7aebf3310bcae74045b"><td class="memItemLeft">dtTileCacheParams&#160;</td><td class="memItemRight"><a class="el" href="#a2d0b86967335d7aebf3310bcae74045b">tileCacheParams</a></td></tr>
+<tr class="memitem:a7e8e2e5b66598c0e1978c5f95dadd32b" id="r_a7e8e2e5b66598c0e1978c5f95dadd32b"><td class="memItemLeft">unsigned short&#160;</td><td class="memItemRight"><a class="el" href="#a7e8e2e5b66598c0e1978c5f95dadd32b">areaFlags</a> [64]</td></tr>
+<tr class="memdesc:a7e8e2e5b66598c0e1978c5f95dadd32b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Detour polygon flags of every area id, the tile cache flags the polygons it builds with them.  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a7e8e2e5b66598c0e1978c5f95dadd32b" name="a7e8e2e5b66598c0e1978c5f95dadd32b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e8e2e5b66598c0e1978c5f95dadd32b">&#9670;&#160;</a></span>areaFlags</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned short Navigation::Build::BuildOutput::areaFlags[64]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Detour polygon flags of every area id, the tile cache flags the polygons it builds with them. </p>
+
+</div>
+</div>
 <a id="ab2894fafbe1ec79d28086d91717215b9" name="ab2894fafbe1ec79d28086d91717215b9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab2894fafbe1ec79d28086d91717215b9">&#9670;&#160;</a></span>params</h2>
 
@@ -132,6 +153,34 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">dtNavMeshParams Navigation::Build::BuildOutput::params</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a538fc70f65b66fabbe8a7cab14075a46" name="a538fc70f65b66fabbe8a7cab14075a46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a538fc70f65b66fabbe8a7cab14075a46">&#9670;&#160;</a></span>tileCache</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Navigation::Build::BuildOutput::tileCache = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2d0b86967335d7aebf3310bcae74045b" name="a2d0b86967335d7aebf3310bcae74045b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d0b86967335d7aebf3310bcae74045b">&#9670;&#160;</a></span>tileCacheParams</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">dtTileCacheParams Navigation::Build::BuildOutput::tileCacheParams</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -149,6 +198,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Detour tiles, or with tileCache the compressed layers. </p>
 
 </div>
 </div>

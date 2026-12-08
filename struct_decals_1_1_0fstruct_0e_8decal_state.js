@@ -7,9 +7,9 @@ var struct_decals_1_1_0fstruct_0e_8decal_state =
     [ "clusterSpotDecals", "struct_decals_1_1_0fstruct_0e_8decal_state.html#ad4300e241a557af9a4e72608de9f5d39", null ],
     [ "cullProgram", "struct_decals_1_1_0fstruct_0e_8decal_state.html#aa45e3ea5e2a569a98c2af2c59bddc46d", null ],
     [ "debugProgram", "struct_decals_1_1_0fstruct_0e_8decal_state.html#a33cef0b660d64cb96ae3b315be1d72cc", null ],
-    [ "emissiveDecals", "struct_decals_1_1_0fstruct_0e_8decal_state.html#acdca04855443d22128d40db3dcb9c41b", null ],
-    [ "pbrDecals", "struct_decals_1_1_0fstruct_0e_8decal_state.html#a0362203151f07905c63bf21e333a8748", null ],
+    [ "lists", "struct_decals_1_1_0fstruct_0e_8decal_state.html#af5e7c17e0e014857fa476d0f76cdebf0", null ],
     [ "renderEmissiveProgram", "struct_decals_1_1_0fstruct_0e_8decal_state.html#a4e64ebfa3b1b9ccbb3d2e95aa9492043", null ],
     [ "renderPBRProgram", "struct_decals_1_1_0fstruct_0e_8decal_state.html#a628daffb17dc1264990ed4387a8c21b6", null ],
-    [ "stagingClusterDecalsList", "struct_decals_1_1_0fstruct_0e_8decal_state.html#a8d0ca0ad26197bb6e645fbfea6f09f73", null ]
+    [ "stagingClusterDecalsList", "struct_decals_1_1_0fstruct_0e_8decal_state.html#a8d0ca0ad26197bb6e645fbfea6f09f73", null ],
+    [ "warnedTooMany", "struct_decals_1_1_0fstruct_0e_8decal_state.html#ae3f2d8409013cfd2a56b8c7a9beadcb0", null ]
 ];

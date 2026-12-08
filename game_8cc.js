@@ -16,6 +16,7 @@ var game_8cc =
     [ "Scripting::Api::EntitySetOrientation", "namespace_scripting_1_1_api.html#aabfe747e2cc935a21197cc3a7521573c", null ],
     [ "Scripting::Api::EntitySetPosition", "namespace_scripting_1_1_api.html#a98328546fabfaa267ecedcee66068bab", null ],
     [ "Scripting::Api::EntitySetScale", "namespace_scripting_1_1_api.html#ac807d7cecf85d65e6e80556b495740ce", null ],
+    [ "Scripting::Api::PrefabInstantiate", "namespace_scripting_1_1_api.html#a27dfbe3b9ab5d706b0bc8b6d863ef8e9", null ],
     [ "Scripting::Api::TimeGetGlobalTimeFactor", "namespace_scripting_1_1_api.html#a8ffd4293140eb32cc73e54324fa761e3", null ],
     [ "Scripting::Api::TimeSetGlobalTimeFactor", "namespace_scripting_1_1_api.html#adfbfb54425ae1a65610250cbc253dbe2", null ],
     [ "Scripting::Api::TimeSourceCreate", "namespace_scripting_1_1_api.html#a07bfbcbdee1e40e5250f6fbf7bece143", null ],

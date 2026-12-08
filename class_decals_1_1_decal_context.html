@@ -136,8 +136,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5d46360f6fd33a0a8d2a3528b692eb5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">setup decal context  <br /></td></tr>
 <tr class="memitem:af0d24e5a5f181c4c2a5713be5f6f48b4" id="r_af0d24e5a5f181c4c2a5713be5f6f48b4"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#af0d24e5a5f181c4c2a5713be5f6f48b4">Discard</a> ()</td></tr>
 <tr class="memdesc:af0d24e5a5f181c4c2a5713be5f6f48b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">discard decal context  <br /></td></tr>
-<tr class="memitem:a9d32cde5be20fb0507f49e7bc42c2318" id="r_a9d32cde5be20fb0507f49e7bc42c2318"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9d32cde5be20fb0507f49e7bc42c2318">SetupDecalPBR</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> transform, const Resources::ResourceId albedo, const Resources::ResourceId normal, const Resources::ResourceId material, const <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> stageMask=Graphics::PRIMARY_STAGE_MASK)</td></tr>
-<tr class="memdesc:a9d32cde5be20fb0507f49e7bc42c2318"><td class="mdescLeft">&#160;</td><td class="mdescRight">setup as albedo-normal-material decal  <br /></td></tr>
+<tr class="memitem:af6ab21ce9a6e775480554d91f66a0d53" id="r_af6ab21ce9a6e775480554d91f66a0d53"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#af6ab21ce9a6e775480554d91f66a0d53">SetupDecalPBR</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> transform, const Resources::ResourceId albedo, const Resources::ResourceId normal, const Resources::ResourceId material, const bool albedoColor=true, const <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> stageMask=Graphics::PRIMARY_STAGE_MASK)</td></tr>
+<tr class="memdesc:af6ab21ce9a6e775480554d91f66a0d53"><td class="mdescLeft">&#160;</td><td class="mdescRight">setup as albedo-normal-material decal of loaded textures, the context owns them, the albedo's alpha is the opacity, albedoColor false only takes that from it; invalid textures can be set later, the decal is drawn once it has an albedo, without normal or material it keeps the surface's  <br /></td></tr>
 <tr class="memitem:a9218457b0aafb0245b0b880b44d6881b" id="r_a9218457b0aafb0245b0b880b44d6881b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9218457b0aafb0245b0b880b44d6881b">SetupDecalEmissive</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> transform, const Resources::ResourceId emissive, const <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> stageMask=Graphics::PRIMARY_STAGE_MASK)</td></tr>
 <tr class="memdesc:a9218457b0aafb0245b0b880b44d6881b"><td class="mdescLeft">&#160;</td><td class="mdescRight">setup as emissive decal  <br /></td></tr>
 <tr class="memitem:a859e157123eb311569c05a442db7f16e" id="r_a859e157123eb311569c05a442db7f16e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a859e157123eb311569c05a442db7f16e">SetAlbedoTexture</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const Resources::ResourceId albedo)</td></tr>
@@ -170,11 +170,12 @@ Private Types</h2></td></tr>
 <tr class="memitem:ac14f638227bc520041f7e0fab65275f5" id="r_ac14f638227bc520041f7e0fab65275f5"><td class="memItemLeft"><a class="el" href="#ac14f638227bc520041f7e0fab65275f5">enum </a>&#160;</td><td class="memItemRight">{ <a class="el" href="#ac14f638227bc520041f7e0fab65275f5a101cfc42e26f6be312f4a1914c1f0e73">DecalPBR_Albedo</a>
 , <a class="el" href="#ac14f638227bc520041f7e0fab65275f5a46432f338eae4b17a9aca22e4d44a26f">DecalPBR_Normal</a>
 , <a class="el" href="#ac14f638227bc520041f7e0fab65275f5a74f7f33c43e021b7946e740f9f51e383">DecalPBR_Material</a>
+, <a class="el" href="#ac14f638227bc520041f7e0fab65275f5aa95366c521ddcd7d25781ca9a1abeaed">DecalPBR_AlbedoColor</a>
  }</td></tr>
 <tr class="memitem:a2e434ef9c44ddde244c137dbeae78681" id="r_a2e434ef9c44ddde244c137dbeae78681"><td class="memItemLeft"><a class="el" href="#a2e434ef9c44ddde244c137dbeae78681">enum </a>&#160;</td><td class="memItemRight">{ <a class="el" href="#a2e434ef9c44ddde244c137dbeae78681a6f7279a95848b248f19f0e3732848e35">DecalEmissive_Emissive</a>
  }</td></tr>
 <tr class="memitem:a67e21300960ad66ad67149b0e28110eb" id="r_a67e21300960ad66ad67149b0e28110eb"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="#a058eeeedcbaf70bf19edac1402fa3e59">DecalType</a>, <a class="el" href="namespace_ids.html#aa0d7db4adc4f444ebea663b861bfcd1c">Ids::Id32</a>, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a67e21300960ad66ad67149b0e28110eb">GenericDecalAllocator</a></td></tr>
-<tr class="memitem:ab7389d2ab4e3c005da994c3f54bf4cb5" id="r_ab7389d2ab4e3c005da994c3f54bf4cb5"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; Resources::ResourceId, Resources::ResourceId, Resources::ResourceId &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab7389d2ab4e3c005da994c3f54bf4cb5">PBRDecalAllocator</a></td></tr>
+<tr class="memitem:a804d987cabce8868863192bcd49c4efa" id="r_a804d987cabce8868863192bcd49c4efa"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; Resources::ResourceId, Resources::ResourceId, Resources::ResourceId, bool &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a804d987cabce8868863192bcd49c4efa">PBRDecalAllocator</a></td></tr>
 <tr class="memitem:aa8e43c27cd9948bf271a8bfa57963f00" id="r_aa8e43c27cd9948bf271a8bfa57963f00"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; Resources::ResourceId &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa8e43c27cd9948bf271a8bfa57963f00">EmissiveDecalAllocator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
@@ -191,7 +192,7 @@ Static Private Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Static Private Attributes</h2></td></tr>
 <tr class="memitem:ab38d3073da57bac5bcf0425bfa322849" id="r_ab38d3073da57bac5bcf0425bfa322849"><td class="memItemLeft">static <a class="el" href="#a67e21300960ad66ad67149b0e28110eb">GenericDecalAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab38d3073da57bac5bcf0425bfa322849">genericDecalAllocator</a></td></tr>
-<tr class="memitem:af42ca17b8a0b38d5f1fa4bdf7f13b83d" id="r_af42ca17b8a0b38d5f1fa4bdf7f13b83d"><td class="memItemLeft">static <a class="el" href="#ab7389d2ab4e3c005da994c3f54bf4cb5">PBRDecalAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#af42ca17b8a0b38d5f1fa4bdf7f13b83d">pbrDecalAllocator</a></td></tr>
+<tr class="memitem:af42ca17b8a0b38d5f1fa4bdf7f13b83d" id="r_af42ca17b8a0b38d5f1fa4bdf7f13b83d"><td class="memItemLeft">static <a class="el" href="#a804d987cabce8868863192bcd49c4efa">PBRDecalAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#af42ca17b8a0b38d5f1fa4bdf7f13b83d">pbrDecalAllocator</a></td></tr>
 <tr class="memitem:aefc86009c2b744d4464646e8007ef9f5" id="r_aefc86009c2b744d4464646e8007ef9f5"><td class="memItemLeft">static <a class="el" href="#aa8e43c27cd9948bf271a8bfa57963f00">EmissiveDecalAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#aefc86009c2b744d4464646e8007ef9f5">emissiveDecalAllocator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
@@ -247,8 +248,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="ab7389d2ab4e3c005da994c3f54bf4cb5" name="ab7389d2ab4e3c005da994c3f54bf4cb5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab7389d2ab4e3c005da994c3f54bf4cb5">&#9670;&#160;</a></span>PBRDecalAllocator</h2>
+<a id="a804d987cabce8868863192bcd49c4efa" name="a804d987cabce8868863192bcd49c4efa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a804d987cabce8868863192bcd49c4efa">&#9670;&#160;</a></span>PBRDecalAllocator</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -257,7 +258,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; Resources::ResourceId, Resources::ResourceId, Resources::ResourceId &gt; <a class="el" href="#ab7389d2ab4e3c005da994c3f54bf4cb5">Decals::DecalContext::PBRDecalAllocator</a></td>
+          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; Resources::ResourceId, Resources::ResourceId, Resources::ResourceId, bool &gt; <a class="el" href="#a804d987cabce8868863192bcd49c4efa">Decals::DecalContext::PBRDecalAllocator</a></td>
         </tr>
       </table>
   </td>
@@ -321,6 +322,7 @@ Additional Inherited Members</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ac14f638227bc520041f7e0fab65275f5a101cfc42e26f6be312f4a1914c1f0e73" name="ac14f638227bc520041f7e0fab65275f5a101cfc42e26f6be312f4a1914c1f0e73"></a>DecalPBR_Albedo&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ac14f638227bc520041f7e0fab65275f5a46432f338eae4b17a9aca22e4d44a26f" name="ac14f638227bc520041f7e0fab65275f5a46432f338eae4b17a9aca22e4d44a26f"></a>DecalPBR_Normal&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ac14f638227bc520041f7e0fab65275f5a74f7f33c43e021b7946e740f9f51e383" name="ac14f638227bc520041f7e0fab65275f5a74f7f33c43e021b7946e740f9f51e383"></a>DecalPBR_Material&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ac14f638227bc520041f7e0fab65275f5aa95366c521ddcd7d25781ca9a1abeaed" name="ac14f638227bc520041f7e0fab65275f5aa95366c521ddcd7d25781ca9a1abeaed"></a>DecalPBR_AlbedoColor&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -808,8 +810,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a9d32cde5be20fb0507f49e7bc42c2318" name="a9d32cde5be20fb0507f49e7bc42c2318"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9d32cde5be20fb0507f49e7bc42c2318">&#9670;&#160;</a></span>SetupDecalPBR()</h2>
+<a id="af6ab21ce9a6e775480554d91f66a0d53" name="af6ab21ce9a6e775480554d91f66a0d53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6ab21ce9a6e775480554d91f66a0d53">&#9670;&#160;</a></span>SetupDecalPBR()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -845,6 +847,11 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>albedoColor</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">const <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a></td>          <td class="paramname"><span class="paramname"><em>stageMask</em></span><span class="paramdefsep"> = </span><span class="paramdefval">Graphics::PRIMARY_STAGE_MASK</span>&#160;)</td>
         </tr>
       </table>
@@ -855,7 +862,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>setup as albedo-normal-material decal </p>
+<p>setup as albedo-normal-material decal of loaded textures, the context owns them, the albedo's alpha is the opacity, albedoColor false only takes that from it; invalid textures can be set later, the decal is drawn once it has an albedo, without normal or material it keeps the surface's </p>
 
 </div>
 </div>
@@ -941,7 +948,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#ab7389d2ab4e3c005da994c3f54bf4cb5">DecalContext::PBRDecalAllocator</a> Decals::DecalContext::pbrDecalAllocator</td>
+          <td class="memname"><a class="el" href="#a804d987cabce8868863192bcd49c4efa">DecalContext::PBRDecalAllocator</a> Decals::DecalContext::pbrDecalAllocator</td>
         </tr>
       </table>
   </td>

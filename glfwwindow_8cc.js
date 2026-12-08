@@ -37,6 +37,7 @@ var glfwwindow_8cc =
     [ "CoreGraphics::WindowPresent", "namespace_core_graphics.html#a465ce49286ae9195b77dbf67f349a761", null ],
     [ "CoreGraphics::WindowReposition", "namespace_core_graphics.html#a589c571bb24288458d0838e057aff7f7", null ],
     [ "CoreGraphics::WindowResize", "namespace_core_graphics.html#ada10787b447ee1f09860af2c923f0b85", null ],
+    [ "CoreGraphics::WindowSetCursorImage", "namespace_core_graphics.html#a071fe81b1c46ffc969b914ee963aef67", null ],
     [ "CoreGraphics::WindowSetCursorLocked", "namespace_core_graphics.html#ae100690893107c2f5bb23f6ecdfe7ff2", null ],
     [ "CoreGraphics::WindowSetCursorVisible", "namespace_core_graphics.html#ae2282a8c04cbcc013dc5f39ad0b34f14", null ],
     [ "CoreGraphics::WindowSetIcon", "namespace_core_graphics.html#a11ac968ab890284867c48593b25c009d", null ],

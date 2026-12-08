@@ -93,7 +93,6 @@ var class_rml_ui_1_1_rml_ui_render_interface =
     [ "stencil", "class_rml_ui_1_1_rml_ui_render_interface.html#aaf13a93e7cfb8768920df81f4deea57a", null ],
     [ "stencilStage", "class_rml_ui_1_1_rml_ui_render_interface.html#ac87975cd3802347af16011f4ee0d1dc8", null ],
     [ "stencilTestValue", "class_rml_ui_1_1_rml_ui_render_interface.html#a1c5b555e4a8b97baea8f65ea516a5aeb", null ],
-    [ "stencilView", "class_rml_ui_1_1_rml_ui_render_interface.html#a8be9fd3e469298502bf2497ab8fa56a2", null ],
     [ "transform", "class_rml_ui_1_1_rml_ui_render_interface.html#a6057d2b4488b49727b6d15e95a955551", null ],
     [ "vertexLayout", "class_rml_ui_1_1_rml_ui_render_interface.html#a8bdd573f38fb72e6a48279400f427312", null ],
     [ "vertexOffset", "class_rml_ui_1_1_rml_ui_render_interface.html#a1687dbc329b23e1fb3750bf04ab4cede", null ],

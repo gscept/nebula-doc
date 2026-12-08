@@ -121,6 +121,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('navmeshbuilder
 <code>#include &quot;flat/navigation/navmeshsettings.h&quot;</code><br />
 <code>#include &quot;flat/navigation/agentkinds.h&quot;</code><br />
 <code>#include &quot;DetourNavMesh.h&quot;</code><br />
+<code>#include &quot;DetourTileCache.h&quot;</code><br />
 </div>
 <p><a href="navmeshbuilder_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -135,7 +136,7 @@ Classes</h2></td></tr>
 <tr class="memitem:Navigation_3A_3ABuild_3A_3ABuildInput" id="r_Navigation_3A_3ABuild_3A_3ABuildInput"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_build_input.html">Navigation::Build::BuildInput</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">everything a build needs  <a href="struct_navigation_1_1_build_1_1_build_input.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Navigation_3A_3ABuild_3A_3ATile" id="r_Navigation_3A_3ABuild_3A_3ATile"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_tile.html">Navigation::Build::Tile</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">one tile of Detour data, as dtCreateNavMeshData produced it  <a href="struct_navigation_1_1_build_1_1_tile.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">one tile of Detour data, as dtCreateNavMeshData produced it, or one compressed tile cache layer  <a href="struct_navigation_1_1_build_1_1_tile.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Navigation_3A_3ABuild_3A_3ABuildOutput" id="r_Navigation_3A_3ABuild_3A_3ABuildOutput"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">Navigation::Build::BuildOutput</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">the built navmesh  <a href="struct_navigation_1_1_build_1_1_build_output.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Navigation_3A_3ABuild_3A_3ABuildStats" id="r_Navigation_3A_3ABuild_3A_3ABuildStats"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_navigation_1_1_build_1_1_build_stats.html">Navigation::Build::BuildStats</a></td></tr>
@@ -160,7 +161,9 @@ Functions</h2></td></tr>
 <tr class="memitem:abe6b76603614cc9c43a8f3d33e702f15" id="r_abe6b76603614cc9c43a8f3d33e702f15"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespace_navigation_1_1_build.html#abe6b76603614cc9c43a8f3d33e702f15">Navigation::Build::BuildNavMesh</a> (const <a class="el" href="struct_navigation_1_1_build_1_1_build_input.html">BuildInput</a> &amp;input, <a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">BuildOutput</a> &amp;output, <a class="el" href="struct_navigation_1_1_build_1_1_build_stats.html">BuildStats</a> *stats=nullptr)</td></tr>
 <tr class="memdesc:abe6b76603614cc9c43a8f3d33e702f15"><td class="mdescLeft">&#160;</td><td class="mdescRight">build the navmesh, returns false if nothing walkable was found or a tile failed  <br /></td></tr>
 <tr class="memitem:a623683f9c3037c0e1780de29b3f8bd98" id="r_a623683f9c3037c0e1780de29b3f8bd98"><td class="memItemLeft">dtNavMesh *&#160;</td><td class="memItemRight"><a class="el" href="namespace_navigation_1_1_build.html#a623683f9c3037c0e1780de29b3f8bd98">Navigation::Build::CreateDetourNavMesh</a> (const <a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">BuildOutput</a> &amp;output)</td></tr>
-<tr class="memdesc:a623683f9c3037c0e1780de29b3f8bd98"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a Detour navmesh from built data, the tile data is copied. Free with dtFreeNavMesh  <br /></td></tr>
+<tr class="memdesc:a623683f9c3037c0e1780de29b3f8bd98"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a Detour navmesh from built data, the tile data is copied. Free with dtFreeNavMesh. Null for tile cache data  <br /></td></tr>
+<tr class="memitem:a886f6f0f9c330ea4867a97db878eca7c" id="r_a886f6f0f9c330ea4867a97db878eca7c"><td class="memItemLeft"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">TileCacheNavMesh</a> *&#160;</td><td class="memItemRight"><a class="el" href="namespace_navigation_1_1_build.html#a886f6f0f9c330ea4867a97db878eca7c">Navigation::Build::CreateTileCacheNavMesh</a> (const <a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">BuildOutput</a> &amp;output)</td></tr>
+<tr class="memdesc:a886f6f0f9c330ea4867a97db878eca7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a tile cache navmesh from built tile cache data, the layers are copied. Null for static data  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>

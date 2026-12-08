@@ -12,6 +12,7 @@ var dir_036baf0a25d078e7de1c6a4c166fff1e =
     [ "MemoryProfile.cs", "_memory_profile_8cs.html", "_memory_profile_8cs" ],
     [ "Msg.cs", "_msg_8cs.html", "_msg_8cs" ],
     [ "MsgDispatcher.cs", "_msg_dispatcher_8cs.html", "_msg_dispatcher_8cs" ],
+    [ "Prefab.cs", "_prefab_8cs.html", "_prefab_8cs" ],
     [ "Property.cs", "_property_8cs.html", "_property_8cs" ],
     [ "PropertyManager.cs", "_property_manager_8cs.html", "_property_manager_8cs" ],
     [ "Time.cs", "_time_8cs.html", "_time_8cs" ],

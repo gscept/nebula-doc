@@ -67,7 +67,7 @@ var searchData=
   ['graphicsmanager_64',['graphicsManager',['../class_graphics_feature_1_1_graphics_feature_unit.html#a63705d2842bae96027ead1cce153977d',1,'GraphicsFeature::GraphicsFeatureUnit']]],
   ['graphicsserver_65',['graphicsServer',['../class_app_1_1_viewer_application.html#a9f676370c7e6e243df63f3bea257b928',1,'App::ViewerApplication']]],
   ['graphicsshaderinfos_66',['graphicsShaderInfos',['../struct_vulkan_1_1_vk_shader_program_runtime_info.html#a30d3d895e3c057a36e07d7f7a5b9d1f4',1,'Vulkan::VkShaderProgramRuntimeInfo']]],
-  ['gravity_67',['gravity',['../struct_particles_1_1_particle_job_uniform_data.html#a39b163286f82b91857977cf69d7d1512',1,'Particles::ParticleJobUniformData']]],
+  ['gravity_67',['gravity',['../struct_particles_1_1_emitter_desc.html#a6b7489b717c09311a25bba168b27ea93',1,'Particles::EmitterDesc']]],
   ['gray_68',['gray',['../class_util_1_1_color.html#ac3a7702e0a072f34016e121d5f554f82',1,'Util::Color']]],
   ['greaterequalfrag_69',['GreaterEqualFrag',['../class_db_1_1_sqlite3_filter_set.html#a9839d460f760497c88c8bbb4e6f2016d',1,'Db::Sqlite3FilterSet']]],
   ['greaterfrag_70',['GreaterFrag',['../class_db_1_1_sqlite3_filter_set.html#aa1daaa21245c8329856701909442b3c1',1,'Db::Sqlite3FilterSet']]],

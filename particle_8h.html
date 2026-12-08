@@ -116,7 +116,6 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('particle_8h.ht
 <div class="textblock"><code>#include &quot;<a class="el" href="vec4_8h_source.html">math/vec4.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="mat4_8h_source.html">math/mat4.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="bbox_8h_source.html">math/bbox.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="emitterattrs_8h_source.html">particles/emitterattrs.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="interlocked_8h_source.html">threading/interlocked.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="foundation_2threading_2event_8h_source.html">threading/event.h</a>&quot;</code><br />
 </div>
@@ -125,28 +124,20 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('particle_8h.ht
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:Particles_3A_3AParticle" id="r_Particles_3A_3AParticle"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle.html">Particles::Particle</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The particle structure holds the current state of a single particle and common data for particle-job and nebula3 particle system.  <a href="struct_particles_1_1_particle.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The state of one particle, and what the particle step job is given.  <a href="struct_particles_1_1_particle.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Particles_3A_3AParticleJobUniformData" id="r_Particles_3A_3AParticleJobUniformData"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_job_uniform_data.html">Particles::ParticleJobUniformData</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">what a particle step needs of its emitter, in world space  <a href="struct_particles_1_1_particle_job_uniform_data.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Particles_3A_3AParticleJobSliceOutputData" id="r_Particles_3A_3AParticleJobSliceOutputData"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_job_slice_output_data.html">Particles::ParticleJobSliceOutputData</a></td></tr>
-<tr class="memitem:Particles_3A_3AParticleJobContext" id="r_Particles_3A_3AParticleJobContext"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_particles_1_1_particle_job_context.html">Particles::ParticleJobContext</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">what a step leaves for drawing  <a href="struct_particles_1_1_particle_job_slice_output_data.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:Particles" id="r_Particles"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_particles.html">Particles</a></td></tr>
-<tr class="memdesc:namespace_particles"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_particles_1_1_particle.html" title="The particle structure holds the current state of a single particle and common data for particle-job ...">Particle</a> context controls playing and enabling/disabling of particle attrs inside a model. <br /></td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
-Typedefs</h2></td></tr>
-<tr class="memitem:a6b7774555eac24d3d4fee976940eceff" id="r_a6b7774555eac24d3d4fee976940eceff"><td class="memItemLeft">typedef unsigned int&#160;</td><td class="memItemRight"><a class="el" href="namespace_particles.html#a6b7774555eac24d3d4fee976940eceff">Particles::JOB_ID</a></td></tr>
+<tr class="memdesc:namespace_particles"><td class="mdescLeft">&#160;</td><td class="mdescRight">The loader for particle effects. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a374692d43bfc5f8fbda6cedb68e21583" id="r_a374692d43bfc5f8fbda6cedb68e21583"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_particles.html#a374692d43bfc5f8fbda6cedb68e21583">Particles::ParticleSystemNumEnvelopeSamples</a> = 192</td></tr>
-<tr class="memdesc:a374692d43bfc5f8fbda6cedb68e21583"><td class="mdescLeft">&#160;</td><td class="mdescRight">number of samples in envelope curves  <br /></td></tr>
 <tr class="memitem:a8965f021c236ba0417be69c04a037d87" id="r_a8965f021c236ba0417be69c04a037d87"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_particles.html#a8965f021c236ba0417be69c04a037d87">Particles::MaxNumRenderedParticles</a> = 65535</td></tr>
-<tr class="memitem:a7bc1b3acc3ce6ebcdaa30f277fd7a4f2" id="r_a7bc1b3acc3ce6ebcdaa30f277fd7a4f2"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_particles.html#a7bc1b3acc3ce6ebcdaa30f277fd7a4f2">Particles::ParticleJobInputElementSize</a> = sizeof(<a class="el" href="struct_particles_1_1_particle.html">Particle</a>)</td></tr>
-<tr class="memitem:a5d2d33e6de7e0c3ee9105f365fdbb297" id="r_a5d2d33e6de7e0c3ee9105f365fdbb297"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_particles.html#a5d2d33e6de7e0c3ee9105f365fdbb297">Particles::ParticleJobInputMaxElementsPerSlice</a> = JobMaxSliceSize / <a class="el" href="namespace_particles.html#a7bc1b3acc3ce6ebcdaa30f277fd7a4f2">ParticleJobInputElementSize</a></td></tr>
-<tr class="memitem:aaea2ff66268e4a391d46c31608be94d3" id="r_aaea2ff66268e4a391d46c31608be94d3"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_particles.html#aaea2ff66268e4a391d46c31608be94d3">Particles::ParticleJobInputSliceSize</a> = <a class="el" href="namespace_particles.html#a5d2d33e6de7e0c3ee9105f365fdbb297">ParticleJobInputMaxElementsPerSlice</a> * <a class="el" href="namespace_particles.html#a7bc1b3acc3ce6ebcdaa30f277fd7a4f2">ParticleJobInputElementSize</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

@@ -1073,6 +1073,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:aeb674964e13f878674f4e90683e78479"><td class="mdescLeft">&#160;</td><td class="mdescRight">toggle fullscreen  <br /></td></tr>
 <tr class="memitem:ae2282a8c04cbcc013dc5f39ad0b34f14" id="r_ae2282a8c04cbcc013dc5f39ad0b34f14"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae2282a8c04cbcc013dc5f39ad0b34f14">WindowSetCursorVisible</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id, bool b)</td></tr>
 <tr class="memdesc:ae2282a8c04cbcc013dc5f39ad0b34f14"><td class="mdescLeft">&#160;</td><td class="mdescRight">set if the cursor should be visible  <br /></td></tr>
+<tr class="memitem:a071fe81b1c46ffc969b914ee963aef67" id="r_a071fe81b1c46ffc969b914ee963aef67"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a071fe81b1c46ffc969b914ee963aef67">WindowSetCursorImage</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;path, int hotX, int hotY)</td></tr>
+<tr class="memdesc:a071fe81b1c46ffc969b914ee963aef67"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_g_l_f_w.html">GLFW</a> copies the pixels, so the image is freed right away; the cursor it made lives until the next one.  <br /></td></tr>
 <tr class="memitem:ae100690893107c2f5bb23f6ecdfe7ff2" id="r_ae100690893107c2f5bb23f6ecdfe7ff2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae100690893107c2f5bb23f6ecdfe7ff2">WindowSetCursorLocked</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id, bool b)</td></tr>
 <tr class="memdesc:ae100690893107c2f5bb23f6ecdfe7ff2"><td class="mdescLeft">&#160;</td><td class="mdescRight">set if the cursor should be locked to the window  <br /></td></tr>
 <tr class="memitem:aa87a65d8e0a8942dc9d3cc243ec6f64e" id="r_aa87a65d8e0a8942dc9d3cc243ec6f64e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa87a65d8e0a8942dc9d3cc243ec6f64e">WindowTakeFocus</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id)</td></tr>
@@ -14599,6 +14601,41 @@ template&lt;&gt; </div>
 </div><div class="memdoc">
 
 <p>resize window </p>
+
+</div>
+</div>
+<a id="a071fe81b1c46ffc969b914ee963aef67" name="a071fe81b1c46ffc969b914ee963aef67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a071fe81b1c46ffc969b914ee963aef67">&#9670;&#160;</a></span>WindowSetCursorImage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool CoreGraphics::WindowSetCursorImage </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>hotX</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>hotY</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="namespace_g_l_f_w.html">GLFW</a> copies the pixels, so the image is freed right away; the cursor it made lives until the next one. </p>
+<p>show an image (png, tga...) as the window's cursor, with its hot spot in pixels from the top left; an empty path brings the system arrow back.</p>
+<p>False if the image doesn't load </p>
 
 </div>
 </div>

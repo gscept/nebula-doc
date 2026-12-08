@@ -127,6 +127,10 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:aeb5b414474e6385d75677b16c317cbe4" id="r_aeb5b414474e6385d75677b16c317cbe4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aeb5b414474e6385d75677b16c317cbe4">IoResolvePath</a> (const char *uri, char *buffer, int bufferSize)</td></tr>
+<tr class="memdesc:aeb5b414474e6385d75677b16c317cbe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve the assigns of a path ("proj:work/data/tables/game.json") into a local file system path, written to buffer as UTF-8 with a terminating zero.  <br /></td></tr>
+<tr class="memitem:a1ea6c9f9f5a6ea7c6438b52c41662d28" id="r_a1ea6c9f9f5a6ea7c6438b52c41662d28"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1ea6c9f9f5a6ea7c6438b52c41662d28">CVarSetInt</a> (const char *name, int value)</td></tr>
+<tr class="memdesc:a1ea6c9f9f5a6ea7c6438b52c41662d28"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> an integer console variable by name, for example r_debug.  <br /></td></tr>
 <tr class="memitem:ae7e7e7607dfa8de2332c799fc80068c8" id="r_ae7e7e7607dfa8de2332c799fc80068c8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae7e7e7607dfa8de2332c799fc80068c8">EntityIsValid</a> (uint64_t entity)</td></tr>
 <tr class="memitem:a232bb181c95d762263ebbf235cd74dd4" id="r_a232bb181c95d762263ebbf235cd74dd4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a232bb181c95d762263ebbf235cd74dd4">EntityHasInstance</a> (uint64_t entity)</td></tr>
 <tr class="memdesc:a232bb181c95d762263ebbf235cd74dd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the entity has an instance.  <br /></td></tr>
@@ -154,6 +158,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a07bfbcbdee1e40e5250f6fbf7bece143" id="r_a07bfbcbdee1e40e5250f6fbf7bece143"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a07bfbcbdee1e40e5250f6fbf7bece143">TimeSourceCreate</a> (uint32_t hash, double fixedFrameTime, int maxStepsPerFrame)</td></tr>
 <tr class="memitem:adfbfb54425ae1a65610250cbc253dbe2" id="r_adfbfb54425ae1a65610250cbc253dbe2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adfbfb54425ae1a65610250cbc253dbe2">TimeSetGlobalTimeFactor</a> (float factor)</td></tr>
 <tr class="memitem:a8ffd4293140eb32cc73e54324fa761e3" id="r_a8ffd4293140eb32cc73e54324fa761e3"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a8ffd4293140eb32cc73e54324fa761e3">TimeGetGlobalTimeFactor</a> ()</td></tr>
+<tr class="memitem:a27dfbe3b9ab5d706b0bc8b6d863ef8e9" id="r_a27dfbe3b9ab5d706b0bc8b6d863ef8e9"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a27dfbe3b9ab5d706b0bc8b6d863ef8e9">PrefabInstantiate</a> (uint32_t worldId, const char *path, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> position, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation)</td></tr>
+<tr class="memdesc:a27dfbe3b9ab5d706b0bc8b6d863ef8e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instantiate a prefab file (level format) into a world, its roots placed at the given position and orientation.  <br /></td></tr>
 <tr class="memitem:a1137a4b25d3f867b1549ec09b4ff9f82" id="r_a1137a4b25d3f867b1549ec09b4ff9f82"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1137a4b25d3f867b1549ec09b4ff9f82">InputSync</a> (void *buffer, int bufferSize)</td></tr>
 <tr class="memdesc:a1137a4b25d3f867b1549ec09b4ff9f82"><td class="mdescLeft">&#160;</td><td class="mdescRight">The state is read as it stands when the call is made, which is why the managed side calls this at the beginning of its frame and not anywhere else.  <br /></td></tr>
 <tr class="memitem:a7d04ba43e356f0bca80114cbc4a56917" id="r_a7d04ba43e356f0bca80114cbc4a56917"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a7d04ba43e356f0bca80114cbc4a56917">InputCharInput</a> (char *outBuffer, int outLen)</td></tr>
@@ -398,6 +404,30 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1ea6c9f9f5a6ea7c6438b52c41662d28" name="a1ea6c9f9f5a6ea7c6438b52c41662d28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ea6c9f9f5a6ea7c6438b52c41662d28">&#9670;&#160;</a></span>CVarSetInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> bool Scripting::Api::CVarSetInt </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> an integer console variable by name, for example r_debug. </p>
+<p>Returns false if there is no such variable. </p>
 
 </div>
 </div>
@@ -655,6 +685,69 @@ Functions</h2></td></tr>
 <p>The per-frame flags are cleared at the start of the input frame and set again by the events that arrive during the pump, so a sync before the pump reads the frame that is about to be built, and a sync after EndFrame() reads nothing.</p>
 <p>Returns the number of bytes written, or 0 when there is no input server, which is what a build with no window has. The managed side clears its mirror when nothing is written, so a windowless run reads nothing rather than the state the previous frame had.</p>
 <p>This has to be in the object library for a managed DllImport to find it, same as the other entry points. </p>
+
+</div>
+</div>
+<a id="aeb5b414474e6385d75677b16c317cbe4" name="aeb5b414474e6385d75677b16c317cbe4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb5b414474e6385d75677b16c317cbe4">&#9670;&#160;</a></span>IoResolvePath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::IoResolvePath </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>uri</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bufferSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Resolve the assigns of a path ("proj:work/data/tables/game.json") into a local file system path, written to buffer as UTF-8 with a terminating zero. </p>
+<p>Returns the length the path needs without the zero, which can be more than the buffer holds; the caller then asks again with a bigger one. </p>
+
+</div>
+</div>
+<a id="a27dfbe3b9ab5d706b0bc8b6d863ef8e9" name="a27dfbe3b9ab5d706b0bc8b6d863ef8e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27dfbe3b9ab5d706b0bc8b6d863ef8e9">&#9670;&#160;</a></span>PrefabInstantiate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> uint64_t Scripting::Api::PrefabInstantiate </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>worldId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a></td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1quat.html">Math::quat</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Instantiate a prefab file (level format) into a world, its roots placed at the given position and orientation. </p>
+<p>Returns the first root entity, or an invalid id if the file can't be read. </p>
 
 </div>
 </div>

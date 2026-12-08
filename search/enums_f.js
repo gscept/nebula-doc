@@ -1,7 +1,7 @@
 var searchData=
 [
   ['passrecordmode_0',['PassRecordMode',['../namespace_core_graphics.html#ada94e4a78fc5558dabd3d3bdabc7e799',1,'CoreGraphics']]],
-  ['pathstatus_1',['PathStatus',['../namespace_navigation_feature.html#a432cb248fc1fda57e8ca38755651161c',1,'NavigationFeature']]],
+  ['pathstatus_1',['PathStatus',['../namespace_navigation_feature.html#a432cb248fc1fda57e8ca38755651161c',1,'NavigationFeature::PathStatus'],['../namespace_navigation_feature.html#a432cb248fc1fda57e8ca38755651161c',1,'NavigationFeature.PathStatus']]],
   ['physicsidtype_2',['PhysicsIdType',['../namespace_physics.html#a84683982878b1fb79fdf30ea55833d3c',1,'Physics']]],
   ['physicspending_3',['PhysicsPending',['../namespace_physics_feature.html#af88793e135c380d1c5ef8e4e949ef3df',1,'PhysicsFeature']]],
   ['pipelinestage_4',['PipelineStage',['../namespace_core_graphics.html#aed8b029205bc57b3c286ddc8021a5147',1,'CoreGraphics']]],

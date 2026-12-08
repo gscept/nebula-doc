@@ -7,7 +7,7 @@ var searchData=
   ['seashell_4',['SeaShell',['../struct_nebula_1_1_color.html#a2b75e1122d5af4c18d1f99ebc4d38bf7',1,'Nebula::Color']]],
   ['sienna_5',['Sienna',['../struct_nebula_1_1_color.html#a549a48c9386c14143e456d45ec8607bf',1,'Nebula::Color']]],
   ['silver_6',['Silver',['../struct_nebula_1_1_color.html#ae38a806fd7b2ac67c27c61b734fbd7cc',1,'Nebula::Color']]],
-  ['size_7',['Size',['../struct_nebula_1_1_rectangle.html#aa100089b8dae0099f1063f542bb5fb7d',1,'Nebula::Rectangle']]],
+  ['size_7',['Size',['../class_graphics_feature_1_1_window.html#a76f048a22f0d658246c1b6c3e6dd53a3',1,'GraphicsFeature.Window.Size'],['../struct_nebula_1_1_rectangle.html#aa100089b8dae0099f1063f542bb5fb7d',1,'Nebula.Rectangle.Size']]],
   ['skyblue_8',['SkyBlue',['../struct_nebula_1_1_color.html#a913f2ebc103e16c81fa0d5398d5cf0be',1,'Nebula::Color']]],
   ['slateblue_9',['SlateBlue',['../struct_nebula_1_1_color.html#a30fb19201a733572d90911634b1e864c',1,'Nebula::Color']]],
   ['slategray_10',['SlateGray',['../struct_nebula_1_1_color.html#af2454d901c6cdd59afb48fdc59fbbcc9',1,'Nebula::Color']]],

@@ -115,110 +115,88 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_particl
 <div class="contents">
 
 <p><code>#include &lt;<a class="el" href="particle_8h_source.html">particle.h</a>&gt;</code></p>
-<table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
-Public Member Functions</h2></td></tr>
-<tr class="memitem:a17cfdd09a0d6d0edfe5a5199a1c10ac5" id="r_a17cfdd09a0d6d0edfe5a5199a1c10ac5"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a17cfdd09a0d6d0edfe5a5199a1c10ac5">ParticleJobUniformData</a> ()</td></tr>
-</table><table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>what a particle step needs of its emitter, in world space </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a39b163286f82b91857977cf69d7d1512" id="r_a39b163286f82b91857977cf69d7d1512"><td class="memItemLeft"><a class="el" href="struct_math_1_1vector.html">Math::vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a39b163286f82b91857977cf69d7d1512">gravity</a></td></tr>
-<tr class="memitem:a756516c5d3e7629f1d6e70a5978336b6" id="r_a756516c5d3e7629f1d6e70a5978336b6"><td class="memItemLeft"><a class="el" href="struct_math_1_1vector.html">Math::vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#a756516c5d3e7629f1d6e70a5978336b6">windVector</a></td></tr>
-<tr class="memitem:a175fade55d27fc0d6ac40b8d37626347" id="r_a175fade55d27fc0d6ac40b8d37626347"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a175fade55d27fc0d6ac40b8d37626347">stretchToStart</a></td></tr>
-<tr class="memitem:a9130bca4b6c89689026aa1e451b56abf" id="r_a9130bca4b6c89689026aa1e451b56abf"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a9130bca4b6c89689026aa1e451b56abf">stretchTime</a></td></tr>
-<tr class="memitem:a1d121f5bf40cc8a45755978d41154d4f" id="r_a1d121f5bf40cc8a45755978d41154d4f"><td class="memItemLeft">const float *&#160;</td><td class="memItemRight"><a class="el" href="#a1d121f5bf40cc8a45755978d41154d4f">sampleBuffer</a></td></tr>
+<tr class="memitem:a2ee748b30642783da5d47ebffdd2b01a" id="r_a2ee748b30642783da5d47ebffdd2b01a"><td class="memItemLeft">const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a2ee748b30642783da5d47ebffdd2b01a">desc</a> = nullptr</td></tr>
+<tr class="memitem:acc4788f23fec15c2ba1f51362ecdab6f" id="r_acc4788f23fec15c2ba1f51362ecdab6f"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#acc4788f23fec15c2ba1f51362ecdab6f">attractor</a></td></tr>
+<tr class="memdesc:acc4788f23fec15c2ba1f51362ecdab6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">the attractor point and the vortex's axis and center  <br /></td></tr>
+<tr class="memitem:a5c9e2bccb263b81566238a8b6013d238" id="r_a5c9e2bccb263b81566238a8b6013d238"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5c9e2bccb263b81566238a8b6013d238">vortexAxis</a></td></tr>
+<tr class="memitem:ae78783a2c294452326f937b933abeb34" id="r_ae78783a2c294452326f937b933abeb34"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae78783a2c294452326f937b933abeb34">vortexCenter</a></td></tr>
+<tr class="memitem:ae9c3c44d62308d3658831b26438773cf" id="r_ae9c3c44d62308d3658831b26438773cf"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ae9c3c44d62308d3658831b26438773cf">time</a> = 0.0f</td></tr>
+<tr class="memdesc:ae9c3c44d62308d3658831b26438773cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">seconds since the effect started, moves the noise  <br /></td></tr>
 </table>
-<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a17cfdd09a0d6d0edfe5a5199a1c10ac5" name="a17cfdd09a0d6d0edfe5a5199a1c10ac5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a17cfdd09a0d6d0edfe5a5199a1c10ac5">&#9670;&#160;</a></span>ParticleJobUniformData()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">Particles::ParticleJobUniformData::ParticleJobUniformData </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a39b163286f82b91857977cf69d7d1512" name="a39b163286f82b91857977cf69d7d1512"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a39b163286f82b91857977cf69d7d1512">&#9670;&#160;</a></span>gravity</h2>
+<a id="acc4788f23fec15c2ba1f51362ecdab6f" name="acc4788f23fec15c2ba1f51362ecdab6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc4788f23fec15c2ba1f51362ecdab6f">&#9670;&#160;</a></span>attractor</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="struct_math_1_1vector.html">Math::vector</a> Particles::ParticleJobUniformData::gravity</td>
+          <td class="memname"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> Particles::ParticleJobUniformData::attractor</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the attractor point and the vortex's axis and center </p>
+
+</div>
+</div>
+<a id="a2ee748b30642783da5d47ebffdd2b01a" name="a2ee748b30642783da5d47ebffdd2b01a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ee748b30642783da5d47ebffdd2b01a">&#9670;&#160;</a></span>desc</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_particles_1_1_emitter_desc.html">EmitterDesc</a>* Particles::ParticleJobUniformData::desc = nullptr</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a1d121f5bf40cc8a45755978d41154d4f" name="a1d121f5bf40cc8a45755978d41154d4f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1d121f5bf40cc8a45755978d41154d4f">&#9670;&#160;</a></span>sampleBuffer</h2>
+<a id="ae9c3c44d62308d3658831b26438773cf" name="ae9c3c44d62308d3658831b26438773cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9c3c44d62308d3658831b26438773cf">&#9670;&#160;</a></span>time</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const float* Particles::ParticleJobUniformData::sampleBuffer</td>
+          <td class="memname">float Particles::ParticleJobUniformData::time = 0.0f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>seconds since the effect started, moves the noise </p>
+
+</div>
+</div>
+<a id="a5c9e2bccb263b81566238a8b6013d238" name="a5c9e2bccb263b81566238a8b6013d238"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c9e2bccb263b81566238a8b6013d238">&#9670;&#160;</a></span>vortexAxis</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> Particles::ParticleJobUniformData::vortexAxis</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a9130bca4b6c89689026aa1e451b56abf" name="a9130bca4b6c89689026aa1e451b56abf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9130bca4b6c89689026aa1e451b56abf">&#9670;&#160;</a></span>stretchTime</h2>
+<a id="ae78783a2c294452326f937b933abeb34" name="ae78783a2c294452326f937b933abeb34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae78783a2c294452326f937b933abeb34">&#9670;&#160;</a></span>vortexCenter</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float Particles::ParticleJobUniformData::stretchTime</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a175fade55d27fc0d6ac40b8d37626347" name="a175fade55d27fc0d6ac40b8d37626347"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a175fade55d27fc0d6ac40b8d37626347">&#9670;&#160;</a></span>stretchToStart</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool Particles::ParticleJobUniformData::stretchToStart</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a756516c5d3e7629f1d6e70a5978336b6" name="a756516c5d3e7629f1d6e70a5978336b6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a756516c5d3e7629f1d6e70a5978336b6">&#9670;&#160;</a></span>windVector</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="struct_math_1_1vector.html">Math::vector</a> Particles::ParticleJobUniformData::windVector</td>
+          <td class="memname"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> Particles::ParticleJobUniformData::vortexCenter</td>
         </tr>
       </table>
 </div><div class="memdoc">

@@ -94,8 +94,10 @@ var searchData=
   ['criticalscope_91',['CriticalScope',['../struct_threading_1_1_critical_scope.html',1,'Threading']]],
   ['criticalsection_92',['CriticalSection',['../class_threading_1_1_critical_section.html',1,'']]],
   ['crowdrecord_93',['CrowdRecord',['../struct_navigation_feature_1_1_agent_manager_1_1_crowd_record.html',1,'NavigationFeature::AgentManager']]],
-  ['curvetype_94',['CurveType',['../class_core_animation_1_1_curve_type.html',1,'CoreAnimation']]],
-  ['cvar_95',['CVar',['../struct_core_1_1_c_var.html',1,'Core']]],
-  ['cvarcreateinfo_96',['CVarCreateInfo',['../struct_core_1_1_c_var_create_info.html',1,'Core']]],
-  ['cvarvalue_97',['CVarValue',['../struct_core_1_1_c_var_value.html',1,'Core']]]
+  ['cursor_94',['Cursor',['../class_graphics_feature_1_1_cursor.html',1,'GraphicsFeature']]],
+  ['curvetype_95',['CurveType',['../class_core_animation_1_1_curve_type.html',1,'CoreAnimation']]],
+  ['cvar_96',['CVar',['../struct_core_1_1_c_var.html',1,'Core']]],
+  ['cvarcreateinfo_97',['CVarCreateInfo',['../struct_core_1_1_c_var_create_info.html',1,'Core']]],
+  ['cvars_98',['CVars',['../class_nebula_1_1_c_vars.html',1,'Nebula']]],
+  ['cvarvalue_99',['CVarValue',['../struct_core_1_1_c_var_value.html',1,'Core']]]
 ];
