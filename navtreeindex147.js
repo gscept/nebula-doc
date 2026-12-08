@@ -1,6 +1,5 @@
 var NAVTREEINDEX147 =
 {
-"struct_game_1_1_entity.html#a3b715c9697352c57789ecb169e859a8b":[8,0,25,9,3],
 "struct_game_1_1_entity.html#a3b715c9697352c57789ecb169e859a8b":[9,0,23,8,3],
 "struct_game_1_1_entity.html#a43d7bf96b402ba3ceff215cd04c35201":[8,0,25,9,12],
 "struct_game_1_1_entity.html#a43d7bf96b402ba3ceff215cd04c35201":[9,0,23,8,12],
@@ -249,5 +248,6 @@ var NAVTREEINDEX147 =
 "struct_game_1_1_world_1_1_allocate_instance_command.html":[8,0,25,47,0],
 "struct_game_1_1_world_1_1_allocate_instance_command.html":[9,0,23,46,0],
 "struct_game_1_1_world_1_1_allocate_instance_command.html#a8381440d6e539596a8147af47b110390":[8,0,25,47,0,0],
-"struct_game_1_1_world_1_1_allocate_instance_command.html#a8381440d6e539596a8147af47b110390":[9,0,23,46,0,0]
+"struct_game_1_1_world_1_1_allocate_instance_command.html#a8381440d6e539596a8147af47b110390":[9,0,23,46,0,0],
+"struct_game_1_1_world_1_1_dealloc_instance_command.html":[8,0,25,47,1]
 };

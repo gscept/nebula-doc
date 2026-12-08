@@ -1,6 +1,5 @@
 var NAVTREEINDEX156 =
 {
-"struct_math_1_1point.html#a71e56f109d1ca718f8744a96e572c25f":[9,0,42,21,21],
 "struct_math_1_1point.html#a806c57b6f84a55473e54bb2876755c8d":[8,0,46,21,7],
 "struct_math_1_1point.html#a806c57b6f84a55473e54bb2876755c8d":[9,0,42,21,7],
 "struct_math_1_1point.html#a85c8202d7eb693e0456041e99e0f2550":[8,0,46,21,3],
@@ -249,5 +248,6 @@ var NAVTREEINDEX156 =
 "struct_math_1_1vec4.html#a0c2a7be147f8be26a9e6dd3cee83ff6c":[9,0,42,34,11],
 "struct_math_1_1vec4.html#a0edcef2eb672f76237219df1275a8bbe":[8,0,46,34,10],
 "struct_math_1_1vec4.html#a0edcef2eb672f76237219df1275a8bbe":[9,0,42,34,10],
-"struct_math_1_1vec4.html#a19e6f77df70fcce8020dd09e8023e647":[8,0,46,34,24]
+"struct_math_1_1vec4.html#a19e6f77df70fcce8020dd09e8023e647":[8,0,46,34,24],
+"struct_math_1_1vec4.html#a19e6f77df70fcce8020dd09e8023e647":[9,0,42,34,24]
 };

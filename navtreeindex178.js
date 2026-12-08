@@ -1,6 +1,5 @@
 var NAVTREEINDEX178 =
 {
-"struct_visibility_1_1_quadtree_system_load_info.html#a1328ae5d35264368022f8ed662767996":[8,0,88,11,4],
 "struct_visibility_1_1_quadtree_system_load_info.html#a1328ae5d35264368022f8ed662767996":[9,0,75,11,4],
 "struct_visibility_1_1_quadtree_system_load_info.html#a63877b4b97022e97985043b2f9dd692e":[8,0,88,11,1],
 "struct_visibility_1_1_quadtree_system_load_info.html#a63877b4b97022e97985043b2f9dd692e":[9,0,75,11,1],
@@ -236,12 +235,12 @@ var NAVTREEINDEX178 =
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a22239a4b6046f428d0bb76ef8c1ba59d":[9,0,76,7,3,11],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a44ef54924d8ff3fe79bc8d9f57400aa2":[8,0,89,7,3,8],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a44ef54924d8ff3fe79bc8d9f57400aa2":[9,0,76,7,3,8],
+"struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a5ac97e06abea7d0a3abc5f869a044953":[8,0,89,7,3,7],
+"struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a5ac97e06abea7d0a3abc5f869a044953":[9,0,76,7,3,7],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a68f62c4884a8e6b71e067efee6aa7944":[8,0,89,7,3,1],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a68f62c4884a8e6b71e067efee6aa7944":[9,0,76,7,3,1],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a6abb62df116e835931ee5a9831eebfec":[8,0,89,7,3,5],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a6abb62df116e835931ee5a9831eebfec":[9,0,76,7,3,5],
-"struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a7a8706b1c76c099c5a16b4372b7d6df2":[8,0,89,7,3,7],
-"struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a7a8706b1c76c099c5a16b4372b7d6df2":[9,0,76,7,3,7],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a83cac1e6b9690a412786242d01c76ffb":[8,0,89,7,3,6],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#a83cac1e6b9690a412786242d01c76ffb":[9,0,76,7,3,6],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#ab1f4c1e59c273800809e4e665995e70e":[8,0,89,7,3,9],
@@ -249,5 +248,6 @@ var NAVTREEINDEX178 =
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#ab8e79cbb0f3cc59975243f45707898fb":[8,0,89,7,3,3],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#ab8e79cbb0f3cc59975243f45707898fb":[9,0,76,7,3,3],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#ae71f2a5cd75ed10a136624b7f9abff57":[8,0,89,7,3,4],
-"struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#ae71f2a5cd75ed10a136624b7f9abff57":[9,0,76,7,3,4]
+"struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#ae71f2a5cd75ed10a136624b7f9abff57":[9,0,76,7,3,4],
+"struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#afe6d62e00b3432c47f110e870049b40b":[8,0,89,7,3,2]
 };

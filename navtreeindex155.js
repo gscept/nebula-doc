@@ -1,6 +1,5 @@
 var NAVTREEINDEX155 =
 {
-"struct_math_1_1_bezier_cubic.html":[9,0,42,2],
 "struct_math_1_1_bezier_cubic.html#a124dfe367c0225052fd8cb62f8405201":[8,0,46,2,0],
 "struct_math_1_1_bezier_cubic.html#a124dfe367c0225052fd8cb62f8405201":[9,0,42,2,0],
 "struct_math_1_1_bezier_cubic.html#a48924692c39aaaa0e0cc37a9bb682fef":[8,0,46,2,3],
@@ -249,5 +248,6 @@ var NAVTREEINDEX155 =
 "struct_math_1_1point.html#a6aa7c50538edfa891b12a099a23b9560":[9,0,42,21,4],
 "struct_math_1_1point.html#a6ff59b8c6104eb933bc15afb27671494":[8,0,46,21,20],
 "struct_math_1_1point.html#a6ff59b8c6104eb933bc15afb27671494":[9,0,42,21,20],
-"struct_math_1_1point.html#a71e56f109d1ca718f8744a96e572c25f":[8,0,46,21,21]
+"struct_math_1_1point.html#a71e56f109d1ca718f8744a96e572c25f":[8,0,46,21,21],
+"struct_math_1_1point.html#a71e56f109d1ca718f8744a96e572c25f":[9,0,42,21,21]
 };

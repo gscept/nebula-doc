@@ -1,6 +1,5 @@
 var NAVTREEINDEX166 =
 {
-"struct_nebula_1_1_vector3.html#a85edf53c45bce0702f6fb45f790697cd":[9,0,50,33,16],
 "struct_nebula_1_1_vector3.html#a88f1adf0f64f48ae072d87eac819f63c":[8,0,55,33,90],
 "struct_nebula_1_1_vector3.html#a88f1adf0f64f48ae072d87eac819f63c":[9,0,50,33,90],
 "struct_nebula_1_1_vector3.html#a8cf34139407a3000fe5395f107f0bec6":[8,0,55,33,26],
@@ -249,5 +248,6 @@ var NAVTREEINDEX166 =
 "struct_nebula_1_1_vector4.html#a947aa91b27bbc29b2e512067fbfa80f0":[9,0,50,34,85],
 "struct_nebula_1_1_vector4.html#a94ba027a3518ff0a081703442b40c7ea":[8,0,55,34,1],
 "struct_nebula_1_1_vector4.html#a94ba027a3518ff0a081703442b40c7ea":[9,0,50,34,1],
-"struct_nebula_1_1_vector4.html#a95df7a05e7df14c33945c6c7a10658dc":[8,0,55,34,23]
+"struct_nebula_1_1_vector4.html#a95df7a05e7df14c33945c6c7a10658dc":[8,0,55,34,23],
+"struct_nebula_1_1_vector4.html#a95df7a05e7df14c33945c6c7a10658dc":[9,0,50,34,23]
 };

@@ -1,6 +1,5 @@
 var NAVTREEINDEX162 =
 {
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html":[9,0,50,0,8,1],
 "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a0968dbc05ed6c9e53b3c0329acb50ffd":[8,0,55,0,8,1,10],
 "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a0968dbc05ed6c9e53b3c0329acb50ffd":[9,0,50,0,8,1,10],
 "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a28591727f1e05bdffe31eb95d2ef831d":[8,0,55,0,8,1,7],
@@ -249,5 +248,6 @@ var NAVTREEINDEX162 =
 "struct_nebula_1_1_matrix.html#ac9c3e18f56f8e2fd795ca4ec52df48e2":[9,0,50,19,46],
 "struct_nebula_1_1_matrix.html#ad0567881d8844c77e54b6bf209f577ee":[8,0,55,19,95],
 "struct_nebula_1_1_matrix.html#ad0567881d8844c77e54b6bf209f577ee":[9,0,50,19,95],
-"struct_nebula_1_1_matrix.html#ad0bfda779c4d5ca4653984b10f908634":[8,0,55,19,80]
+"struct_nebula_1_1_matrix.html#ad0bfda779c4d5ca4653984b10f908634":[8,0,55,19,80],
+"struct_nebula_1_1_matrix.html#ad0bfda779c4d5ca4653984b10f908634":[9,0,50,19,80]
 };

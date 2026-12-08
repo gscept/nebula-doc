@@ -1,6 +1,5 @@
 var NAVTREEINDEX143 =
 {
-"struct_core_graphics_1_1_texture_dimensions.html#a9af1bcd4987f4498d69ee2b40099ce92":[9,0,12,139,0],
 "struct_core_graphics_1_1_texture_dimensions.html#acf995a7306fd5727e51ddf573da258dc":[8,0,13,140,1],
 "struct_core_graphics_1_1_texture_dimensions.html#acf995a7306fd5727e51ddf573da258dc":[9,0,12,139,1],
 "struct_core_graphics_1_1_texture_id.html":[8,0,13,141],
@@ -249,5 +248,6 @@ var NAVTREEINDEX143 =
 "struct_decals_1_1_0fstruct_0e_8decal_state.html#af5e7c17e0e014857fa476d0f76cdebf0":[9,0,16,0,7],
 "struct_dynui_1_1_im_gui_secondary_window_data.html":[8,0,18,10],
 "struct_dynui_1_1_im_gui_secondary_window_data.html":[9,0,17,10],
-"struct_dynui_1_1_im_gui_secondary_window_data.html#a8fd03fdd8714523ff8e6d74d1564ea54":[8,0,18,10,1]
+"struct_dynui_1_1_im_gui_secondary_window_data.html#a8fd03fdd8714523ff8e6d74d1564ea54":[8,0,18,10,1],
+"struct_dynui_1_1_im_gui_secondary_window_data.html#a8fd03fdd8714523ff8e6d74d1564ea54":[9,0,17,10,1]
 };

@@ -19,7 +19,6 @@ var vkresourcetable_8cc =
     [ "Vulkan::ResourceTableGetVkPoolIndex", "namespace_vulkan.html#aa45f232bc1903bf2b153759f799e4b6c", null ],
     [ "Vulkan::ResourceTableLayoutAllocTable", "namespace_vulkan.html#a40d3768f588d8973bab9140d33bdba6f", null ],
     [ "Vulkan::ResourceTableLayoutDeallocTable", "namespace_vulkan.html#afe3582cd47efe6eb85ecd5d274a13bb3", null ],
-    [ "Vulkan::ResourceTableLayoutGetFreeItemsCounter", "namespace_vulkan.html#aa4e1b67da566239d915862e2cd878848", null ],
     [ "Vulkan::ResourceTableLayoutGetVk", "namespace_vulkan.html#a196da1dcc2615daed9a3bf3fb0ad37fc", null ],
     [ "Vulkan::ResourceTableLayoutGetVkDescriptorPool", "namespace_vulkan.html#a618745042f8b98617efb28c6bd9a2505", null ],
     [ "CoreGraphics::ResourceTableSetAccelerationStructure", "namespace_core_graphics.html#a472edb403935e82680f765383e9cba36", null ],

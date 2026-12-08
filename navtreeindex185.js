@@ -1,6 +1,5 @@
 var NAVTREEINDEX185 =
 {
-"union_math_1_1quat_1_1_0funion_0e_8____unnamed0____.html#a179c9ddb1afc75eed255141684e88223":[9,0,42,23,0,1],
 "union_math_1_1uint2_1_1_0funion_0e_8____unnamed0____.html":[8,0,46,29,0],
 "union_math_1_1uint2_1_1_0funion_0e_8____unnamed0____.html":[9,0,42,29,0],
 "union_math_1_1uint2_1_1_0funion_0e_8____unnamed0____.html#a95af70ee94c8a3f750ed2903b9cae410":[8,0,46,29,0,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX185 =
 "vkloader_8cc.html#a203a624b9bdf36d06a5757b2cd96e4e9":[10,0,0,7,5,6,22,42],
 "vkloader_8cc.html#a20dfca2de15d9323ef2889a64bc6616a":[10,0,0,7,5,6,22,65],
 "vkloader_8cc.html#a2375299a8e261537eac01c266598870d":[10,0,0,7,5,6,22,15],
-"vkloader_8cc.html#a25cfcdf1cf8333ab87931cec28c430bf":[10,0,0,7,5,6,22,53]
+"vkloader_8cc.html#a25cfcdf1cf8333ab87931cec28c430bf":[10,0,0,7,5,6,22,53],
+"vkloader_8cc.html#a263141c310f16a350da0a23161871cb4":[10,0,0,7,5,6,22,129]
 };

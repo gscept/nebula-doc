@@ -1,6 +1,5 @@
 var NAVTREEINDEX157 =
 {
-"struct_math_1_1vec4.html#a19e6f77df70fcce8020dd09e8023e647":[9,0,42,34,24],
 "struct_math_1_1vec4.html#a1c9142fbc84316fb3ea9f1215046c64d":[8,0,46,34,28],
 "struct_math_1_1vec4.html#a1c9142fbc84316fb3ea9f1215046c64d":[9,0,42,34,28],
 "struct_math_1_1vec4.html#a1efee6dffb8c531eedc6061bdf59d2f3":[8,0,46,34,21],
@@ -249,5 +248,6 @@ var NAVTREEINDEX157 =
 "struct_models_1_1_model_context_1_1_material_instance_context.html#a2f27b1e968d819547d3e1bfbe08ccc26":[9,0,46,3,2,0],
 "struct_models_1_1_model_context_1_1_material_instance_context.html#aa3f59035d91b89a68c0e5706a3980955":[8,0,50,3,2,1],
 "struct_models_1_1_model_context_1_1_material_instance_context.html#aa3f59035d91b89a68c0e5706a3980955":[9,0,46,3,2,1],
-"struct_models_1_1_model_context_1_1_model_instance.html":[8,0,50,3,1]
+"struct_models_1_1_model_context_1_1_model_instance.html":[8,0,50,3,1],
+"struct_models_1_1_model_context_1_1_model_instance.html":[9,0,46,3,1]
 };

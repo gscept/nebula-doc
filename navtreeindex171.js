@@ -1,6 +1,5 @@
 var NAVTREEINDEX171 =
 {
-"struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a1c7e674565bde5df377b9be525b223bb":[9,0,59,3,0,14],
 "struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a44ee91bc98f7c0309055f89a4975526b":[8,0,66,3,0,4],
 "struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a44ee91bc98f7c0309055f89a4975526b":[9,0,59,3,0,4],
 "struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a464d307210cd80b95a36ddead8ac84d2":[8,0,66,3,0,12],
@@ -249,5 +248,6 @@ var NAVTREEINDEX171 =
 "struct_resources_1_1_resource_loader_1_1___stream_data.html#af4a804cdb3b6415b3e6d7c2b8e694211":[8,0,71,2,2,2],
 "struct_resources_1_1_resource_loader_1_1___stream_data.html#af4a804cdb3b6415b3e6d7c2b8e694211":[9,0,64,2,2,2],
 "struct_resources_1_1_resource_loader_1_1_load_state.html":[8,0,71,2,5],
-"struct_resources_1_1_resource_loader_1_1_load_state.html":[9,0,64,2,5]
+"struct_resources_1_1_resource_loader_1_1_load_state.html":[9,0,64,2,5],
+"struct_resources_1_1_resource_loader_1_1_load_state.html#a939e014f8399fd02dad60478f220b435":[8,0,71,2,5,0]
 };

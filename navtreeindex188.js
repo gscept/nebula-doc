@@ -1,6 +1,5 @@
 var NAVTREEINDEX188 =
 {
-"writer_8h_source.html":[10,0,0,0,2,24],
 "xmlreader_8cc.html":[10,0,0,3,9,74],
 "xmlreader_8h.html":[10,0,0,3,9,75],
 "xmlreader_8h_source.html":[10,0,0,3,9,75],

@@ -1,6 +1,5 @@
 var NAVTREEINDEX144 =
 {
-"struct_dynui_1_1_im_gui_secondary_window_data.html#a8fd03fdd8714523ff8e6d74d1564ea54":[9,0,17,10,1],
 "struct_dynui_1_1_im_gui_secondary_window_data.html#a9916d62b6da2af4556fef1c3a4ef7a83":[8,0,18,10,2],
 "struct_dynui_1_1_im_gui_secondary_window_data.html#a9916d62b6da2af4556fef1c3a4ef7a83":[9,0,17,10,2],
 "struct_dynui_1_1_im_gui_secondary_window_data.html#abae7c4709c23eeaf74adb0d684b6c504":[8,0,18,10,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX144 =
 "struct_frame_1_1_frame_copy_1_1_compiled_impl.html":[8,0,23,5,0],
 "struct_frame_1_1_frame_copy_1_1_compiled_impl.html":[9,0,21,5,0],
 "struct_frame_1_1_frame_copy_1_1_compiled_impl.html#a0b6f2c352a6d3247f42177efff1ba4c2":[8,0,23,5,0,3],
-"struct_frame_1_1_frame_copy_1_1_compiled_impl.html#a0b6f2c352a6d3247f42177efff1ba4c2":[9,0,21,5,0,3]
+"struct_frame_1_1_frame_copy_1_1_compiled_impl.html#a0b6f2c352a6d3247f42177efff1ba4c2":[9,0,21,5,0,3],
+"struct_frame_1_1_frame_copy_1_1_compiled_impl.html#a2b2a118e47493c4af92be3409048ae5e":[8,0,23,5,0,2]
 };

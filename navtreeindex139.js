@@ -1,6 +1,5 @@
 var NAVTREEINDEX139 =
 {
-"struct_core_graphics_1_1_graphics_device_create_info.html#a989162f87bb6ce80152a6d6e831909db":[9,0,12,50,7],
 "struct_core_graphics_1_1_graphics_device_create_info.html#abc34acacc476861a0134f8ab87ca1cf6":[8,0,13,51,1],
 "struct_core_graphics_1_1_graphics_device_create_info.html#abc34acacc476861a0134f8ab87ca1cf6":[9,0,12,50,1],
 "struct_core_graphics_1_1_graphics_device_create_info.html#ac1ea737012a49c315347b3883f508f7b":[8,0,13,51,3],
@@ -249,5 +248,6 @@ var NAVTREEINDEX139 =
 "struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html":[9,0,12,65,1],
 "struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a18acec3af7a978a899619105ce4f4cbd":[8,0,13,66,1,0],
 "struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a18acec3af7a978a899619105ce4f4cbd":[9,0,12,65,1,0],
-"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a2cde4a95722b8d1cccc7c97255bfde02":[8,0,13,66,1,1]
+"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a2cde4a95722b8d1cccc7c97255bfde02":[8,0,13,66,1,1],
+"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a2cde4a95722b8d1cccc7c97255bfde02":[9,0,12,65,1,1]
 };

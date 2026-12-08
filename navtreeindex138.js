@@ -1,6 +1,5 @@
 var NAVTREEINDEX138 =
 {
-"struct_core_graphics_1_1_blas_instance_info.html":[9,0,12,18],
 "struct_core_graphics_1_1_blas_instance_info.html#a0b856bde4b8129185c896abfa55b2580":[8,0,13,19,0],
 "struct_core_graphics_1_1_blas_instance_info.html#a0b856bde4b8129185c896abfa55b2580":[9,0,12,18,0],
 "struct_core_graphics_1_1_blas_instance_info.html#a6698ba0ffab4dc8bf03e4c8994e44f3d":[8,0,13,19,2],
@@ -249,5 +248,6 @@ var NAVTREEINDEX138 =
 "struct_core_graphics_1_1_graphics_device_create_info.html#a8a6703bcf6226cb48aca54ab4bb25bdf":[9,0,12,50,2],
 "struct_core_graphics_1_1_graphics_device_create_info.html#a9871a8d4fd1c728ed6362a3903912da1":[8,0,13,51,9],
 "struct_core_graphics_1_1_graphics_device_create_info.html#a9871a8d4fd1c728ed6362a3903912da1":[9,0,12,50,9],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a989162f87bb6ce80152a6d6e831909db":[8,0,13,51,7]
+"struct_core_graphics_1_1_graphics_device_create_info.html#a989162f87bb6ce80152a6d6e831909db":[8,0,13,51,7],
+"struct_core_graphics_1_1_graphics_device_create_info.html#a989162f87bb6ce80152a6d6e831909db":[9,0,12,50,7]
 };

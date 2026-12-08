@@ -1,6 +1,5 @@
 var NAVTREEINDEX159 =
 {
-"struct_navigation_1_1_build_1_1_build_stats.html#ab3acc309ae0b937a9c39f372ecf9bafb":[9,0,48,0,6,1],
 "struct_navigation_1_1_build_1_1_build_stats.html#ab9375928aa04f226ff02ca96ae981a8f":[8,0,53,0,6,0],
 "struct_navigation_1_1_build_1_1_build_stats.html#ab9375928aa04f226ff02ca96ae981a8f":[9,0,48,0,6,0],
 "struct_navigation_1_1_build_1_1_height_field_source.html":[8,0,53,0,7],
@@ -249,5 +248,6 @@ var NAVTREEINDEX159 =
 "struct_nebula_1_1_bounding_box.html#aa244b047164dfd0858cfc64fce32de29":[9,0,50,2,30],
 "struct_nebula_1_1_bounding_box.html#aa96b83fefdf9975209cdf1a0aeb5eeb5":[8,0,55,2,32],
 "struct_nebula_1_1_bounding_box.html#aa96b83fefdf9975209cdf1a0aeb5eeb5":[9,0,50,2,32],
-"struct_nebula_1_1_bounding_box.html#aad20c4090fa253c94de2e061ebdc2a9c":[8,0,55,2,7]
+"struct_nebula_1_1_bounding_box.html#aad20c4090fa253c94de2e061ebdc2a9c":[8,0,55,2,7],
+"struct_nebula_1_1_bounding_box.html#aad20c4090fa253c94de2e061ebdc2a9c":[9,0,50,2,7]
 };

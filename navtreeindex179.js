@@ -1,6 +1,5 @@
 var NAVTREEINDEX179 =
 {
-"struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#afe6d62e00b3432c47f110e870049b40b":[8,0,89,7,3,2],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_deletes.html#afe6d62e00b3432c47f110e870049b40b":[9,0,76,7,3,2],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_markers.html":[8,0,89,7,4],
 "struct_vulkan_1_1_graphics_device_state_1_1_pending_markers.html":[9,0,76,7,4],
@@ -249,5 +248,6 @@ var NAVTREEINDEX179 =
 "struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_descriptors_command.html#acc87cf03b4cd50c85f52efe4f18db300":[8,0,89,21,11,3],
 "struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_descriptors_command.html#acc87cf03b4cd50c85f52efe4f18db300":[9,0,76,21,11,3],
 "struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_descriptors_command.html#acc9587566287ecd886c6fd72ed208880":[8,0,89,21,11,5],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_descriptors_command.html#acc9587566287ecd886c6fd72ed208880":[9,0,76,21,11,5]
+"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_descriptors_command.html#acc9587566287ecd886c6fd72ed208880":[9,0,76,21,11,5],
+"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_dispatch_command.html":[8,0,89,21,10]
 };

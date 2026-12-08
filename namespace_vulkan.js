@@ -191,7 +191,6 @@ var namespace_vulkan =
     [ "ResourceTableGetVkPoolIndex", "namespace_vulkan.html#aa45f232bc1903bf2b153759f799e4b6c", null ],
     [ "ResourceTableLayoutAllocTable", "namespace_vulkan.html#a40d3768f588d8973bab9140d33bdba6f", null ],
     [ "ResourceTableLayoutDeallocTable", "namespace_vulkan.html#afe3582cd47efe6eb85ecd5d274a13bb3", null ],
-    [ "ResourceTableLayoutGetFreeItemsCounter", "namespace_vulkan.html#aa4e1b67da566239d915862e2cd878848", null ],
     [ "ResourceTableLayoutGetVk", "namespace_vulkan.html#a196da1dcc2615daed9a3bf3fb0ad37fc", null ],
     [ "ResourceTableLayoutGetVkDescriptorPool", "namespace_vulkan.html#a618745042f8b98617efb28c6bd9a2505", null ],
     [ "SamplerAddressModeFromGPULang", "namespace_vulkan.html#a6d085857072e1926c9600ff11df331e6", null ],
