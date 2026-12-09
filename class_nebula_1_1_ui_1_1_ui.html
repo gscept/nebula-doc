@@ -125,6 +125,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a6c07795ef9b751673a64d3c4ce55f876" id="r_a6c07795ef9b751673a64d3c4ce55f876"><td class="memItemLeft">static <a class="el" href="class_nebula_1_1_ui_1_1_data_model.html">DataModel</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6c07795ef9b751673a64d3c4ce55f876">CreateDataModel</a> (string name)</td></tr>
 <tr class="memdesc:a6c07795ef9b751673a64d3c4ce55f876"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a data model, the name has to be unique.  <br /></td></tr>
 <tr class="memitem:a18bafa27b1548f9f86f7b58fbd4acd38" id="r_a18bafa27b1548f9f86f7b58fbd4acd38"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a18bafa27b1548f9f86f7b58fbd4acd38">SetDebuggerVisible</a> (bool visible)</td></tr>
+<tr class="memitem:a153dcc61521588cf321fe014f11fcb6b" id="r_a153dcc61521588cf321fe014f11fcb6b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a153dcc61521588cf321fe014f11fcb6b">SetImage</a> (string name, int width, int height, byte[] rgba)</td></tr>
+<tr class="memdesc:a153dcc61521588cf321fe014f11fcb6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the pixels of an image the game draws, which an element shows with src="image:name" (or decorator: image(image:name)).  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -239,6 +241,48 @@ Properties</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a153dcc61521588cf321fe014f11fcb6b" name="a153dcc61521588cf321fe014f11fcb6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a153dcc61521588cf321fe014f11fcb6b">&#9670;&#160;</a></span>SetImage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Ui.Ui.SetImage </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>height</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">byte[]</td>          <td class="paramname"><span class="paramname"><em>rgba</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the pixels of an image the game draws, which an element shows with src="image:name" (or decorator: image(image:name)). </p>
+<p>The pixels are RGBA8 rows from the top, with premultiplied alpha, width * height * 4 bytes. Setting it again with the same size updates the texture in place. </p>
 
 </div>
 </div>

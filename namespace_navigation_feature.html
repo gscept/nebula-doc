@@ -149,6 +149,8 @@ Classes</h2></td></tr>
 Typedefs</h2></td></tr>
 <tr class="memitem:a803cf115a0ed26b71c8ce1c0899d48d9" id="r_a803cf115a0ed26b71c8ce1c0899d48d9"><td class="memItemLeft">typedef uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a></td></tr>
 <tr class="memdesc:a803cf115a0ed26b71c8ce1c0899d48d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">an obstacle on a tile cache navmesh, 0 is none  <br /></td></tr>
+<tr class="memitem:a8339a801ce4bfb387b7d75c5df3f1fe5" id="r_a8339a801ce4bfb387b7d75c5df3f1fe5"><td class="memItemLeft">typedef uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a></td></tr>
+<tr class="memdesc:a8339a801ce4bfb387b7d75c5df3f1fe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">a door on a tile cache navmesh, 0 is none  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -274,6 +276,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:a4aeaf4bddd5329f219df096934ee70a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">cut a box out of the surface, turned by yRotation radians around the vertical axis. Returns 0 if the navmesh has no tile cache or no room for it  <br /></td></tr>
 <tr class="memitem:a27b14666cb9e9d7de4d2b0fd4b4bb6e1" id="r_a27b14666cb9e9d7de4d2b0fd4b4bb6e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a27b14666cb9e9d7de4d2b0fd4b4bb6e1">RemoveObstacle</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, <a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a> obstacle)</td></tr>
 <tr class="memdesc:a27b14666cb9e9d7de4d2b0fd4b4bb6e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">give the surface under an obstacle back. Returns false if there is no such obstacle or no room for the change this frame  <br /></td></tr>
+<tr class="memitem:a09f8ee609c94c2c1083251a87c07f63b" id="r_a09f8ee609c94c2c1083251a87c07f63b"><td class="memItemLeft"><a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a09f8ee609c94c2c1083251a87c07f63b">AddDoor</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;area, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;center, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, float yRotation, bool open)</td></tr>
+<tr class="memdesc:a09f8ee609c94c2c1083251a87c07f63b"><td class="mdescLeft">&#160;</td><td class="mdescRight">a door over the polygons of an area whose centre is in a box turned by yRotation radians around the vertical axis.  <br /></td></tr>
+<tr class="memitem:a357ea748009af656f1393ae5924e6e16" id="r_a357ea748009af656f1393ae5924e6e16"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a357ea748009af656f1393ae5924e6e16">SetDoorOpen</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, <a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a> door, bool open)</td></tr>
+<tr class="memdesc:a357ea748009af656f1393ae5924e6e16"><td class="mdescLeft">&#160;</td><td class="mdescRight">open or close a door, false if there is no such door  <br /></td></tr>
+<tr class="memitem:a0472c8a7aa86a091a115fb74cbb50482" id="r_a0472c8a7aa86a091a115fb74cbb50482"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0472c8a7aa86a091a115fb74cbb50482">RemoveDoor</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, <a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a> door)</td></tr>
+<tr class="memdesc:a0472c8a7aa86a091a115fb74cbb50482"><td class="mdescLeft">&#160;</td><td class="mdescRight">remove a door, its polygons are open again  <br /></td></tr>
 <tr class="memitem:ab1c2f614ccc175b95cdb6d4db6208624" id="r_ab1c2f614ccc175b95cdb6d4db6208624"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab1c2f614ccc175b95cdb6d4db6208624">ObstaclesUpToDate</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh)</td></tr>
 <tr class="memdesc:ab1c2f614ccc175b95cdb6d4db6208624"><td class="mdescLeft">&#160;</td><td class="mdescRight">true when the surface has every obstacle change, false while tiles wait to be rebuilt  <br /></td></tr>
 <tr class="memitem:ace71bce67626ca041995a6796980c35b" id="r_ace71bce67626ca041995a6796980c35b"><td class="memItemLeft">static <a class="el" href="struct_math_1_1point.html">Math::point</a>&#160;</td><td class="memItemRight"><a class="el" href="#ace71bce67626ca041995a6796980c35b">ToPoint</a> (const float *v)</td></tr>
@@ -306,6 +314,22 @@ Variables</h2></td></tr>
 <tr class="memitem:a7abce7977636b6103e75c4bdc4d39174" id="r_a7abce7977636b6103e75c4bdc4d39174"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a7abce7977636b6103e75c4bdc4d39174">MaxPathPoints</a> = 512</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="a8339a801ce4bfb387b7d75c5df3f1fe5" name="a8339a801ce4bfb387b7d75c5df3f1fe5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8339a801ce4bfb387b7d75c5df3f1fe5">&#9670;&#160;</a></span>DoorId</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef uint32_t <a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">NavigationFeature::DoorId</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>a door on a tile cache navmesh, 0 is none </p>
+
+</div>
+</div>
 <a id="a803cf115a0ed26b71c8ce1c0899d48d9" name="a803cf115a0ed26b71c8ce1c0899d48d9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a803cf115a0ed26b71c8ce1c0899d48d9">&#9670;&#160;</a></span>ObstacleId</h2>
 
@@ -647,6 +671,50 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>cut a vertical cylinder standing on base out of the surface. Returns 0 if the navmesh has no tile cache or no room for it </p>
+
+</div>
+</div>
+<a id="a09f8ee609c94c2c1083251a87c07f63b" name="a09f8ee609c94c2c1083251a87c07f63b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09f8ee609c94c2c1083251a87c07f63b">&#9670;&#160;</a></span>AddDoor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a> NavigationFeature::AddDoor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>area</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>yRotation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>a door over the polygons of an area whose centre is in a box turned by yRotation radians around the vertical axis. </p>
+<p>While it is closed they get the Disabled flag, which the default filter leaves out, without a tile rebuild. The area has to be baked in, so the door's polygons are apart. Returns 0 if the navmesh has no tile cache or there is no such area </p>
 
 </div>
 </div>
@@ -1619,6 +1687,29 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a0472c8a7aa86a091a115fb74cbb50482" name="a0472c8a7aa86a091a115fb74cbb50482"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0472c8a7aa86a091a115fb74cbb50482">&#9670;&#160;</a></span>RemoveDoor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature::RemoveDoor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a></td>          <td class="paramname"><span class="paramname"><em>door</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>remove a door, its polygons are open again </p>
+
+</div>
+</div>
 <a id="a27b14666cb9e9d7de4d2b0fd4b4bb6e1" name="a27b14666cb9e9d7de4d2b0fd4b4bb6e1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a27b14666cb9e9d7de4d2b0fd4b4bb6e1">&#9670;&#160;</a></span>RemoveObstacle()</h2>
 
@@ -1788,6 +1879,34 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>set the cost of an area by name, false if the area table has no such area </p>
+
+</div>
+</div>
+<a id="a357ea748009af656f1393ae5924e6e16" name="a357ea748009af656f1393ae5924e6e16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a357ea748009af656f1393ae5924e6e16">&#9670;&#160;</a></span>SetDoorOpen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature::SetDoorOpen </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a></td>          <td class="paramname"><span class="paramname"><em>navMesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a></td>          <td class="paramname"><span class="paramname"><em>door</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>open or close a door, false if there is no such door </p>
 
 </div>
 </div>

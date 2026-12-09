@@ -125,6 +125,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0df4fd0ba8c43ff02f5c27fc803d08e8" id="r_a0df4fd0ba8c43ff02f5c27fc803d08e8"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0df4fd0ba8c43ff02f5c27fc803d08e8">AddCylinderObstacle</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string agentKind, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> bottom, float radius, float height)</td></tr>
 <tr class="memitem:ada341566f8ea8aea016c667dd9a38e7b" id="r_ada341566f8ea8aea016c667dd9a38e7b"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#ada341566f8ea8aea016c667dd9a38e7b">FindPath</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string agentKind, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> start, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> end, [Out] float[] points, int maxPoints, out int status)</td></tr>
 <tr class="memitem:ab97a0b534beb0eccc59c188794caec55" id="r_ab97a0b534beb0eccc59c188794caec55"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ab97a0b534beb0eccc59c188794caec55">Raycast</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string agentKind, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> start, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> end, [Out] float[] hit)</td></tr>
+<tr class="memitem:a8810a904d14c0f3f77cf272fa7ab10d1" id="r_a8810a904d14c0f3f77cf272fa7ab10d1"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8810a904d14c0f3f77cf272fa7ab10d1">AddDoor</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string agentKind, [MarshalAs(UnmanagedType.LPUTF8Str)] string area, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> center, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> halfExtents, float yRotation, [MarshalAs(UnmanagedType.U1)] bool open)</td></tr>
+<tr class="memitem:a17185d364f649987417ca5a2b7839d06" id="r_a17185d364f649987417ca5a2b7839d06"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a17185d364f649987417ca5a2b7839d06">SetDoorOpen</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string agentKind, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> door, [MarshalAs(UnmanagedType.U1)] bool open)</td></tr>
+<tr class="memitem:a5e2665bde93aab882da5d56a100b0506" id="r_a5e2665bde93aab882da5d56a100b0506"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a5e2665bde93aab882da5d56a100b0506">RemoveDoor</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string agentKind, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> door)</td></tr>
 <tr class="memitem:a019f1afd560b8e7eb3ad852cc0d604fb" id="r_a019f1afd560b8e7eb3ad852cc0d604fb"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a019f1afd560b8e7eb3ad852cc0d604fb">RemoveObstacle</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string agentKind, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> obstacle)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
@@ -184,6 +187,47 @@ Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>height</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8810a904d14c0f3f77cf272fa7ab10d1" name="a8810a904d14c0f3f77cf272fa7ab10d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8810a904d14c0f3f77cf272fa7ab10d1">&#9670;&#160;</a></span>AddDoor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> NavigationFeature.Navigation.Native.AddDoor </td>
+          <td>(</td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.LPUTF8Str)] string</td>          <td class="paramname"><span class="paramname"><em>agentKind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.LPUTF8Str)] string</td>          <td class="paramname"><span class="paramname"><em>area</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>yRotation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.U1)] bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -296,6 +340,27 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a5e2665bde93aab882da5d56a100b0506" name="a5e2665bde93aab882da5d56a100b0506"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e2665bde93aab882da5d56a100b0506">&#9670;&#160;</a></span>RemoveDoor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature.Navigation.Native.RemoveDoor </td>
+          <td>(</td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.LPUTF8Str)] string</td>          <td class="paramname"><span class="paramname"><em>agentKind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>door</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a019f1afd560b8e7eb3ad852cc0d604fb" name="a019f1afd560b8e7eb3ad852cc0d604fb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a019f1afd560b8e7eb3ad852cc0d604fb">&#9670;&#160;</a></span>RemoveObstacle()</h2>
 
@@ -311,6 +376,32 @@ Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>obstacle</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a17185d364f649987417ca5a2b7839d06" name="a17185d364f649987417ca5a2b7839d06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17185d364f649987417ca5a2b7839d06">&#9670;&#160;</a></span>SetDoorOpen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature.Navigation.Native.SetDoorOpen </td>
+          <td>(</td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.LPUTF8Str)] string</td>          <td class="paramname"><span class="paramname"><em>agentKind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>door</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.U1)] bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

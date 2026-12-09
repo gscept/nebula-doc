@@ -142,6 +142,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a3296e93229cbbfec37936767ba596163"><td class="mdescLeft">&#160;</td><td class="mdescRight">Load a soundfile into memory.  <br /></td></tr>
 <tr class="memitem:a1ffb68e5566ff4df30a55220d78440f9" id="r_a1ffb68e5566ff4df30a55220d78440f9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1ffb68e5566ff4df30a55220d78440f9">UnloadClip</a> (<a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> const id)</td></tr>
 <tr class="memdesc:a1ffb68e5566ff4df30a55220d78440f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unload a soundfile.  <br /></td></tr>
+<tr class="memitem:a1a3026b80d60765cde3164a3cc0767bd" id="r_a1a3026b80d60765cde3164a3cc0767bd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1a3026b80d60765cde3164a3cc0767bd">FreeClip</a> (<a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> const id)</td></tr>
+<tr class="memdesc:a1a3026b80d60765cde3164a3cc0767bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">free a clip whose last user went  <br /></td></tr>
 <tr class="memitem:a6be400a573d175e1a0fbdbbce580f3cf" id="r_a6be400a573d175e1a0fbdbbce580f3cf"><td class="memItemLeft"><a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6be400a573d175e1a0fbdbbce580f3cf">Play</a> (<a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> clip, float volume, float pan, bool loop=false, float clock=0.0f)</td></tr>
 <tr class="memdesc:a6be400a573d175e1a0fbdbbce580f3cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Play non-spatial audio clip. Returns the playing clip instance.  <br /></td></tr>
 <tr class="memitem:a0690c0114c972615cae615b6208f4b13" id="r_a0690c0114c972615cae615b6208f4b13"><td class="memItemLeft"><a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0690c0114c972615cae615b6208f4b13">PlaySpatial</a> (<a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> clip, float volume, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> const &amp;position, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> const &amp;velocity, float minDistance, float maxDistance, bool loop=false, float clock=0.0f)</td></tr>
@@ -152,6 +154,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a208c9757017560ae7fbba4affe3a85ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stop all instances of a clip.  <br /></td></tr>
 <tr class="memitem:a7002e195d2fb49a43601740e1e97f159" id="r_a7002e195d2fb49a43601740e1e97f159"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7002e195d2fb49a43601740e1e97f159">IsValid</a> (<a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a> id)</td></tr>
 <tr class="memdesc:a7002e195d2fb49a43601740e1e97f159"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if an instance is valid.  <br /></td></tr>
+<tr class="memitem:a4bb2654761f83fce69c3537fef8e7327" id="r_a4bb2654761f83fce69c3537fef8e7327"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4bb2654761f83fce69c3537fef8e7327">SetVolume</a> (<a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a> id, float volume)</td></tr>
+<tr class="memdesc:a4bb2654761f83fce69c3537fef8e7327"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the volume of a playing instance.  <br /></td></tr>
+<tr class="memitem:aae3c69744808721999cef22cb6036a12" id="r_aae3c69744808721999cef22cb6036a12"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aae3c69744808721999cef22cb6036a12">SetAttenuation</a> (<a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a> id, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> model, float rolloff)</td></tr>
+<tr class="memdesc:aae3c69744808721999cef22cb6036a12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set how a playing spatial instance fades with distance between its min and max distance (the AttenuationModel values: 0 none, 1 inverse, 2 linear, 3 exponential).  <br /></td></tr>
+<tr class="memitem:a2fff8515ba197a60c894343af37f3ba0" id="r_a2fff8515ba197a60c894343af37f3ba0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2fff8515ba197a60c894343af37f3ba0">SetGlobalVolume</a> (float volume)</td></tr>
+<tr class="memdesc:a2fff8515ba197a60c894343af37f3ba0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the volume everything is mixed at.  <br /></td></tr>
 <tr class="memitem:ab91ae84ea264109f5491b8be2a9cc9f8" id="r_ab91ae84ea264109f5491b8be2a9cc9f8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab91ae84ea264109f5491b8be2a9cc9f8">UpdatePosition</a> (<a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a> id, <a class="el" href="struct_math_1_1point.html">Math::point</a> const &amp;pos)</td></tr>
 <tr class="memdesc:ab91ae84ea264109f5491b8be2a9cc9f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the spatial position of a sound instance in world space.  <br /></td></tr>
 <tr class="memitem:a4f40a30a7c0b228bd2f0acae7fd587a3" id="r_a4f40a30a7c0b228bd2f0acae7fd587a3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4f40a30a7c0b228bd2f0acae7fd587a3">UpdateVelocity</a> (<a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a> id, <a class="el" href="struct_math_1_1vector.html">Math::vector</a> const &amp;vel)</td></tr>
@@ -238,8 +246,8 @@ Private Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a224520a0ee63ec0eb961e71da1c28492" id="r_a224520a0ee63ec0eb961e71da1c28492"><td class="memItemLeft"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a>, <a class="el" href="struct_math_1_1point.html">Math::point</a>, <a class="el" href="struct_math_1_1vector.html">Math::vector</a>, float, float, float, float, bool, float &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a224520a0ee63ec0eb961e71da1c28492">emitterAllocator</a></td></tr>
-<tr class="memitem:a2fae82550c0165f18c237779be67f6aa" id="r_a2fae82550c0165f18c237779be67f6aa"><td class="memItemLeft"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; SoLoud::Wav, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2fae82550c0165f18c237779be67f6aa">wavs</a></td></tr>
-<tr class="memdesc:a2fae82550c0165f18c237779be67f6aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Contains all wavs that are currently loaded.  <br /></td></tr>
+<tr class="memitem:a97a40aa45487a7493b4922353030ce54" id="r_a97a40aa45487a7493b4922353030ce54"><td class="memItemLeft"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; SoLoud::Wav *, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a97a40aa45487a7493b4922353030ce54">wavs</a></td></tr>
+<tr class="memdesc:a97a40aa45487a7493b4922353030ce54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Contains all wavs that are currently loaded.  <br /></td></tr>
 <tr class="memitem:a5a0275e5dc0b00890a6d682aed047d16" id="r_a5a0275e5dc0b00890a6d682aed047d16"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a>, <a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5a0275e5dc0b00890a6d682aed047d16">clipMap</a></td></tr>
 <tr class="memdesc:a5a0275e5dc0b00890a6d682aed047d16"><td class="mdescLeft">&#160;</td><td class="mdescRight">resource -&gt; clipid table  <br /></td></tr>
 <tr class="memitem:a78776092a5f3bb984ffc35323123cc02" id="r_a78776092a5f3bb984ffc35323123cc02"><td class="memItemLeft">struct <a class="el" href="struct_audio_1_1_audio_device_1_1_listener.html">Audio::AudioDevice::Listener</a>&#160;</td><td class="memItemRight"><a class="el" href="#a78776092a5f3bb984ffc35323123cc02">listener</a></td></tr>
@@ -456,6 +464,26 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a1a3026b80d60765cde3164a3cc0767bd" name="a1a3026b80d60765cde3164a3cc0767bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a3026b80d60765cde3164a3cc0767bd">&#9670;&#160;</a></span>FreeClip()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Audio::AudioDevice::FreeClip </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> const</td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>free a clip whose last user went </p>
+<p>A clip nothing uses anymore: stopped, freed, and forgotten by name. </p>
+
+</div>
+</div>
 <a id="a7002e195d2fb49a43601740e1e97f159" name="a7002e195d2fb49a43601740e1e97f159"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7002e195d2fb49a43601740e1e97f159">&#9670;&#160;</a></span>IsValid()</h2>
 
@@ -665,6 +693,34 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="aae3c69744808721999cef22cb6036a12" name="aae3c69744808721999cef22cb6036a12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae3c69744808721999cef22cb6036a12">&#9670;&#160;</a></span>SetAttenuation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Audio::AudioDevice::SetAttenuation </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>model</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>rolloff</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set how a playing spatial instance fades with distance between its min and max distance (the AttenuationModel values: 0 none, 1 inverse, 2 linear, 3 exponential). </p>
+
+</div>
+</div>
 <a id="a1b92314e2e116da482b19463ab7f99a8" name="a1b92314e2e116da482b19463ab7f99a8"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1b92314e2e116da482b19463ab7f99a8">&#9670;&#160;</a></span>SetClock()</h2>
 
@@ -685,6 +741,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Set min delay between subsequent instances of an emitted sound (value of 0 disables). </p>
+
+</div>
+</div>
+<a id="a2fff8515ba197a60c894343af37f3ba0" name="a2fff8515ba197a60c894343af37f3ba0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fff8515ba197a60c894343af37f3ba0">&#9670;&#160;</a></span>SetGlobalVolume()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Audio::AudioDevice::SetGlobalVolume </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>volume</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set the volume everything is mixed at. </p>
 
 </div>
 </div>
@@ -883,6 +958,29 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a4bb2654761f83fce69c3537fef8e7327" name="a4bb2654761f83fce69c3537fef8e7327"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bb2654761f83fce69c3537fef8e7327">&#9670;&#160;</a></span>SetVolume()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Audio::AudioDevice::SetVolume </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>volume</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set the volume of a playing instance. </p>
+
+</div>
+</div>
 <a id="a208c9757017560ae7fbba4affe3a85ab" name="a208c9757017560ae7fbba4affe3a85ab"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a208c9757017560ae7fbba4affe3a85ab">&#9670;&#160;</a></span>Stop()</h2>
 
@@ -1055,8 +1153,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a2fae82550c0165f18c237779be67f6aa" name="a2fae82550c0165f18c237779be67f6aa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2fae82550c0165f18c237779be67f6aa">&#9670;&#160;</a></span>wavs</h2>
+<a id="a97a40aa45487a7493b4922353030ce54" name="a97a40aa45487a7493b4922353030ce54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97a40aa45487a7493b4922353030ce54">&#9670;&#160;</a></span>wavs</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1065,7 +1163,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt;SoLoud::Wav, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&gt; Audio::AudioDevice::wavs</td>
+          <td class="memname"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt;SoLoud::Wav*, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&gt; Audio::AudioDevice::wavs</td>
         </tr>
       </table>
   </td>

@@ -23,6 +23,7 @@ var namespace_scripting_1_1_api =
     [ "EntityHasComponent", "namespace_scripting_1_1_api.html#aae0f3c8de7d05b5101b2015a12b302b7", null ],
     [ "EntityHasInstance", "namespace_scripting_1_1_api.html#a232bb181c95d762263ebbf235cd74dd4", null ],
     [ "EntityIsValid", "namespace_scripting_1_1_api.html#ae7e7e7607dfa8de2332c799fc80068c8", null ],
+    [ "EntityRemoveComponent", "namespace_scripting_1_1_api.html#ac32d89f7fbf4e25176923c3c53568962", null ],
     [ "EntitySetOrientation", "namespace_scripting_1_1_api.html#aabfe747e2cc935a21197cc3a7521573c", null ],
     [ "EntitySetPosition", "namespace_scripting_1_1_api.html#a98328546fabfaa267ecedcee66068bab", null ],
     [ "EntitySetScale", "namespace_scripting_1_1_api.html#ac807d7cecf85d65e6e80556b495740ce", null ],

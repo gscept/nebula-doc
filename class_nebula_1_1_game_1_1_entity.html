@@ -121,6 +121,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_nebula_1
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aac8118c95f3e58ec4b7145ac72114ae6" id="r_aac8118c95f3e58ec4b7145ac72114ae6"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aac8118c95f3e58ec4b7145ac72114ae6">HasComponent&lt; T &gt;</a> ()</td></tr>
 <tr class="memdesc:aac8118c95f3e58ec4b7145ac72114ae6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if entity has some unmanaged component.  <br /></td></tr>
+<tr class="memitem:af9d19cbfeb8e535041571872cdeef27a" id="r_af9d19cbfeb8e535041571872cdeef27a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af9d19cbfeb8e535041571872cdeef27a">HasComponent</a> (string componentName)</td></tr>
+<tr class="memdesc:af9d19cbfeb8e535041571872cdeef27a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if entity has a native component by its name, for components without a C# type.  <br /></td></tr>
+<tr class="memitem:a45ba4a840f7ecdcfb9a261c42f39a380" id="r_a45ba4a840f7ecdcfb9a261c42f39a380"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a45ba4a840f7ecdcfb9a261c42f39a380">RemoveComponent&lt; T &gt;</a> ()</td></tr>
+<tr class="memdesc:a45ba4a840f7ecdcfb9a261c42f39a380"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove a native component; it goes at the end of the frame.  <br /></td></tr>
+<tr class="memitem:a749041073e518970afc2c37fbb851652" id="r_a749041073e518970afc2c37fbb851652"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a749041073e518970afc2c37fbb851652">RemoveComponent</a> (string componentName)</td></tr>
+<tr class="memdesc:a749041073e518970afc2c37fbb851652"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove a native component by its name, for components without a C# type; it goes at the end of the frame.  <br /></td></tr>
 <tr class="memitem:ab23936b184342c5fca7b81cd2901397d" id="r_ab23936b184342c5fca7b81cd2901397d"><td class="memItemLeft">unsafe void&#160;</td><td class="memItemRight"><a class="el" href="#ab23936b184342c5fca7b81cd2901397d">SetComponent&lt; T &gt;</a> (in T component)</td></tr>
 <tr class="memdesc:ab23936b184342c5fca7b81cd2901397d"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> the value of a native, unmanaged component.  <br /></td></tr>
 <tr class="memitem:a520ea8f183e98218415f0259f07139a7" id="r_a520ea8f183e98218415f0259f07139a7"><td class="memItemLeft">unsafe T&#160;</td><td class="memItemRight"><a class="el" href="#a520ea8f183e98218415f0259f07139a7">GetComponent&lt; T &gt;</a> ()</td></tr>
@@ -568,6 +574,33 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="af9d19cbfeb8e535041571872cdeef27a" name="af9d19cbfeb8e535041571872cdeef27a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9d19cbfeb8e535041571872cdeef27a">&#9670;&#160;</a></span>HasComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.Entity.HasComponent </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>componentName</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Check if entity has a native component by its name, for components without a C# type. </p>
+
+</div>
+</div>
 <a id="aac8118c95f3e58ec4b7145ac72114ae6" name="aac8118c95f3e58ec4b7145ac72114ae6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aac8118c95f3e58ec4b7145ac72114ae6">&#9670;&#160;</a></span>HasComponent&lt; T &gt;()</h2>
 
@@ -578,7 +611,7 @@ Private Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool Nebula.Game.Entity.HasComponent&lt; T &gt; </td>
+          <td class="memname">bool <a class="el" href="#af9d19cbfeb8e535041571872cdeef27a">Nebula.Game.Entity.HasComponent</a>&lt; T &gt; </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -666,6 +699,69 @@ Private Attributes</h2></td></tr>
 <dl><dt><b>Type Constraints</b></dt><dd>
 <table border="0" cellspacing="2" cellpadding="0">
 <tr><td valign="top"><em>T</em></td><td>&#160;:</td><td valign="top"><em><a class="el" href="interface_nebula_1_1_game_1_1_msg.html">Msg</a></em></td><td>&#160;</td></tr>
+</table>
+</dd>
+</dl>
+</div>
+
+</div>
+</div>
+<a id="a749041073e518970afc2c37fbb851652" name="a749041073e518970afc2c37fbb851652"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a749041073e518970afc2c37fbb851652">&#9670;&#160;</a></span>RemoveComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Game.Entity.RemoveComponent </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>componentName</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove a native component by its name, for components without a C# type; it goes at the end of the frame. </p>
+
+</div>
+</div>
+<a id="a45ba4a840f7ecdcfb9a261c42f39a380" name="a45ba4a840f7ecdcfb9a261c42f39a380"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45ba4a840f7ecdcfb9a261c42f39a380">&#9670;&#160;</a></span>RemoveComponent&lt; T &gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="#a749041073e518970afc2c37fbb851652">Nebula.Game.Entity.RemoveComponent</a>&lt; T &gt; </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Remove a native component; it goes at the end of the frame. </p>
+<div class="typeconstraint">
+<dl><dt><b>Type Constraints</b></dt><dd>
+<table border="0" cellspacing="2" cellpadding="0">
+<tr><td valign="top"><em>T</em></td><td>&#160;:</td><td valign="top"><em>struct</em></td><td>&#160;</td></tr>
+<tr><td valign="top"><em>T</em></td><td>&#160;:</td><td valign="top"><em><a class="el" href="interface_nebula_1_1_game_1_1_native_component.html">NativeComponent</a></em></td><td>&#160;</td></tr>
 </table>
 </dd>
 </dl>

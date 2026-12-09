@@ -16,6 +16,7 @@ var class_nebula_1_1_game_1_1_nebula_api_v1 =
     [ "HasWorld", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a69f30b616028494363d11c0cf0af8c85", null ],
     [ "IsSimulating", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a85abc2918b082a0b551e30d3630d9c95", null ],
     [ "IsValid", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a312908939aafd1c6b6b64b70b0b068c0", null ],
+    [ "RemoveComponent", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a0286ba4f4054ae6aaa0f2cf8d226a526", null ],
     [ "SetComponentData", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a947b8c0078d2218bd3ad0481bf6e0c64", null ],
     [ "SetGlobalTimeFactor", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a002b586771c557e0e1b5a34ddd70afb7", null ],
     [ "SetOrientation", "class_nebula_1_1_game_1_1_nebula_api_v1.html#ae36daad47962cfeea576f76cad6e2488", null ],

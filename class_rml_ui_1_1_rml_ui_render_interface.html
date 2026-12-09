@@ -127,6 +127,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_rml_ui_1
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:Geometry" id="r_Geometry"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_rml_ui_1_1_rml_ui_render_interface_1_1_geometry.html">Geometry</a></td></tr>
+<tr class="memitem:Image" id="r_Image"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_rml_ui_1_1_rml_ui_render_interface_1_1_image.html">Image</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">an image the application draws (SetImage), it can change size and contents at any time  <a href="struct_rml_ui_1_1_rml_ui_render_interface_1_1_image.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Texture" id="r_Texture"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_rml_ui_1_1_rml_ui_render_interface_1_1_texture.html">Texture</a></td></tr>
 <tr class="memitem:RenderTarget" id="r_RenderTarget"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_rml_ui_1_1_rml_ui_render_interface_1_1_render_target.html">RenderTarget</a></td></tr>
 <tr class="memitem:FrameBuffers" id="r_FrameBuffers"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_rml_ui_1_1_rml_ui_render_interface_1_1_frame_buffers.html">FrameBuffers</a></td></tr>
@@ -179,6 +181,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a88972fe493f3943c339c2d73e523f55c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Linear, radial and conic gradients (repeating or not).  <br /></td></tr>
 <tr class="memitem:a1b8bff975ac7d129be66d8ad57c1d8c3" id="r_a1b8bff975ac7d129be66d8ad57c1d8c3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1b8bff975ac7d129be66d8ad57c1d8c3">RenderShader</a> (Rml::CompiledShaderHandle shader, Rml::CompiledGeometryHandle geometry, Rml::Vector2f translation, Rml::TextureHandle texture) override</td></tr>
 <tr class="memitem:a4518e7bd407c11c1dbf773fddcb05803" id="r_a4518e7bd407c11c1dbf773fddcb05803"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4518e7bd407c11c1dbf773fddcb05803">ReleaseShader</a> (Rml::CompiledShaderHandle shader) override</td></tr>
+<tr class="memitem:a9b5996b79d5fae7064b89506fa50ffe5" id="r_a9b5996b79d5fae7064b89506fa50ffe5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9b5996b79d5fae7064b89506fa50ffe5">SetImage</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;name, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> width, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> height, const void *premultipliedRGBA)</td></tr>
+<tr class="memdesc:a9b5996b79d5fae7064b89506fa50ffe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the pixels of an image the application draws, shown by sources of the form image:name  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-types" class="groupheader"><a id="pri-types" name="pri-types"></a>
 Private Types</h2></td></tr>
@@ -249,6 +253,8 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a57ae30312305c42100501bd622c2d0d6" id="r_a57ae30312305c42100501bd622c2d0d6"><td class="memItemLeft">CoreGraphics::ShaderProgramId&#160;</td><td class="memItemRight"><a class="el" href="#a57ae30312305c42100501bd622c2d0d6">programs</a> [<a class="el" href="#a31f6c5b9488148900a582bba0e0451f5aa16479519a92ceb9ed073c0e53fa228a">Program_NumPrograms</a>]</td></tr>
 <tr class="memitem:a948a1f7ff27095132d525b88b31a08bb" id="r_a948a1f7ff27095132d525b88b31a08bb"><td class="memItemLeft">CoreGraphics::ShaderProgramId&#160;</td><td class="memItemRight"><a class="el" href="#a948a1f7ff27095132d525b88b31a08bb">presentProgram</a></td></tr>
 <tr class="memitem:a623ab2322bcc77eb5575b32026e9784f" id="r_a623ab2322bcc77eb5575b32026e9784f"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_pipeline_id.html">CoreGraphics::PipelineId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a623ab2322bcc77eb5575b32026e9784f">presentPipeline</a></td></tr>
+<tr class="memitem:ab161f7dec2560afeff672ad2ae4f01f2" id="r_ab161f7dec2560afeff672ad2ae4f01f2"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a>, <a class="el" href="struct_rml_ui_1_1_rml_ui_render_interface_1_1_image.html">Image</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab161f7dec2560afeff672ad2ae4f01f2">images</a></td></tr>
+<tr class="memdesc:ab161f7dec2560afeff672ad2ae4f01f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">the application images by name, they live until Discard  <br /></td></tr>
 <tr class="memitem:a8bdd573f38fb72e6a48279400f427312" id="r_a8bdd573f38fb72e6a48279400f427312"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_vertex_layout_id.html">CoreGraphics::VertexLayoutId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8bdd573f38fb72e6a48279400f427312">vertexLayout</a></td></tr>
 <tr class="memitem:a422dfa1d7fae338614ab8143c2d778a8" id="r_a422dfa1d7fae338614ab8143c2d778a8"><td class="memItemLeft"><a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_rml_ui_1_1_rml_ui_render_interface_1_1_frame_buffers.html">FrameBuffers</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a422dfa1d7fae338614ab8143c2d778a8">frames</a></td></tr>
 <tr class="memitem:ab710edba13c962cbd0f5992d1113dbdc" id="r_ab710edba13c962cbd0f5992d1113dbdc"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab710edba13c962cbd0f5992d1113dbdc">width</a></td></tr>
@@ -1518,6 +1524,41 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a9b5996b79d5fae7064b89506fa50ffe5" name="a9b5996b79d5fae7064b89506fa50ffe5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b5996b79d5fae7064b89506fa50ffe5">&#9670;&#160;</a></span>SetImage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RmlUi::RmlUiRenderInterface::SetImage </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>height</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>premultipliedRGBA</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>set the pixels of an image the application draws, shown by sources of the form image:name </p>
+<p>The pixels are premultiplied RGBA8, like GenerateTexture's.</p>
+<p>A new size makes a new texture, otherwise the texture is updated in place on the setup command buffer, which runs before this frame's UI is drawn. </p>
+
+</div>
+</div>
 <a id="a16c1c475b1e07862a0d7e529e375ccb5" name="a16c1c475b1e07862a0d7e529e375ccb5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a16c1c475b1e07862a0d7e529e375ccb5">&#9670;&#160;</a></span>SetScissorRegion()</h2>
 
@@ -1843,6 +1884,30 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab161f7dec2560afeff672ad2ae4f01f2" name="ab161f7dec2560afeff672ad2ae4f01f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab161f7dec2560afeff672ad2ae4f01f2">&#9670;&#160;</a></span>images</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt;<a class="el" href="class_util_1_1_string.html">Util::String</a>, <a class="el" href="struct_rml_ui_1_1_rml_ui_render_interface_1_1_image.html">Image</a>*&gt; RmlUi::RmlUiRenderInterface::images</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the application images by name, they live until Discard </p>
 
 </div>
 </div>

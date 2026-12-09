@@ -16,5 +16,6 @@ var class_rml_ui_1_1_rml_ui_context =
     [ "Present", "class_rml_ui_1_1_rml_ui_context.html#af9e47b2a8b0a65d4dee79167893a6673", null ],
     [ "ProcessInput", "class_rml_ui_1_1_rml_ui_context.html#af5e867ab8eb7b0d5efc98e8628c3576e", null ],
     [ "Render", "class_rml_ui_1_1_rml_ui_context.html#ab0332e11d5da266432a63cfd07c5ef89", null ],
-    [ "SetDebuggerVisible", "class_rml_ui_1_1_rml_ui_context.html#a57b657b3871e16716412ed70c88f454a", null ]
+    [ "SetDebuggerVisible", "class_rml_ui_1_1_rml_ui_context.html#a57b657b3871e16716412ed70c88f454a", null ],
+    [ "SetImage", "class_rml_ui_1_1_rml_ui_context.html#a455b98289f0b5bd48749543f1897b562", null ]
 ];

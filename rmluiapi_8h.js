@@ -31,5 +31,6 @@ var rmluiapi_8h =
     [ "RmlUi::Api::RmlUiLoadFontFace", "namespace_rml_ui_1_1_api.html#a110582cab45217ccfdf8c2d68bb33dd8", null ],
     [ "RmlUi::Api::RmlUiRemoveDataModel", "namespace_rml_ui_1_1_api.html#a53fb46bfb8f40a1526d6cab57d23cb57", null ],
     [ "RmlUi::Api::RmlUiRemoveEventListener", "namespace_rml_ui_1_1_api.html#aec1bd558f645c09852fd3abd17c85a34", null ],
-    [ "RmlUi::Api::RmlUiSetDebuggerVisible", "namespace_rml_ui_1_1_api.html#abc048c3f05f5f6a89dc0d47fb9bc62bf", null ]
+    [ "RmlUi::Api::RmlUiSetDebuggerVisible", "namespace_rml_ui_1_1_api.html#abc048c3f05f5f6a89dc0d47fb9bc62bf", null ],
+    [ "RmlUi::Api::RmlUiSetImage", "namespace_rml_ui_1_1_api.html#af9c5ab4815f8dd5fdbeac4d80c7161b0", null ]
 ];

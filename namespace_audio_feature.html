@@ -113,9 +113,20 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_audi
   <div class="headertitle"><div class="title">AudioFeature Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p><a class="el" href="namespace_audio_feature_1_1_script_api.html">AudioFeature::ScriptApi</a>. </p>
+<p>The script facing side of the audio device: loading clips, playing them flat (music, UI) or at a point in the world, and the listener. Clips are wav, ogg, mp3 or flac files, loaded by path (assigns like proj: resolve). A clip and a playing instance cross the boundary as their 32 bit ids; an instance that has finished is simply not playing anymore, calls on it do nothing.</p>
+<p>Compiled as an object library the app puts into its executable, like the graphics feature's script api.</p>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Namespaces</h2></td></tr>
+<tr class="memitem:ScriptApi" id="r_ScriptApi"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_audio_feature_1_1_script_api.html">ScriptApi</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:Audio" id="r_Audio"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_audio_feature_1_1_audio.html">Audio</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The audio device: clips (wav, ogg, mp3, flac, by path; assigns like proj: resolve), played flat or at a point in the world, and the listener.  <a href="class_audio_feature_1_1_audio.html#details">More...</a><br /></td></tr>
 <tr class="memitem:AudioFeatureUnit" id="r_AudioFeatureUnit"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_audio_feature_1_1_audio_feature_unit.html">AudioFeatureUnit</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets up and interfaces with the audio subsystem.  <a href="class_audio_feature_1_1_audio_feature_unit.html#details">More...</a><br /></td></tr>
 <tr class="memitem:AudioManager" id="r_AudioManager"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_audio_feature_1_1_audio_manager.html">AudioManager</a></td></tr>

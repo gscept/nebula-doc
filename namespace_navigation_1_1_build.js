@@ -24,7 +24,8 @@ var namespace_navigation_1_1_build =
       [ "Failed", "namespace_navigation_1_1_build.html#ad3c568a4613311ed2bf766b169a2a59bad7c8c85bf79bbe1b7188497c32c3b0ca", null ]
     ] ],
     [ "PolyFlags", "namespace_navigation_1_1_build.html#a63b077a2b9e25b5494330620d436c313", [
-      [ "PolyFlag_Walk", "namespace_navigation_1_1_build.html#a63b077a2b9e25b5494330620d436c313aff9c9e667d9b204add635ed8beafa01f", null ]
+      [ "PolyFlag_Walk", "namespace_navigation_1_1_build.html#a63b077a2b9e25b5494330620d436c313aff9c9e667d9b204add635ed8beafa01f", null ],
+      [ "PolyFlag_Disabled", "namespace_navigation_1_1_build.html#a63b077a2b9e25b5494330620d436c313a48d7d9e85cb27be9ff31211cc395fcb1", null ]
     ] ],
     [ "TileResult", "namespace_navigation_1_1_build.html#ac215107cb7fb06e090eecc9f48e233a1", [
       [ "Built", "namespace_navigation_1_1_build.html#ac215107cb7fb06e090eecc9f48e233a1a2d9f7fa495972ca9d3c905d6546a2a2b", null ],

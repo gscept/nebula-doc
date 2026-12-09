@@ -5,6 +5,7 @@ var namespace_multiplayer =
     [ "ClientConnection", "class_multiplayer_1_1_client_connection.html", "class_multiplayer_1_1_client_connection" ],
     [ "ClientProcessorContext", "struct_multiplayer_1_1_client_processor_context.html", "struct_multiplayer_1_1_client_processor_context" ],
     [ "MultiplayerFeatureUnit", "class_multiplayer_1_1_multiplayer_feature_unit.html", "class_multiplayer_1_1_multiplayer_feature_unit" ],
+    [ "Net", "class_multiplayer_1_1_net.html", "class_multiplayer_1_1_net" ],
     [ "ServerProcessorContext", "struct_multiplayer_1_1_server_processor_context.html", "struct_multiplayer_1_1_server_processor_context" ],
     [ "StandardMultiplayerClient", "class_multiplayer_1_1_standard_multiplayer_client.html", "class_multiplayer_1_1_standard_multiplayer_client" ],
     [ "StandardMultiplayerServer", "class_multiplayer_1_1_standard_multiplayer_server.html", "class_multiplayer_1_1_standard_multiplayer_server" ],
@@ -28,6 +29,17 @@ var namespace_multiplayer =
       [ "TryingToConnect", "namespace_multiplayer.html#a5633532d8cd8f85929332c1f82fe679aa3e9aa29a6d731687493b8b3cbe8bbc61", null ],
       [ "Connected", "namespace_multiplayer.html#a5633532d8cd8f85929332c1f82fe679aa2ec0d16e4ca169baedb9b2d50ec5c6d7", null ]
     ] ],
+    [ "NetEvent", "namespace_multiplayer.html#a707c7fd66064da55f65af07ffc0d5b31", [
+      [ "None", "namespace_multiplayer.html#a707c7fd66064da55f65af07ffc0d5b31a6adf97f83acf6453d4a6a4b1070f3754", null ],
+      [ "Connected", "namespace_multiplayer.html#a707c7fd66064da55f65af07ffc0d5b31a2ec0d16e4ca169baedb9b2d50ec5c6d7", null ],
+      [ "Disconnected", "namespace_multiplayer.html#a707c7fd66064da55f65af07ffc0d5b31aef70e46fd3bbc21e3e1f0b6815e750c0", null ]
+    ] ],
+    [ "NetState", "namespace_multiplayer.html#ada4cf11e525f0e11e0b3600e6ade1df4", [
+      [ "Off", "namespace_multiplayer.html#ada4cf11e525f0e11e0b3600e6ade1df4ad15305d7a4e34e02489c74a5ef542f36", null ],
+      [ "Hosting", "namespace_multiplayer.html#ada4cf11e525f0e11e0b3600e6ade1df4a5bb187d3181fc4b64ea0bb2ac9149722", null ],
+      [ "Connecting", "namespace_multiplayer.html#ada4cf11e525f0e11e0b3600e6ade1df4ae321c53b354930ba96f0243e652df458", null ],
+      [ "Connected", "namespace_multiplayer.html#ada4cf11e525f0e11e0b3600e6ade1df4a2ec0d16e4ca169baedb9b2d50ec5c6d7", null ]
+    ] ],
     [ "__ImplementClass", "namespace_multiplayer.html#a21e8bf31e008ea352a46e52feff0b765", null ],
     [ "__ImplementSingleton", "namespace_multiplayer.html#a45dd6e0a4cec2b2c77b40a2047b9d194", null ],
     [ "DebugOutput", "namespace_multiplayer.html#acd38c91a4450e8435608e372f841aa2d", null ],
@@ -42,7 +54,7 @@ var namespace_multiplayer =
     [ "ShutdownSteamDatagramConnectionSockets", "namespace_multiplayer.html#a720489833c6b5c33c2adc0fefbad4cf1", null ],
     [ "SteamNetConnectionStatusChangedCallback", "namespace_multiplayer.html#a9dc2aeae9a8b56d2c30bd53c19500c5f", null ],
     [ "SvSteamNetConnectionStatusChangedCallback", "namespace_multiplayer.html#afb91a4ca246586cc6c35658269b7243c", null ],
-    [ "SyncPositions", "namespace_multiplayer.html#a04baa78c288c5e563b880d4bbfcb6d8b", null ],
+    [ "SyncPositions", "namespace_multiplayer.html#a2c3811df64a01aa119562b5a388a7b2a", null ],
     [ "UnpackEntity", "namespace_multiplayer.html#afe081f8cffff2913978b4d98d8a67c95", null ],
     [ "callbackInstance", "namespace_multiplayer.html#a732a452e61eb513e34e9fee71230a02a", null ],
     [ "callbackServerInstance", "namespace_multiplayer.html#ae21a6319622c6b8042117f49f69c242d", null ],

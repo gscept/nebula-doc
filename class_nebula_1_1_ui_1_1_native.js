@@ -33,6 +33,7 @@ var class_nebula_1_1_ui_1_1_native =
     [ "RemoveDataModel", "class_nebula_1_1_ui_1_1_native.html#aa25dea34d0f56f85b0c7b50655441177", null ],
     [ "RemoveEventListener", "class_nebula_1_1_ui_1_1_native.html#a8239c4e732e5caf2572a372881d77d9a", null ],
     [ "SetDebuggerVisible", "class_nebula_1_1_ui_1_1_native.html#a60690f7c870a0a8d7d0b1839c50d9843", null ],
+    [ "SetImage", "class_nebula_1_1_ui_1_1_native.html#ac5bae4c73873527f82ac3b5ce429d85c", null ],
     [ "StringReader", "class_nebula_1_1_ui_1_1_native.html#a896e49ae573b4c804f2351c86a72e667", null ],
     [ "EventCallback", "class_nebula_1_1_ui_1_1_native.html#a1372ca17681e5d6a27ec958c171e048c", null ],
     [ "ReleaseCallback", "class_nebula_1_1_ui_1_1_native.html#a1f00a72a1acb16bcbfbfb26b2ecfee42", null ]

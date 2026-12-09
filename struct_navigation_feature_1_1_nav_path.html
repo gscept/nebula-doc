@@ -127,6 +127,8 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a61416c4b0bd667bcf3e94344320d13f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">the length of the path  <br /></td></tr>
 <tr class="memitem:ad6777d7df98ded760e3194fe2610c5fa" id="r_ad6777d7df98ded760e3194fe2610c5fa"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ad6777d7df98ded760e3194fe2610c5fa">cost</a> = 0.0f</td></tr>
 <tr class="memdesc:ad6777d7df98ded760e3194fe2610c5fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">the length of every segment times the cost of its area  <br /></td></tr>
+<tr class="memitem:afbfbb152b464e3fd810325d12599a958" id="r_afbfbb152b464e3fd810325d12599a958"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#afbfbb152b464e3fd810325d12599a958">polygons</a> = 0</td></tr>
+<tr class="memdesc:afbfbb152b464e3fd810325d12599a958"><td class="mdescLeft">&#160;</td><td class="mdescRight">how many polygons the path crosses, agents follow at most 256 of them before they plan again  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a3af6699722b771a1dbdc5ea681e71580" name="a3af6699722b771a1dbdc5ea681e71580"></a>
@@ -190,6 +192,22 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>the corners of the path on the surface, from the start to the end </p>
+
+</div>
+</div>
+<a id="afbfbb152b464e3fd810325d12599a958" name="afbfbb152b464e3fd810325d12599a958"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbfbb152b464e3fd810325d12599a958">&#9670;&#160;</a></span>polygons</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int NavigationFeature::NavPath::polygons = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>how many polygons the path crosses, agents follow at most 256 of them before they plan again </p>
 
 </div>
 </div>

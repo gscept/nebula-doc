@@ -69,6 +69,7 @@ var annotated_dup =
       [ "ClipInstanceId", "struct_audio_1_1_clip_instance_id.html", null ]
     ] ],
     [ "AudioFeature", "namespace_audio_feature.html", [
+      [ "Audio", "class_audio_feature_1_1_audio.html", "class_audio_feature_1_1_audio" ],
       [ "AudioFeatureUnit", "class_audio_feature_1_1_audio_feature_unit.html", "class_audio_feature_1_1_audio_feature_unit" ],
       [ "AudioManager", "class_audio_feature_1_1_audio_manager.html", "class_audio_feature_1_1_audio_manager" ]
     ] ],
@@ -838,6 +839,7 @@ var annotated_dup =
       [ "ClientConnection", "class_multiplayer_1_1_client_connection.html", "class_multiplayer_1_1_client_connection" ],
       [ "ClientProcessorContext", "struct_multiplayer_1_1_client_processor_context.html", "struct_multiplayer_1_1_client_processor_context" ],
       [ "MultiplayerFeatureUnit", "class_multiplayer_1_1_multiplayer_feature_unit.html", "class_multiplayer_1_1_multiplayer_feature_unit" ],
+      [ "Net", "class_multiplayer_1_1_net.html", "class_multiplayer_1_1_net" ],
       [ "ServerProcessorContext", "struct_multiplayer_1_1_server_processor_context.html", "struct_multiplayer_1_1_server_processor_context" ],
       [ "StandardMultiplayerClient", "class_multiplayer_1_1_standard_multiplayer_client.html", "class_multiplayer_1_1_standard_multiplayer_client" ],
       [ "StandardMultiplayerServer", "class_multiplayer_1_1_standard_multiplayer_server.html", "class_multiplayer_1_1_standard_multiplayer_server" ]

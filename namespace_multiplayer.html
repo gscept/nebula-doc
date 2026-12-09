@@ -121,6 +121,8 @@ Classes</h2></td></tr>
 <tr class="memitem:ClientConnection" id="r_ClientConnection"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_multiplayer_1_1_client_connection.html">ClientConnection</a></td></tr>
 <tr class="memitem:ClientProcessorContext" id="r_ClientProcessorContext"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_multiplayer_1_1_client_processor_context.html">ClientProcessorContext</a></td></tr>
 <tr class="memitem:MultiplayerFeatureUnit" id="r_MultiplayerFeatureUnit"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_multiplayer_1_1_multiplayer_feature_unit.html">MultiplayerFeatureUnit</a></td></tr>
+<tr class="memitem:Net" id="r_Net"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_multiplayer_1_1_net.html">Net</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One instance hosts or joins.  <a href="class_multiplayer_1_1_net.html#details">More...</a><br /></td></tr>
 <tr class="memitem:ServerProcessorContext" id="r_ServerProcessorContext"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_multiplayer_1_1_server_processor_context.html">ServerProcessorContext</a></td></tr>
 <tr class="memitem:StandardMultiplayerClient" id="r_StandardMultiplayerClient"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_multiplayer_1_1_standard_multiplayer_client.html">StandardMultiplayerClient</a></td></tr>
 <tr class="memitem:StandardMultiplayerServer" id="r_StandardMultiplayerServer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_multiplayer_1_1_standard_multiplayer_server.html">StandardMultiplayerServer</a></td></tr>
@@ -130,6 +132,15 @@ Enumerations</h2></td></tr>
 <tr class="memitem:a5633532d8cd8f85929332c1f82fe679a" id="r_a5633532d8cd8f85929332c1f82fe679a"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a5633532d8cd8f85929332c1f82fe679a">ConnectionStatus</a> { <a class="el" href="#a5633532d8cd8f85929332c1f82fe679aaef70e46fd3bbc21e3e1f0b6815e750c0">Disconnected</a> = 0
 , <a class="el" href="#a5633532d8cd8f85929332c1f82fe679aa3e9aa29a6d731687493b8b3cbe8bbc61">TryingToConnect</a> = 1
 , <a class="el" href="#a5633532d8cd8f85929332c1f82fe679aa2ec0d16e4ca169baedb9b2d50ec5c6d7">Connected</a> = 2
+ }</td></tr>
+<tr class="memitem:ada4cf11e525f0e11e0b3600e6ade1df4" id="r_ada4cf11e525f0e11e0b3600e6ade1df4"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#ada4cf11e525f0e11e0b3600e6ade1df4">NetState</a> { <a class="el" href="#ada4cf11e525f0e11e0b3600e6ade1df4ad15305d7a4e34e02489c74a5ef542f36">Off</a> = 0
+, <a class="el" href="#ada4cf11e525f0e11e0b3600e6ade1df4a5bb187d3181fc4b64ea0bb2ac9149722">Hosting</a> = 1
+, <a class="el" href="#ada4cf11e525f0e11e0b3600e6ade1df4ae321c53b354930ba96f0243e652df458">Connecting</a> = 2
+, <a class="el" href="#ada4cf11e525f0e11e0b3600e6ade1df4a2ec0d16e4ca169baedb9b2d50ec5c6d7">Connected</a> = 3
+ }</td></tr>
+<tr class="memitem:a707c7fd66064da55f65af07ffc0d5b31" id="r_a707c7fd66064da55f65af07ffc0d5b31"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a707c7fd66064da55f65af07ffc0d5b31">NetEvent</a> { <a class="el" href="#a707c7fd66064da55f65af07ffc0d5b31a6adf97f83acf6453d4a6a4b1070f3754">None</a> = 0
+, <a class="el" href="#a707c7fd66064da55f65af07ffc0d5b31a2ec0d16e4ca169baedb9b2d50ec5c6d7">Connected</a> = 1
+, <a class="el" href="#a707c7fd66064da55f65af07ffc0d5b31aef70e46fd3bbc21e3e1f0b6815e750c0">Disconnected</a> = 2
  }</td></tr>
 <tr class="memitem:a1e0128811ed136204fae25a4a198bf73" id="r_a1e0128811ed136204fae25a4a198bf73"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a1e0128811ed136204fae25a4a198bf73">ClientGroup</a> { <br />
 &#160;&#160;<a class="el" href="#a1e0128811ed136204fae25a4a198bf73a60a3629ef6a8f991f45d7a85f2458544">DontCare</a> = 0
@@ -166,7 +177,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a720489833c6b5c33c2adc0fefbad4cf1" id="r_a720489833c6b5c33c2adc0fefbad4cf1"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a720489833c6b5c33c2adc0fefbad4cf1">ShutdownSteamDatagramConnectionSockets</a> ()</td></tr>
 <tr class="memitem:ad09235f440d3b8af60396700d3eaaebb" id="r_ad09235f440d3b8af60396700d3eaaebb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad09235f440d3b8af60396700d3eaaebb">RefreshConfigCVars</a> (bool force=false)</td></tr>
 <tr class="memitem:afb91a4ca246586cc6c35658269b7243c" id="r_afb91a4ca246586cc6c35658269b7243c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afb91a4ca246586cc6c35658269b7243c">SvSteamNetConnectionStatusChangedCallback</a> (SteamNetConnectionStatusChangedCallback_t *info)</td></tr>
-<tr class="memitem:a04baa78c288c5e563b880d4bbfcb6d8b" id="r_a04baa78c288c5e563b880d4bbfcb6d8b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a04baa78c288c5e563b880d4bbfcb6d8b">SyncPositions</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, NetworkId const &amp;netId, NetworkTransform &amp;netTransform, <a class="el" href="struct_game_1_1_position.html">Game::Position</a> &amp;pos)</td></tr>
+<tr class="memitem:a2c3811df64a01aa119562b5a388a7b2a" id="r_a2c3811df64a01aa119562b5a388a7b2a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2c3811df64a01aa119562b5a388a7b2a">SyncPositions</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, NetworkId const &amp;netId, NetworkTransform &amp;netTransform, <a class="el" href="struct_game_1_1_position.html">Game::Position</a> &amp;pos, <a class="el" href="struct_game_1_1_orientation.html">Game::Orientation</a> const &amp;rot)</td></tr>
 <tr class="memitem:a6c58b9e9dfa06ad2666b524880f00723" id="r_a6c58b9e9dfa06ad2666b524880f00723"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6c58b9e9dfa06ad2666b524880f00723">SetupServerProcessors</a> (<a class="el" href="class_multiplayer_1_1_base_multiplayer_server.html">BaseMultiplayerServer</a> *server)</td></tr>
 <tr class="memitem:aac97c024d6f8f08d1888c634f95c5b1d" id="r_aac97c024d6f8f08d1888c634f95c5b1d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aac97c024d6f8f08d1888c634f95c5b1d">ShutdownServerProcessors</a> ()</td></tr>
 <tr class="memitem:a65fe137a50cc735a07b1e503731c6488" id="r_a65fe137a50cc735a07b1e503731c6488"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a65fe137a50cc735a07b1e503731c6488">SetServerProcessorsActive</a> (bool active)</td></tr>
@@ -258,6 +269,45 @@ Variables</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a5633532d8cd8f85929332c1f82fe679aaef70e46fd3bbc21e3e1f0b6815e750c0" name="a5633532d8cd8f85929332c1f82fe679aaef70e46fd3bbc21e3e1f0b6815e750c0"></a>Disconnected&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5633532d8cd8f85929332c1f82fe679aa3e9aa29a6d731687493b8b3cbe8bbc61" name="a5633532d8cd8f85929332c1f82fe679aa3e9aa29a6d731687493b8b3cbe8bbc61"></a>TryingToConnect&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5633532d8cd8f85929332c1f82fe679aa2ec0d16e4ca169baedb9b2d50ec5c6d7" name="a5633532d8cd8f85929332c1f82fe679aa2ec0d16e4ca169baedb9b2d50ec5c6d7"></a>Connected&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="a707c7fd66064da55f65af07ffc0d5b31" name="a707c7fd66064da55f65af07ffc0d5b31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a707c7fd66064da55f65af07ffc0d5b31">&#9670;&#160;</a></span>NetEvent</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#a707c7fd66064da55f65af07ffc0d5b31">Multiplayer.NetEvent</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a707c7fd66064da55f65af07ffc0d5b31a6adf97f83acf6453d4a6a4b1070f3754" name="a707c7fd66064da55f65af07ffc0d5b31a6adf97f83acf6453d4a6a4b1070f3754"></a>None&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a707c7fd66064da55f65af07ffc0d5b31a2ec0d16e4ca169baedb9b2d50ec5c6d7" name="a707c7fd66064da55f65af07ffc0d5b31a2ec0d16e4ca169baedb9b2d50ec5c6d7"></a>Connected&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a707c7fd66064da55f65af07ffc0d5b31aef70e46fd3bbc21e3e1f0b6815e750c0" name="a707c7fd66064da55f65af07ffc0d5b31aef70e46fd3bbc21e3e1f0b6815e750c0"></a>Disconnected&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a id="ada4cf11e525f0e11e0b3600e6ade1df4" name="ada4cf11e525f0e11e0b3600e6ade1df4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada4cf11e525f0e11e0b3600e6ade1df4">&#9670;&#160;</a></span>NetState</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#ada4cf11e525f0e11e0b3600e6ade1df4">Multiplayer.NetState</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ada4cf11e525f0e11e0b3600e6ade1df4ad15305d7a4e34e02489c74a5ef542f36" name="ada4cf11e525f0e11e0b3600e6ade1df4ad15305d7a4e34e02489c74a5ef542f36"></a>Off&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ada4cf11e525f0e11e0b3600e6ade1df4a5bb187d3181fc4b64ea0bb2ac9149722" name="ada4cf11e525f0e11e0b3600e6ade1df4a5bb187d3181fc4b64ea0bb2ac9149722"></a>Hosting&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ada4cf11e525f0e11e0b3600e6ade1df4ae321c53b354930ba96f0243e652df458" name="ada4cf11e525f0e11e0b3600e6ade1df4ae321c53b354930ba96f0243e652df458"></a>Connecting&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ada4cf11e525f0e11e0b3600e6ade1df4a2ec0d16e4ca169baedb9b2d50ec5c6d7" name="ada4cf11e525f0e11e0b3600e6ade1df4a2ec0d16e4ca169baedb9b2d50ec5c6d7"></a>Connected&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -568,8 +618,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a04baa78c288c5e563b880d4bbfcb6d8b" name="a04baa78c288c5e563b880d4bbfcb6d8b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a04baa78c288c5e563b880d4bbfcb6d8b">&#9670;&#160;</a></span>SyncPositions()</h2>
+<a id="a2c3811df64a01aa119562b5a388a7b2a" name="a2c3811df64a01aa119562b5a388a7b2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c3811df64a01aa119562b5a388a7b2a">&#9670;&#160;</a></span>SyncPositions()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -592,7 +642,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="struct_game_1_1_position.html">Game::Position</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pos</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_position.html">Game::Position</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pos</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_orientation.html">Game::Orientation</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>rot</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

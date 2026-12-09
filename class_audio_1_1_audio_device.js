@@ -23,6 +23,7 @@ var class_audio_1_1_audio_device =
     [ "Close", "class_audio_1_1_audio_device.html#aa73d31eedd53e67a2232efc9d83f19de", null ],
     [ "CreateAudioEmitter", "class_audio_1_1_audio_device.html#a4d312aecd77b1bd02050314906688091", null ],
     [ "DestroyAudioEmitter", "class_audio_1_1_audio_device.html#a410b4de7cff92285c94b05f64008ccb4", null ],
+    [ "FreeClip", "class_audio_1_1_audio_device.html#a1a3026b80d60765cde3164a3cc0767bd", null ],
     [ "IsValid", "class_audio_1_1_audio_device.html#a7002e195d2fb49a43601740e1e97f159", null ],
     [ "LoadClip", "class_audio_1_1_audio_device.html#a3296e93229cbbfec37936767ba596163", null ],
     [ "OnFrame", "class_audio_1_1_audio_device.html#a032cd44c5e331a84fb11cd691a7a0583", null ],
@@ -31,7 +32,9 @@ var class_audio_1_1_audio_device =
     [ "Play", "class_audio_1_1_audio_device.html#a6be400a573d175e1a0fbdbbce580f3cf", null ],
     [ "PlaySpatial", "class_audio_1_1_audio_device.html#a0690c0114c972615cae615b6208f4b13", null ],
     [ "ResetListener", "class_audio_1_1_audio_device.html#aecfc309a1013d9b53e2447f6ee6810ec", null ],
+    [ "SetAttenuation", "class_audio_1_1_audio_device.html#aae3c69744808721999cef22cb6036a12", null ],
     [ "SetClock", "class_audio_1_1_audio_device.html#a1b92314e2e116da482b19463ab7f99a8", null ],
+    [ "SetGlobalVolume", "class_audio_1_1_audio_device.html#a2fff8515ba197a60c894343af37f3ba0", null ],
     [ "SetListenerTransform", "class_audio_1_1_audio_device.html#acab44ca2b10d2bc452dbdc16ab65d3cd", null ],
     [ "SetListenerVelocity", "class_audio_1_1_audio_device.html#ac8a8bbeaac2de4dde259947a79a7993a", null ],
     [ "SetMaxDistance", "class_audio_1_1_audio_device.html#a894a27190485c74823fe5ab935a3a427", null ],
@@ -41,6 +44,7 @@ var class_audio_1_1_audio_device =
     [ "SetSpatialize", "class_audio_1_1_audio_device.html#a58a0b971ef538c32ee8b2ff2856c91e9", null ],
     [ "SetSpeedOfSound", "class_audio_1_1_audio_device.html#ab86009361df0dd0a24dc915eac7ac166", null ],
     [ "SetVelocity", "class_audio_1_1_audio_device.html#a7ed59228c51b37e899547c8beb3b9d99", null ],
+    [ "SetVolume", "class_audio_1_1_audio_device.html#a4bb2654761f83fce69c3537fef8e7327", null ],
     [ "Stop", "class_audio_1_1_audio_device.html#a208c9757017560ae7fbba4affe3a85ab", null ],
     [ "StopInstance", "class_audio_1_1_audio_device.html#ab0a4ae55b5e5d923e711af66abbffd1a", null ],
     [ "UnloadClip", "class_audio_1_1_audio_device.html#a1ffb68e5566ff4df30a55220d78440f9", null ],
@@ -49,5 +53,5 @@ var class_audio_1_1_audio_device =
     [ "clipMap", "class_audio_1_1_audio_device.html#a5a0275e5dc0b00890a6d682aed047d16", null ],
     [ "emitterAllocator", "class_audio_1_1_audio_device.html#a224520a0ee63ec0eb961e71da1c28492", null ],
     [ "listener", "class_audio_1_1_audio_device.html#a78776092a5f3bb984ffc35323123cc02", null ],
-    [ "wavs", "class_audio_1_1_audio_device.html#a2fae82550c0165f18c237779be67f6aa", null ]
+    [ "wavs", "class_audio_1_1_audio_device.html#a97a40aa45487a7493b4922353030ce54", null ]
 ];

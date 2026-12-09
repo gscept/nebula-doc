@@ -118,6 +118,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('modelapi_8cc.h
 <code>#include &quot;<a class="el" href="world_8h_source.html">game/world.h</a>&quot;</code><br />
 <code>#include &quot;graphicsfeature/components/model.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="modelcontext_8h_source.html">models/modelcontext.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="shaderstatenode_8h_source.html">models/nodes/shaderstatenode.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="resourceserver_8h_source.html">resources/resourceserver.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="material_8h_source.html">materials/material.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="ioserver_8h_source.html">io/ioserver.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="uri_8h_source.html">io/uri.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="dictionary_8h_source.html">util/dictionary.h</a>&quot;</code><br />
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
@@ -129,6 +135,10 @@ Namespaces</h2></td></tr>
 Functions</h2></td></tr>
 <tr class="memitem:a53bee3a0618021cc626c309f5957da78" id="r_a53bee3a0618021cc626c309f5957da78"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="namespace_graphics_feature_1_1_script_api.html#a53bee3a0618021cc626c309f5957da78">GraphicsFeature::ScriptApi::Model_SetVisible</a> (uint64_t entity, bool visible)</td></tr>
 <tr class="memdesc:a53bee3a0618021cc626c309f5957da78"><td class="mdescLeft">&#160;</td><td class="mdescRight">A hidden model keeps its node instances, it only leaves every stage, so the views' visibility skips it.  <br /></td></tr>
+<tr class="memitem:a1c06395cce4916b80875420c127f087d" id="r_a1c06395cce4916b80875420c127f087d"><td class="memItemLeft">static <a class="el" href="struct_materials_1_1_material_id.html">Materials::MaterialId</a>&#160;</td><td class="memItemRight"><a class="el" href="namespace_graphics_feature_1_1_script_api.html#a1c06395cce4916b80875420c127f087d">GraphicsFeature::ScriptApi::MaterialVariant</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> &amp;original, const char *suffix)</td></tr>
+<tr class="memdesc:a1c06395cce4916b80875420c127f087d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The variant of a material is the material's own resource with the suffix before its extension: mat:Units/Unit_Archer.mat with "_team0" is mat:Units/Unit_Archer_team0.mat.  <br /></td></tr>
+<tr class="memitem:a9e917fbceb92602c7c25d86b72c76835" id="r_a9e917fbceb92602c7c25d86b72c76835"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="namespace_graphics_feature_1_1_script_api.html#a9e917fbceb92602c7c25d86b72c76835">GraphicsFeature::ScriptApi::Model_SetMaterialVariant</a> (uint64_t entity, const char *suffix)</td></tr>
+<tr class="memdesc:a9e917fbceb92602c7c25d86b72c76835"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every node is compared by the material its model node loaded, not the one it draws now, so variants can be swapped back and forth and an empty suffix goes back to the model's own materials.  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

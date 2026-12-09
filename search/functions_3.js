@@ -91,7 +91,7 @@ var searchData=
   ['cleardeletedrowsflags_88',['ClearDeletedRowsFlags',['../class_attr_1_1_attribute_table.html#adae89388a4634a0ceda419759ecb0fa2',1,'Attr::AttributeTable']]],
   ['cleardirtyflag_89',['ClearDirtyFlag',['../class_db_1_1_filter_set.html#a71fb332022c795f7981f29823e6b53e5',1,'Db::FilterSet']]],
   ['cleardynamicattributes_90',['ClearDynamicAttributes',['../class_attr_1_1_attribute_definition_base.html#a49bba60bef25965d734e6600b313de76',1,'Attr::AttributeDefinitionBase']]],
-  ['clearentities_91',['ClearEntities',['../class_nebula_1_1_game_1_1_world.html#ab0c3481d4303075412b9d3c5a402cf02',1,'Nebula::Game::World']]],
+  ['clearentities_91',['ClearEntities',['../class_multiplayer_1_1_standard_multiplayer_client.html#ac1f7452f94ef230b8983fd81ae3c0c88',1,'Multiplayer::StandardMultiplayerClient::ClearEntities()'],['../class_nebula_1_1_game_1_1_world.html#ab0c3481d4303075412b9d3c5a402cf02',1,'Nebula.Game.World.ClearEntities()']]],
   ['clearerror_92',['ClearError',['../class_ti_xml_document.html#ac66b8c28db86363315712a3574e87c35',1,'TiXmlDocument::ClearError()'],['../class_posix_1_1_posix_socket.html#ad7514acaedfa3f4286676048f69ec84b',1,'Posix::PosixSocket::ClearError()'],['../class_win32_1_1_win32_socket.html#a967dbddd2315beee19b17b4c7f753135',1,'Win32::Win32Socket::ClearError()']]],
   ['clearfeaturebits_93',['ClearFeatureBits',['../class_base_1_1_shader_server_base.html#a02a92d2c1c6276fd792601119aa2822b',1,'Base::ShaderServerBase']]],
   ['clearfile_94',['ClearFile',['../class_i_o_1_1_path.html#a2b17936f1d6e15f08aa6beb3dd046bf3',1,'IO::Path']]],

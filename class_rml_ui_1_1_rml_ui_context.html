@@ -152,6 +152,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad52bcd06ae55813b2effced24ae6dec2"><td class="mdescLeft">&#160;</td><td class="mdescRight">check if <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> is running, it is shut down before features attached after GraphicsFeatureUnit deactivate  <br /></td></tr>
 <tr class="memitem:a08301c625e1ac71bf2d9ab469f55f222" id="r_a08301c625e1ac71bf2d9ab469f55f222"><td class="memItemLeft">static Rml::Context *&#160;</td><td class="memItemRight"><a class="el" href="#a08301c625e1ac71bf2d9ab469f55f222">GetContext</a> ()</td></tr>
 <tr class="memdesc:a08301c625e1ac71bf2d9ab469f55f222"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> context, for data models, events and direct element access  <br /></td></tr>
+<tr class="memitem:a455b98289f0b5bd48749543f1897b562" id="r_a455b98289f0b5bd48749543f1897b562"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a455b98289f0b5bd48749543f1897b562">SetImage</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;name, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> width, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> height, const void *premultipliedRGBA)</td></tr>
+<tr class="memdesc:a455b98289f0b5bd48749543f1897b562"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the pixels (premultiplied RGBA8) of an image the application draws, shown with src="image:name"  <br /></td></tr>
 <tr class="memitem:a57b657b3871e16716412ed70c88f454a" id="r_a57b657b3871e16716412ed70c88f454a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a57b657b3871e16716412ed70c88f454a">SetDebuggerVisible</a> (bool visible)</td></tr>
 <tr class="memdesc:a57b657b3871e16716412ed70c88f454a"><td class="mdescLeft">&#160;</td><td class="mdescRight">show or hide the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> visual debugger  <br /></td></tr>
 <tr class="memitem:a0ea6b4e48037af13875f55c0bd553fd7" id="r_a0ea6b4e48037af13875f55c0bd553fd7"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a0ea6b4e48037af13875f55c0bd553fd7">IsDebuggerVisible</a> ()</td></tr>
@@ -660,6 +662,47 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>show or hide the <a class="el" href="namespace_rml_ui.html" title="rmlui/nsharp/rmluiapi.h">RmlUi</a> visual debugger </p>
+
+</div>
+</div>
+<a id="a455b98289f0b5bd48749543f1897b562" name="a455b98289f0b5bd48749543f1897b562"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a455b98289f0b5bd48749543f1897b562">&#9670;&#160;</a></span>SetImage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RmlUi::RmlUiContext::SetImage </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>height</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>premultipliedRGBA</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the pixels (premultiplied RGBA8) of an image the application draws, shown with src="image:name" </p>
 
 </div>
 </div>

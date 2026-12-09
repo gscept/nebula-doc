@@ -137,6 +137,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a0c7801a5998ab8055cfdb50dfce55189" id="r_a0c7801a5998ab8055cfdb50dfce55189"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a0c7801a5998ab8055cfdb50dfce55189">EntityCreate</a> (uint32_t worldId)</td></tr>
 <tr class="memitem:ac16123837fd359becab944b61767446b" id="r_ac16123837fd359becab944b61767446b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac16123837fd359becab944b61767446b">EntityDelete</a> (uint64_t entity)</td></tr>
 <tr class="memitem:aae0f3c8de7d05b5101b2015a12b302b7" id="r_aae0f3c8de7d05b5101b2015a12b302b7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aae0f3c8de7d05b5101b2015a12b302b7">EntityHasComponent</a> (uint64_t entity, uint32_t componentId)</td></tr>
+<tr class="memitem:ac32d89f7fbf4e25176923c3c53568962" id="r_ac32d89f7fbf4e25176923c3c53568962"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac32d89f7fbf4e25176923c3c53568962">EntityRemoveComponent</a> (uint64_t entity, uint32_t componentId)</td></tr>
+<tr class="memdesc:ac32d89f7fbf4e25176923c3c53568962"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a component, at the end of the frame like the world's other component commands.  <br /></td></tr>
 <tr class="memitem:a6c450f4ee72ef0ef6016b85d80ea3607" id="r_a6c450f4ee72ef0ef6016b85d80ea3607"><td class="memItemLeft"><a class="el" href="struct_math_1_1float4.html">Math::float4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6c450f4ee72ef0ef6016b85d80ea3607">EntityGetPosition</a> (uint64_t entity)</td></tr>
 <tr class="memitem:a98328546fabfaa267ecedcee66068bab" id="r_a98328546fabfaa267ecedcee66068bab"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a98328546fabfaa267ecedcee66068bab">EntitySetPosition</a> (uint64_t entity, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> pos)</td></tr>
 <tr class="memitem:aa922ae9d5ad1916d331221b227c878ce" id="r_aa922ae9d5ad1916d331221b227c878ce"><td class="memItemLeft"><a class="el" href="struct_math_1_1float4.html">Math::float4</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa922ae9d5ad1916d331221b227c878ce">EntityGetOrientation</a> (uint64_t entity)</td></tr>
@@ -571,6 +573,29 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac32d89f7fbf4e25176923c3c53568962" name="ac32d89f7fbf4e25176923c3c53568962"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac32d89f7fbf4e25176923c3c53568962">&#9670;&#160;</a></span>EntityRemoveComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void Scripting::Api::EntityRemoveComponent </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>componentId</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes a component, at the end of the frame like the world's other component commands. </p>
 
 </div>
 </div>

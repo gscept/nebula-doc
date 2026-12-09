@@ -14,9 +14,13 @@ var class_base_game_feature_1_1_level_parser =
     [ "LoadExtensions", "class_base_game_feature_1_1_level_parser.html#a39240fe8bdfa137f344c83438af99f42", null ],
     [ "LoadJsonLevel", "class_base_game_feature_1_1_level_parser.html#a2f5f1a9f17d8f72c9f7574a107d3a468", null ],
     [ "SetName", "class_base_game_feature_1_1_level_parser.html#a004b59885e78a1a943b6e98cdf865168", null ],
+    [ "SetRootTransform", "class_base_game_feature_1_1_level_parser.html#a1038c4b2f7c1c92570d78fec72a2ddeb", null ],
     [ "SetWorld", "class_base_game_feature_1_1_level_parser.html#ad6e11b26a39061464b14787a9e45e9ad", null ],
     [ "guidToEntity", "class_base_game_feature_1_1_level_parser.html#ac5733859d872dac148cdc2bda6b5d49b", null ],
+    [ "hasRootTransform", "class_base_game_feature_1_1_level_parser.html#aa785dfe91797bcff7aae1956066303a4", null ],
     [ "invalidAttrs", "class_base_game_feature_1_1_level_parser.html#a992e08cee5d6ae92dbdd88e69749031a", null ],
     [ "pendingExtensions", "class_base_game_feature_1_1_level_parser.html#a8f9f0148a646cf2a1e949628ceca54f1", null ],
+    [ "rootOrientation", "class_base_game_feature_1_1_level_parser.html#ac972e1b6f4c493b5cb5f94c2b1c79596", null ],
+    [ "rootPosition", "class_base_game_feature_1_1_level_parser.html#a2231e92c9ccfaa1d67d47852ab906a75", null ],
     [ "world", "class_base_game_feature_1_1_level_parser.html#ab37ef1a2d679bcb8af752d59f0a9898e", null ]
 ];

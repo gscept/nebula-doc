@@ -157,6 +157,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad6e11b26a39061464b14787a9e45e9ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the world that we want to load the levels into.  <br /></td></tr>
 <tr class="memitem:a2f5f1a9f17d8f72c9f7574a107d3a468" id="r_a2f5f1a9f17d8f72c9f7574a107d3a468"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2f5f1a9f17d8f72c9f7574a107d3a468">LoadJsonLevel</a> (const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_json_reader.html">IO::JsonReader</a> &gt; &amp;reader)</td></tr>
 <tr class="memdesc:a2f5f1a9f17d8f72c9f7574a107d3a468"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a level from a json file in work:levels.  <br /></td></tr>
+<tr class="memitem:a1038c4b2f7c1c92570d78fec72a2ddeb" id="r_a1038c4b2f7c1c92570d78fec72a2ddeb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1038c4b2f7c1c92570d78fec72a2ddeb">SetRootTransform</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;position, const <a class="el" href="struct_math_1_1quat.html">Math::quat</a> &amp;orientation)</td></tr>
+<tr class="memdesc:a1038c4b2f7c1c92570d78fec72a2ddeb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Places the entities nothing parents: their <a class="el" href="struct_game_1_1_position.html" title="A component that stores the position of an entity in world space coordinates.">Position</a> and <a class="el" href="struct_game_1_1_orientation.html" title="A component that stores the orientation of an entity.">Orientation</a> are taken as relative to this, and are set so before any component is set up (a prefab instantiated somewhere).  <br /></td></tr>
 <tr class="inherit_header pub_methods_class_core_1_1_ref_counted"><td colspan="2">Public Member Functions inherited from <a class="el" href="class_core_1_1_ref_counted.html">Core::RefCounted</a></td></tr>
 <tr class="memitem:a14dc836b93eb63762debfe24642c377f pub_methods_class_core_1_1_ref_counted" id="r_a14dc836b93eb63762debfe24642c377f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="class_core_1_1_ref_counted.html#a14dc836b93eb63762debfe24642c377f">RefCounted</a> ()</td></tr>
 <tr class="memdesc:a14dc836b93eb63762debfe24642c377f pub_methods_class_core_1_1_ref_counted"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor  <br /></td></tr>
@@ -217,6 +219,9 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a992e08cee5d6ae92dbdd88e69749031a" id="r_a992e08cee5d6ae92dbdd88e69749031a"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a992e08cee5d6ae92dbdd88e69749031a">invalidAttrs</a></td></tr>
 <tr class="memitem:ac5733859d872dac148cdc2bda6b5d49b" id="r_ac5733859d872dac148cdc2bda6b5d49b"><td class="memItemLeft"><a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt; <a class="el" href="class_util_1_1_guid.html">Util::Guid</a>, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac5733859d872dac148cdc2bda6b5d49b">guidToEntity</a></td></tr>
 <tr class="memitem:ab37ef1a2d679bcb8af752d59f0a9898e" id="r_ab37ef1a2d679bcb8af752d59f0a9898e"><td class="memItemLeft"><a class="el" href="class_game_1_1_world.html">Game::World</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ab37ef1a2d679bcb8af752d59f0a9898e">world</a> = nullptr</td></tr>
+<tr class="memitem:aa785dfe91797bcff7aae1956066303a4" id="r_aa785dfe91797bcff7aae1956066303a4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa785dfe91797bcff7aae1956066303a4">hasRootTransform</a> = false</td></tr>
+<tr class="memitem:a2231e92c9ccfaa1d67d47852ab906a75" id="r_a2231e92c9ccfaa1d67d47852ab906a75"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2231e92c9ccfaa1d67d47852ab906a75">rootPosition</a></td></tr>
+<tr class="memitem:ac972e1b6f4c493b5cb5f94c2b1c79596" id="r_ac972e1b6f4c493b5cb5f94c2b1c79596"><td class="memItemLeft"><a class="el" href="struct_math_1_1quat.html">Math::quat</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac972e1b6f4c493b5cb5f94c2b1c79596">rootOrientation</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -466,6 +471,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>parse all components for an entity </p>
+<p>The components are read first and added together, so a root transform can be applied to the entity's <a class="el" href="struct_game_1_1_position.html" title="A component that stores the position of an entity in world space coordinates.">Position</a> and <a class="el" href="struct_game_1_1_orientation.html" title="A component that stores the orientation of an entity.">Orientation</a> before the world sets any of them up: a model, light or particle effect then starts where the entity stands instead of at the file's origin. </p>
 
 </div>
 </div>
@@ -579,6 +585,29 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a1038c4b2f7c1c92570d78fec72a2ddeb" name="a1038c4b2f7c1c92570d78fec72a2ddeb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1038c4b2f7c1c92570d78fec72a2ddeb">&#9670;&#160;</a></span>SetRootTransform()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void BaseGameFeature::LevelParser::SetRootTransform </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1quat.html">Math::quat</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Places the entities nothing parents: their <a class="el" href="struct_game_1_1_position.html" title="A component that stores the position of an entity in world space coordinates.">Position</a> and <a class="el" href="struct_game_1_1_orientation.html" title="A component that stores the orientation of an entity.">Orientation</a> are taken as relative to this, and are set so before any component is set up (a prefab instantiated somewhere). </p>
+
+</div>
+</div>
 <a id="ad6e11b26a39061464b14787a9e45e9ad" name="ad6e11b26a39061464b14787a9e45e9ad"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad6e11b26a39061464b14787a9e45e9ad">&#9670;&#160;</a></span>SetWorld()</h2>
 
@@ -610,6 +639,28 @@ Additional Inherited Members</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt;<a class="el" href="class_util_1_1_guid.html">Util::Guid</a>, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>&gt; BaseGameFeature::LevelParser::guidToEntity</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa785dfe91797bcff7aae1956066303a4" name="aa785dfe91797bcff7aae1956066303a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa785dfe91797bcff7aae1956066303a4">&#9670;&#160;</a></span>hasRootTransform</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool BaseGameFeature::LevelParser::hasRootTransform = false</td>
         </tr>
       </table>
   </td>
@@ -654,6 +705,50 @@ Additional Inherited Members</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_base_game_feature_1_1_level_parser_1_1_pending_extension.html">PendingExtension</a>&gt; BaseGameFeature::LevelParser::pendingExtensions</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac972e1b6f4c493b5cb5f94c2b1c79596" name="ac972e1b6f4c493b5cb5f94c2b1c79596"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac972e1b6f4c493b5cb5f94c2b1c79596">&#9670;&#160;</a></span>rootOrientation</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1quat.html">Math::quat</a> BaseGameFeature::LevelParser::rootOrientation</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2231e92c9ccfaa1d67d47852ab906a75" name="a2231e92c9ccfaa1d67d47852ab906a75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2231e92c9ccfaa1d67d47852ab906a75">&#9670;&#160;</a></span>rootPosition</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> BaseGameFeature::LevelParser::rootPosition</td>
         </tr>
       </table>
   </td>

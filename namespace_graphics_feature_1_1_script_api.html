@@ -133,6 +133,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:a54ef6a4d72d582a2622df03c0d1afd60"><td class="mdescLeft">&#160;</td><td class="mdescRight">show an image (png, tga...) as the main window's cursor, the hot spot in pixels from its top left.  <br /></td></tr>
 <tr class="memitem:a53bee3a0618021cc626c309f5957da78" id="r_a53bee3a0618021cc626c309f5957da78"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a53bee3a0618021cc626c309f5957da78">Model_SetVisible</a> (uint64_t entity, bool visible)</td></tr>
 <tr class="memdesc:a53bee3a0618021cc626c309f5957da78"><td class="mdescLeft">&#160;</td><td class="mdescRight">A hidden model keeps its node instances, it only leaves every stage, so the views' visibility skips it.  <br /></td></tr>
+<tr class="memitem:a1c06395cce4916b80875420c127f087d" id="r_a1c06395cce4916b80875420c127f087d"><td class="memItemLeft">static <a class="el" href="struct_materials_1_1_material_id.html">Materials::MaterialId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1c06395cce4916b80875420c127f087d">MaterialVariant</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> &amp;original, const char *suffix)</td></tr>
+<tr class="memdesc:a1c06395cce4916b80875420c127f087d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The variant of a material is the material's own resource with the suffix before its extension: mat:Units/Unit_Archer.mat with "_team0" is mat:Units/Unit_Archer_team0.mat.  <br /></td></tr>
+<tr class="memitem:a9e917fbceb92602c7c25d86b72c76835" id="r_a9e917fbceb92602c7c25d86b72c76835"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a9e917fbceb92602c7c25d86b72c76835">Model_SetMaterialVariant</a> (uint64_t entity, const char *suffix)</td></tr>
+<tr class="memdesc:a9e917fbceb92602c7c25d86b72c76835"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every node is compared by the material its model node loaded, not the one it draws now, so variants can be swapped back and forth and an empty suffix goes back to the model's own materials.  <br /></td></tr>
 <tr class="memitem:acead06e32d06c04ed1c9858e88e7b005" id="r_acead06e32d06c04ed1c9858e88e7b005"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acead06e32d06c04ed1c9858e88e7b005">Window_GetSize</a> (int *width, int *height)</td></tr>
 <tr class="memdesc:acead06e32d06c04ed1c9858e88e7b005"><td class="mdescLeft">&#160;</td><td class="mdescRight">the main window's size in pixels, false if there is no window  <br /></td></tr>
 <tr class="memitem:a50556b1dbe22f5b219d7b9267814a2f0" id="r_a50556b1dbe22f5b219d7b9267814a2f0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a50556b1dbe22f5b219d7b9267814a2f0">Window_Resize</a> (int width, int height)</td></tr>
@@ -353,6 +357,63 @@ Functions</h2></td></tr>
 
 <p>show an image (png, tga...) as the main window's cursor, the hot spot in pixels from its top left. </p>
 <p>An empty or null path brings the system arrow back. False if there is no window or the image doesn't load </p>
+
+</div>
+</div>
+<a id="a1c06395cce4916b80875420c127f087d" name="a1c06395cce4916b80875420c127f087d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c06395cce4916b80875420c127f087d">&#9670;&#160;</a></span>MaterialVariant()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_materials_1_1_material_id.html">Materials::MaterialId</a> GraphicsFeature::ScriptApi::MaterialVariant </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>original</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>suffix</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The variant of a material is the material's own resource with the suffix before its extension: mat:Units/Unit_Archer.mat with "_team0" is mat:Units/Unit_Archer_team0.mat. </p>
+<p>Variants are loaded once, on first use, and kept: a game swaps between few of them, for many entities. </p>
+
+</div>
+</div>
+<a id="a9e917fbceb92602c7c25d86b72c76835" name="a9e917fbceb92602c7c25d86b72c76835"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e917fbceb92602c7c25d86b72c76835">&#9670;&#160;</a></span>Model_SetMaterialVariant()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int GraphicsFeature::ScriptApi::Model_SetMaterialVariant </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>suffix</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Every node is compared by the material its model node loaded, not the one it draws now, so variants can be swapped back and forth and an empty suffix goes back to the model's own materials. </p>
+<p>draw every node of the entity's model with the variant of its own material whose resource has the suffix before its extension ("_team0"), where that variant exists; an empty suffix goes back to the model's own materials.</p>
+<p>Returns how many nodes draw the asked for material, or -1 while the model is still loading </p>
 
 </div>
 </div>

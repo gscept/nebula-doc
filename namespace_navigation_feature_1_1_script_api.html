@@ -135,6 +135,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab6e499fd163a64f6f113f44cedf2f670"><td class="mdescLeft">&#160;</td><td class="mdescRight">cut a vertical cylinder standing on base out of the navmesh of an agent kind; 0 if it can't  <br /></td></tr>
 <tr class="memitem:aac42a54184e28d4470f00ae53f9fc429" id="r_aac42a54184e28d4470f00ae53f9fc429"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aac42a54184e28d4470f00ae53f9fc429">Nav_RemoveObstacle</a> (const char *agentKind, uint32_t obstacle)</td></tr>
 <tr class="memdesc:aac42a54184e28d4470f00ae53f9fc429"><td class="mdescLeft">&#160;</td><td class="mdescRight">give the surface under an obstacle back  <br /></td></tr>
+<tr class="memitem:a64c754b39f9da06a66f8637f226e4656" id="r_a64c754b39f9da06a66f8637f226e4656"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a64c754b39f9da06a66f8637f226e4656">Nav_AddDoor</a> (const char *agentKind, const char *area, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> center, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> halfExtents, float yRotation, bool open)</td></tr>
+<tr class="memdesc:a64c754b39f9da06a66f8637f226e4656"><td class="mdescLeft">&#160;</td><td class="mdescRight">a door over the polygons of a baked area in a box turned by yRotation radians around the vertical axis, closed ones are left out of paths; 0 if it can't  <br /></td></tr>
+<tr class="memitem:a6d82342f9898501e9384a72e63344d33" id="r_a6d82342f9898501e9384a72e63344d33"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6d82342f9898501e9384a72e63344d33">Nav_SetDoorOpen</a> (const char *agentKind, uint32_t door, bool open)</td></tr>
+<tr class="memdesc:a6d82342f9898501e9384a72e63344d33"><td class="mdescLeft">&#160;</td><td class="mdescRight">open or close a door  <br /></td></tr>
+<tr class="memitem:ad2e2f2f076409c1bf30588800f43764b" id="r_ad2e2f2f076409c1bf30588800f43764b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad2e2f2f076409c1bf30588800f43764b">Nav_RemoveDoor</a> (const char *agentKind, uint32_t door)</td></tr>
+<tr class="memdesc:ad2e2f2f076409c1bf30588800f43764b"><td class="mdescLeft">&#160;</td><td class="mdescRight">remove a door, its polygons are open again  <br /></td></tr>
 <tr class="memitem:a8a438bee797c6662145327b4b21b868c" id="r_a8a438bee797c6662145327b4b21b868c"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8a438bee797c6662145327b4b21b868c">Nav_FindPath</a> (const char *agentKind, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> start, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> end, float *outPoints, int maxPoints, int *outStatus)</td></tr>
 <tr class="memdesc:a8a438bee797c6662145327b4b21b868c"><td class="mdescLeft">&#160;</td><td class="mdescRight">a path on the navmesh of an agent kind: writes up to maxPoints corners as x, y, z floats and the <a class="el" href="namespace_navigation_feature.html#a432cb248fc1fda57e8ca38755651161c">PathStatus</a>, returns the number of corners  <br /></td></tr>
 <tr class="memitem:a88ee43695470e7b24e341705df019dc1" id="r_a88ee43695470e7b24e341705df019dc1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a88ee43695470e7b24e341705df019dc1">Nav_Raycast</a> (const char *agentKind, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> start, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> end, float *outHit)</td></tr>
@@ -204,6 +210,49 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>cut a vertical cylinder standing on base out of the navmesh of an agent kind; 0 if it can't </p>
+
+</div>
+</div>
+<a id="a64c754b39f9da06a66f8637f226e4656" name="a64c754b39f9da06a66f8637f226e4656"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64c754b39f9da06a66f8637f226e4656">&#9670;&#160;</a></span>Nav_AddDoor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> uint32_t NavigationFeature::ScriptApi::Nav_AddDoor </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>agentKind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>area</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a></td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a></td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>yRotation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>a door over the polygons of a baked area in a box turned by yRotation radians around the vertical axis, closed ones are left out of paths; 0 if it can't </p>
 
 </div>
 </div>
@@ -321,6 +370,29 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ad2e2f2f076409c1bf30588800f43764b" name="ad2e2f2f076409c1bf30588800f43764b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2e2f2f076409c1bf30588800f43764b">&#9670;&#160;</a></span>Nav_RemoveDoor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> bool NavigationFeature::ScriptApi::Nav_RemoveDoor </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>agentKind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>door</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>remove a door, its polygons are open again </p>
+
+</div>
+</div>
 <a id="aac42a54184e28d4470f00ae53f9fc429" name="aac42a54184e28d4470f00ae53f9fc429"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aac42a54184e28d4470f00ae53f9fc429">&#9670;&#160;</a></span>Nav_RemoveObstacle()</h2>
 
@@ -341,6 +413,34 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>give the surface under an obstacle back </p>
+
+</div>
+</div>
+<a id="a6d82342f9898501e9384a72e63344d33" name="a6d82342f9898501e9384a72e63344d33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d82342f9898501e9384a72e63344d33">&#9670;&#160;</a></span>Nav_SetDoorOpen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> bool NavigationFeature::ScriptApi::Nav_SetDoorOpen </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>agentKind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>door</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>open or close a door </p>
 
 </div>
 </div>

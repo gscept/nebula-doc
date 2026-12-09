@@ -141,6 +141,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:af131ddeddfcafae5007b1d3b908d3107"><td class="mdescLeft">&#160;</td><td class="mdescRight">Walks along the navmesh from start towards end. True, and where it stops, if an edge is in the way.  <br /></td></tr>
 <tr class="memitem:a7bc8b239a3152fbc380b3664765cec94" id="r_a7bc8b239a3152fbc380b3664765cec94"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a7bc8b239a3152fbc380b3664765cec94">RemoveObstacle</a> (string agentKind, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> obstacle)</td></tr>
 <tr class="memdesc:a7bc8b239a3152fbc380b3664765cec94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gives the surface under an obstacle back.  <br /></td></tr>
+<tr class="memitem:a30d479905ce49096bc6cb5f6c4f3e0d1" id="r_a30d479905ce49096bc6cb5f6c4f3e0d1"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a30d479905ce49096bc6cb5f6c4f3e0d1">AddDoor</a> (string agentKind, string area, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> center, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> halfExtents, float yRotation, bool open)</td></tr>
+<tr class="memdesc:a30d479905ce49096bc6cb5f6c4f3e0d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">A door on the navmesh of an agent kind (baked with a tile cache): the polygons of an area whose centre is in a box turned by yRotation radians around the up axis like an entity is.  <br /></td></tr>
+<tr class="memitem:a36d107d39d317c86733edbca6ea3729e" id="r_a36d107d39d317c86733edbca6ea3729e"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a36d107d39d317c86733edbca6ea3729e">SetDoorOpen</a> (string agentKind, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> door, bool open)</td></tr>
+<tr class="memdesc:a36d107d39d317c86733edbca6ea3729e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Opens or closes a door.  <br /></td></tr>
+<tr class="memitem:a1c3390cc529e6aeb2b2a4430b80bad22" id="r_a1c3390cc529e6aeb2b2a4430b80bad22"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a1c3390cc529e6aeb2b2a4430b80bad22">RemoveDoor</a> (string agentKind, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> door)</td></tr>
+<tr class="memdesc:a1c3390cc529e6aeb2b2a4430b80bad22"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a door, its polygons are open again.  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a3aea0b549427540e5d2267982d42fb0d" name="a3aea0b549427540e5d2267982d42fb0d"></a>
@@ -223,6 +229,58 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Cuts a vertical cylinder standing on a point out of the navmesh of an agent kind; 0 if it can't. </p>
+
+</div>
+</div>
+<a id="a30d479905ce49096bc6cb5f6c4f3e0d1" name="a30d479905ce49096bc6cb5f6c4f3e0d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30d479905ce49096bc6cb5f6c4f3e0d1">&#9670;&#160;</a></span>AddDoor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> NavigationFeature.Navigation.AddDoor </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>agentKind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>area</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>halfExtents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>yRotation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A door on the navmesh of an agent kind (baked with a tile cache): the polygons of an area whose centre is in a box turned by yRotation radians around the up axis like an entity is. </p>
+<p>A closed door leaves them out of paths and agents walk around it, without rebuilding the navmesh, so it is cheap to open and close often. The area has to be marked over the box when the navmesh is baked. Takes effect from the next frame. Returns the door, 0 if it can't. </p>
 
 </div>
 </div>
@@ -360,6 +418,37 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a1c3390cc529e6aeb2b2a4430b80bad22" name="a1c3390cc529e6aeb2b2a4430b80bad22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c3390cc529e6aeb2b2a4430b80bad22">&#9670;&#160;</a></span>RemoveDoor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature.Navigation.RemoveDoor </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>agentKind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>door</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Removes a door, its polygons are open again. </p>
+
+</div>
+</div>
 <a id="a7bc8b239a3152fbc380b3664765cec94" name="a7bc8b239a3152fbc380b3664765cec94"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7bc8b239a3152fbc380b3664765cec94">&#9670;&#160;</a></span>RemoveObstacle()</h2>
 
@@ -388,6 +477,42 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Gives the surface under an obstacle back. </p>
+
+</div>
+</div>
+<a id="a36d107d39d317c86733edbca6ea3729e" name="a36d107d39d317c86733edbca6ea3729e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36d107d39d317c86733edbca6ea3729e">&#9670;&#160;</a></span>SetDoorOpen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NavigationFeature.Navigation.SetDoorOpen </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>agentKind</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>door</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Opens or closes a door. </p>
 
 </div>
 </div>

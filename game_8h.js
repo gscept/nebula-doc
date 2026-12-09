@@ -12,6 +12,7 @@ var game_8h =
     [ "Scripting::Api::EntityHasComponent", "namespace_scripting_1_1_api.html#aae0f3c8de7d05b5101b2015a12b302b7", null ],
     [ "Scripting::Api::EntityHasInstance", "namespace_scripting_1_1_api.html#a232bb181c95d762263ebbf235cd74dd4", null ],
     [ "Scripting::Api::EntityIsValid", "namespace_scripting_1_1_api.html#ae7e7e7607dfa8de2332c799fc80068c8", null ],
+    [ "Scripting::Api::EntityRemoveComponent", "namespace_scripting_1_1_api.html#ac32d89f7fbf4e25176923c3c53568962", null ],
     [ "Scripting::Api::EntitySetOrientation", "namespace_scripting_1_1_api.html#aabfe747e2cc935a21197cc3a7521573c", null ],
     [ "Scripting::Api::EntitySetPosition", "namespace_scripting_1_1_api.html#a98328546fabfaa267ecedcee66068bab", null ],
     [ "Scripting::Api::EntitySetScale", "namespace_scripting_1_1_api.html#ac807d7cecf85d65e6e80556b495740ce", null ],

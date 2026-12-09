@@ -1,6 +1,7 @@
 var class_rml_ui_1_1_rml_ui_render_interface =
 [
     [ "Geometry", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_geometry.html", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_geometry" ],
+    [ "Image", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_image.html", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_image" ],
     [ "Texture", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_texture.html", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_texture" ],
     [ "RenderTarget", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_render_target.html", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_render_target" ],
     [ "FrameBuffers", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_frame_buffers.html", "struct_rml_ui_1_1_rml_ui_render_interface_1_1_frame_buffers" ],
@@ -62,6 +63,7 @@ var class_rml_ui_1_1_rml_ui_render_interface =
     [ "RenderToClipMask", "class_rml_ui_1_1_rml_ui_render_interface.html#a6563f8edb0f08c1941f219a759a15f8a", null ],
     [ "SaveLayerAsMaskImage", "class_rml_ui_1_1_rml_ui_render_interface.html#adc1aec0165c1773cdfd73a30aaa5a9a4", null ],
     [ "SaveLayerAsTexture", "class_rml_ui_1_1_rml_ui_render_interface.html#a92e1321ba159dc418875821799975a69", null ],
+    [ "SetImage", "class_rml_ui_1_1_rml_ui_render_interface.html#a9b5996b79d5fae7064b89506fa50ffe5", null ],
     [ "SetScissorRegion", "class_rml_ui_1_1_rml_ui_render_interface.html#a16c1c475b1e07862a0d7e529e375ccb5", null ],
     [ "SetStencil", "class_rml_ui_1_1_rml_ui_render_interface.html#a3ad613ce78e18312c4b945888e59dfe0", null ],
     [ "SetTransform", "class_rml_ui_1_1_rml_ui_render_interface.html#a0a2074131afba57bd0687de4ba8a1346", null ],
@@ -76,6 +78,7 @@ var class_rml_ui_1_1_rml_ui_render_interface =
     [ "frameActive", "class_rml_ui_1_1_rml_ui_render_interface.html#a96318b93b5e84417b08c9b25b66c7399", null ],
     [ "frames", "class_rml_ui_1_1_rml_ui_render_interface.html#a422dfa1d7fae338614ab8143c2d778a8", null ],
     [ "height", "class_rml_ui_1_1_rml_ui_render_interface.html#a9ebe7feca38f1155b034402d6608b97f", null ],
+    [ "images", "class_rml_ui_1_1_rml_ui_render_interface.html#ab161f7dec2560afeff672ad2ae4f01f2", null ],
     [ "indexOffset", "class_rml_ui_1_1_rml_ui_render_interface.html#a01110b54c5bc329745850d5c74169e48", null ],
     [ "layers", "class_rml_ui_1_1_rml_ui_render_interface.html#a308c1f115a151105db9f49defa5c2684", null ],
     [ "numLayers", "class_rml_ui_1_1_rml_ui_render_interface.html#a0c277f7d6de73cabf70e3a470e28e263", null ],

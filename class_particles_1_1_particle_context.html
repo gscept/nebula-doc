@@ -913,7 +913,8 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>run the emitter's prewarm time at once, before its first frame </p>
-<p>The prewarm is run in coarse steps on the calling thread, so the emitter is in full swing when it is first drawn. </p>
+<p>The prewarm is run in coarse steps on the calling thread, so the emitter is in full swing when it is first drawn.</p>
+<p>A one-shot emitter keeps its clock: the prewarm only adds particles, and the whole emission still plays once it is seen, as the old <a class="el" href="namespace_nebula.html">Nebula</a>'s precalc time did. Otherwise a prewarm as long as the emission would finish it before its first frame. </p>
 
 </div>
 </div>
