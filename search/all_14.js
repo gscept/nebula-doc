@@ -1132,7 +1132,7 @@ var searchData=
   ['skipwhitespace_1129',['SkipWhiteSpace',['../class_ti_xml_base.html#ac0c3d66d8a9e6996a1fa016275e16875',1,'TiXmlBase']]],
   ['skyblue_1130',['SkyBlue',['../struct_nebula_1_1_color.html#a913f2ebc103e16c81fa0d5398d5cf0be',1,'Nebula::Color']]],
   ['skyboxentity_1131',['skyBoxEntity',['../struct_graphics_1_1_0fstruct_0e_8env_state.html#a0e320db4c36ce40689fe8d6117cdbfeb',1,'Graphics::[struct].envState']]],
-  ['skylight_1132',['skyLight',['../struct_graphics_1_1_0fstruct_0e_8env_state.html#aba73414c2cc56221a25b73bfdc96aeeb',1,'Graphics::[struct].envState::skyLight'],['../struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html#a8c3aac3ac769c961929cc09e1083a9df',1,'GraphicsFeature::[struct].environmentState::skyLight']]],
+  ['skylight_1132',['skyLight',['../struct_graphics_feature_1_1_0fstruct_0e_8environment_state.html#a8c3aac3ac769c961929cc09e1083a9df',1,'GraphicsFeature::[struct].environmentState::skyLight'],['../struct_graphics_1_1_0fstruct_0e_8env_state.html#aba73414c2cc56221a25b73bfdc96aeeb',1,'Graphics::[struct].envState::skyLight']]],
   ['skyturbidity_1133',['skyTurbidity',['../struct_graphics_1_1_0fstruct_0e_8env_state.html#aecf7af8bb512cc8fe897e583944d42b6',1,'Graphics::[struct].envState']]],
   ['slash_1134',['Slash',['../class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18aa9c957f73c468418c200720247c1053c',1,'Input::Key::Slash'],['../namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a358cfe58715d680d9ab09f82e4010cbc',1,'Nebula.Game.Slash']]],
   ['slateblue_1135',['SlateBlue',['../struct_nebula_1_1_color.html#a30fb19201a733572d90911634b1e864c',1,'Nebula::Color']]],

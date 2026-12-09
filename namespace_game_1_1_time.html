@@ -137,8 +137,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab2e1ba4ee645bf6535fd46e0bef986fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">setup the time sources. Called by <a class="el" href="class_game_1_1_time_manager.html" title="Singleton object which manages all Game::TimeSource objects.">Game::TimeManager</a> on activate  <br /></td></tr>
 <tr class="memitem:aeaaba09c824d5722e02b0ec9ecf25436" id="r_aeaaba09c824d5722e02b0ec9ecf25436"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aeaaba09c824d5722e02b0ec9ecf25436">Discard</a> ()</td></tr>
 <tr class="memdesc:aeaaba09c824d5722e02b0ec9ecf25436"><td class="mdescLeft">&#160;</td><td class="mdescRight">discard the time sources. Called by <a class="el" href="class_game_1_1_time_manager.html" title="Singleton object which manages all Game::TimeSource objects.">Game::TimeManager</a> on deactivate  <br /></td></tr>
-<tr class="memitem:a6015c7f0b42b360e6135484cf1ba1fd5" id="r_a6015c7f0b42b360e6135484cf1ba1fd5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6015c7f0b42b360e6135484cf1ba1fd5">BeginFrame</a> (<a class="el" href="namespace_timing.html#a1884fd8969a4a431040692fbcf9f5f1e">Timing::Tick</a> realFrameTicks)</td></tr>
-<tr class="memdesc:a6015c7f0b42b360e6135484cf1ba1fd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">advance every time source by the real frame time. A fixed source turns real time into available steps  <br /></td></tr>
+<tr class="memitem:abdc820f5d61e432be7ae9ee2a6c27b71" id="r_abdc820f5d61e432be7ae9ee2a6c27b71"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abdc820f5d61e432be7ae9ee2a6c27b71">BeginFrame</a> (<a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> realFrameSeconds)</td></tr>
+<tr class="memdesc:abdc820f5d61e432be7ae9ee2a6c27b71"><td class="mdescLeft">&#160;</td><td class="mdescRight">advance every time source by the real frame time in seconds. A fixed source turns real time into available steps  <br /></td></tr>
 <tr class="memitem:ac8677daeb6fc13743cb6e3913956853a" id="r_ac8677daeb6fc13743cb6e3913956853a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac8677daeb6fc13743cb6e3913956853a">ConsumeFixedStep</a> (<a class="el" href="struct_game_1_1_time_source.html">TimeSource</a> *timeSource)</td></tr>
 <tr class="memdesc:ac8677daeb6fc13743cb6e3913956853a"><td class="mdescLeft">&#160;</td><td class="mdescRight">consume one fixed step from a fixed time source. Returns false when no steps are left  <br /></td></tr>
 <tr class="memitem:a33a1c3f07da062e503cb32316ebf766a" id="r_a33a1c3f07da062e503cb32316ebf766a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a33a1c3f07da062e503cb32316ebf766a">AdvanceTimeSource</a> (<a class="el" href="struct_game_1_1_time_source.html">TimeSource</a> *timeSource, <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> delta)</td></tr>
@@ -169,8 +169,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a6015c7f0b42b360e6135484cf1ba1fd5" name="a6015c7f0b42b360e6135484cf1ba1fd5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6015c7f0b42b360e6135484cf1ba1fd5">&#9670;&#160;</a></span>BeginFrame()</h2>
+<a id="abdc820f5d61e432be7ae9ee2a6c27b71" name="abdc820f5d61e432be7ae9ee2a6c27b71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abdc820f5d61e432be7ae9ee2a6c27b71">&#9670;&#160;</a></span>BeginFrame()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -178,13 +178,15 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname">void Game::Time::BeginFrame </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespace_timing.html#a1884fd8969a4a431040692fbcf9f5f1e">Timing::Tick</a></td>          <td class="paramname"><span class="paramname"><em>realFrameTicks</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a></td>          <td class="paramname"><span class="paramname"><em>realFrameSeconds</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>advance every time source by the real frame time. A fixed source turns real time into available steps </p>
+<p>advance every time source by the real frame time in seconds. A fixed source turns real time into available steps </p>
+<p>Advances every source by the real frame time.</p>
+<p>The frame time stays a double seconds value end to end: truncating it to whole milliseconds gave every frame up to half a millisecond of error, which a fixed step turned into a stuttering step count. <span class="tt">ticks</span> remains as a derived whole-millisecond view for readers that want it, but nothing computes from it anymore. </p>
 
 </div>
 </div>

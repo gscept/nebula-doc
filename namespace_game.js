@@ -2,7 +2,7 @@ var namespace_game =
 [
     [ "Time", "namespace_game_1_1_time.html", [
       [ "AdvanceTimeSource", "namespace_game_1_1_time.html#a33a1c3f07da062e503cb32316ebf766a", null ],
-      [ "BeginFrame", "namespace_game_1_1_time.html#a6015c7f0b42b360e6135484cf1ba1fd5", null ],
+      [ "BeginFrame", "namespace_game_1_1_time.html#abdc820f5d61e432be7ae9ee2a6c27b71", null ],
       [ "ConsumeFixedStep", "namespace_game_1_1_time.html#ac8677daeb6fc13743cb6e3913956853a", null ],
       [ "CreateTimeSource", "namespace_game_1_1_time.html#a29f32e4e3946b84849f22fb6ef505470", null ],
       [ "Discard", "namespace_game_1_1_time.html#aeaaba09c824d5722e02b0ec9ecf25436", null ],

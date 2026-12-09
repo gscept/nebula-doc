@@ -6,7 +6,7 @@ var timesource_8h =
     [ "TIMESOURCE_INPUT", "timesource_8h.html#a2b641dae0f9d058b59f20b722e57df06", null ],
     [ "TIMESOURCE_SYSTEM", "timesource_8h.html#a834c5c9cfc39732cdbdbf3462d80ad70", null ],
     [ "Game::Time::AdvanceTimeSource", "namespace_game_1_1_time.html#a33a1c3f07da062e503cb32316ebf766a", null ],
-    [ "Game::Time::BeginFrame", "namespace_game_1_1_time.html#a6015c7f0b42b360e6135484cf1ba1fd5", null ],
+    [ "Game::Time::BeginFrame", "namespace_game_1_1_time.html#abdc820f5d61e432be7ae9ee2a6c27b71", null ],
     [ "Game::Time::ConsumeFixedStep", "namespace_game_1_1_time.html#ac8677daeb6fc13743cb6e3913956853a", null ],
     [ "Game::Time::CreateTimeSource", "namespace_game_1_1_time.html#a29f32e4e3946b84849f22fb6ef505470", null ],
     [ "Game::Time::Discard", "namespace_game_1_1_time.html#aeaaba09c824d5722e02b0ec9ecf25436", null ],

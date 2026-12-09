@@ -132,9 +132,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:acd1d58ee3860c48815df91aa94ea1cb9" id="r_acd1d58ee3860c48815df91aa94ea1cb9"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> const&#160;</td><td class="memItemRight"><a class="el" href="#acd1d58ee3860c48815df91aa94ea1cb9">frameTime</a></td></tr>
 <tr class="memdesc:acd1d58ee3860c48815df91aa94ea1cb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">delta time between this frame and last frame. Always fixedFrameTime for a fixed time source  <br /></td></tr>
 <tr class="memitem:a587be2525e1d7937588fb770d4c551a6" id="r_a587be2525e1d7937588fb770d4c551a6"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> const&#160;</td><td class="memItemRight"><a class="el" href="#a587be2525e1d7937588fb770d4c551a6">time</a></td></tr>
-<tr class="memdesc:a587be2525e1d7937588fb770d4c551a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">total time this timesource has run for  <br /></td></tr>
+<tr class="memdesc:a587be2525e1d7937588fb770d4c551a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">total time this timesource has run for, in seconds.  <br /></td></tr>
 <tr class="memitem:af103b09a94d9c8c75ec6cd4d713cabd2" id="r_af103b09a94d9c8c75ec6cd4d713cabd2"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a1884fd8969a4a431040692fbcf9f5f1e">Timing::Tick</a> const&#160;</td><td class="memItemRight"><a class="el" href="#af103b09a94d9c8c75ec6cd4d713cabd2">ticks</a></td></tr>
-<tr class="memdesc:af103b09a94d9c8c75ec6cd4d713cabd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">number of ticks that this time source has run for  <br /></td></tr>
+<tr class="memdesc:af103b09a94d9c8c75ec6cd4d713cabd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">the time this source has run for, as whole-millisecond ticks. Derived from <span class="tt"><a class="el" href="#a587be2525e1d7937588fb770d4c551a6" title="total time this timesource has run for, in seconds.">time</a></span>, read only  <br /></td></tr>
 <tr class="memitem:a14acc7db5b2ee2f4117a8a7cc946fd22" id="r_a14acc7db5b2ee2f4117a8a7cc946fd22"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> const&#160;</td><td class="memItemRight"><a class="el" href="#a14acc7db5b2ee2f4117a8a7cc946fd22">fixedFrameTime</a></td></tr>
 <tr class="memdesc:a14acc7db5b2ee2f4117a8a7cc946fd22"><td class="mdescLeft">&#160;</td><td class="mdescRight">the fixed step this source advances by, 0 when the source follows real frame time  <br /></td></tr>
 <tr class="memitem:ac726b16d7ee72cf0ef4a8044af14a90b" id="r_ac726b16d7ee72cf0ef4a8044af14a90b"><td class="memItemLeft"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> const&#160;</td><td class="memItemRight"><a class="el" href="#ac726b16d7ee72cf0ef4a8044af14a90b">accumulator</a></td></tr>
@@ -275,7 +275,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>number of ticks that this time source has run for </p>
+<p>the time this source has run for, as whole-millisecond ticks. Derived from <span class="tt"><a class="el" href="#a587be2525e1d7937588fb770d4c551a6" title="total time this timesource has run for, in seconds.">time</a></span>, read only </p>
 
 </div>
 </div>
@@ -291,7 +291,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>total time this timesource has run for </p>
+<p>total time this timesource has run for, in seconds. </p>
 
 </div>
 </div>
