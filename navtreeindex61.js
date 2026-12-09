@@ -1,5 +1,17 @@
 var NAVTREEINDEX61 =
 {
+"class_multiplayer_1_1_base_multiplayer_client.html#a6b6432f4030a07d629328d24628bccf3":[8,0,52,0,6],
+"class_multiplayer_1_1_base_multiplayer_client.html#a6b6432f4030a07d629328d24628bccf3":[9,0,47,0,6],
+"class_multiplayer_1_1_base_multiplayer_client.html#a796011975b24e5cde1a98fdd082ccd18":[8,0,52,0,24],
+"class_multiplayer_1_1_base_multiplayer_client.html#a796011975b24e5cde1a98fdd082ccd18":[9,0,47,0,24],
+"class_multiplayer_1_1_base_multiplayer_client.html#a7ef1333da08bc8382bcccba8f7b5cf18":[8,0,52,0,21],
+"class_multiplayer_1_1_base_multiplayer_client.html#a7ef1333da08bc8382bcccba8f7b5cf18":[9,0,47,0,21],
+"class_multiplayer_1_1_base_multiplayer_client.html#a7ef3465dd48d98595eded7834bfcb815":[8,0,52,0,11],
+"class_multiplayer_1_1_base_multiplayer_client.html#a7ef3465dd48d98595eded7834bfcb815":[9,0,47,0,11],
+"class_multiplayer_1_1_base_multiplayer_client.html#a89935f14741e9a6b29513f7f8929c45f":[8,0,52,0,13],
+"class_multiplayer_1_1_base_multiplayer_client.html#a89935f14741e9a6b29513f7f8929c45f":[9,0,47,0,13],
+"class_multiplayer_1_1_base_multiplayer_client.html#a8bc3236bda7e035c1a5c683f12f38e8d":[8,0,52,0,10],
+"class_multiplayer_1_1_base_multiplayer_client.html#a8bc3236bda7e035c1a5c683f12f38e8d":[9,0,47,0,10],
 "class_multiplayer_1_1_base_multiplayer_client.html#a9a5259c195cc70df562de3affcd673e9":[8,0,52,0,3],
 "class_multiplayer_1_1_base_multiplayer_client.html#a9a5259c195cc70df562de3affcd673e9":[9,0,47,0,3],
 "class_multiplayer_1_1_base_multiplayer_client.html#a9b9cdc001194e5ea8ed5341aeb0ad9e0":[8,0,52,0,20],
@@ -237,17 +249,5 @@ var NAVTREEINDEX61 =
 "class_multiplayer_1_1_net.html#adc66142facbecbf08b603eccca6b664e":[8,0,52,5,18],
 "class_multiplayer_1_1_net.html#adc66142facbecbf08b603eccca6b664e":[9,0,47,5,18],
 "class_multiplayer_1_1_net.html#aecb792e6492040529b6c5a66ec78fe7c":[8,0,52,5,16],
-"class_multiplayer_1_1_net.html#aecb792e6492040529b6c5a66ec78fe7c":[9,0,47,5,16],
-"class_multiplayer_1_1_net.html#aef78922fe1ffbad01046ee85e4a9741a":[8,0,52,5,6],
-"class_multiplayer_1_1_net.html#aef78922fe1ffbad01046ee85e4a9741a":[9,0,47,5,6],
-"class_multiplayer_1_1_net.html#afb0f7993bd4815cc3850c1d1a59fc23c":[8,0,52,5,7],
-"class_multiplayer_1_1_net.html#afb0f7993bd4815cc3850c1d1a59fc23c":[9,0,47,5,7],
-"class_multiplayer_1_1_standard_multiplayer_client.html":[8,0,52,7],
-"class_multiplayer_1_1_standard_multiplayer_client.html":[9,0,47,7],
-"class_multiplayer_1_1_standard_multiplayer_client.html#a111aed58084a6ddd51c877f7bfe68f8e":[8,0,52,7,9],
-"class_multiplayer_1_1_standard_multiplayer_client.html#a111aed58084a6ddd51c877f7bfe68f8e":[9,0,47,7,9],
-"class_multiplayer_1_1_standard_multiplayer_client.html#a35b3835fef6b87cb2d40f0a2d8bc128b":[8,0,52,7,6],
-"class_multiplayer_1_1_standard_multiplayer_client.html#a35b3835fef6b87cb2d40f0a2d8bc128b":[9,0,47,7,6],
-"class_multiplayer_1_1_standard_multiplayer_client.html#a5c2f8a1fcbbd24c61ec44d894233ef27":[8,0,52,7,12],
-"class_multiplayer_1_1_standard_multiplayer_client.html#a5c2f8a1fcbbd24c61ec44d894233ef27":[9,0,47,7,12]
+"class_multiplayer_1_1_net.html#aecb792e6492040529b6c5a66ec78fe7c":[9,0,47,5,16]
 };

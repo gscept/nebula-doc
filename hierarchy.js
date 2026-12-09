@@ -246,7 +246,7 @@ var hierarchy =
       [ "Ids::IdAllocator< Util::StringAtom, Util::FixedArray< Ptr< JobThread > >, uint >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< CreateJobInfo, std::function< void()>, PrivateMemory >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< std::function< void()>, Threading::Event *, std::atomic_uint *, bool >", "class_ids_1_1_id_allocator.html", null ],
-      [ "Ids::IdAllocator< PROCESS_INFORMATION, HANDLE, HANDLE, HANDLE, HANDLE, DWORD, DWORD, Ptr< IO::Stream >, Ptr< IO::Stream >, Util::String >", "class_ids_1_1_id_allocator.html", null ],
+      [ "Ids::IdAllocator< PROCESS_INFORMATION, HANDLE, HANDLE, HANDLE, HANDLE, DWORD, DWORD, Ptr< IO::Stream >, Ptr< IO::Stream >, Util::String, DWORD >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< SkeletonId, CoreAnimation::AnimationId, LoadState, AnimationTracks, Timing::Time, Util::FixedArray< Math::mat4 >, Util::FixedArray< Math::mat4 >, Util::FixedArray< Math::mat4 >, Util::FixedArray< SkeletonJobJoint >, CoreAnimation::AnimSampleBuffer, bool, Graphics::GraphicsEntityId, IndexT, Resources::ResourceId, IndexT, Util::Array< FiredEvent >, Util::Array< FiredEvent >, Util::FixedArray< CoreAnimation::AnimSampleMask > >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< Util::FixedArray< CharacterJoint >, Util::FixedArray< Math::mat4 >, Util::HashTable< Util::StringAtom, IndexT >, Util::FixedArray< Math::vec4 > >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< Util::FixedArray< SkeletonId > >", "class_ids_1_1_id_allocator.html", null ],
@@ -1417,7 +1417,8 @@ var hierarchy =
         [ "IO::BinaryWriter", "class_i_o_1_1_binary_writer.html", null ],
         [ "IO::JsonWriter", "class_i_o_1_1_json_writer.html", null ],
         [ "IO::TextWriter", "class_i_o_1_1_text_writer.html", [
-          [ "ConsoleHook.ConsoleWriter", "class_console_hook_1_1_console_writer.html", null ]
+          [ "ConsoleHook.ConsoleWriter", "class_console_hook_1_1_console_writer.html", null ],
+          [ "ConsoleHook.ErrorWriter", "class_console_hook_1_1_error_writer.html", null ]
         ] ],
         [ "IO::XmlWriter", "class_i_o_1_1_xml_writer.html", null ],
         [ "Messaging::MessageWriter", "class_messaging_1_1_message_writer.html", null ]

@@ -5,7 +5,7 @@ var namespace_system =
     [ "ProcessId", "struct_system_1_1_process_id.html", null ],
     [ "ProcessStartInfo", "struct_system_1_1_process_start_info.html", "struct_system_1_1_process_start_info" ],
     [ "Library", "namespace_system.html#afeb8cc67f96af7a67ee3bdac62e6fb88", null ],
-    [ "ProcessIdAllocator", "namespace_system.html#a671506b1441320842c1ccca3b2320d8d", null ],
+    [ "ProcessIdAllocator", "namespace_system.html#a24ce67a4db6c030b357b4a1a38fdf7ea", null ],
     [ "CpuArchType", "namespace_system.html#a5551c48b1a0c9642042c5ea3de7a214a", [
       [ "X86_32", "namespace_system.html#a5551c48b1a0c9642042c5ea3de7a214aa12a3d2266f957f2512b7c121063f3086", null ],
       [ "X86_64", "namespace_system.html#a5551c48b1a0c9642042c5ea3de7a214aa394e5dd68da2c3bf860d3504cba26e4a", null ],

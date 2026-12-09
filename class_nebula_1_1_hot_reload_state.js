@@ -21,6 +21,7 @@ var class_nebula_1_1_hot_reload_state =
     [ "GetComparer", "class_nebula_1_1_hot_reload_state.html#a6f893d612c0e54b8116ca488afbff424", null ],
     [ "GetNewAssembly", "class_nebula_1_1_hot_reload_state.html#a9906806b1d712d2fbe0014022a169751", null ],
     [ "GetNewType", "class_nebula_1_1_hot_reload_state.html#af9891e6899dd22f05428e35b13841ec0", null ],
+    [ "HaveSameShape", "class_nebula_1_1_hot_reload_state.html#a14d4611ed69af62271bd751980d60e8e", null ],
     [ "IsExportedOrGenerated", "class_nebula_1_1_hot_reload_state.html#aa4a8bc8f9c9d2270fabcedeb6803120f", null ],
     [ "IsGenericType", "class_nebula_1_1_hot_reload_state.html#a1a8cd51063e6e6e57d35f7c8401c888d", null ],
     [ "IsImmutable", "class_nebula_1_1_hot_reload_state.html#a5dbfc4824924d90772fab6c17bf7f8ff", null ],

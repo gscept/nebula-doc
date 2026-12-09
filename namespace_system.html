@@ -126,7 +126,7 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:afeb8cc67f96af7a67ee3bdac62e6fb88" id="r_afeb8cc67f96af7a67ee3bdac62e6fb88"><td class="memItemLeft">typedef <a class="el" href="class_posix_1_1_posix_library.html">Posix::PosixLibrary</a>&#160;</td><td class="memItemRight"><a class="el" href="#afeb8cc67f96af7a67ee3bdac62e6fb88">Library</a></td></tr>
-<tr class="memitem:a671506b1441320842c1ccca3b2320d8d" id="r_a671506b1441320842c1ccca3b2320d8d"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; PROCESS_INFORMATION, HANDLE, HANDLE, HANDLE, HANDLE, DWORD, DWORD, <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt;, <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt;, <a class="el" href="class_util_1_1_string.html">Util::String</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a671506b1441320842c1ccca3b2320d8d">ProcessIdAllocator</a></td></tr>
+<tr class="memitem:a24ce67a4db6c030b357b4a1a38fdf7ea" id="r_a24ce67a4db6c030b357b4a1a38fdf7ea"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; PROCESS_INFORMATION, HANDLE, HANDLE, HANDLE, HANDLE, DWORD, DWORD, <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt;, <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt;, <a class="el" href="class_util_1_1_string.html">Util::String</a>, DWORD &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a24ce67a4db6c030b357b4a1a38fdf7ea">ProcessIdAllocator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -151,6 +151,7 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="#a54b350122e0dd26aab4740e8007657dbaaf02084f895b9ae8bf6ce5947059b06c">Process_StderrStream</a>
 , <a class="el" href="#a54b350122e0dd26aab4740e8007657dba838682ef9e2fc08bd67c7f442f59f90f">Process_AsyncBuffer</a>
+, <a class="el" href="#a54b350122e0dd26aab4740e8007657dba6976aae362545de26096335d651a4ac0">Process_ExitCode</a>
 <br />
  }</td></tr>
 </table><table class="memberdecls">
@@ -190,7 +191,7 @@ Variables</h2></td></tr>
 <tr class="memitem:a434df85dbba8f8354b3b2074478d0ca8" id="r_a434df85dbba8f8354b3b2074478d0ca8"><td class="memItemLeft"><a class="el" href="#a3670ed208c6b97c3a03bda3ad3f6f43e">PlatformType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a434df85dbba8f8354b3b2074478d0ca8">Platform</a></td></tr>
 <tr class="memitem:a25f3597b0f91ad412a3db97dd5201f18" id="r_a25f3597b0f91ad412a3db97dd5201f18"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a25f3597b0f91ad412a3db97dd5201f18">NumCpuCores</a></td></tr>
 <tr class="memitem:a3ed0a9aeac463c7209b63fb0404a367d" id="r_a3ed0a9aeac463c7209b63fb0404a367d"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3ed0a9aeac463c7209b63fb0404a367d">PageSize</a></td></tr>
-<tr class="memitem:a91f01833c0e20b52efc654db47288c3c" id="r_a91f01833c0e20b52efc654db47288c3c"><td class="memItemLeft"><a class="el" href="#a671506b1441320842c1ccca3b2320d8d">ProcessIdAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a91f01833c0e20b52efc654db47288c3c">processIdAllocator</a> (0xFFF)</td></tr>
+<tr class="memitem:a91f01833c0e20b52efc654db47288c3c" id="r_a91f01833c0e20b52efc654db47288c3c"><td class="memItemLeft"><a class="el" href="#a24ce67a4db6c030b357b4a1a38fdf7ea">ProcessIdAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a91f01833c0e20b52efc654db47288c3c">processIdAllocator</a> (0xFFF)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="afeb8cc67f96af7a67ee3bdac62e6fb88" name="afeb8cc67f96af7a67ee3bdac62e6fb88"></a>
@@ -207,14 +208,14 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a671506b1441320842c1ccca3b2320d8d" name="a671506b1441320842c1ccca3b2320d8d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a671506b1441320842c1ccca3b2320d8d">&#9670;&#160;</a></span>ProcessIdAllocator</h2>
+<a id="a24ce67a4db6c030b357b4a1a38fdf7ea" name="a24ce67a4db6c030b357b4a1a38fdf7ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24ce67a4db6c030b357b4a1a38fdf7ea">&#9670;&#160;</a></span>ProcessIdAllocator</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; PROCESS_INFORMATION, HANDLE, HANDLE, HANDLE, HANDLE, DWORD, DWORD, <a class="el" href="class_ptr.html">Ptr</a>&lt;<a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a>&gt;, <a class="el" href="class_ptr.html">Ptr</a>&lt;<a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a>&gt;, <a class="el" href="class_util_1_1_string.html">Util::String</a>&gt; <a class="el" href="#a671506b1441320842c1ccca3b2320d8d">System::ProcessIdAllocator</a></td>
+          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; PROCESS_INFORMATION, HANDLE, HANDLE, HANDLE, HANDLE, DWORD, DWORD, <a class="el" href="class_ptr.html">Ptr</a>&lt;<a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a>&gt;, <a class="el" href="class_ptr.html">Ptr</a>&lt;<a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a>&gt;, <a class="el" href="class_util_1_1_string.html">Util::String</a>, DWORD&gt; <a class="el" href="#a24ce67a4db6c030b357b4a1a38fdf7ea">System::ProcessIdAllocator</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -244,6 +245,7 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a54b350122e0dd26aab4740e8007657dbad90dbe99ed6c9fc29be8525c7fbe0056" name="a54b350122e0dd26aab4740e8007657dbad90dbe99ed6c9fc29be8525c7fbe0056"></a>Process_StdoutStream&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a54b350122e0dd26aab4740e8007657dbaaf02084f895b9ae8bf6ce5947059b06c" name="a54b350122e0dd26aab4740e8007657dbaaf02084f895b9ae8bf6ce5947059b06c"></a>Process_StderrStream&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a54b350122e0dd26aab4740e8007657dba838682ef9e2fc08bd67c7f442f59f90f" name="a54b350122e0dd26aab4740e8007657dba838682ef9e2fc08bd67c7f442f59f90f"></a>Process_AsyncBuffer&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a54b350122e0dd26aab4740e8007657dba6976aae362545de26096335d651a4ac0" name="a54b350122e0dd26aab4740e8007657dba6976aae362545de26096335d651a4ac0"></a>Process_ExitCode&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -668,7 +670,7 @@ template&lt;&gt; </div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a671506b1441320842c1ccca3b2320d8d">ProcessIdAllocator</a> System::processIdAllocator </td>
+          <td class="memname"><a class="el" href="#a24ce67a4db6c030b357b4a1a38fdf7ea">ProcessIdAllocator</a> System::processIdAllocator </td>
           <td>(</td>
           <td class="paramtype">0xFFF</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>

@@ -1,6 +1,7 @@
 var class_scripting_1_1_script_feature_unit =
 [
     [ "~ScriptFeatureUnit", "class_scripting_1_1_script_feature_unit.html#a78e7c60c2ba0eed517ecaa5fa7e931ff", null ],
+    [ "FinishCompile", "class_scripting_1_1_script_feature_unit.html#a257e210765a59dde120448c29b7d8791", null ],
     [ "GetAssemblyId", "class_scripting_1_1_script_feature_unit.html#ab7b1a9c462fa08f169e97a3e87be94e3", null ],
     [ "OnActivate", "class_scripting_1_1_script_feature_unit.html#aaf2483af29e81f8c1829807c0786d2cf", null ],
     [ "OnAttach", "class_scripting_1_1_script_feature_unit.html#a7fd1b77f476fa5776d4a45d6dacb98d1", null ],
@@ -17,12 +18,23 @@ var class_scripting_1_1_script_feature_unit =
     [ "OnWorldDestroyed", "class_scripting_1_1_script_feature_unit.html#adf2e25b2ca0e72334e61c3e3a718a91b", null ],
     [ "RegisterWorld", "class_scripting_1_1_script_feature_unit.html#a5b7663de74b960367ea2280cda7a02e1", null ],
     [ "SetScriptAssembly", "class_scripting_1_1_script_feature_unit.html#aa16089cc306618dc7fc8c0422deb5a0d", null ],
+    [ "SetupCompileOnSave", "class_scripting_1_1_script_feature_unit.html#ab8cd0bbe433e193a3ba8e8c5605b9063", null ],
+    [ "UpdateCompileOnSave", "class_scripting_1_1_script_feature_unit.html#a4b570bf8de9e8b5102d1d2576ea30512", null ],
     [ "assemblyPath", "class_scripting_1_1_script_feature_unit.html#a8f7b5545f15da0792ddfee629e8af2fc", null ],
     [ "beginFrameEntry", "class_scripting_1_1_script_feature_unit.html#a6f8193d7b782112d7c9fff8e637af04e", null ],
+    [ "changedSourceNames", "class_scripting_1_1_script_feature_unit.html#a33cc99da1c4d11db0993b2212ee78c16", null ],
+    [ "changedSources", "class_scripting_1_1_script_feature_unit.html#aa7a72f21ea854d16e5ef04cf6910fa46", null ],
     [ "clearWorld", "class_scripting_1_1_script_feature_unit.html#a6adea55b06b5bec0adc1e02af99106ff", null ],
     [ "clearWorldEntry", "class_scripting_1_1_script_feature_unit.html#a72706ef018eedbac79582a19c4be5692", null ],
     [ "collectGarbage", "class_scripting_1_1_script_feature_unit.html#ae8b49bc9aefc84ba44c7d5bc7117997c", null ],
     [ "collectGarbageEntry", "class_scripting_1_1_script_feature_unit.html#a44121379ae579d3f48af486671df2364", null ],
+    [ "compileArgs", "class_scripting_1_1_script_feature_unit.html#ac18d6f6978f03422698ab3eec9981887", null ],
+    [ "compileExe", "class_scripting_1_1_script_feature_unit.html#a365557feb9e49e54562452c74aa3e3a9", null ],
+    [ "compileName", "class_scripting_1_1_script_feature_unit.html#a807e9618583fe711e7d02be68e21af33", null ],
+    [ "compileOutput", "class_scripting_1_1_script_feature_unit.html#a372227a806af3cc3b97e69732c5e113f", null ],
+    [ "compilePending", "class_scripting_1_1_script_feature_unit.html#aba56bf369b0614d7795ceebb2e443ff9", null ],
+    [ "compileProcess", "class_scripting_1_1_script_feature_unit.html#a5eb444b654c9a14a9e4cb827f3bb86c1", null ],
+    [ "compileQuietTimer", "class_scripting_1_1_script_feature_unit.html#a0c19fb82cd497f59801739b87a4ccca1", null ],
     [ "endFrameEntry", "class_scripting_1_1_script_feature_unit.html#adcec3eb6366e0b1f4c6248539db100f8", null ],
     [ "engineAssemblyId", "class_scripting_1_1_script_feature_unit.html#ac0d17a4d8301f6ca9759c8bfe4d8ad10", null ],
     [ "engineAssemblyPath", "class_scripting_1_1_script_feature_unit.html#a1ed788a5f23dc026019b23d3970ac911", null ],
@@ -38,5 +50,6 @@ var class_scripting_1_1_script_feature_unit =
     [ "reloads", "class_scripting_1_1_script_feature_unit.html#a1562e7c1c4292bb05ec66823daff4ef2", null ],
     [ "reloadWatchPath", "class_scripting_1_1_script_feature_unit.html#a3d4c2abbbca5a62ddec90226f04888aa", null ],
     [ "server", "class_scripting_1_1_script_feature_unit.html#a22014f07b582e346c26e80ca07ee8790", null ],
+    [ "sourceWatchPaths", "class_scripting_1_1_script_feature_unit.html#a02c312e7a5f59d1c0414dbcabde622a1", null ],
     [ "worldEntityCounts", "class_scripting_1_1_script_feature_unit.html#ac67b601d6a3821a6305b57636e3ecf36", null ]
 ];

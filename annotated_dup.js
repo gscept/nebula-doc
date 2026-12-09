@@ -114,7 +114,8 @@ var annotated_dup =
     [ "ConsoleHook", "namespace_console_hook.html", [
       [ "ConsoleEvents", "class_console_hook_1_1_console_events.html", "class_console_hook_1_1_console_events" ],
       [ "ConsoleWriterEventArgs", "class_console_hook_1_1_console_writer_event_args.html", "class_console_hook_1_1_console_writer_event_args" ],
-      [ "ConsoleWriter", "class_console_hook_1_1_console_writer.html", "class_console_hook_1_1_console_writer" ]
+      [ "ConsoleWriter", "class_console_hook_1_1_console_writer.html", "class_console_hook_1_1_console_writer" ],
+      [ "ErrorWriter", "class_console_hook_1_1_error_writer.html", "class_console_hook_1_1_error_writer" ]
     ] ],
     [ "Core", "namespace_core.html", [
       [ "CoreServer", "class_core_1_1_core_server.html", "class_core_1_1_core_server" ],

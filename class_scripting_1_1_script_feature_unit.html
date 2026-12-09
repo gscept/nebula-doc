@@ -150,6 +150,12 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:ac46e11768acaa3102905992fde9521ca" id="r_ac46e11768acaa3102905992fde9521ca"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ac46e11768acaa3102905992fde9521ca">OnRenderDebug</a> ()</td></tr>
 <tr class="memdesc:ac46e11768acaa3102905992fde9521ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">called when game debug visualization is on  <br /></td></tr>
 <tr class="memitem:ac217c327b9515b7425591fc45340a89d" id="r_ac217c327b9515b7425591fc45340a89d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac217c327b9515b7425591fc45340a89d">OnPhysicsFrame</a> ()</td></tr>
+<tr class="memitem:ab8cd0bbe433e193a3ba8e8c5605b9063" id="r_ab8cd0bbe433e193a3ba8e8c5605b9063"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab8cd0bbe433e193a3ba8e8c5605b9063">SetupCompileOnSave</a> (<a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;pluginPath)</td></tr>
+<tr class="memdesc:ab8cd0bbe433e193a3ba8e8c5605b9063"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read &lt;assembly&gt;.build.json next to the plugin and watch the source folders it lists.  <br /></td></tr>
+<tr class="memitem:a4b570bf8de9e8b5102d1d2576ea30512" id="r_a4b570bf8de9e8b5102d1d2576ea30512"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4b570bf8de9e8b5102d1d2576ea30512">UpdateCompileOnSave</a> ()</td></tr>
+<tr class="memdesc:a4b570bf8de9e8b5102d1d2576ea30512"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start a build once the sources have been quiet for a moment, and report a build that finished.  <br /></td></tr>
+<tr class="memitem:a257e210765a59dde120448c29b7d8791" id="r_a257e210765a59dde120448c29b7d8791"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a257e210765a59dde120448c29b7d8791">FinishCompile</a> ()</td></tr>
+<tr class="memdesc:a257e210765a59dde120448c29b7d8791"><td class="mdescLeft">&#160;</td><td class="mdescRight">Report the result of the build that just ended.  <br /></td></tr>
 <tr class="memitem:a5b7663de74b960367ea2280cda7a02e1" id="r_a5b7663de74b960367ea2280cda7a02e1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5b7663de74b960367ea2280cda7a02e1">RegisterWorld</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world)</td></tr>
 <tr class="memdesc:a5b7663de74b960367ea2280cda7a02e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a world with the managed mirror.  <br /></td></tr>
 <tr class="memitem:af825ab0a4605592536a20bdb3e15c647" id="r_af825ab0a4605592536a20bdb3e15c647"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af825ab0a4605592536a20bdb3e15c647">OnEntityCreated</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
@@ -164,6 +170,16 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:aa401f2f82398610eb874dfb3d4d74204" id="r_aa401f2f82398610eb874dfb3d4d74204"><td class="memItemLeft"><a class="el" href="class_threading_1_1_safe_queue.html">Threading::SafeQueue</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa401f2f82398610eb874dfb3d4d74204">reloadQueue</a></td></tr>
 <tr class="memitem:a1562e7c1c4292bb05ec66823daff4ef2" id="r_a1562e7c1c4292bb05ec66823daff4ef2"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1562e7c1c4292bb05ec66823daff4ef2">reloads</a></td></tr>
 <tr class="memitem:a3d4c2abbbca5a62ddec90226f04888aa" id="r_a3d4c2abbbca5a62ddec90226f04888aa"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3d4c2abbbca5a62ddec90226f04888aa">reloadWatchPath</a></td></tr>
+<tr class="memitem:aa7a72f21ea854d16e5ef04cf6910fa46" id="r_aa7a72f21ea854d16e5ef04cf6910fa46"><td class="memItemLeft"><a class="el" href="class_threading_1_1_safe_queue.html">Threading::SafeQueue</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa7a72f21ea854d16e5ef04cf6910fa46">changedSources</a></td></tr>
+<tr class="memitem:a33cc99da1c4d11db0993b2212ee78c16" id="r_a33cc99da1c4d11db0993b2212ee78c16"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a33cc99da1c4d11db0993b2212ee78c16">changedSourceNames</a></td></tr>
+<tr class="memitem:a02c312e7a5f59d1c0414dbcabde622a1" id="r_a02c312e7a5f59d1c0414dbcabde622a1"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a02c312e7a5f59d1c0414dbcabde622a1">sourceWatchPaths</a></td></tr>
+<tr class="memitem:a365557feb9e49e54562452c74aa3e3a9" id="r_a365557feb9e49e54562452c74aa3e3a9"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a365557feb9e49e54562452c74aa3e3a9">compileExe</a></td></tr>
+<tr class="memitem:ac18d6f6978f03422698ab3eec9981887" id="r_ac18d6f6978f03422698ab3eec9981887"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac18d6f6978f03422698ab3eec9981887">compileArgs</a></td></tr>
+<tr class="memitem:a807e9618583fe711e7d02be68e21af33" id="r_a807e9618583fe711e7d02be68e21af33"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a807e9618583fe711e7d02be68e21af33">compileName</a></td></tr>
+<tr class="memitem:aba56bf369b0614d7795ceebb2e443ff9" id="r_aba56bf369b0614d7795ceebb2e443ff9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aba56bf369b0614d7795ceebb2e443ff9">compilePending</a></td></tr>
+<tr class="memitem:a0c19fb82cd497f59801739b87a4ccca1" id="r_a0c19fb82cd497f59801739b87a4ccca1"><td class="memItemLeft"><a class="el" href="class_timing_1_1_timer.html">Timing::Timer</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0c19fb82cd497f59801739b87a4ccca1">compileQuietTimer</a></td></tr>
+<tr class="memitem:a5eb444b654c9a14a9e4cb827f3bb86c1" id="r_a5eb444b654c9a14a9e4cb827f3bb86c1"><td class="memItemLeft"><a class="el" href="struct_system_1_1_process_id.html">System::ProcessId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a5eb444b654c9a14a9e4cb827f3bb86c1">compileProcess</a></td></tr>
+<tr class="memitem:a372227a806af3cc3b97e69732c5e113f" id="r_a372227a806af3cc3b97e69732c5e113f"><td class="memItemLeft"><a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_memory_stream.html">IO::MemoryStream</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a372227a806af3cc3b97e69732c5e113f">compileOutput</a></td></tr>
 <tr class="memitem:ac67b601d6a3821a6305b57636e3ecf36" id="r_ac67b601d6a3821a6305b57636e3ecf36"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; uint32_t, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac67b601d6a3821a6305b57636e3ecf36">worldEntityCounts</a></td></tr>
 <tr class="memdesc:ac67b601d6a3821a6305b57636e3ecf36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Worlds mirrored in the managed runtime, mapped to the entity count they had at the last decay sweep.  <br /></td></tr>
 <tr class="memitem:a2bc920b5c5c12559f99141364379b559" id="r_a2bc920b5c5c12559f99141364379b559"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; uint64_t &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a2bc920b5c5c12559f99141364379b559">entityCreateQueue</a></td></tr>
@@ -250,6 +266,35 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a257e210765a59dde120448c29b7d8791" name="a257e210765a59dde120448c29b7d8791"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a257e210765a59dde120448c29b7d8791">&#9670;&#160;</a></span>FinishCompile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scripting::ScriptFeatureUnit::FinishCompile </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Report the result of the build that just ended. </p>
+<p>MSBuild writes errors and warnings to its standard output.</p>
+<p>Only the errors are passed on: the warnings are the same ones every build prints, and would bury the error that stopped this one. </p>
+
+</div>
+</div>
 <a id="ab7b1a9c462fa08f169e97a3e87be94e3" name="ab7b1a9c462fa08f169e97a3e87be94e3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab7b1a9c462fa08f169e97a3e87be94e3">&#9670;&#160;</a></span>GetAssemblyId()</h2>
 
@@ -725,6 +770,64 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="ab8cd0bbe433e193a3ba8e8c5605b9063" name="ab8cd0bbe433e193a3ba8e8c5605b9063"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8cd0bbe433e193a3ba8e8c5605b9063">&#9670;&#160;</a></span>SetupCompileOnSave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scripting::ScriptFeatureUnit::SetupCompileOnSave </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>pluginPath</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read &lt;assembly&gt;.build.json next to the plugin and watch the source folders it lists. </p>
+<p>The build writes &lt;assembly&gt;.build.json next to the assembly: the dotnet executable, the project, the configuration and the folders the sources are in.</p>
+<p>A packaged game has no such file, and then nothing is watched. The build is run with &ndash;no-dependencies, so the engine assemblies the running game has loaded are never written to, and with &ndash;no-restore, as the build that made the file has restored. </p>
+
+</div>
+</div>
+<a id="a4b570bf8de9e8b5102d1d2576ea30512" name="a4b570bf8de9e8b5102d1d2576ea30512"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b570bf8de9e8b5102d1d2576ea30512">&#9670;&#160;</a></span>UpdateCompileOnSave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scripting::ScriptFeatureUnit::UpdateCompileOnSave </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Start a build once the sources have been quiet for a moment, and report a build that finished. </p>
+<p>A save comes as several events, and saving many files at once as many more, so the build starts once nothing has changed for a moment.</p>
+<p>A build that succeeds writes the assembly, which the reload picks up. </p>
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a8f7b5545f15da0792ddfee629e8af2fc" name="a8f7b5545f15da0792ddfee629e8af2fc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8f7b5545f15da0792ddfee629e8af2fc">&#9670;&#160;</a></span>assemblyPath</h2>
@@ -759,6 +862,50 @@ Additional Inherited Members</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_util_1_1_string.html">Util::String</a> Scripting::ScriptFeatureUnit::beginFrameEntry</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a33cc99da1c4d11db0993b2212ee78c16" name="a33cc99da1c4d11db0993b2212ee78c16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33cc99da1c4d11db0993b2212ee78c16">&#9670;&#160;</a></span>changedSourceNames</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="class_util_1_1_string.html">Util::String</a>&gt; Scripting::ScriptFeatureUnit::changedSourceNames</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa7a72f21ea854d16e5ef04cf6910fa46" name="aa7a72f21ea854d16e5ef04cf6910fa46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7a72f21ea854d16e5ef04cf6910fa46">&#9670;&#160;</a></span>changedSources</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_threading_1_1_safe_queue.html">Threading::SafeQueue</a>&lt;<a class="el" href="class_util_1_1_string.html">Util::String</a>&gt; Scripting::ScriptFeatureUnit::changedSources</td>
         </tr>
       </table>
   </td>
@@ -847,6 +994,160 @@ Additional Inherited Members</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_util_1_1_string.html">Util::String</a> Scripting::ScriptFeatureUnit::collectGarbageEntry</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac18d6f6978f03422698ab3eec9981887" name="ac18d6f6978f03422698ab3eec9981887"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac18d6f6978f03422698ab3eec9981887">&#9670;&#160;</a></span>compileArgs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_string.html">Util::String</a> Scripting::ScriptFeatureUnit::compileArgs</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a365557feb9e49e54562452c74aa3e3a9" name="a365557feb9e49e54562452c74aa3e3a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a365557feb9e49e54562452c74aa3e3a9">&#9670;&#160;</a></span>compileExe</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_string.html">Util::String</a> Scripting::ScriptFeatureUnit::compileExe</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a807e9618583fe711e7d02be68e21af33" name="a807e9618583fe711e7d02be68e21af33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a807e9618583fe711e7d02be68e21af33">&#9670;&#160;</a></span>compileName</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_string.html">Util::String</a> Scripting::ScriptFeatureUnit::compileName</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a372227a806af3cc3b97e69732c5e113f" name="a372227a806af3cc3b97e69732c5e113f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a372227a806af3cc3b97e69732c5e113f">&#9670;&#160;</a></span>compileOutput</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_ptr.html">Ptr</a>&lt;<a class="el" href="class_i_o_1_1_memory_stream.html">IO::MemoryStream</a>&gt; Scripting::ScriptFeatureUnit::compileOutput</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aba56bf369b0614d7795ceebb2e443ff9" name="aba56bf369b0614d7795ceebb2e443ff9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba56bf369b0614d7795ceebb2e443ff9">&#9670;&#160;</a></span>compilePending</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Scripting::ScriptFeatureUnit::compilePending</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5eb444b654c9a14a9e4cb827f3bb86c1" name="a5eb444b654c9a14a9e4cb827f3bb86c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5eb444b654c9a14a9e4cb827f3bb86c1">&#9670;&#160;</a></span>compileProcess</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_system_1_1_process_id.html">System::ProcessId</a> Scripting::ScriptFeatureUnit::compileProcess</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0c19fb82cd497f59801739b87a4ccca1" name="a0c19fb82cd497f59801739b87a4ccca1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c19fb82cd497f59801739b87a4ccca1">&#9670;&#160;</a></span>compileQuietTimer</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_timing_1_1_timer.html">Timing::Timer</a> Scripting::ScriptFeatureUnit::compileQuietTimer</td>
         </tr>
       </table>
   </td>
@@ -1179,6 +1480,28 @@ Additional Inherited Members</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_ptr.html">Ptr</a>&lt;<a class="el" href="class_scripting_1_1_n_sharp_server.html">Scripting::NSharpServer</a>&gt; Scripting::ScriptFeatureUnit::server</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a02c312e7a5f59d1c0414dbcabde622a1" name="a02c312e7a5f59d1c0414dbcabde622a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02c312e7a5f59d1c0414dbcabde622a1">&#9670;&#160;</a></span>sourceWatchPaths</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="class_util_1_1_string.html">Util::String</a>&gt; Scripting::ScriptFeatureUnit::sourceWatchPaths</td>
         </tr>
       </table>
   </td>
