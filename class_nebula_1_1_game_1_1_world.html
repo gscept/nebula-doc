@@ -128,6 +128,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a282baf0c7f0f48192ce50fc05e661041"><td class="mdescLeft">&#160;</td><td class="mdescRight">Preload a compiled scene so it can be instantiated.  <br /></td></tr>
 <tr class="memitem:abaf34d3fef06d93932151d1f279f45a6" id="r_abaf34d3fef06d93932151d1f279f45a6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abaf34d3fef06d93932151d1f279f45a6">RefreshMode</a> ()</td></tr>
 <tr class="memdesc:abaf34d3fef06d93932151d1f279f45a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads the mode from the native world and runs the activation pass when it changed.  <br /></td></tr>
+<tr class="memitem:a6be1eba05b393dd28320b11c8de8db98" id="r_a6be1eba05b393dd28320b11c8de8db98"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6be1eba05b393dd28320b11c8de8db98">DeactivateProperties</a> ()</td></tr>
+<tr class="memdesc:a6be1eba05b393dd28320b11c8de8db98"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs OnDeactivate for every property that is running.  <br /></td></tr>
 <tr class="memitem:a0bf328f008be3efe7b4ef1b8c532160c" id="r_a0bf328f008be3efe7b4ef1b8c532160c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0bf328f008be3efe7b4ef1b8c532160c">UpdateProperties</a> ()</td></tr>
 <tr class="memitem:ae861b52904f701a077035812ffc31445" id="r_ae861b52904f701a077035812ffc31445"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae861b52904f701a077035812ffc31445">DeregisterEntity</a> (<a class="el" href="class_nebula_1_1_game_1_1_entity.html">Entity</a> entity)</td></tr>
 <tr class="memitem:a85cf519013d3501722338c9b20860133" id="r_a85cf519013d3501722338c9b20860133"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a85cf519013d3501722338c9b20860133">CollectGarbage</a> ()</td></tr>
@@ -424,6 +426,34 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6be1eba05b393dd28320b11c8de8db98" name="a6be1eba05b393dd28320b11c8de8db98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6be1eba05b393dd28320b11c8de8db98">&#9670;&#160;</a></span>DeactivateProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Game.World.DeactivateProperties </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Runs OnDeactivate for every property that is running. </p>
+<p>A world that stops simulating is normally deactivated by RefreshMode on the frame it reads the new mode, but the editor's play-in-editor rebuild empties the world before that frame: the mirror's entities are gone by then, and a property whose entity is gone is never deactivated. This is the stop half of that pass, run while the world still holds the instances the properties read. </p>
 
 </div>
 </div>

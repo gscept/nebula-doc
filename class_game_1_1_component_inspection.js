@@ -6,6 +6,7 @@ var class_game_1_1_component_inspection =
     [ "ComponentInspection", "class_game_1_1_component_inspection.html#a4c5b383d9bc7608822efc2d1ba9060cb", null ],
     [ "~ComponentInspection", "class_game_1_1_component_inspection.html#ae005b42eb31a1560ddc321007d43e51d", null ],
     [ "Destroy", "class_game_1_1_component_inspection.html#ad373c339a280d98bd416afb1c42a6138", null ],
+    [ "DrawBezierField", "class_game_1_1_component_inspection.html#a35de50807406f4cfe50a1cdc16efe20b", null ],
     [ "DrawInspector", "class_game_1_1_component_inspection.html#aeb212e8eaad3ee406d19450a04f4a8a1", null ],
     [ "DrawRangedField", "class_game_1_1_component_inspection.html#aa73dfb3e9305219aa873b9dea07a25a0", null ],
     [ "DrawResourceField", "class_game_1_1_component_inspection.html#a9f97e5724d2c075f9749d25dd7f53fbe", null ],

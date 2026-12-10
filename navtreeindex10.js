@@ -1,5 +1,7 @@
 var NAVTREEINDEX10 =
 {
+"class_base_1_1_display_device_base.html#a432fd80829b6bbbbe565580a6e53003e":[8,0,5,1,16],
+"class_base_1_1_display_device_base.html#a432fd80829b6bbbbe565580a6e53003e":[9,0,5,1,16],
 "class_base_1_1_display_device_base.html#a5e6f298e658836087d57a279cea1024d":[8,0,5,1,15],
 "class_base_1_1_display_device_base.html#a5e6f298e658836087d57a279cea1024d":[9,0,5,1,15],
 "class_base_1_1_display_device_base.html#a607a211e64bb38ef0a4620a62012637f":[8,0,5,1,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX10 =
 "class_base_1_1_generic_memory_pool.html#a23d99a763d2f5a2db424b775032b3200":[8,0,5,4,6],
 "class_base_1_1_generic_memory_pool.html#a23d99a763d2f5a2db424b775032b3200":[9,0,5,4,6],
 "class_base_1_1_generic_memory_pool.html#a27211c9743cb2dceb0fc2871aeacaa73":[8,0,5,4,4],
-"class_base_1_1_generic_memory_pool.html#a27211c9743cb2dceb0fc2871aeacaa73":[9,0,5,4,4],
-"class_base_1_1_generic_memory_pool.html#a2c945544abb8c6e19048fc163c6afb19":[8,0,5,4,16],
-"class_base_1_1_generic_memory_pool.html#a2c945544abb8c6e19048fc163c6afb19":[9,0,5,4,16]
+"class_base_1_1_generic_memory_pool.html#a27211c9743cb2dceb0fc2871aeacaa73":[9,0,5,4,4]
 };

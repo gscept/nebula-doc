@@ -328,6 +328,11 @@ var annotated_dup =
       [ "WindowCreateInfo", "struct_core_graphics_1_1_window_create_info.html", "struct_core_graphics_1_1_window_create_info" ],
       [ "WindowId", "struct_core_graphics_1_1_window_id.html", null ]
     ] ],
+    [ "Curves", "namespace_curves.html", [
+      [ "Curve", "class_curves_1_1_curve.html", "class_curves_1_1_curve" ],
+      [ "CurveLoader", "class_curves_1_1_curve_loader.html", "class_curves_1_1_curve_loader" ],
+      [ "CurveResourceId", "struct_curves_1_1_curve_resource_id.html", null ]
+    ] ],
     [ "Darwin", "namespace_darwin.html", [
       [ "DarwinSystemInfo", "class_darwin_1_1_darwin_system_info.html", "class_darwin_1_1_darwin_system_info" ],
       [ "DarwinTimer", "class_darwin_1_1_darwin_timer.html", "class_darwin_1_1_darwin_timer" ]
@@ -465,6 +470,8 @@ var annotated_dup =
       [ "FrameEventCreateInfo", "struct_game_1_1_frame_event_create_info.html", "struct_game_1_1_frame_event_create_info" ],
       [ "FramePipeline", "class_game_1_1_frame_pipeline.html", "class_game_1_1_frame_pipeline" ],
       [ "GameServer", "class_game_1_1_game_server.html", "class_game_1_1_game_server" ],
+      [ "InspectorBezierType", "struct_game_1_1_inspector_bezier_type.html", "struct_game_1_1_inspector_bezier_type" ],
+      [ "InspectorBezierType&lt; Math::BezierCurve&lt; VALUE, NUM_POINTS &gt; &gt;", "struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4.html", "struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4" ],
       [ "InspectorRangedType", "struct_game_1_1_inspector_ranged_type.html", "struct_game_1_1_inspector_ranged_type" ],
       [ "InspectorRangedType&lt; Math::int2 &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1int2_01_4.html", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1int2_01_4" ],
       [ "InspectorRangedType&lt; Math::point &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1point_01_4.html", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1point_01_4" ],
@@ -752,6 +759,12 @@ var annotated_dup =
       [ "AngularPFeedbackLoop", "class_math_1_1_angular_p_feedback_loop.html", "class_math_1_1_angular_p_feedback_loop" ],
       [ "bbox", "class_math_1_1bbox.html", "class_math_1_1bbox" ],
       [ "BezierCubic", "struct_math_1_1_bezier_cubic.html", "struct_math_1_1_bezier_cubic" ],
+      [ "BezierCurve", "class_math_1_1_bezier_curve.html", "class_math_1_1_bezier_curve" ],
+      [ "BezierNumComponents", "struct_math_1_1_bezier_num_components.html", "struct_math_1_1_bezier_num_components" ],
+      [ "BezierNumComponents&lt; scalar &gt;", "struct_math_1_1_bezier_num_components_3_01scalar_01_4.html", "struct_math_1_1_bezier_num_components_3_01scalar_01_4" ],
+      [ "BezierNumComponents&lt; vec2 &gt;", "struct_math_1_1_bezier_num_components_3_01vec2_01_4.html", "struct_math_1_1_bezier_num_components_3_01vec2_01_4" ],
+      [ "BezierNumComponents&lt; vec3 &gt;", "struct_math_1_1_bezier_num_components_3_01vec3_01_4.html", "struct_math_1_1_bezier_num_components_3_01vec3_01_4" ],
+      [ "BezierNumComponents&lt; vec4 &gt;", "struct_math_1_1_bezier_num_components_3_01vec4_01_4.html", "struct_math_1_1_bezier_num_components_3_01vec4_01_4" ],
       [ "byte4", "struct_math_1_1byte4.html", "struct_math_1_1byte4" ],
       [ "byte4u", "struct_math_1_1byte4u.html", "struct_math_1_1byte4u" ],
       [ "ClipStatus", "class_math_1_1_clip_status.html", "class_math_1_1_clip_status" ],

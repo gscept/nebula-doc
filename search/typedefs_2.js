@@ -23,5 +23,6 @@ var searchData=
   ['constantbufferoffset_20',['ConstantBufferOffset',['../namespace_core_graphics.html#a1677e6a7eb61ba86c79b1cfe128894ba',1,'CoreGraphics']]],
   ['constiterator_21',['ConstIterator',['../class_util_1_1_array.html#a0843414733b594d6555f63df1094c73a',1,'Util::Array']]],
   ['coreid_22',['CoreId',['../class_o_s_x_1_1_o_s_x_cpu.html#a5f1719763514bd67b1d6f10cc7204f7c',1,'OSX::OSXCpu::CoreId'],['../class_posix_1_1_posix_cpu.html#a4e43bdafc34fde129fcea1e00506bd55',1,'Posix::PosixCpu::CoreId'],['../class_win32_1_1_win32_cpu.html#ad6bcb5a51eaa9697a4343fa2d37091cf',1,'Win32::Win32Cpu::CoreId']]],
-  ['creator_23',['Creator',['../class_core_1_1_rtti.html#ad11d26a87d00bedcb32f918aaea3b9e1',1,'Core::Rtti']]]
+  ['creator_23',['Creator',['../class_core_1_1_rtti.html#ad11d26a87d00bedcb32f918aaea3b9e1',1,'Core::Rtti']]],
+  ['curveresourceallocator_24',['CurveResourceAllocator',['../namespace_curves.html#af4f42fe35c21dea078a66768d8cc399f',1,'Curves']]]
 ];

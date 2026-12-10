@@ -14,6 +14,7 @@ var namespaces_dup =
     [ "Core", "namespace_core.html", "namespace_core" ],
     [ "CoreAnimation", "namespace_core_animation.html", "namespace_core_animation" ],
     [ "CoreGraphics", "namespace_core_graphics.html", "namespace_core_graphics" ],
+    [ "Curves", "namespace_curves.html", "namespace_curves" ],
     [ "Darwin", "namespace_darwin.html", "namespace_darwin" ],
     [ "Db", "namespace_db.html", "namespace_db" ],
     [ "Debug", "namespace_debug.html", "namespace_debug" ],

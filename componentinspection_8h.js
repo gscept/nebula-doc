@@ -10,6 +10,8 @@ var componentinspection_8h =
     [ "Game::InspectorRangedType&lt; Math::point &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1point_01_4.html", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1point_01_4" ],
     [ "Game::InspectorRangedType&lt; Math::vector &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4.html", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4" ],
     [ "Game::InspectorRangedType&lt; Math::vec4 &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vec4_01_4.html", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vec4_01_4" ],
+    [ "Game::InspectorBezierType&lt; TYPE &gt;", "struct_game_1_1_inspector_bezier_type.html", "struct_game_1_1_inspector_bezier_type" ],
+    [ "Game::InspectorBezierType&lt; Math::BezierCurve&lt; VALUE, NUM_POINTS &gt; &gt;", "struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4.html", "struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4" ],
     [ "Game::ComponentDrawFuncT", "namespace_game.html#add42c3a2ccab35e3261a5e0086734b76", null ],
     [ "Game::ComponentDrawFuncT< bool >", "namespace_game.html#a5352d9b8887c5b3033010f5701ba6e1f", null ],
     [ "Game::ComponentDrawFuncT< float >", "namespace_game.html#a9ed72f7875354399703c582dcf4c1333", null ],

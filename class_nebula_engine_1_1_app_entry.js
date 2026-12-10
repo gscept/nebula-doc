@@ -5,6 +5,7 @@ var class_nebula_engine_1_1_app_entry =
     [ "ClearWorldMirror", "class_nebula_engine_1_1_app_entry.html#a5ec61547dbae1a47d6d71ab24570bb57", null ],
     [ "CollectGarbage", "class_nebula_engine_1_1_app_entry.html#af6eedeb34e52b5e724f28efd75061d61", null ],
     [ "CollectManagedGarbage", "class_nebula_engine_1_1_app_entry.html#aec523f7d89993e7336a890bfc69ac437", null ],
+    [ "DeactivateWorldProperties", "class_nebula_engine_1_1_app_entry.html#a41e76ced03b82a968507878ae0b33091", null ],
     [ "DefaultPropertyJson", "class_nebula_engine_1_1_app_entry.html#a6654d7c2e0b037c68e9b094c1198d6f8", null ],
     [ "DrawProperties", "class_nebula_engine_1_1_app_entry.html#a22b6df9b20239cb90e835c13fdda3556", null ],
     [ "Exit", "class_nebula_engine_1_1_app_entry.html#a434f8c96c7f3288b14b314b15e1775e6", null ],

@@ -3,6 +3,7 @@ var dir_b1848cd272221e872cac0c15a21863f6 =
     [ "angularpfeedbackloop.h", "angularpfeedbackloop_8h.html", "angularpfeedbackloop_8h" ],
     [ "bbox.cc", "bbox_8cc.html", null ],
     [ "bbox.h", "bbox_8h.html", "bbox_8h" ],
+    [ "bezier.h", "bezier_8h.html", "bezier_8h" ],
     [ "clipstatus.h", "clipstatus_8h.html", "clipstatus_8h" ],
     [ "curves.cc", "curves_8cc.html", null ],
     [ "curves.h", "curves_8h.html", "curves_8h" ],

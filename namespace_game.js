@@ -33,6 +33,8 @@ var namespace_game =
     [ "FrameEventCreateInfo", "struct_game_1_1_frame_event_create_info.html", "struct_game_1_1_frame_event_create_info" ],
     [ "FramePipeline", "class_game_1_1_frame_pipeline.html", "class_game_1_1_frame_pipeline" ],
     [ "GameServer", "class_game_1_1_game_server.html", "class_game_1_1_game_server" ],
+    [ "InspectorBezierType", "struct_game_1_1_inspector_bezier_type.html", "struct_game_1_1_inspector_bezier_type" ],
+    [ "InspectorBezierType&lt; Math::BezierCurve&lt; VALUE, NUM_POINTS &gt; &gt;", "struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4.html", "struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4" ],
     [ "InspectorRangedType", "struct_game_1_1_inspector_ranged_type.html", "struct_game_1_1_inspector_ranged_type" ],
     [ "InspectorRangedType&lt; Math::int2 &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1int2_01_4.html", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1int2_01_4" ],
     [ "InspectorRangedType&lt; Math::point &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1point_01_4.html", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1point_01_4" ],

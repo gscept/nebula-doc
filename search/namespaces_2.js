@@ -8,5 +8,6 @@ var searchData=
   ['coreanimation_5',['CoreAnimation',['../namespace_core_animation.html',1,'']]],
   ['coregraphics_6',['CoreGraphics',['../namespace_core_graphics.html',1,'']]],
   ['coregraphics_3a_3agpubuffertypes_7',['GpuBufferTypes',['../namespace_core_graphics_1_1_gpu_buffer_types.html',1,'CoreGraphics']]],
-  ['coregraphics_3a_3anvx3_8',['Nvx3',['../namespace_core_graphics_1_1_nvx3.html',1,'CoreGraphics']]]
+  ['coregraphics_3a_3anvx3_8',['Nvx3',['../namespace_core_graphics_1_1_nvx3.html',1,'CoreGraphics']]],
+  ['curves_9',['Curves',['../namespace_curves.html',1,'']]]
 ];

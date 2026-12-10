@@ -131,8 +131,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:af0f153affc3cc941eedf768935e509e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the script feature unit when a world is destroyed.  <br /></td></tr>
 <tr class="memitem:a5ec61547dbae1a47d6d71ab24570bb57" id="r_a5ec61547dbae1a47d6d71ab24570bb57"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a5ec61547dbae1a47d6d71ab24570bb57">ClearWorldMirror</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId)</td></tr>
 <tr class="memdesc:a5ec61547dbae1a47d6d71ab24570bb57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by a scene extension when a world it mirrors is emptied and refilled.  <br /></td></tr>
+<tr class="memitem:a41e76ced03b82a968507878ae0b33091" id="r_a41e76ced03b82a968507878ae0b33091"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a41e76ced03b82a968507878ae0b33091">DeactivateWorldProperties</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId)</td></tr>
+<tr class="memdesc:a41e76ced03b82a968507878ae0b33091"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deactivates the running properties of a world that is about to be emptied and refilled.  <br /></td></tr>
 <tr class="memitem:a54c4859b70de1a770f14bba3f360c259" id="r_a54c4859b70de1a770f14bba3f360c259"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a54c4859b70de1a770f14bba3f360c259">SerializeProperties</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entityId, IntPtr outBuffer, int maxLen)</td></tr>
-<tr class="memdesc:a54c4859b70de1a770f14bba3f360c259"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the scene format for every entity it writes.  <br /></td></tr>
+<tr class="memdesc:a54c4859b70de1a770f14bba3f360c259"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the level format for every entity it writes.  <br /></td></tr>
 <tr class="memitem:af3624a9f54ed02ed4f6b0ee3a4b5a688" id="r_af3624a9f54ed02ed4f6b0ee3a4b5a688"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#af3624a9f54ed02ed4f6b0ee3a4b5a688">ApplyProperties</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entityId, IntPtr jsonUtf8, int length)</td></tr>
 <tr class="memdesc:af3624a9f54ed02ed4f6b0ee3a4b5a688"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the scene format for every entity it reads.  <br /></td></tr>
 <tr class="memitem:a22b6df9b20239cb90e835c13fdda3556" id="r_a22b6df9b20239cb90e835c13fdda3556"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a22b6df9b20239cb90e835c13fdda3556">DrawProperties</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entityId)</td></tr>
@@ -308,6 +310,34 @@ Static Package Functions</h2></td></tr>
 
 <p>Run a full collection. </p>
 <p>Called by the editor's memory panel, which is the only side that asks for one. </p>
+
+</div>
+</div>
+<a id="a41e76ced03b82a968507878ae0b33091" name="a41e76ced03b82a968507878ae0b33091"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41e76ced03b82a968507878ae0b33091">&#9670;&#160;</a></span>DeactivateWorldProperties()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int NebulaEngine.AppEntry.DeactivateWorldProperties </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>worldId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Deactivates the running properties of a world that is about to be emptied and refilled. </p>
+<p>The editor's play-in-editor rebuild empties the sim world, and the mirror's entities go with the content they were mirrored from, which is where a running property would otherwise lose its OnDeactivate. This runs while the instances are still in the world, so an OnDeactivate can still read its entity. A world that is still simulating, which is what a play restart leaves, answers nothing. </p>
 
 </div>
 </div>
@@ -960,7 +990,7 @@ Static Package Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Called by the scene format for every entity it writes. </p>
+<p>Called by the level format for every entity it writes. </p>
 <p>The json is written into a buffer the native side owns, and the length needed is answered when that buffer was too small. </p>
 
 </div>

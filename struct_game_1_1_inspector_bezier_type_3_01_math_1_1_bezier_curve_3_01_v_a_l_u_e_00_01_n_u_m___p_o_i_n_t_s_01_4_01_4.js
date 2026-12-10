@@ -1,0 +1,6 @@
+var struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4 =
+[
+    [ "numComponents", "struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4.html#a716d5097be82d7b86b4dc8ec0d0e0994", null ],
+    [ "numPoints", "struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4.html#a04fed999b91fb754a7b69c58a12dad0e", null ],
+    [ "strideFloats", "struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4.html#ac9e2b056355e2d276a7b9a5f42023959", null ]
+];

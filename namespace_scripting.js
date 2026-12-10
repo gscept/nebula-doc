@@ -12,6 +12,7 @@ var namespace_scripting =
     [ "ClearWorldMirrorFn", "namespace_scripting.html#a8248a03482b270a57b67136fab158a34", null ],
     [ "CollectGarbageFn", "namespace_scripting.html#a8054ce7b89eb955778887514af15d76d", null ],
     [ "CollectManagedGarbageFn", "namespace_scripting.html#a164373ad82e27399134b65976e86c942", null ],
+    [ "DeactivateWorldPropertiesFn", "namespace_scripting.html#abf88140ecfe35d5f96e266f5828088ff", null ],
     [ "DefaultPropertyJsonFn", "namespace_scripting.html#a07aa446769bfc65fca15783f59ed5ba5", null ],
     [ "DrawPropertiesFn", "namespace_scripting.html#afaf06f61c35f86928c7c65c4e8079d7e", null ],
     [ "FlushEntityCreateQueueFn", "namespace_scripting.html#a1ef01c5c294b481097a77c3df8144b59", null ],

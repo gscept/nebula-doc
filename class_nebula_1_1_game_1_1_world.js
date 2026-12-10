@@ -9,6 +9,7 @@ var class_nebula_1_1_game_1_1_world =
     [ "ClearProperties", "class_nebula_1_1_game_1_1_world.html#a9ce49f76c79ca581dd951e4c10940ad0", null ],
     [ "CollectGarbage", "class_nebula_1_1_game_1_1_world.html#a85cf519013d3501722338c9b20860133", null ],
     [ "CreateEntity", "class_nebula_1_1_game_1_1_world.html#a63c0a6167ccff843bd28a5d6cbab0073", null ],
+    [ "DeactivateProperties", "class_nebula_1_1_game_1_1_world.html#a6be1eba05b393dd28320b11c8de8db98", null ],
     [ "DeregisterEntity", "class_nebula_1_1_game_1_1_world.html#ae861b52904f701a077035812ffc31445", null ],
     [ "Get", "class_nebula_1_1_game_1_1_world.html#ab8514432cc0bbc62df3f7e1427383076", null ],
     [ "GetEntities", "class_nebula_1_1_game_1_1_world.html#adf6080ec66c59ccc9df5bd4346d2754b", null ],

@@ -2,6 +2,7 @@ var dir_2d159f25e9659ae0b75ab38b7905759a =
 [
     [ "attr", "dir_c1d05d0d307adf9537397f5dbc737ed7.html", "dir_c1d05d0d307adf9537397f5dbc737ed7" ],
     [ "audiofeature", "dir_9dad0deaeed18b56a2317bdd140b3ab1.html", "dir_9dad0deaeed18b56a2317bdd140b3ab1" ],
+    [ "curves", "dir_5cb7415938e307a7b776327eebe6cb5e.html", "dir_5cb7415938e307a7b776327eebe6cb5e" ],
     [ "db", "dir_480801a70b9435ca09dddac389e12203.html", "dir_480801a70b9435ca09dddac389e12203" ],
     [ "dynui", "dir_898c37ba836292e22a0a7dc2b06a65b2.html", "dir_898c37ba836292e22a0a7dc2b06a65b2" ],
     [ "graphicsfeature", "dir_1ac21e01a8bb7d8c2bb65101e5183392.html", "dir_1ac21e01a8bb7d8c2bb65101e5183392" ],

@@ -155,6 +155,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa73dfb3e9305219aa873b9dea07a25a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a number or vector field held to a range, each of its count components is of the ImGui data type.  <br /></td></tr>
 <tr class="memitem:a92effc583d68adb3dc9661df7e3f1c15" id="r_a92effc583d68adb3dc9661df7e3f1c15"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a92effc583d68adb3dc9661df7e3f1c15">IsResourceField</a> (const char *fieldTypename, const char *resourceType)</td></tr>
 <tr class="memdesc:a92effc583d68adb3dc9661df7e3f1c15"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if a field of this type name and resource type holds a resource.  <br /></td></tr>
+<tr class="memitem:a35de50807406f4cfe50a1cdc16efe20b" id="r_a35de50807406f4cfe50a1cdc16efe20b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a35de50807406f4cfe50a1cdc16efe20b">DrawBezierField</a> (void *points, int numComponents, int strideFloats, int numPoints, bool *commit)</td></tr>
+<tr class="memdesc:a35de50807406f4cfe50a1cdc16efe20b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a field that holds a bezier curve: a row of number boxes for every control point, and a drawing of the curve's first number over those points.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -283,6 +285,55 @@ Static Private Attributes</h2></td></tr>
 
 <p>This static method is used to destroy the registry object and should be called right before the main function exits. </p>
 <p>It will make sure that no accidential memory leaks are reported by the debug heap. </p>
+
+</div>
+</div>
+<a id="a35de50807406f4cfe50a1cdc16efe20b" name="a35de50807406f4cfe50a1cdc16efe20b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35de50807406f4cfe50a1cdc16efe20b">&#9670;&#160;</a></span>DrawBezierField()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Game::ComponentInspection::DrawBezierField </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>points</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numComponents</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>strideFloats</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numPoints</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *</td>          <td class="paramname"><span class="paramname"><em>commit</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Draw a field that holds a bezier curve: a row of number boxes for every control point, and a drawing of the curve's first number over those points. </p>
+<p>One row per control point, with a number box for every number of that point, and under them a drawing of the curve's first number over the points.</p>
+<p>The points lie one after another, strideFloats apart, and one point holds numComponents of them.</p>
+<p>A curve over a path is drawn by its first direction here, because the row is a thumbnail rather than a viewport. </p>
 
 </div>
 </div>

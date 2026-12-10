@@ -123,9 +123,10 @@ var searchData=
   ['current_120',['Current',['../class_i_o_1_1_stream.html#a0cb62c5f7ee6d4f0a39cbdd14a535f65a2727e64264def42b636be9f97ea9c8d8',1,'IO::Stream']]],
   ['currentuser_121',['CurrentUser',['../class_win32_1_1_win32_registry.html#a02341fd5aa1efbcd79156e6426496629a2a422ee3b4f21fa7fb07dd63027be05a',1,'Win32::Win32Registry']]],
   ['cursorkeys_122',['CursorKeys',['../class_input_1_1_key.html#a7c40d7f95cb4ee2fa9c66b2100a09bfea145ffb1ff49b1cfa5b8c799498c75281',1,'Input::Key']]],
-  ['cvar_5ffloat_123',['CVar_Float',['../namespace_core.html#abb90d3e3d45b14ad8b8a3b4d31ce8eb0a171e5e0c640d0a484439c001971006bd',1,'Core']]],
-  ['cvar_5fint_124',['CVar_Int',['../namespace_core.html#abb90d3e3d45b14ad8b8a3b4d31ce8eb0ad07fe7141b6e88edef50a785d25c1460',1,'Core']]],
-  ['cvar_5fstring_125',['CVar_String',['../namespace_core.html#abb90d3e3d45b14ad8b8a3b4d31ce8eb0a4418bea7688e9e9a6035b2fdaf41e208',1,'Core']]],
-  ['cycle_126',['Cycle',['../class_core_animation_1_1_infinity_type.html#a837e3b01df757ecf7bba3f6dea292d4ea1e25af761f4cefa949607129800b4880',1,'CoreAnimation::InfinityType']]],
-  ['cylinder_127',['Cylinder',['../struct_navigation_1_1_build_1_1_area_volume.html#a01acd3ba58c27c6dc3ce6a6af42a337ea79e0efdeeeef38544fa663f628ba468b',1,'Navigation::Build::AreaVolume::Cylinder'],['../class_core_graphics_1_1_render_shape.html#a672b897b6d21a6f30691f79fe6690641a29d873a94d88b2d749e1ba4b4e6a251c',1,'CoreGraphics::RenderShape::Cylinder']]]
+  ['curveresource_5fcurve_123',['CurveResource_Curve',['../namespace_curves.html#a5a86a7cb9742c252d7cc1a0599760e1ea8bbdf09fed37673f3e8e330aca4f105f',1,'Curves']]],
+  ['cvar_5ffloat_124',['CVar_Float',['../namespace_core.html#abb90d3e3d45b14ad8b8a3b4d31ce8eb0a171e5e0c640d0a484439c001971006bd',1,'Core']]],
+  ['cvar_5fint_125',['CVar_Int',['../namespace_core.html#abb90d3e3d45b14ad8b8a3b4d31ce8eb0ad07fe7141b6e88edef50a785d25c1460',1,'Core']]],
+  ['cvar_5fstring_126',['CVar_String',['../namespace_core.html#abb90d3e3d45b14ad8b8a3b4d31ce8eb0a4418bea7688e9e9a6035b2fdaf41e208',1,'Core']]],
+  ['cycle_127',['Cycle',['../class_core_animation_1_1_infinity_type.html#a837e3b01df757ecf7bba3f6dea292d4ea1e25af761f4cefa949607129800b4880',1,'CoreAnimation::InfinityType']]],
+  ['cylinder_128',['Cylinder',['../struct_navigation_1_1_build_1_1_area_volume.html#a01acd3ba58c27c6dc3ce6a6af42a337ea79e0efdeeeef38544fa663f628ba468b',1,'Navigation::Build::AreaVolume::Cylinder'],['../class_core_graphics_1_1_render_shape.html#a672b897b6d21a6f30691f79fe6690641a29d873a94d88b2d749e1ba4b4e6a251c',1,'CoreGraphics::RenderShape::Cylinder']]]
 ];

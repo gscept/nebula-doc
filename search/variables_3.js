@@ -377,11 +377,13 @@ var searchData=
   ['curshaderfeaturebits_374',['curShaderFeatureBits',['../class_base_1_1_shader_server_base.html#ae8c913159779b1806834b18376f4f1a7',1,'Base::ShaderServerBase']]],
   ['cursor_375',['cursor',['../class_ti_xml_parsing_data.html#abee4c6c657f595182a4f8beda4fa1c7d',1,'TiXmlParsingData']]],
   ['curtoken_376',['curToken',['../class_db_1_1_filter_set.html#a9a3d0907a84b0a854dcc990b2c540b97',1,'Db::FilterSet']]],
-  ['curves_377',['curves',['../struct_core_animation_1_1_animation_create_info.html#a71b3ee569a4a9c4e51da3db87e118b54',1,'CoreAnimation::AnimationCreateInfo']]],
-  ['curvesampleindices_378',['curveSampleIndices',['../struct_characters_1_1_character_context_1_1_animation_runtime.html#ae09a81dd87f2c85e93d2da5fb06ce3ad',1,'Characters::CharacterContext::AnimationRuntime']]],
-  ['curvetype_379',['curveType',['../class_core_animation_1_1_anim_curve.html#a7f121ec7d5eac77bacd7a10724652d5d',1,'CoreAnimation::AnimCurve::curveType'],['../struct_core_animation_1_1_nax3_curve.html#aa472f319da501eb3e978684e780bd3e9',1,'CoreAnimation::Nax3Curve::curveType']]],
-  ['curworkrequests_380',['curWorkRequests',['../class_http_1_1_http_request_handler.html#a5809429ada3bbbadfae6acc5ebcf55ed',1,'Http::HttpRequestHandler']]],
-  ['customindex_381',['customIndex',['../struct_core_graphics_1_1_blas_instance_info.html#a80ce509c0f5a2b11e6b7f3dbb0c48a2b',1,'CoreGraphics::BlasInstanceInfo']]],
-  ['cvaroffset_382',['cVarOffset',['../namespace_core.html#a29b95c93003334b160163af18ca4e263',1,'Core']]],
-  ['cvars_383',['cVars',['../namespace_core.html#ab00285b01c523b9b68082ea87e24c83f',1,'Core']]]
+  ['curveloader_377',['curveLoader',['../namespace_curves.html#ac6add8ab6dcded0255efdffb44f86022',1,'Curves']]],
+  ['curveresourceallocator_378',['curveResourceAllocator',['../namespace_curves.html#a2678a1550c1f50f4186872a62f6f9caf',1,'Curves']]],
+  ['curves_379',['curves',['../struct_core_animation_1_1_animation_create_info.html#a71b3ee569a4a9c4e51da3db87e118b54',1,'CoreAnimation::AnimationCreateInfo']]],
+  ['curvesampleindices_380',['curveSampleIndices',['../struct_characters_1_1_character_context_1_1_animation_runtime.html#ae09a81dd87f2c85e93d2da5fb06ce3ad',1,'Characters::CharacterContext::AnimationRuntime']]],
+  ['curvetype_381',['curveType',['../class_core_animation_1_1_anim_curve.html#a7f121ec7d5eac77bacd7a10724652d5d',1,'CoreAnimation::AnimCurve::curveType'],['../struct_core_animation_1_1_nax3_curve.html#aa472f319da501eb3e978684e780bd3e9',1,'CoreAnimation::Nax3Curve::curveType']]],
+  ['curworkrequests_382',['curWorkRequests',['../class_http_1_1_http_request_handler.html#a5809429ada3bbbadfae6acc5ebcf55ed',1,'Http::HttpRequestHandler']]],
+  ['customindex_383',['customIndex',['../struct_core_graphics_1_1_blas_instance_info.html#a80ce509c0f5a2b11e6b7f3dbb0c48a2b',1,'CoreGraphics::BlasInstanceInfo']]],
+  ['cvaroffset_384',['cVarOffset',['../namespace_core.html#a29b95c93003334b160163af18ca4e263',1,'Core']]],
+  ['cvars_385',['cVars',['../namespace_core.html#ab00285b01c523b9b68082ea87e24c83f',1,'Core']]]
 ];

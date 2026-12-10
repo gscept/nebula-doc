@@ -1,5 +1,7 @@
 var NAVTREEINDEX16 =
 {
+"class_core_animation_1_1_infinity_type.html#ac5cc996b99c1431cd0bf91b7181ceb84":[8,0,12,14,1],
+"class_core_animation_1_1_infinity_type.html#ac5cc996b99c1431cd0bf91b7181ceb84":[9,0,11,14,1],
 "class_core_animation_1_1_sample_type.html":[8,0,12,24],
 "class_core_animation_1_1_sample_type.html":[9,0,11,24],
 "class_core_animation_1_1_sample_type.html#a2c920a97286a436f7afebc20d01e69b1":[8,0,12,24,1],
@@ -20,7 +22,7 @@ var NAVTREEINDEX16 =
 "class_core_animation_1_1_sample_type.html#abc001f369c80baade04b7f8b3aef1c40adcc2ff65955345f53050eb0cb2c502c5":[9,0,11,24,0,4],
 "class_core_animation_1_1_sample_type.html#abc001f369c80baade04b7f8b3aef1c40adcf087416ba56c23dd69ca94c31e914f":[8,0,12,24,0,1],
 "class_core_animation_1_1_sample_type.html#abc001f369c80baade04b7f8b3aef1c40adcf087416ba56c23dd69ca94c31e914f":[9,0,11,24,0,1],
-"class_core_animation_1_1_stream_animation_loader.html":[9,0,168],
+"class_core_animation_1_1_stream_animation_loader.html":[9,0,169],
 "class_core_graphics_1_1_adapter.html":[8,0,13,4],
 "class_core_graphics_1_1_adapter.html":[9,0,12,3],
 "class_core_graphics_1_1_adapter.html#a02dd30505bc0838dec360ea0e0fa4114":[8,0,13,4,1],
@@ -115,8 +117,8 @@ var NAVTREEINDEX16 =
 "class_core_graphics_1_1_anti_alias_quality.html#a8f1394776ae4dc9f0e182238eda539a1a8b971b7e92fcf7d86bc4e1c72b871c06":[9,0,12,7,0,3],
 "class_core_graphics_1_1_anti_alias_quality.html#a9de6485494ba5af9044abc294c7b7c89":[8,0,13,8,2],
 "class_core_graphics_1_1_anti_alias_quality.html#a9de6485494ba5af9044abc294c7b7c89":[9,0,12,7,2],
-"class_core_graphics_1_1_buffer_setup.html":[9,0,86],
-"class_core_graphics_1_1_display_device.html":[9,0,97],
+"class_core_graphics_1_1_buffer_setup.html":[9,0,87],
+"class_core_graphics_1_1_display_device.html":[9,0,98],
 "class_core_graphics_1_1_display_event.html":[8,0,13,39],
 "class_core_graphics_1_1_display_event.html":[9,0,12,38],
 "class_core_graphics_1_1_display_event.html#a04abf5d968305f9f5fd908bc30fa65ad":[8,0,13,39,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX16 =
 "class_core_graphics_1_1_display_mode.html#a13e3261fe328a7c1461e92370aaed0db":[9,0,12,40,17],
 "class_core_graphics_1_1_display_mode.html#a1a33387d65a8c46d7cd0a941eef8cefd":[8,0,13,41,21],
 "class_core_graphics_1_1_display_mode.html#a1a33387d65a8c46d7cd0a941eef8cefd":[9,0,12,40,21],
-"class_core_graphics_1_1_display_mode.html#a1efa923411db2e9737bbd551160e03e8":[8,0,13,41,1],
-"class_core_graphics_1_1_display_mode.html#a1efa923411db2e9737bbd551160e03e8":[9,0,12,40,1],
-"class_core_graphics_1_1_display_mode.html#a24be5831e0ded6174ee269821d2740a5":[8,0,13,41,27]
+"class_core_graphics_1_1_display_mode.html#a1efa923411db2e9737bbd551160e03e8":[8,0,13,41,1]
 };

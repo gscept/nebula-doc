@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"class_attr_1_1_float4_type_class.html":[9,0,2,18],
+"class_attr_1_1_float_array_type_class.html":[8,0,2,19],
 "class_attr_1_1_float_array_type_class.html":[9,0,2,19],
 "class_attr_1_1_float_attr_id.html":[8,0,2,20],
 "class_attr_1_1_float_attr_id.html":[9,0,2,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "class_audio_1_1_audio_device.html#acab44ca2b10d2bc452dbdc16ab65d3cd":[9,0,3,0,22],
 "class_audio_1_1_audio_device.html#aecfc309a1013d9b53e2447f6ee6810ec":[8,0,3,0,18],
 "class_audio_1_1_audio_device.html#aecfc309a1013d9b53e2447f6ee6810ec":[9,0,3,0,18],
-"class_audio_1_1_audio_device.html#aff0df7d9bd15ac730b7d490fd679111a":[8,0,3,0,14],
-"class_audio_1_1_audio_device.html#aff0df7d9bd15ac730b7d490fd679111a":[9,0,3,0,14],
-"class_audio_1_1_audio_server.html":[8,0,3,2]
+"class_audio_1_1_audio_device.html#aff0df7d9bd15ac730b7d490fd679111a":[8,0,3,0,14]
 };

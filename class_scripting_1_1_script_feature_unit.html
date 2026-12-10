@@ -139,6 +139,8 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:add7d6182cffa1c4a5a0b8a99e87476d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">called from within GameServer::CreateWorld() Worlds created before the feature is attached are reported by <a class="el" href="#ad2118f948c2ea8becc5e8f01b9acf99d" title="called from within GameServer::OnStart() after OnLoad">OnStart()</a> instead.  <br /></td></tr>
 <tr class="memitem:adf2e25b2ca0e72334e61c3e3a718a91b" id="r_adf2e25b2ca0e72334e61c3e3a718a91b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adf2e25b2ca0e72334e61c3e3a718a91b">OnWorldDestroyed</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world) override</td></tr>
 <tr class="memdesc:adf2e25b2ca0e72334e61c3e3a718a91b"><td class="mdescLeft">&#160;</td><td class="mdescRight">called from within GameServer::DestroyWorld() before the world is deleted  <br /></td></tr>
+<tr class="memitem:a975ec67e38fca0bffdcca02a10f73d37" id="r_a975ec67e38fca0bffdcca02a10f73d37"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a975ec67e38fca0bffdcca02a10f73d37">OnBeforeCleanup</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world) override</td></tr>
+<tr class="memdesc:a975ec67e38fca0bffdcca02a10f73d37"><td class="mdescLeft">&#160;</td><td class="mdescRight">The editor's play-in-editor rebuild empties the world and copies the authored content over.  <br /></td></tr>
 <tr class="memitem:a247cafb7b5df6e7656f0de74b9d2af6c" id="r_a247cafb7b5df6e7656f0de74b9d2af6c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a247cafb7b5df6e7656f0de74b9d2af6c">OnBeginFrame</a> () override</td></tr>
 <tr class="memdesc:a247cafb7b5df6e7656f0de74b9d2af6c"><td class="mdescLeft">&#160;</td><td class="mdescRight">called on begin of frame  <br /></td></tr>
 <tr class="memitem:ab1a5d5c094d599eba17dcbdd5f5c274e" id="r_ab1a5d5c094d599eba17dcbdd5f5c274e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab1a5d5c094d599eba17dcbdd5f5c274e">OnFrame</a> () override</td></tr>
@@ -187,6 +189,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:aa6275dd439e24e6008509692ca259cca" id="r_aa6275dd439e24e6008509692ca259cca"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#aa6275dd439e24e6008509692ca259cca">flushEntityCreates</a></td></tr>
 <tr class="memitem:ae8b49bc9aefc84ba44c7d5bc7117997c" id="r_ae8b49bc9aefc84ba44c7d5bc7117997c"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#ae8b49bc9aefc84ba44c7d5bc7117997c">collectGarbage</a></td></tr>
 <tr class="memitem:a6adea55b06b5bec0adc1e02af99106ff" id="r_a6adea55b06b5bec0adc1e02af99106ff"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#a6adea55b06b5bec0adc1e02af99106ff">clearWorld</a></td></tr>
+<tr class="memitem:a7558d8cf698edd4fb2d2214a7c1a3112" id="r_a7558d8cf698edd4fb2d2214a7c1a3112"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#a7558d8cf698edd4fb2d2214a7c1a3112">deactivateWorldProperties</a></td></tr>
 <tr class="memitem:aec48fb49ca8058416439bccc2336c3be" id="r_aec48fb49ca8058416439bccc2336c3be"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#aec48fb49ca8058416439bccc2336c3be">mainEntry</a></td></tr>
 <tr class="memitem:a1b59494cfa944b0d0d8122f4bcf6dd2c" id="r_a1b59494cfa944b0d0d8122f4bcf6dd2c"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1b59494cfa944b0d0d8122f4bcf6dd2c">exitEntry</a></td></tr>
 <tr class="memitem:a6f8193d7b782112d7c9fff8e637af04e" id="r_a6f8193d7b782112d7c9fff8e637af04e"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6f8193d7b782112d7c9fff8e637af04e">beginFrameEntry</a></td></tr>
@@ -197,6 +200,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a3e867cacc936efab48e04619713c24bf" id="r_a3e867cacc936efab48e04619713c24bf"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3e867cacc936efab48e04619713c24bf">flushEntityCreateQueueEntry</a></td></tr>
 <tr class="memitem:a44121379ae579d3f48af486671df2364" id="r_a44121379ae579d3f48af486671df2364"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a44121379ae579d3f48af486671df2364">collectGarbageEntry</a></td></tr>
 <tr class="memitem:a72706ef018eedbac79582a19c4be5692" id="r_a72706ef018eedbac79582a19c4be5692"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a72706ef018eedbac79582a19c4be5692">clearWorldEntry</a></td></tr>
+<tr class="memitem:a553315c01b1df913d4d65bb77bf8bd24" id="r_a553315c01b1df913d4d65bb77bf8bd24"><td class="memItemLeft"><a class="el" href="class_util_1_1_string.html">Util::String</a>&#160;</td><td class="memItemRight"><a class="el" href="#a553315c01b1df913d4d65bb77bf8bd24">deactivateWorldPropertiesEntry</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -377,6 +381,36 @@ Additional Inherited Members</h2></td></tr>
 <p>called from GameServer::AttachGameFeature() </p>
 
 <p>Reimplemented from <a class="el" href="class_game_1_1_feature_unit.html#a38c927dfe3c44d0c723829b5a81d9cff">Game::FeatureUnit</a>.</p>
+
+</div>
+</div>
+<a id="a975ec67e38fca0bffdcca02a10f73d37" name="a975ec67e38fca0bffdcca02a10f73d37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a975ec67e38fca0bffdcca02a10f73d37">&#9670;&#160;</a></span>OnBeforeCleanup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scripting::ScriptFeatureUnit::OnBeforeCleanup </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The editor's play-in-editor rebuild empties the world and copies the authored content over. </p>
+<p>The managed mirror loses its entities with that, and a property whose entity is gone is never deactivated, so a property that was running - one holding a resource or the window cursor, say - would be thrown away mid-run. Tell the mirror here, while the instances are still in the world and an OnDeactivate can still read them. A world that keeps simulating, which is what a play restart builds, keeps its properties running and answers for them itself. </p>
+
+<p>Reimplemented from <a class="el" href="class_game_1_1_feature_unit.html#a5134170bf018d64938b838b5cec86ce3">Game::FeatureUnit</a>.</p>
 
 </div>
 </div>
@@ -1148,6 +1182,50 @@ Additional Inherited Members</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_timing_1_1_timer.html">Timing::Timer</a> Scripting::ScriptFeatureUnit::compileQuietTimer</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7558d8cf698edd4fb2d2214a7c1a3112" name="a7558d8cf698edd4fb2d2214a7c1a3112"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7558d8cf698edd4fb2d2214a7c1a3112">&#9670;&#160;</a></span>deactivateWorldProperties</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void* Scripting::ScriptFeatureUnit::deactivateWorldProperties</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a553315c01b1df913d4d65bb77bf8bd24" name="a553315c01b1df913d4d65bb77bf8bd24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a553315c01b1df913d4d65bb77bf8bd24">&#9670;&#160;</a></span>deactivateWorldPropertiesEntry</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_string.html">Util::String</a> Scripting::ScriptFeatureUnit::deactivateWorldPropertiesEntry</td>
         </tr>
       </table>
   </td>

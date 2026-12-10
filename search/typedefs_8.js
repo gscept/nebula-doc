@@ -18,6 +18,7 @@ var searchData=
   ['index64t_15',['Index64T',['../types_8h.html#ac1029234caa23d215a75c9a71c8d9073',1,'types.h']]],
   ['indext_16',['IndexT',['../types_8h.html#ad119735112d40fd29a3017de944ccc98',1,'types.h']]],
   ['int64_17',['int64',['../class_threading_1_1_interlocked.html#a91db5394ba4365abd6b38824c0ff05d0',1,'Interlocked::int64'],['../namespace_threading.html#a4390ef824f28371f3e467dea4e89f2fc',1,'Threading::int64']]],
-  ['intrectangle_18',['intRectangle',['../namespace_math.html#ae1adf73ef199b9b02c6a3bf864c172ae',1,'Math']]],
-  ['iterator_19',['Iterator',['../class_util_1_1_array.html#a38cd747be23b6290cbb90b2dd44938ae',1,'Util::Array::Iterator'],['../class_util_1_1_array_stack.html#aed444fe3290d1b9c0c16f145502201e9',1,'Util::ArrayStack::Iterator'],['../class_util_1_1_fixed_array.html#ab1d924767224bd913c1e8fd88177ffb6',1,'Util::FixedArray::Iterator'],['../class_util_1_1_fixed_pool.html#aff4a01764adbf1af0970e2680d266a56',1,'Util::FixedPool::Iterator'],['../class_util_1_1_trivial_array.html#a1bfdb512e7a0a16e6d0788e24e9afa89',1,'Util::TrivialArray::Iterator']]]
+  ['interpolation_18',['Interpolation',['../namespace_curves.html#ade4e9d2c1d189a19318569d59ff865e0',1,'Curves']]],
+  ['intrectangle_19',['intRectangle',['../namespace_math.html#ae1adf73ef199b9b02c6a3bf864c172ae',1,'Math']]],
+  ['iterator_20',['Iterator',['../class_util_1_1_array.html#a38cd747be23b6290cbb90b2dd44938ae',1,'Util::Array::Iterator'],['../class_util_1_1_array_stack.html#aed444fe3290d1b9c0c16f145502201e9',1,'Util::ArrayStack::Iterator'],['../class_util_1_1_fixed_array.html#ab1d924767224bd913c1e8fd88177ffb6',1,'Util::FixedArray::Iterator'],['../class_util_1_1_fixed_pool.html#aff4a01764adbf1af0970e2680d266a56',1,'Util::FixedPool::Iterator'],['../class_util_1_1_trivial_array.html#a1bfdb512e7a0a16e6d0788e24e9afa89',1,'Util::TrivialArray::Iterator']]]
 ];
