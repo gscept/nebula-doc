@@ -27,7 +27,7 @@ var namespace_nebula =
     [ "Plane", "struct_nebula_1_1_plane.html", "struct_nebula_1_1_plane" ],
     [ "PlaneHelper", "class_nebula_1_1_plane_helper.html", "class_nebula_1_1_plane_helper" ],
     [ "Point", "struct_nebula_1_1_point.html", "struct_nebula_1_1_point" ],
-    [ "PropertyLevelFormat", "class_nebula_1_1_property_level_format.html", "class_nebula_1_1_property_level_format" ],
+    [ "PropertySceneFormat", "class_nebula_1_1_property_scene_format.html", "class_nebula_1_1_property_scene_format" ],
     [ "Quaternion", "struct_nebula_1_1_quaternion.html", "struct_nebula_1_1_quaternion" ],
     [ "Ray", "struct_nebula_1_1_ray.html", "struct_nebula_1_1_ray" ],
     [ "Rectangle", "struct_nebula_1_1_rectangle.html", "struct_nebula_1_1_rectangle" ],

@@ -15,6 +15,7 @@ var class_nebula_1_1_game_1_1_world =
     [ "GetEntity", "class_nebula_1_1_game_1_1_world.html#a4710ae494a342d8eb08b51f9b56c16c9", null ],
     [ "HasWorld", "class_nebula_1_1_game_1_1_world.html#ab76e3345b1a35a0bbed64fb683aac6de", null ],
     [ "IsSimulating", "class_nebula_1_1_game_1_1_world.html#a9e39a2364f1c86e7dab101e4a84abe8c", null ],
+    [ "PreloadScene", "class_nebula_1_1_game_1_1_world.html#a282baf0c7f0f48192ce50fc05e661041", null ],
     [ "RefreshMode", "class_nebula_1_1_game_1_1_world.html#abaf34d3fef06d93932151d1f279f45a6", null ],
     [ "RegisterEntity", "class_nebula_1_1_game_1_1_world.html#af55966eabce2ce6e94e18cb574042e7e", null ],
     [ "RegisterEntityFromNative", "class_nebula_1_1_game_1_1_world.html#ac6861d5f8e277718ab68b37ba8595af2", null ],

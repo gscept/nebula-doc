@@ -88,12 +88,13 @@ var searchData=
   ['rmluirenderinterface_85',['RmlUiRenderInterface',['../class_rml_ui_1_1_rml_ui_render_interface.html',1,'RmlUi']]],
   ['rmluisysteminterface_86',['RmlUiSystemInterface',['../class_rml_ui_1_1_rml_ui_system_interface.html',1,'RmlUi']]],
   ['round_87',['Round',['../class_round.html',1,'Round'],['../class_util_1_1_round.html',1,'Util::Round']]],
-  ['rowid_88',['RowId',['../struct_mem_db_1_1_row_id.html',1,'MemDb']]],
-  ['rtplugin_89',['RTPlugin',['../class_render_modules_1_1_r_t_plugin.html',1,'RenderModules']]],
-  ['rtpluginregistry_90',['RTPluginRegistry',['../class_render_modules_1_1_r_t_plugin_registry.html',1,'RenderModules']]],
-  ['rtti_91',['Rtti',['../class_core_1_1_rtti.html',1,'Core']]],
-  ['runlengthcodec_92',['RunLengthCodec',['../class_util_1_1_run_length_codec.html',1,'Util']]],
-  ['runthroughhandlerthread_93',['RunThroughHandlerThread',['../class_messaging_1_1_run_through_handler_thread.html',1,'Messaging']]],
-  ['runtime_94',['Runtime',['../class_nebula_1_1_runtime.html',1,'Nebula']]],
-  ['runtimedata_95',['RuntimeData',['../class_nebula_1_1_runtime_1_1_runtime_data.html',1,'Nebula::Runtime']]]
+  ['rowextension_88',['RowExtension',['../struct_game_1_1_packed_scene_1_1_row_extension.html',1,'Game::PackedScene']]],
+  ['rowid_89',['RowId',['../struct_mem_db_1_1_row_id.html',1,'MemDb']]],
+  ['rtplugin_90',['RTPlugin',['../class_render_modules_1_1_r_t_plugin.html',1,'RenderModules']]],
+  ['rtpluginregistry_91',['RTPluginRegistry',['../class_render_modules_1_1_r_t_plugin_registry.html',1,'RenderModules']]],
+  ['rtti_92',['Rtti',['../class_core_1_1_rtti.html',1,'Core']]],
+  ['runlengthcodec_93',['RunLengthCodec',['../class_util_1_1_run_length_codec.html',1,'Util']]],
+  ['runthroughhandlerthread_94',['RunThroughHandlerThread',['../class_messaging_1_1_run_through_handler_thread.html',1,'Messaging']]],
+  ['runtime_95',['Runtime',['../class_nebula_1_1_runtime.html',1,'Nebula']]],
+  ['runtimedata_96',['RuntimeData',['../class_nebula_1_1_runtime_1_1_runtime_data.html',1,'Nebula::Runtime']]]
 ];

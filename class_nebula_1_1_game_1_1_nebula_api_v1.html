@@ -135,6 +135,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a54dca603c04665108e303e6502b0f2cf" id="r_a54dca603c04665108e303e6502b0f2cf"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a54dca603c04665108e303e6502b0f2cf">GetDefaultWorldId</a> ()</td></tr>
 <tr class="memitem:a69f30b616028494363d11c0cf0af8c85" id="r_a69f30b616028494363d11c0cf0af8c85"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a69f30b616028494363d11c0cf0af8c85">HasWorld</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId)</td></tr>
 <tr class="memitem:a85abc2918b082a0b551e30d3630d9c95" id="r_a85abc2918b082a0b551e30d3630d9c95"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a85abc2918b082a0b551e30d3630d9c95">IsSimulating</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId)</td></tr>
+<tr class="memitem:afcd684ee9978293d8e5a20eadfdb5b61" id="r_afcd684ee9978293d8e5a20eadfdb5b61"><td class="memItemLeft">static UInt64&#160;</td><td class="memItemRight"><a class="el" href="#afcd684ee9978293d8e5a20eadfdb5b61">PreloadScene</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId, string path)</td></tr>
+<tr class="memitem:a575adfa463167b4eca10c328f104f8cf" id="r_a575adfa463167b4eca10c328f104f8cf"><td class="memItemLeft">static UInt64&#160;</td><td class="memItemRight"><a class="el" href="#a575adfa463167b4eca10c328f104f8cf">PackedSceneInstantiate</a> (UInt64 scene, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> position, <a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a> orientation)</td></tr>
+<tr class="memitem:a947e60d2187d659db1d29746fc8dcdcd" id="r_a947e60d2187d659db1d29746fc8dcdcd"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a947e60d2187d659db1d29746fc8dcdcd">PackedSceneRelease</a> (UInt64 scene)</td></tr>
+<tr class="memitem:ad1ea6342b840ba2fa4b89a1576da4645" id="r_ad1ea6342b840ba2fa4b89a1576da4645"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad1ea6342b840ba2fa4b89a1576da4645">UnloadScene</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId, UInt64 scene)</td></tr>
 <tr class="memitem:ae869489a2a8f1e04adafea8add32deb6" id="r_ae869489a2a8f1e04adafea8add32deb6"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#ae869489a2a8f1e04adafea8add32deb6">SyncTimeSources</a> (IntPtr buffer, int maxEntries)</td></tr>
 <tr class="memitem:acbe2fd49cad3ad1e70b1b2f5c060a059" id="r_acbe2fd49cad3ad1e70b1b2f5c060a059"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#acbe2fd49cad3ad1e70b1b2f5c060a059">SetTimeSourceTimeFactor</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> hash, float factor)</td></tr>
 <tr class="memitem:ac08f136236adce18639775180e0da3a9" id="r_ac08f136236adce18639775180e0da3a9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ac08f136236adce18639775180e0da3a9">SetTimeSourcePauseCounter</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> hash, int counter)</td></tr>
@@ -470,6 +474,70 @@ Private Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a575adfa463167b4eca10c328f104f8cf" name="a575adfa463167b4eca10c328f104f8cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a575adfa463167b4eca10c328f104f8cf">&#9670;&#160;</a></span>PackedSceneInstantiate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">UInt64 Nebula.Game.NebulaApiV1.PackedSceneInstantiate </td>
+          <td>(</td>
+          <td class="paramtype">UInt64</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a947e60d2187d659db1d29746fc8dcdcd" name="a947e60d2187d659db1d29746fc8dcdcd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a947e60d2187d659db1d29746fc8dcdcd">&#9670;&#160;</a></span>PackedSceneRelease()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Game.NebulaApiV1.PackedSceneRelease </td>
+          <td>(</td>
+          <td class="paramtype">UInt64</td>          <td class="paramname"><span class="paramname"><em>scene</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afcd684ee9978293d8e5a20eadfdb5b61" name="afcd684ee9978293d8e5a20eadfdb5b61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcd684ee9978293d8e5a20eadfdb5b61">&#9670;&#160;</a></span>PreloadScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">UInt64 Nebula.Game.NebulaApiV1.PreloadScene </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>worldId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>path</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a0286ba4f4054ae6aaa0f2cf8d226a526" name="a0286ba4f4054ae6aaa0f2cf8d226a526"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0286ba4f4054ae6aaa0f2cf8d226a526">&#9670;&#160;</a></span>RemoveComponent()</h2>
 
@@ -659,6 +727,27 @@ Private Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>maxEntries</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad1ea6342b840ba2fa4b89a1576da4645" name="ad1ea6342b840ba2fa4b89a1576da4645"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1ea6342b840ba2fa4b89a1576da4645">&#9670;&#160;</a></span>UnloadScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Game.NebulaApiV1.UnloadScene </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>worldId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">UInt64</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

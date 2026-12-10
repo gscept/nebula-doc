@@ -14,7 +14,7 @@ var namespace_nebula_1_1_game =
     [ "NativeComponent", "interface_nebula_1_1_game_1_1_native_component.html", null ],
     [ "NebulaApiV1", "class_nebula_1_1_game_1_1_nebula_api_v1.html", "class_nebula_1_1_game_1_1_nebula_api_v1" ],
     [ "NebulaApp", "class_nebula_1_1_game_1_1_nebula_app.html", "class_nebula_1_1_game_1_1_nebula_app" ],
-    [ "Prefab", "class_nebula_1_1_game_1_1_prefab.html", "class_nebula_1_1_game_1_1_prefab" ],
+    [ "PackedScene", "class_nebula_1_1_game_1_1_packed_scene.html", "class_nebula_1_1_game_1_1_packed_scene" ],
     [ "Property", "class_nebula_1_1_game_1_1_property.html", "class_nebula_1_1_game_1_1_property" ],
     [ "PropertyExtensions", "class_nebula_1_1_game_1_1_property_extensions.html", "class_nebula_1_1_game_1_1_property_extensions" ],
     [ "PropertyManager", "class_nebula_1_1_game_1_1_property_manager.html", "class_nebula_1_1_game_1_1_property_manager" ],

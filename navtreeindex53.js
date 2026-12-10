@@ -1,5 +1,7 @@
 var NAVTREEINDEX53 =
 {
+"class_lighting_1_1_light_context.html#a6aa669fb503c80a57c27ffeffb391d17":[8,0,40,4,38],
+"class_lighting_1_1_light_context.html#a6aa669fb503c80a57c27ffeffb391d17":[9,0,37,4,38],
 "class_lighting_1_1_light_context.html#a6b4ef29aae032f15073bd7ba9b4f80fd":[8,0,40,4,52],
 "class_lighting_1_1_light_context.html#a6b4ef29aae032f15073bd7ba9b4f80fd":[9,0,37,4,52],
 "class_lighting_1_1_light_context.html#a6e93d8a53a3ad10d2adb0787d951099a":[8,0,40,4,16],
@@ -247,7 +249,5 @@ var NAVTREEINDEX53 =
 "class_linux_1_1_linux_thread_local_ptr.html#a2df99ced164cecef223775f2f737b6c0":[8,0,41,5,0],
 "class_linux_1_1_linux_thread_local_ptr.html#a2df99ced164cecef223775f2f737b6c0":[9,0,38,5,0],
 "class_linux_1_1_linux_thread_local_ptr.html#a6059a88aa67ba355d7a02a9f0502d96e":[8,0,41,5,4],
-"class_linux_1_1_linux_thread_local_ptr.html#a6059a88aa67ba355d7a02a9f0502d96e":[9,0,38,5,4],
-"class_linux_1_1_linux_thread_local_ptr.html#a6854aebfc6133a25d0c901e24d174bb5":[8,0,41,5,1],
-"class_linux_1_1_linux_thread_local_ptr.html#a6854aebfc6133a25d0c901e24d174bb5":[9,0,38,5,1]
+"class_linux_1_1_linux_thread_local_ptr.html#a6059a88aa67ba355d7a02a9f0502d96e":[9,0,38,5,4]
 };

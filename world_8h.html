@@ -116,10 +116,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('world_8h.html'
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><dl class="section copyright"><dt>Copyright</dt><dd>(C) 2021-2024 Individual contributors, see AUTHORS file </dd></dl>
 </div><div class="textblock"><code>#include &quot;<a class="el" href="refcounted_8h_source.html">core/refcounted.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="ptr_8h_source.html">core/ptr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="application_2game_2entity_8h_source.html">entity.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="entitypool_8h_source.html">entitypool.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="component_8h_source.html">component.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="tablesignature_8h_source.html">memdb/tablesignature.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="dictionary_8h_source.html">util/dictionary.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="queue_8h_source.html">util/queue.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="category_8h_source.html">category.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="processorid_8h_source.html">processorid.h</a>&quot;</code><br />
@@ -128,12 +130,18 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('world_8h.html'
 <code>#include &quot;<a class="el" href="application_2game_2frameevent_8h_source.html">frameevent.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="delegate_8h_source.html">util/delegate.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="fourcc_8h_source.html">util/fourcc.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="guid_8h_source.html">util/guid.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="hashtable_8h_source.html">util/hashtable.h</a>&quot;</code><br />
 <code>#include &quot;basegamefeature/components/basegamefeature.h&quot;</code><br />
 </div>
 <p><a href="world_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
+<tr class="memitem:Game_3A_3AAuthoredExtensionData" id="r_Game_3A_3AAuthoredExtensionData"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_game_1_1_authored_extension_data.html">Game::AuthoredExtensionData</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One entity's text for one scene extension, as an authored file carried it.  <a href="struct_game_1_1_authored_extension_data.html#details">More...</a><br /></td></tr>
+<tr class="memitem:Game_3A_3ASceneExportInfo" id="r_Game_3A_3ASceneExportInfo"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_game_1_1_scene_export_info.html">Game::SceneExportInfo</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the file a world was made from knew that the world itself does not: the guid every entity was named by, and the extension texts the file carried.  <a href="struct_game_1_1_scene_export_info.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Game_3A_3AWorld" id="r_Game_3A_3AWorld"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_game_1_1_world.html">Game::World</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A container of entities, their components, and processors.  <a href="class_game_1_1_world.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Game_3A_3AWorld_3A_3AAllocateInstanceCommand" id="r_Game_3A_3AWorld_3A_3AAllocateInstanceCommand"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_game_1_1_world_1_1_allocate_instance_command.html">Game::World::AllocateInstanceCommand</a></td></tr>

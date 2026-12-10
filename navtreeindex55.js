@@ -1,5 +1,7 @@
 var NAVTREEINDEX55 =
 {
+"class_math_1_1bbox.html#ab64b8b96e6133e1d374f068c46eb3d6d":[9,0,42,1,2],
+"class_math_1_1bbox.html#abb3416e1d0137285ae09fbd59d1ea44d":[8,0,46,1,28],
 "class_math_1_1bbox.html#abb3416e1d0137285ae09fbd59d1ea44d":[9,0,42,1,28],
 "class_math_1_1bbox.html#abd71ad81b27124c55c7f21bc04905f54":[8,0,46,1,4],
 "class_math_1_1bbox.html#abd71ad81b27124c55c7f21bc04905f54":[9,0,42,1,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX55 =
 "class_math_1_1sphere.html#ac597e1fd174cfab6a496f8d3846b1be9":[9,0,42,26,4],
 "class_math_1_1sphere.html#acec101f89690f1896bf6e51a1edb6ce6":[8,0,46,26,5],
 "class_math_1_1sphere.html#acec101f89690f1896bf6e51a1edb6ce6":[9,0,42,26,5],
-"class_math_1_1sphere.html#ad325a7e14957c608ce1e7bbc096d37d6":[8,0,46,26,11],
-"class_math_1_1sphere.html#ad325a7e14957c608ce1e7bbc096d37d6":[9,0,42,26,11],
-"class_math_1_1sphere.html#ad5c8f88fbeca2264913df3bbc23ef680":[8,0,46,26,6]
+"class_math_1_1sphere.html#ad325a7e14957c608ce1e7bbc096d37d6":[8,0,46,26,11]
 };

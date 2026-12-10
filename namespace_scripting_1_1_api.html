@@ -160,8 +160,14 @@ Functions</h2></td></tr>
 <tr class="memitem:a07bfbcbdee1e40e5250f6fbf7bece143" id="r_a07bfbcbdee1e40e5250f6fbf7bece143"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a07bfbcbdee1e40e5250f6fbf7bece143">TimeSourceCreate</a> (uint32_t hash, double fixedFrameTime, int maxStepsPerFrame)</td></tr>
 <tr class="memitem:adfbfb54425ae1a65610250cbc253dbe2" id="r_adfbfb54425ae1a65610250cbc253dbe2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adfbfb54425ae1a65610250cbc253dbe2">TimeSetGlobalTimeFactor</a> (float factor)</td></tr>
 <tr class="memitem:a8ffd4293140eb32cc73e54324fa761e3" id="r_a8ffd4293140eb32cc73e54324fa761e3"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a8ffd4293140eb32cc73e54324fa761e3">TimeGetGlobalTimeFactor</a> ()</td></tr>
-<tr class="memitem:a27dfbe3b9ab5d706b0bc8b6d863ef8e9" id="r_a27dfbe3b9ab5d706b0bc8b6d863ef8e9"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a27dfbe3b9ab5d706b0bc8b6d863ef8e9">PrefabInstantiate</a> (uint32_t worldId, const char *path, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> position, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation)</td></tr>
-<tr class="memdesc:a27dfbe3b9ab5d706b0bc8b6d863ef8e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instantiate a prefab file (level format) into a world, its roots placed at the given position and orientation.  <br /></td></tr>
+<tr class="memitem:abcb0f63273d7164129a00ea62fd2bb92" id="r_abcb0f63273d7164129a00ea62fd2bb92"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#abcb0f63273d7164129a00ea62fd2bb92">WorldPreloadScene</a> (uint32_t worldId, const char *path)</td></tr>
+<tr class="memdesc:abcb0f63273d7164129a00ea62fd2bb92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Preload a compiled scene against a world.  <br /></td></tr>
+<tr class="memitem:a0914b5adedc0d850cb3d26e8894fa155" id="r_a0914b5adedc0d850cb3d26e8894fa155"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a0914b5adedc0d850cb3d26e8894fa155">PackedSceneInstantiate</a> (uint64_t scene, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> position, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation)</td></tr>
+<tr class="memdesc:a0914b5adedc0d850cb3d26e8894fa155"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instantiate a preloaded scene into its world, with its roots placed at the given position and orientation.  <br /></td></tr>
+<tr class="memitem:aefca1a83e50e0c5e23a403c909fe5974" id="r_aefca1a83e50e0c5e23a403c909fe5974"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aefca1a83e50e0c5e23a403c909fe5974">PackedSceneRelease</a> (uint64_t scene)</td></tr>
+<tr class="memdesc:aefca1a83e50e0c5e23a403c909fe5974"><td class="mdescLeft">&#160;</td><td class="mdescRight">Give up one reference to a preloaded scene, as the returned handles' owner must do once each.  <br /></td></tr>
+<tr class="memitem:a0ce461e2423677915028cc237902ac0e" id="r_a0ce461e2423677915028cc237902ac0e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0ce461e2423677915028cc237902ac0e">WorldUnloadScene</a> (uint32_t worldId, uint64_t scene)</td></tr>
+<tr class="memdesc:a0ce461e2423677915028cc237902ac0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drop a preloaded scene from the world's lookup, so preloading its file again reads it fresh.  <br /></td></tr>
 <tr class="memitem:a1137a4b25d3f867b1549ec09b4ff9f82" id="r_a1137a4b25d3f867b1549ec09b4ff9f82"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1137a4b25d3f867b1549ec09b4ff9f82">InputSync</a> (void *buffer, int bufferSize)</td></tr>
 <tr class="memdesc:a1137a4b25d3f867b1549ec09b4ff9f82"><td class="mdescLeft">&#160;</td><td class="mdescRight">The state is read as it stands when the call is made, which is why the managed side calls this at the beginning of its frame and not anywhere else.  <br /></td></tr>
 <tr class="memitem:a7d04ba43e356f0bca80114cbc4a56917" id="r_a7d04ba43e356f0bca80114cbc4a56917"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a7d04ba43e356f0bca80114cbc4a56917">InputCharInput</a> (char *outBuffer, int outLen)</td></tr>
@@ -742,21 +748,16 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a27dfbe3b9ab5d706b0bc8b6d863ef8e9" name="a27dfbe3b9ab5d706b0bc8b6d863ef8e9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a27dfbe3b9ab5d706b0bc8b6d863ef8e9">&#9670;&#160;</a></span>PrefabInstantiate()</h2>
+<a id="a0914b5adedc0d850cb3d26e8894fa155" name="a0914b5adedc0d850cb3d26e8894fa155"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0914b5adedc0d850cb3d26e8894fa155">&#9670;&#160;</a></span>PackedSceneInstantiate()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> uint64_t Scripting::Api::PrefabInstantiate </td>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> uint64_t Scripting::Api::PackedSceneInstantiate </td>
           <td>(</td>
-          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>worldId</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -771,8 +772,27 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Instantiate a prefab file (level format) into a world, its roots placed at the given position and orientation. </p>
-<p>Returns the first root entity, or an invalid id if the file can't be read. </p>
+<p>Instantiate a preloaded scene into its world, with its roots placed at the given position and orientation. </p>
+<p>Returns the first root entity, or an invalid id when the scene is released or its world is gone. </p>
+
+</div>
+</div>
+<a id="aefca1a83e50e0c5e23a403c909fe5974" name="aefca1a83e50e0c5e23a403c909fe5974"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefca1a83e50e0c5e23a403c909fe5974">&#9670;&#160;</a></span>PackedSceneRelease()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void Scripting::Api::PackedSceneRelease </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>scene</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Give up one reference to a preloaded scene, as the returned handles' owner must do once each. </p>
 
 </div>
 </div>
@@ -954,6 +974,54 @@ Functions</h2></td></tr>
 <p>Whether the world is simulating. </p>
 <p>A world that is not simulating is one the editor is only authoring, and nothing that runs gameplay should run against it</p>
 <p>This is the same rule a processor has: a property only runs in a world whose mode is PlayMode, which is what keeps an editor's authoring world from running anything. </p>
+
+</div>
+</div>
+<a id="abcb0f63273d7164129a00ea62fd2bb92" name="abcb0f63273d7164129a00ea62fd2bb92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcb0f63273d7164129a00ea62fd2bb92">&#9670;&#160;</a></span>WorldPreloadScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> uint64_t Scripting::Api::WorldPreloadScene </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>worldId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>path</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Preload a compiled scene against a world. </p>
+<p>The name is the one both the editor and the game use, 'scene:name.scn', and the file read is the compiled one. The handle returned owns one reference to the loaded scene: the scene's data stays while any reference is held, and goes when the last one is released. Returns 0 when there is no compiled scene. </p>
+
+</div>
+</div>
+<a id="a0ce461e2423677915028cc237902ac0e" name="a0ce461e2423677915028cc237902ac0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ce461e2423677915028cc237902ac0e">&#9670;&#160;</a></span>WorldUnloadScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void Scripting::Api::WorldUnloadScene </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>worldId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Drop a preloaded scene from the world's lookup, so preloading its file again reads it fresh. </p>
+<p>Handles still held stay usable until they are released. </p>
 
 </div>
 </div>

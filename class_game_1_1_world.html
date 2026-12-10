@@ -200,12 +200,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a1abab5c37167d7f46afc75868d322630"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a decay buffer for the given component.  <br /></td></tr>
 <tr class="memitem:a9c407bb2ffcf0f0841eb91f2a54b178d" id="r_a9c407bb2ffcf0f0841eb91f2a54b178d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9c407bb2ffcf0f0841eb91f2a54b178d">DecayComponentValue</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">ComponentId</a> component)</td></tr>
 <tr class="memdesc:a9c407bb2ffcf0f0841eb91f2a54b178d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Put the value an entity's component holds into the component's decay buffer, the way removing it would, and leave the component on the entity.  <br /></td></tr>
-<tr class="memitem:a03b6a6a49a50942a9468a05bad7e4962" id="r_a03b6a6a49a50942a9468a05bad7e4962"><td class="memItemLeft"><a class="el" href="#a6ddc06be2bd9b06d55a5e06eff4e8b08">PackedLevel</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a03b6a6a49a50942a9468a05bad7e4962">PreloadLevel</a> (<a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;path)</td></tr>
-<tr class="memdesc:a03b6a6a49a50942a9468a05bad7e4962"><td class="mdescLeft">&#160;</td><td class="mdescRight">preload a level that can be instantiated  <br /></td></tr>
-<tr class="memitem:a5b69b76c704088f23364d5c2397d455b" id="r_a5b69b76c704088f23364d5c2397d455b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5b69b76c704088f23364d5c2397d455b">UnloadLevel</a> (<a class="el" href="#a6ddc06be2bd9b06d55a5e06eff4e8b08">PackedLevel</a> *level)</td></tr>
-<tr class="memdesc:a5b69b76c704088f23364d5c2397d455b"><td class="mdescLeft">&#160;</td><td class="mdescRight">unload a preloaded level  <br /></td></tr>
-<tr class="memitem:ae3c97ed42f7a1cc83548ce22533702be" id="r_ae3c97ed42f7a1cc83548ce22533702be"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae3c97ed42f7a1cc83548ce22533702be">ExportLevel</a> (<a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;path)</td></tr>
-<tr class="memdesc:ae3c97ed42f7a1cc83548ce22533702be"><td class="mdescLeft">&#160;</td><td class="mdescRight">Export the world as a level.  <br /></td></tr>
+<tr class="memitem:ac6aea8d4b94a87e8b979f8a9ed71aeab" id="r_ac6aea8d4b94a87e8b979f8a9ed71aeab"><td class="memItemLeft"><a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="#ae0dc24cab6f04c2eb81f32d4657b526e">PackedScene</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac6aea8d4b94a87e8b979f8a9ed71aeab">PreloadScene</a> (<a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;path)</td></tr>
+<tr class="memdesc:ac6aea8d4b94a87e8b979f8a9ed71aeab"><td class="mdescLeft">&#160;</td><td class="mdescRight">preload a compiled scene that can be instantiated.  <br /></td></tr>
+<tr class="memitem:ac5a49575262c122729963779be8cfeac" id="r_ac5a49575262c122729963779be8cfeac"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac5a49575262c122729963779be8cfeac">UnloadScene</a> (<a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="#ae0dc24cab6f04c2eb81f32d4657b526e">PackedScene</a> &gt; const &amp;scene)</td></tr>
+<tr class="memdesc:ac5a49575262c122729963779be8cfeac"><td class="mdescLeft">&#160;</td><td class="mdescRight">drop a loaded scene from the world's lookup, so new preloads of that file read it fresh.  <br /></td></tr>
+<tr class="memitem:a05f2a7ab20694e7e5457e9321edc7a13" id="r_a05f2a7ab20694e7e5457e9321edc7a13"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a05f2a7ab20694e7e5457e9321edc7a13">ExportScene</a> (<a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;path, <a class="el" href="struct_game_1_1_scene_export_info.html">SceneExportInfo</a> const *info=nullptr)</td></tr>
+<tr class="memdesc:a05f2a7ab20694e7e5457e9321edc7a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Export the world as a scene.  <br /></td></tr>
+<tr class="memitem:a86e486e4fc8252e46c1b98331579d7e5" id="r_a86e486e4fc8252e46c1b98331579d7e5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a86e486e4fc8252e46c1b98331579d7e5">NotifyEntityCreated</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity)</td></tr>
+<tr class="memdesc:a86e486e4fc8252e46c1b98331579d7e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">tell whoever mirrors this world's entities that this one exists.  <br /></td></tr>
 <tr class="memitem:a9bfc2858be4aa687a5ea38166b9de33f" id="r_a9bfc2858be4aa687a5ea38166b9de33f"><td class="memItemLeft"><a class="el" href="class_game_1_1_frame_pipeline.html">FramePipeline</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a9bfc2858be4aa687a5ea38166b9de33f">GetFramePipeline</a> ()</td></tr>
 <tr class="memdesc:a9bfc2858be4aa687a5ea38166b9de33f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the frame pipeline.  <br /></td></tr>
 <tr class="memitem:ab55e76309e6b97f7197ac87f464033e7" id="r_ab55e76309e6b97f7197ac87f464033e7"><td class="memItemLeft"><a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_mem_db_1_1_database.html">MemDb::Database</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab55e76309e6b97f7197ac87f464033e7">GetDatabase</a> ()</td></tr>
@@ -245,6 +247,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a44eab70cbf0caa084826118e1b6309b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">dispatches all staged components to be added to entities  <br /></td></tr>
 <tr class="memitem:a8d44189dd7f25cb0f69b76bc76880f48" id="r_a8d44189dd7f25cb0f69b76bc76880f48"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8d44189dd7f25cb0f69b76bc76880f48">ExecuteRemoveComponentCommands</a> ()</td></tr>
 <tr class="memdesc:a8d44189dd7f25cb0f69b76bc76880f48"><td class="mdescLeft">&#160;</td><td class="mdescRight">dispatches all staged components to be removed from entities  <br /></td></tr>
+<tr class="memitem:af67d07061154099454d2338d018668ad" id="r_af67d07061154099454d2338d018668ad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af67d07061154099454d2338d018668ad">removeLoadedScene</a> (<a class="el" href="#ae0dc24cab6f04c2eb81f32d4657b526e">PackedScene</a> *scene)</td></tr>
+<tr class="memdesc:af67d07061154099454d2338d018668ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">take a loaded scene out of the lookup, when the name it sits under still points at it  <br /></td></tr>
 <tr class="memitem:a45e1faa49f68cb400ef9490939a2095b" id="r_a45e1faa49f68cb400ef9490939a2095b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a45e1faa49f68cb400ef9490939a2095b">RenderDebug</a> ()</td></tr>
 <tr class="memitem:a29d6882c96ba8d2b844c4dcef89e5278" id="r_a29d6882c96ba8d2b844c4dcef89e5278"><td class="memItemLeft">template&lt;&gt; </td></tr>
 <tr class="memitem:a29d6882c96ba8d2b844c4dcef89e5278 template"><td class="memItemLeft"><a class="el" href="struct_game_1_1_position.html">Game::Position</a>&#160;</td><td class="memItemRight"><a class="el" href="#a29d6882c96ba8d2b844c4dcef89e5278">GetComponent</a> (<a class="el" href="struct_game_1_1_entity.html">Entity</a> entity)</td></tr>
@@ -287,6 +291,7 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a17da8fc6d3e6e5cdf11a56b2c9d78c2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable if initialization of components is not required (ex. when running as editor db).  <br /></td></tr>
 <tr class="memitem:a9914b93e157f3cc80e9883123870902f" id="r_a9914b93e157f3cc80e9883123870902f"><td class="memItemLeft"><a class="el" href="namespace_game.html#a7e4dd4a94c20cce1d97bc7019cc550e1">WorldMode</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9914b93e157f3cc80e9883123870902f">mode</a> = <a class="el" href="namespace_game.html#a7e4dd4a94c20cce1d97bc7019cc550e1a871e5f91f99bd8c8c49d80e4b951fc48">PlayMode</a></td></tr>
 <tr class="memdesc:a9914b93e157f3cc80e9883123870902f"><td class="mdescLeft">&#160;</td><td class="mdescRight">the mode this world is currently running in, which decides which processors execute  <br /></td></tr>
+<tr class="memitem:a70bb8b0bdc861f858f47c33e191a3484" id="r_a70bb8b0bdc861f858f47c33e191a3484"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; <a class="el" href="class_util_1_1_string.html">Util::String</a>, <a class="el" href="#ae0dc24cab6f04c2eb81f32d4657b526e">PackedScene</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a70bb8b0bdc861f858f47c33e191a3484">loadedScenes</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -366,7 +371,7 @@ Private Attributes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
 Friends</h2></td></tr>
 <tr class="memitem:a8f9a61f41f47326fce04a58a1bd3d9a0" id="r_a8f9a61f41f47326fce04a58a1bd3d9a0"><td class="memItemLeft">class&#160;</td><td class="memItemRight"><a class="el" href="#a8f9a61f41f47326fce04a58a1bd3d9a0">GameServer</a></td></tr>
-<tr class="memitem:a6ddc06be2bd9b06d55a5e06eff4e8b08" id="r_a6ddc06be2bd9b06d55a5e06eff4e8b08"><td class="memItemLeft">class&#160;</td><td class="memItemRight"><a class="el" href="#a6ddc06be2bd9b06d55a5e06eff4e8b08">PackedLevel</a></td></tr>
+<tr class="memitem:ae0dc24cab6f04c2eb81f32d4657b526e" id="r_ae0dc24cab6f04c2eb81f32d4657b526e"><td class="memItemLeft">class&#160;</td><td class="memItemRight"><a class="el" href="#ae0dc24cab6f04c2eb81f32d4657b526e">PackedScene</a></td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a691af70b3f962c583d1b8b8fca6c55e2" name="a691af70b3f962c583d1b8b8fca6c55e2"></a>
@@ -1003,22 +1008,27 @@ template&lt;typename TYPE&gt; </div>
 
 </div>
 </div>
-<a id="ae3c97ed42f7a1cc83548ce22533702be" name="ae3c97ed42f7a1cc83548ce22533702be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae3c97ed42f7a1cc83548ce22533702be">&#9670;&#160;</a></span>ExportLevel()</h2>
+<a id="a05f2a7ab20694e7e5457e9321edc7a13" name="a05f2a7ab20694e7e5457e9321edc7a13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05f2a7ab20694e7e5457e9321edc7a13">&#9670;&#160;</a></span>ExportScene()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">bool Game::World::ExportLevel </td>
+          <td class="memname">bool Game::World::ExportScene </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_scene_export_info.html">SceneExportInfo</a> const *</td>          <td class="paramname"><span class="paramname"><em>info</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Export the world as a level. </p>
+<p>Export the world as a scene. </p>
+<p>The info carries what the file this world was made from held on top of the components: the guids its entities were named by, and their extension texts. Without it, exported scenes keep no entity references inside extension texts. </p>
 
 </div>
 </div>
@@ -1809,6 +1819,26 @@ template&lt;typename TYPE&gt; </div>
 
 </div>
 </div>
+<a id="a86e486e4fc8252e46c1b98331579d7e5" name="a86e486e4fc8252e46c1b98331579d7e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86e486e4fc8252e46c1b98331579d7e5">&#9670;&#160;</a></span>NotifyEntityCreated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Game::World::NotifyEntityCreated </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>tell whoever mirrors this world's entities that this one exists. </p>
+<p>Paths that place entities without going through AllocateInstance (packed scene instantiation) have to say so here, or the mirrors never hear about them </p>
+
+</div>
+</div>
 <a id="aebe0267cd0d28137771e050237d7edb5" name="aebe0267cd0d28137771e050237d7edb5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aebe0267cd0d28137771e050237d7edb5">&#9670;&#160;</a></span>OnLoad()</h2>
 
@@ -1915,14 +1945,14 @@ template&lt;typename TYPE&gt; </div>
 
 </div>
 </div>
-<a id="a03b6a6a49a50942a9468a05bad7e4962" name="a03b6a6a49a50942a9468a05bad7e4962"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a03b6a6a49a50942a9468a05bad7e4962">&#9670;&#160;</a></span>PreloadLevel()</h2>
+<a id="ac6aea8d4b94a87e8b979f8a9ed71aeab" name="ac6aea8d4b94a87e8b979f8a9ed71aeab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6aea8d4b94a87e8b979f8a9ed71aeab">&#9670;&#160;</a></span>PreloadScene()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a6ddc06be2bd9b06d55a5e06eff4e8b08">PackedLevel</a> * Game::World::PreloadLevel </td>
+          <td class="memname"><a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="#ae0dc24cab6f04c2eb81f32d4657b526e">PackedScene</a> &gt; Game::World::PreloadScene </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
           <td></td>
@@ -1930,7 +1960,8 @@ template&lt;typename TYPE&gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>preload a level that can be instantiated </p>
+<p>preload a compiled scene that can be instantiated. </p>
+<p>'scene:name.scn' is the one name both the editor and the game use: the assign points it at the authored folder in the editor and the compiled folder in the game, and preloading from it reads the '.nscn' file. Any other path is opened as it stands. While the same file is loaded and unchanged, preloading it again gives a reference to the same loaded scene rather than a second copy. </p>
 
 </div>
 </div>
@@ -2098,6 +2129,25 @@ template&lt;typename TYPE&gt; </div>
 </div><div class="memdoc">
 
 <p>Removes all components in cmds from entity. </p>
+
+</div>
+</div>
+<a id="af67d07061154099454d2338d018668ad" name="af67d07061154099454d2338d018668ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af67d07061154099454d2338d018668ad">&#9670;&#160;</a></span>removeLoadedScene()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Game::World::removeLoadedScene </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ae0dc24cab6f04c2eb81f32d4657b526e">PackedScene</a> *</td>          <td class="paramname"><span class="paramname"><em>scene</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>take a loaded scene out of the lookup, when the name it sits under still points at it </p>
 
 </div>
 </div>
@@ -2534,22 +2584,23 @@ template&lt;typename TYPE&gt; </div>
 
 </div>
 </div>
-<a id="a5b69b76c704088f23364d5c2397d455b" name="a5b69b76c704088f23364d5c2397d455b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5b69b76c704088f23364d5c2397d455b">&#9670;&#160;</a></span>UnloadLevel()</h2>
+<a id="ac5a49575262c122729963779be8cfeac" name="ac5a49575262c122729963779be8cfeac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5a49575262c122729963779be8cfeac">&#9670;&#160;</a></span>UnloadScene()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void Game::World::UnloadLevel </td>
+          <td class="memname">void Game::World::UnloadScene </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="#a6ddc06be2bd9b06d55a5e06eff4e8b08">PackedLevel</a> *</td>          <td class="paramname"><span class="paramname"><em>level</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="#ae0dc24cab6f04c2eb81f32d4657b526e">PackedScene</a> &gt; const &amp;</td>          <td class="paramname"><span class="paramname"><em>scene</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>unload a preloaded level </p>
+<p>drop a loaded scene from the world's lookup, so new preloads of that file read it fresh. </p>
+<p>References still held stay usable, and their scene goes away when the last of them does. Normal code does not call this: a preloaded scene unloads itself when the last reference to it goes, and a scene dropped here is only out of the lookup, not out from under anyone </p>
 
 </div>
 </div>
@@ -2576,8 +2627,8 @@ template&lt;typename TYPE&gt; </div>
 
 </div>
 </div>
-<a id="a6ddc06be2bd9b06d55a5e06eff4e8b08" name="a6ddc06be2bd9b06d55a5e06eff4e8b08"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6ddc06be2bd9b06d55a5e06eff4e8b08">&#9670;&#160;</a></span>PackedLevel</h2>
+<a id="ae0dc24cab6f04c2eb81f32d4657b526e" name="ae0dc24cab6f04c2eb81f32d4657b526e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0dc24cab6f04c2eb81f32d4657b526e">&#9670;&#160;</a></span>PackedScene</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2586,7 +2637,7 @@ template&lt;typename TYPE&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">friend class PackedLevel</td>
+          <td class="memname">friend class PackedScene</td>
         </tr>
       </table>
   </td>
@@ -2900,6 +2951,20 @@ template&lt;typename TYPE&gt; </div>
 </div><div class="memdoc">
 
 <p>The transform hierarchy of the entities in this world. </p>
+
+</div>
+</div>
+<a id="a70bb8b0bdc861f858f47c33e191a3484" name="a70bb8b0bdc861f858f47c33e191a3484"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70bb8b0bdc861f858f47c33e191a3484">&#9670;&#160;</a></span>loadedScenes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt;<a class="el" href="class_util_1_1_string.html">Util::String</a>, <a class="el" href="#ae0dc24cab6f04c2eb81f32d4657b526e">PackedScene</a>*&gt; Game::World::loadedScenes</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>

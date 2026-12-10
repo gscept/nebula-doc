@@ -16,6 +16,9 @@ var class_nebula_1_1_game_1_1_nebula_api_v1 =
     [ "HasWorld", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a69f30b616028494363d11c0cf0af8c85", null ],
     [ "IsSimulating", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a85abc2918b082a0b551e30d3630d9c95", null ],
     [ "IsValid", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a312908939aafd1c6b6b64b70b0b068c0", null ],
+    [ "PackedSceneInstantiate", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a575adfa463167b4eca10c328f104f8cf", null ],
+    [ "PackedSceneRelease", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a947e60d2187d659db1d29746fc8dcdcd", null ],
+    [ "PreloadScene", "class_nebula_1_1_game_1_1_nebula_api_v1.html#afcd684ee9978293d8e5a20eadfdb5b61", null ],
     [ "RemoveComponent", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a0286ba4f4054ae6aaa0f2cf8d226a526", null ],
     [ "SetComponentData", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a947b8c0078d2218bd3ad0481bf6e0c64", null ],
     [ "SetGlobalTimeFactor", "class_nebula_1_1_game_1_1_nebula_api_v1.html#a002b586771c557e0e1b5a34ddd70afb7", null ],
@@ -24,5 +27,6 @@ var class_nebula_1_1_game_1_1_nebula_api_v1 =
     [ "SetScale", "class_nebula_1_1_game_1_1_nebula_api_v1.html#acb588f523130ce2f41966d9d0866adfc", null ],
     [ "SetTimeSourcePauseCounter", "class_nebula_1_1_game_1_1_nebula_api_v1.html#ac08f136236adce18639775180e0da3a9", null ],
     [ "SetTimeSourceTimeFactor", "class_nebula_1_1_game_1_1_nebula_api_v1.html#acbe2fd49cad3ad1e70b1b2f5c060a059", null ],
-    [ "SyncTimeSources", "class_nebula_1_1_game_1_1_nebula_api_v1.html#ae869489a2a8f1e04adafea8add32deb6", null ]
+    [ "SyncTimeSources", "class_nebula_1_1_game_1_1_nebula_api_v1.html#ae869489a2a8f1e04adafea8add32deb6", null ],
+    [ "UnloadScene", "class_nebula_1_1_game_1_1_nebula_api_v1.html#ad1ea6342b840ba2fa4b89a1576da4645", null ]
 ];

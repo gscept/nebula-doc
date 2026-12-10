@@ -17,7 +17,8 @@ var game_8cc =
     [ "Scripting::Api::EntitySetOrientation", "namespace_scripting_1_1_api.html#aabfe747e2cc935a21197cc3a7521573c", null ],
     [ "Scripting::Api::EntitySetPosition", "namespace_scripting_1_1_api.html#a98328546fabfaa267ecedcee66068bab", null ],
     [ "Scripting::Api::EntitySetScale", "namespace_scripting_1_1_api.html#ac807d7cecf85d65e6e80556b495740ce", null ],
-    [ "Scripting::Api::PrefabInstantiate", "namespace_scripting_1_1_api.html#a27dfbe3b9ab5d706b0bc8b6d863ef8e9", null ],
+    [ "Scripting::Api::PackedSceneInstantiate", "namespace_scripting_1_1_api.html#a0914b5adedc0d850cb3d26e8894fa155", null ],
+    [ "Scripting::Api::PackedSceneRelease", "namespace_scripting_1_1_api.html#aefca1a83e50e0c5e23a403c909fe5974", null ],
     [ "Scripting::Api::TimeGetGlobalTimeFactor", "namespace_scripting_1_1_api.html#a8ffd4293140eb32cc73e54324fa761e3", null ],
     [ "Scripting::Api::TimeSetGlobalTimeFactor", "namespace_scripting_1_1_api.html#adfbfb54425ae1a65610250cbc253dbe2", null ],
     [ "Scripting::Api::TimeSourceCreate", "namespace_scripting_1_1_api.html#a07bfbcbdee1e40e5250f6fbf7bece143", null ],
@@ -26,5 +27,7 @@ var game_8cc =
     [ "Scripting::Api::TimeSourceSync", "namespace_scripting_1_1_api.html#a8eb843b1c32e52aaec976a9f081fede0", null ],
     [ "Scripting::Api::WorldGetDefaultWorldId", "namespace_scripting_1_1_api.html#ad63e6e6464b623c3b562a33fc1aae446", null ],
     [ "Scripting::Api::WorldHasWorld", "namespace_scripting_1_1_api.html#a8562f52702efa83a855a455911d07e15", null ],
-    [ "Scripting::Api::WorldIsSimulating", "namespace_scripting_1_1_api.html#a0df3846b3971db36d8f4e729f6d1027b", null ]
+    [ "Scripting::Api::WorldIsSimulating", "namespace_scripting_1_1_api.html#a0df3846b3971db36d8f4e729f6d1027b", null ],
+    [ "Scripting::Api::WorldPreloadScene", "namespace_scripting_1_1_api.html#abcb0f63273d7164129a00ea62fd2bb92", null ],
+    [ "Scripting::Api::WorldUnloadScene", "namespace_scripting_1_1_api.html#a0ce461e2423677915028cc237902ac0e", null ]
 ];

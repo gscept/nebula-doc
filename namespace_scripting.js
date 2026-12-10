@@ -5,7 +5,7 @@ var namespace_scripting =
     [ "DotNET_API", "struct_scripting_1_1_dot_n_e_t___a_p_i.html", "struct_scripting_1_1_dot_n_e_t___a_p_i" ],
     [ "MemoryProfile", "class_scripting_1_1_memory_profile.html", "class_scripting_1_1_memory_profile" ],
     [ "NSharpServer", "class_scripting_1_1_n_sharp_server.html", "class_scripting_1_1_n_sharp_server" ],
-    [ "PropertyLevelExtension", "class_scripting_1_1_property_level_extension.html", "class_scripting_1_1_property_level_extension" ],
+    [ "PropertySceneExtension", "class_scripting_1_1_property_scene_extension.html", "class_scripting_1_1_property_scene_extension" ],
     [ "ScriptFeatureUnit", "class_scripting_1_1_script_feature_unit.html", "class_scripting_1_1_script_feature_unit" ],
     [ "ApplyPropertiesFn", "namespace_scripting.html#ad894f2c7194299c515cfd3fb793c7d65", null ],
     [ "ClearWorldFn", "namespace_scripting.html#a7ef5f55b7aff728e0dfab94beab2353f", null ],

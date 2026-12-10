@@ -95,5 +95,6 @@ var searchData=
   ['curvetype_2ecc_92',['curvetype.cc',['../curvetype_8cc.html',1,'']]],
   ['curvetype_2eh_93',['curvetype.h',['../curvetype_8h.html',1,'']]],
   ['cvar_2ecc_94',['cvar.cc',['../cvar_8cc.html',1,'']]],
-  ['cvar_2eh_95',['cvar.h',['../cvar_8h.html',1,'']]]
+  ['cvar_2eh_95',['cvar.h',['../cvar_8h.html',1,'']]],
+  ['cvars_2ecs_96',['CVars.cs',['../_c_vars_8cs.html',1,'']]]
 ];

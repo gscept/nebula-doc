@@ -1,5 +1,7 @@
 var NAVTREEINDEX39 =
 {
+"class_http_1_1_http_client_registry.html#a7dfdf9bbbc9f8e47a71a63ab2be6386a":[8,0,31,5,4],
+"class_http_1_1_http_client_registry.html#a7dfdf9bbbc9f8e47a71a63ab2be6386a":[9,0,29,5,4],
 "class_http_1_1_http_client_registry.html#a948d4d7cc3803887fb2a10d8d26e7d03":[8,0,31,5,2],
 "class_http_1_1_http_client_registry.html#a948d4d7cc3803887fb2a10d8d26e7d03":[9,0,29,5,2],
 "class_http_1_1_http_client_registry.html#aa1acd738793249fb2e3771408cbc9ba5":[8,0,31,5,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX39 =
 "class_http_1_1_http_response_writer.html#ab550193d803b76b8c2374bd560e1ac6a":[8,0,31,15,4],
 "class_http_1_1_http_response_writer.html#ab550193d803b76b8c2374bd560e1ac6a":[9,0,29,15,4],
 "class_http_1_1_http_response_writer.html#ad0db81ae56e8adee7eef612710f0f91f":[8,0,31,15,1],
-"class_http_1_1_http_response_writer.html#ad0db81ae56e8adee7eef612710f0f91f":[9,0,29,15,1],
-"class_http_1_1_http_server.html":[8,0,31,16],
-"class_http_1_1_http_server.html":[9,0,29,16]
+"class_http_1_1_http_response_writer.html#ad0db81ae56e8adee7eef612710f0f91f":[9,0,29,15,1]
 };

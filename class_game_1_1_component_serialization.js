@@ -10,6 +10,7 @@ var class_game_1_1_component_serialization =
     ] ],
     [ "ComponentSerialization", "class_game_1_1_component_serialization.html#a5ecbfc01f05be039b27cad847e220c47", null ],
     [ "~ComponentSerialization", "class_game_1_1_component_serialization.html#ab127fdc2bcb1e6534aba6d5a1f73f3c5", null ],
+    [ "Deserialize", "class_game_1_1_component_serialization.html#a0f0d9764cde19f895c1966d02258f421", null ],
     [ "Deserialize", "class_game_1_1_component_serialization.html#a900dd5a77e4468286f05acf19fa3eca5", null ],
     [ "Destroy", "class_game_1_1_component_serialization.html#a4cac440895279aad84f9754da2163bc1", null ],
     [ "GetTypeDeserializeFunc", "class_game_1_1_component_serialization.html#a52f0c8ff5282af584ba8ca19b4ec188e", null ],

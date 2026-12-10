@@ -48,5 +48,6 @@ var searchData=
   ['guid_45',['Guid',['../class_util_1_1_guid.html',1,'']]],
   ['guidarraytypeclass_46',['GuidArrayTypeClass',['../class_attr_1_1_guid_array_type_class.html',1,'Attr']]],
   ['guidattrid_47',['GuidAttrId',['../class_attr_1_1_guid_attr_id.html',1,'Attr']]],
-  ['guidtypeclass_48',['GuidTypeClass',['../class_attr_1_1_guid_type_class.html',1,'Attr']]]
+  ['guidentity_48',['GuidEntity',['../struct_game_1_1_packed_scene_1_1_guid_entity.html',1,'Game::PackedScene']]],
+  ['guidtypeclass_49',['GuidTypeClass',['../class_attr_1_1_guid_type_class.html',1,'Attr']]]
 ];

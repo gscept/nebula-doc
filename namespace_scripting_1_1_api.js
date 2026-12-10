@@ -30,7 +30,8 @@ var namespace_scripting_1_1_api =
     [ "InputCharInput", "namespace_scripting_1_1_api.html#a7d04ba43e356f0bca80114cbc4a56917", null ],
     [ "InputSync", "namespace_scripting_1_1_api.html#a1137a4b25d3f867b1549ec09b4ff9f82", null ],
     [ "IoResolvePath", "namespace_scripting_1_1_api.html#aeb5b414474e6385d75677b16c317cbe4", null ],
-    [ "PrefabInstantiate", "namespace_scripting_1_1_api.html#a27dfbe3b9ab5d706b0bc8b6d863ef8e9", null ],
+    [ "PackedSceneInstantiate", "namespace_scripting_1_1_api.html#a0914b5adedc0d850cb3d26e8894fa155", null ],
+    [ "PackedSceneRelease", "namespace_scripting_1_1_api.html#aefca1a83e50e0c5e23a403c909fe5974", null ],
     [ "TimeGetGlobalTimeFactor", "namespace_scripting_1_1_api.html#a8ffd4293140eb32cc73e54324fa761e3", null ],
     [ "TimeSetGlobalTimeFactor", "namespace_scripting_1_1_api.html#adfbfb54425ae1a65610250cbc253dbe2", null ],
     [ "TimeSourceCreate", "namespace_scripting_1_1_api.html#a07bfbcbdee1e40e5250f6fbf7bece143", null ],
@@ -39,5 +40,7 @@ var namespace_scripting_1_1_api =
     [ "TimeSourceSync", "namespace_scripting_1_1_api.html#a8eb843b1c32e52aaec976a9f081fede0", null ],
     [ "WorldGetDefaultWorldId", "namespace_scripting_1_1_api.html#ad63e6e6464b623c3b562a33fc1aae446", null ],
     [ "WorldHasWorld", "namespace_scripting_1_1_api.html#a8562f52702efa83a855a455911d07e15", null ],
-    [ "WorldIsSimulating", "namespace_scripting_1_1_api.html#a0df3846b3971db36d8f4e729f6d1027b", null ]
+    [ "WorldIsSimulating", "namespace_scripting_1_1_api.html#a0df3846b3971db36d8f4e729f6d1027b", null ],
+    [ "WorldPreloadScene", "namespace_scripting_1_1_api.html#abcb0f63273d7164129a00ea62fd2bb92", null ],
+    [ "WorldUnloadScene", "namespace_scripting_1_1_api.html#a0ce461e2423677915028cc237902ac0e", null ]
 ];

@@ -130,11 +130,11 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:af0f153affc3cc941eedf768935e509e3" id="r_af0f153affc3cc941eedf768935e509e3"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#af0f153affc3cc941eedf768935e509e3">ClearWorld</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId)</td></tr>
 <tr class="memdesc:af0f153affc3cc941eedf768935e509e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the script feature unit when a world is destroyed.  <br /></td></tr>
 <tr class="memitem:a5ec61547dbae1a47d6d71ab24570bb57" id="r_a5ec61547dbae1a47d6d71ab24570bb57"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a5ec61547dbae1a47d6d71ab24570bb57">ClearWorldMirror</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> worldId)</td></tr>
-<tr class="memdesc:a5ec61547dbae1a47d6d71ab24570bb57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by a level extension when a world it mirrors is emptied and refilled.  <br /></td></tr>
+<tr class="memdesc:a5ec61547dbae1a47d6d71ab24570bb57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by a scene extension when a world it mirrors is emptied and refilled.  <br /></td></tr>
 <tr class="memitem:a54c4859b70de1a770f14bba3f360c259" id="r_a54c4859b70de1a770f14bba3f360c259"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a54c4859b70de1a770f14bba3f360c259">SerializeProperties</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entityId, IntPtr outBuffer, int maxLen)</td></tr>
-<tr class="memdesc:a54c4859b70de1a770f14bba3f360c259"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the level format for every entity it writes.  <br /></td></tr>
+<tr class="memdesc:a54c4859b70de1a770f14bba3f360c259"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the scene format for every entity it writes.  <br /></td></tr>
 <tr class="memitem:af3624a9f54ed02ed4f6b0ee3a4b5a688" id="r_af3624a9f54ed02ed4f6b0ee3a4b5a688"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#af3624a9f54ed02ed4f6b0ee3a4b5a688">ApplyProperties</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entityId, IntPtr jsonUtf8, int length)</td></tr>
-<tr class="memdesc:af3624a9f54ed02ed4f6b0ee3a4b5a688"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the level format for every entity it reads.  <br /></td></tr>
+<tr class="memdesc:af3624a9f54ed02ed4f6b0ee3a4b5a688"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called by the scene format for every entity it reads.  <br /></td></tr>
 <tr class="memitem:a22b6df9b20239cb90e835c13fdda3556" id="r_a22b6df9b20239cb90e835c13fdda3556"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a22b6df9b20239cb90e835c13fdda3556">DrawProperties</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entityId)</td></tr>
 <tr class="memdesc:a22b6df9b20239cb90e835c13fdda3556"><td class="mdescLeft">&#160;</td><td class="mdescRight">The property section the inspector draws.  <br /></td></tr>
 <tr class="memitem:a71907585b40ccac930e59e2d76079051" id="r_a71907585b40ccac930e59e2d76079051"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a71907585b40ccac930e59e2d76079051">HasProperty</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entityId, IntPtr nameUtf8, int nameLen)</td></tr>
@@ -197,7 +197,7 @@ Static Package Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Called by the level format for every entity it reads. </p>
+<p>Called by the scene format for every entity it reads. </p>
 
 </div>
 </div>
@@ -251,7 +251,7 @@ Static Package Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Called by a level extension when a world it mirrors is emptied and refilled. </p>
+<p>Called by a scene extension when a world it mirrors is emptied and refilled. </p>
 <p>The world stays and its entities do not: the ids the refilled world produces are the same ones the previous content had, so an entity left in the mirror here is a property running against content it was not authored on. </p>
 
 </div>
@@ -511,7 +511,7 @@ Static Package Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The keys one text carries, answered as newline separated paths. </p>
-<p>This is what lets the level format know which part of an entity's text it authored, without reading it. </p>
+<p>This is what lets the scene format know which part of an entity's text it authored, without reading it. </p>
 
 </div>
 </div>
@@ -924,7 +924,7 @@ Static Package Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The entity's text with only the keys it authored. </p>
-<p>The keys are newline separated paths, because the level format holds them as strings and cannot see inside the text it is writing. </p>
+<p>The keys are newline separated paths, because the scene format holds them as strings and cannot see inside the text it is writing. </p>
 
 </div>
 </div>
@@ -960,7 +960,7 @@ Static Package Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Called by the level format for every entity it writes. </p>
+<p>Called by the scene format for every entity it writes. </p>
 <p>The json is written into a buffer the native side owns, and the length needed is answered when that buffer was too small. </p>
 
 </div>

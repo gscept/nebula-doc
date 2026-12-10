@@ -114,8 +114,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('todo.html','',
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><dl class="reflist">
-<dt>Class <a class="el" href="class_base_game_feature_1_1_level_parser.html">BaseGameFeature::LevelParser</a>  </dt>
-<dd><a class="anchor" id="_todo000004"></a>This class is a (working) mess right now, and should be refactored. An idea is to first load the json into an intermediate format/struct that contains all the loaded entities, not as actual entities but as smaller objects with kvp properties. This would require us to rewrite serialization somewhat, but we might gain quite a bit of flexibility from it if we move away from the json reader directly. This would be similar to how we parse and use gltfs. This would also make it easier to load subscenes, as they would be parsed directly into this structure/format. </dd>
+<dt>Member <a class="el" href="namespace_base_game_feature.html#a83c069ae4387503bc37bdd9a68ebfbfa">BaseGameFeature::WriteField</a>  (<a class="el" href="class_i_o_1_1_json_writer.html" title="Write Json-formatted data to a stream.">IO::JsonWriter</a> *writer, const char *typeName, const void *field, const <a class="el" href="class_util_1_1_string.html" title="Nebula&#39;s universal string class.">Util::String</a> &amp;name)</dt>
+<dd><a class="anchor" id="_todo000004"></a> This is hardcoded, and we can't support enums and custom types and similar automatically with this approach. Should reconsider later.  </dd>
 <dt>Member <a class="el" href="class_dynui_1_1_imgui_context.html#af90a56be8d9abdd6365499d10c686f9b">Dynui::ImguiContext::RecoverImGuiContextErrors</a>  ()</dt>
 <dd><a class="anchor" id="_todo000003"></a>update imgui and uncomment the commented code below!  </dd>
 <dt>Class <a class="el" href="class_threading_1_1_event.html">Event</a>  </dt>

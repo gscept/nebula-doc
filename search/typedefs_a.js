@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['keysfunc_0',['KeysFunc',['../class_game_1_1_level_extension.html#af9cdeed20247f9bf3f7a293b2d64b666',1,'Game::LevelExtension']]]
+  ['keysfunc_0',['KeysFunc',['../class_game_1_1_scene_extension.html#a6824f288d73b7d19216fd53edd5729e4',1,'Game::SceneExtension']]]
 ];

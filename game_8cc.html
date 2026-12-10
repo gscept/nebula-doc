@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('game_8cc.html'
 <code>#include &quot;<a class="el" href="position_8h_source.html">basegamefeature/components/position.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="orientation_8h_source.html">basegamefeature/components/orientation.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="scale_8h_source.html">basegamefeature/components/scale.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="prefab_8h_source.html">basegamefeature/prefab.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="packedscene_8h_source.html">basegamefeature/packedscene.h</a>&quot;</code><br />
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -165,8 +165,14 @@ Functions</h2></td></tr>
 <tr class="memitem:a07bfbcbdee1e40e5250f6fbf7bece143" id="r_a07bfbcbdee1e40e5250f6fbf7bece143"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a07bfbcbdee1e40e5250f6fbf7bece143">Scripting::Api::TimeSourceCreate</a> (uint32_t hash, double fixedFrameTime, int maxStepsPerFrame)</td></tr>
 <tr class="memitem:adfbfb54425ae1a65610250cbc253dbe2" id="r_adfbfb54425ae1a65610250cbc253dbe2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#adfbfb54425ae1a65610250cbc253dbe2">Scripting::Api::TimeSetGlobalTimeFactor</a> (float factor)</td></tr>
 <tr class="memitem:a8ffd4293140eb32cc73e54324fa761e3" id="r_a8ffd4293140eb32cc73e54324fa761e3"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a8ffd4293140eb32cc73e54324fa761e3">Scripting::Api::TimeGetGlobalTimeFactor</a> ()</td></tr>
-<tr class="memitem:a27dfbe3b9ab5d706b0bc8b6d863ef8e9" id="r_a27dfbe3b9ab5d706b0bc8b6d863ef8e9"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a27dfbe3b9ab5d706b0bc8b6d863ef8e9">Scripting::Api::PrefabInstantiate</a> (uint32_t worldId, const char *path, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> position, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation)</td></tr>
-<tr class="memdesc:a27dfbe3b9ab5d706b0bc8b6d863ef8e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instantiate a prefab file (level format) into a world, its roots placed at the given position and orientation.  <br /></td></tr>
+<tr class="memitem:abcb0f63273d7164129a00ea62fd2bb92" id="r_abcb0f63273d7164129a00ea62fd2bb92"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#abcb0f63273d7164129a00ea62fd2bb92">Scripting::Api::WorldPreloadScene</a> (uint32_t worldId, const char *path)</td></tr>
+<tr class="memdesc:abcb0f63273d7164129a00ea62fd2bb92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Preload a compiled scene against a world.  <br /></td></tr>
+<tr class="memitem:a0914b5adedc0d850cb3d26e8894fa155" id="r_a0914b5adedc0d850cb3d26e8894fa155"><td class="memItemLeft">uint64_t&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a0914b5adedc0d850cb3d26e8894fa155">Scripting::Api::PackedSceneInstantiate</a> (uint64_t scene, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> position, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation)</td></tr>
+<tr class="memdesc:a0914b5adedc0d850cb3d26e8894fa155"><td class="mdescLeft">&#160;</td><td class="mdescRight">Instantiate a preloaded scene into its world, with its roots placed at the given position and orientation.  <br /></td></tr>
+<tr class="memitem:aefca1a83e50e0c5e23a403c909fe5974" id="r_aefca1a83e50e0c5e23a403c909fe5974"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#aefca1a83e50e0c5e23a403c909fe5974">Scripting::Api::PackedSceneRelease</a> (uint64_t scene)</td></tr>
+<tr class="memdesc:aefca1a83e50e0c5e23a403c909fe5974"><td class="mdescLeft">&#160;</td><td class="mdescRight">Give up one reference to a preloaded scene, as the returned handles' owner must do once each.  <br /></td></tr>
+<tr class="memitem:a0ce461e2423677915028cc237902ac0e" id="r_a0ce461e2423677915028cc237902ac0e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="namespace_scripting_1_1_api.html#a0ce461e2423677915028cc237902ac0e">Scripting::Api::WorldUnloadScene</a> (uint32_t worldId, uint64_t scene)</td></tr>
+<tr class="memdesc:a0ce461e2423677915028cc237902ac0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drop a preloaded scene from the world's lookup, so preloading its file again reads it fresh.  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
