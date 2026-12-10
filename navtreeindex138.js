@@ -1,5 +1,13 @@
 var NAVTREEINDEX138 =
 {
+"struct_base_game_feature_1_1_document_entity_ref.html#a97cf7ef75c655d6f4fd51660870f3882":[9,0,6,4,3],
+"struct_base_game_feature_1_1_document_entity_ref.html#aa198944238c5b964b76d6ce72c7c6262":[8,0,6,4,2],
+"struct_base_game_feature_1_1_document_entity_ref.html#aa198944238c5b964b76d6ce72c7c6262":[9,0,6,4,2],
+"struct_base_game_feature_1_1_document_entity_ref.html#ab9147ff695238e949d0c21833e48c13e":[8,0,6,4,0],
+"struct_base_game_feature_1_1_document_entity_ref.html#ab9147ff695238e949d0c21833e48c13e":[9,0,6,4,0],
+"struct_base_game_feature_1_1_document_entity_ref.html#ac778ab8d19edd61c2eb53974e6ad2a97":[8,0,6,4,4],
+"struct_base_game_feature_1_1_document_entity_ref.html#ac778ab8d19edd61c2eb53974e6ad2a97":[9,0,6,4,4],
+"struct_base_game_feature_1_1_document_extension.html":[8,0,6,5],
 "struct_base_game_feature_1_1_document_extension.html":[9,0,6,5],
 "struct_base_game_feature_1_1_document_extension.html#abc1d59c4ce4d6355fd8c8fb54426d5e5":[8,0,6,5,0],
 "struct_base_game_feature_1_1_document_extension.html#abc1d59c4ce4d6355fd8c8fb54426d5e5":[9,0,6,5,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX138 =
 "struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a05e3db9bdb6ffbf16cac26726dc8a56a":[9,0,11,8,0,2],
 "struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a1a029ed6a2464d08926dda97180bc3ca":[8,0,12,8,0,3],
 "struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a1a029ed6a2464d08926dda97180bc3ca":[9,0,11,8,0,3],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a7dc2ec84d66ca6fff8f182c82d6bd309":[8,0,12,8,0,1],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a7dc2ec84d66ca6fff8f182c82d6bd309":[9,0,11,8,0,1],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a9b5722824bfed4c343870532fd0c106c":[8,0,12,8,0,4],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a9b5722824bfed4c343870532fd0c106c":[9,0,11,8,0,4],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#ac4c9d070368a81feff3bc24850a0b338":[8,0,12,8,0,0],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#ac4c9d070368a81feff3bc24850a0b338":[9,0,11,8,0,0],
-"struct_core_animation_1_1_anim_sample_mask.html":[8,0,12,10],
-"struct_core_animation_1_1_anim_sample_mask.html":[9,0,11,10],
-"struct_core_animation_1_1_anim_sample_mask.html#a5ea01b81357ca9a2acce16aecbee7e31":[8,0,12,10,1]
+"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a7dc2ec84d66ca6fff8f182c82d6bd309":[8,0,12,8,0,1]
 };

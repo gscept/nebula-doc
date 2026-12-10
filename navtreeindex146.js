@@ -1,5 +1,13 @@
 var NAVTREEINDEX146 =
 {
+"struct_core_graphics_1_1_vertex_layout_create_info.html#af4e63e973d5029b012b7b80596593a18":[9,0,12,157,1],
+"struct_core_graphics_1_1_vertex_layout_id.html":[8,0,13,159],
+"struct_core_graphics_1_1_vertex_layout_id.html":[9,0,12,158],
+"struct_core_graphics_1_1_vertex_layout_info.html":[8,0,13,160],
+"struct_core_graphics_1_1_vertex_layout_info.html":[9,0,12,159],
+"struct_core_graphics_1_1_vertex_layout_info.html#a07b21f79c503e1e3d3f4f9611392729c":[8,0,13,160,0],
+"struct_core_graphics_1_1_vertex_layout_info.html#a07b21f79c503e1e3d3f4f9611392729c":[9,0,12,159,0],
+"struct_core_graphics_1_1_vertex_layout_info.html#a1d9b256a805bccf6c67688eeb7f31446":[8,0,13,160,2],
 "struct_core_graphics_1_1_vertex_layout_info.html#a1d9b256a805bccf6c67688eeb7f31446":[9,0,12,159,2],
 "struct_core_graphics_1_1_vertex_layout_info.html#ae2d7d4d1f809b82074fc9236c461efeb":[8,0,13,160,1],
 "struct_core_graphics_1_1_vertex_layout_info.html#ae2d7d4d1f809b82074fc9236c461efeb":[9,0,12,159,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX146 =
 "struct_fog_1_1_0fstruct_0e_8fog_state.html":[8,0,23,1],
 "struct_fog_1_1_0fstruct_0e_8fog_state.html":[9,0,21,1],
 "struct_fog_1_1_0fstruct_0e_8fog_state.html#a0c788258562b6c6275ba91e1937d195f":[8,0,23,1,13],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a0c788258562b6c6275ba91e1937d195f":[9,0,21,1,13],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a137d4aabc8663c575e3c79254b521f4e":[8,0,23,1,4],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a137d4aabc8663c575e3c79254b521f4e":[9,0,21,1,4],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a1960a6bb17a32e9d5e72363183ffdf7e":[8,0,23,1,9],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a1960a6bb17a32e9d5e72363183ffdf7e":[9,0,21,1,9],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a605d1a660ab3b5a83d61a517f8471597":[8,0,23,1,10],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a605d1a660ab3b5a83d61a517f8471597":[9,0,21,1,10],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a6741a0a8afc5d5a01abd9d8846c57e7c":[8,0,23,1,3],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a6741a0a8afc5d5a01abd9d8846c57e7c":[9,0,21,1,3]
+"struct_fog_1_1_0fstruct_0e_8fog_state.html#a0c788258562b6c6275ba91e1937d195f":[9,0,21,1,13]
 };

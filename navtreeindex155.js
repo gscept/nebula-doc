@@ -1,5 +1,13 @@
 var NAVTREEINDEX155 =
 {
+"struct_input_1_1_action_entry.html#af8e6d35cb173288211e1f7fd327149f5":[9,0,33,1,1],
+"struct_input_1_1_action_prev.html":[8,0,35,4],
+"struct_input_1_1_action_prev.html":[9,0,33,3],
+"struct_input_1_1_action_prev.html#a51228d0cb36b8d12fe8def3b8c055ffc":[8,0,35,4,0],
+"struct_input_1_1_action_prev.html#a51228d0cb36b8d12fe8def3b8c055ffc":[9,0,33,3,0],
+"struct_input_1_1_action_prev.html#ae5e4a24afe19ad073e73c544ec80c4ed":[8,0,35,4,1],
+"struct_input_1_1_action_prev.html#ae5e4a24afe19ad073e73c544ec80c4ed":[9,0,33,3,1],
+"struct_input_1_1_action_state.html":[8,0,35,5],
 "struct_input_1_1_action_state.html":[9,0,33,4],
 "struct_input_1_1_action_state.html#a36d3c8cb6c0b7971ec77e04c8c0cd041":[8,0,35,5,2],
 "struct_input_1_1_action_state.html#a36d3c8cb6c0b7971ec77e04c8c0cd041":[9,0,33,4,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX155 =
 "struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a295ef4dab181481edd52a80aa63b26c4":[9,0,38,0,10],
 "struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a2a50eaf8411a7a649d1e3ef0a8f55f06":[8,0,41,0,3],
 "struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a2a50eaf8411a7a649d1e3ef0a8f55f06":[9,0,38,0,3],
-"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a3bf5fb80a1281a4869999f6f16156ea2":[8,0,41,0,9],
-"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a3bf5fb80a1281a4869999f6f16156ea2":[9,0,38,0,9],
-"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a44748cdd92b64b17b714905cdbbd902f":[8,0,41,0,7],
-"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a44748cdd92b64b17b714905cdbbd902f":[9,0,38,0,7],
-"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a7fadc7573e895ae145c8f2e56256ac83":[8,0,41,0,8],
-"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a7fadc7573e895ae145c8f2e56256ac83":[9,0,38,0,8],
-"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a97963f78b2948f7272e8ed6309383bb7":[8,0,41,0,6],
-"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a97963f78b2948f7272e8ed6309383bb7":[9,0,38,0,6],
-"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a9b5b0053aee13ae9b4a4b555265cf842":[8,0,41,0,4]
+"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a3bf5fb80a1281a4869999f6f16156ea2":[8,0,41,0,9]
 };

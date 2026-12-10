@@ -1,5 +1,13 @@
 var NAVTREEINDEX190 =
 {
+"vkrendertexture_8cc.html":[10,0,0,7,5,6,32],
+"vkrendertexture_8h.html":[10,0,0,7,5,6,33],
+"vkrendertexture_8h_source.html":[10,0,0,7,5,6,33],
+"vkresourcetable_8cc.html":[10,0,0,7,5,6,34],
+"vkresourcetable_8h.html":[10,0,0,7,5,6,35],
+"vkresourcetable_8h_source.html":[10,0,0,7,5,6,35],
+"vksampler_8cc.html":[10,0,0,7,5,6,36],
+"vksampler_8h.html":[10,0,0,7,5,6,37],
 "vksampler_8h_source.html":[10,0,0,7,5,6,37],
 "vkscheduler_8cc.html":[10,0,0,7,5,6,38],
 "vkscheduler_8h.html":[10,0,0,7,5,6,39],

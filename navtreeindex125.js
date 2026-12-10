@@ -1,5 +1,13 @@
 var NAVTREEINDEX125 =
 {
+"namespace_math.html#a73fc32e9b8ac3c691678b9057a7c8556":[8,0,47,158],
+"namespace_math.html#a75c32a6bc9e4e4c894a6130680e0546a":[8,0,47,291],
+"namespace_math.html#a7805444c7846194efebcc73c3789372c":[8,0,47,385],
+"namespace_math.html#a78226d1d6b8af53d6056ffe7c7d66c1b":[8,0,47,266],
+"namespace_math.html#a785e41db821be551e879139c47b59d39":[8,0,47,212],
+"namespace_math.html#a78e6525a922e78812674895460462ed5":[8,0,47,224],
+"namespace_math.html#a78f00aaec33550330dd4289d6d64e992":[8,0,47,227],
+"namespace_math.html#a791d8ecc1da0b0ab051fe5577c64f422":[8,0,47,135],
 "namespace_math.html#a7a20ced7b9ad690f00d301a3f2b398df":[8,0,47,281],
 "namespace_math.html#a7c5e1b22e520eb62532ba151b543d56d":[8,0,47,64],
 "namespace_math.html#a7c79b7000187099c110e1555d11b4a3c":[8,0,47,151],
@@ -241,13 +249,5 @@ var NAVTREEINDEX125 =
 "namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,7,8],
 "namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,7,19],
 "namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,7,32],
-"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,8,8],
-"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,8,19],
-"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,8,32],
-"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,9,8],
-"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,9,19],
-"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,9,32],
-"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a3082e019858328f02d75adac6d78700b":[8,0,49,7,3],
-"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a3082e019858328f02d75adac6d78700b":[8,0,49,7,14],
-"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a3082e019858328f02d75adac6d78700b":[8,0,49,7,27]
+"namespace_memory.html#a876b4d169c56fbc6a73614d357a46a56a0be3d21e4fa182c42b5f10bcb459026d":[8,0,49,8,8]
 };

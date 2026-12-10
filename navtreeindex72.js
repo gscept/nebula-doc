@@ -1,5 +1,9 @@
 var NAVTREEINDEX72 =
 {
+"class_o_s_x_1_1_o_s_x_console_handler.html#aa3be02cd9571aac8031f5151d4c76c76":[9,0,54,0,7],
+"class_o_s_x_1_1_o_s_x_console_handler.html#ae5aa6935f0dbb4bf79e61341375a8e85":[8,0,60,0,6],
+"class_o_s_x_1_1_o_s_x_console_handler.html#ae5aa6935f0dbb4bf79e61341375a8e85":[9,0,54,0,6],
+"class_o_s_x_1_1_o_s_x_cpu.html":[8,0,60,1],
 "class_o_s_x_1_1_o_s_x_cpu.html":[9,0,54,1],
 "class_o_s_x_1_1_o_s_x_cpu.html#a074291a58b85c422176e90f35b042186":[8,0,60,1,3],
 "class_o_s_x_1_1_o_s_x_cpu.html#a074291a58b85c422176e90f35b042186":[9,0,54,1,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "class_o_s_x_1_1_o_s_x_thread.html#ab53eb19b42853ef22d46f64ecd3e11d7":[9,0,54,8,1],
 "class_o_s_x_1_1_o_s_x_thread.html#ab53eb19b42853ef22d46f64ecd3e11d7a0bb993bdd92651d7f6619d692e0a69cd":[8,0,60,8,1,2],
 "class_o_s_x_1_1_o_s_x_thread.html#ab53eb19b42853ef22d46f64ecd3e11d7a0bb993bdd92651d7f6619d692e0a69cd":[9,0,54,8,1,2],
-"class_o_s_x_1_1_o_s_x_thread.html#ab53eb19b42853ef22d46f64ecd3e11d7a349312712568f88b5887cf3f902ef7cb":[8,0,60,8,1,1],
-"class_o_s_x_1_1_o_s_x_thread.html#ab53eb19b42853ef22d46f64ecd3e11d7a349312712568f88b5887cf3f902ef7cb":[9,0,54,8,1,1],
-"class_o_s_x_1_1_o_s_x_thread.html#ab53eb19b42853ef22d46f64ecd3e11d7a6cae6ae78368d27d24f80dd7fb3deaac":[8,0,60,8,1,0],
-"class_o_s_x_1_1_o_s_x_thread.html#ab53eb19b42853ef22d46f64ecd3e11d7a6cae6ae78368d27d24f80dd7fb3deaac":[9,0,54,8,1,0],
-"class_o_s_x_1_1_o_s_x_thread.html#ab8f5ca90d50b7bb5d9f106bff433972a":[8,0,60,8,12]
+"class_o_s_x_1_1_o_s_x_thread.html#ab53eb19b42853ef22d46f64ecd3e11d7a349312712568f88b5887cf3f902ef7cb":[8,0,60,8,1,1]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX162 =
 {
+"struct_navigation_1_1_build_1_1_tile_scratch.html#a7c6f97f40226ec729a8f72f1f0c6699b":[9,0,49,0,15,3],
+"struct_navigation_1_1_build_1_1_tile_scratch.html#a9e3047b762dd84f6b365c18bd4357afa":[8,0,54,0,15,6],
+"struct_navigation_1_1_build_1_1_tile_scratch.html#a9e3047b762dd84f6b365c18bd4357afa":[9,0,49,0,15,6],
+"struct_navigation_1_1_build_1_1_tile_scratch.html#acb8332754853707e7e3c8613fbe90a72":[8,0,54,0,15,2],
+"struct_navigation_1_1_build_1_1_tile_scratch.html#acb8332754853707e7e3c8613fbe90a72":[9,0,49,0,15,2],
+"struct_navigation_1_1_build_1_1_tile_scratch.html#ad64388bf771241511001b1ff76bef6fb":[8,0,54,0,15,1],
+"struct_navigation_1_1_build_1_1_tile_scratch.html#ad64388bf771241511001b1ff76bef6fb":[9,0,49,0,15,1],
+"struct_navigation_1_1_build_1_1_tile_scratch.html#afed92cfe3a0aac82a76e67f7ffaea06a":[8,0,54,0,15,5],
 "struct_navigation_1_1_build_1_1_tile_scratch.html#afed92cfe3a0aac82a76e67f7ffaea06a":[9,0,49,0,15,5],
 "struct_navigation_1_1_build_1_1_world_meshes.html":[8,0,54,0,16],
 "struct_navigation_1_1_build_1_1_world_meshes.html":[9,0,49,0,16],
@@ -241,13 +249,5 @@ var NAVTREEINDEX162 =
 "struct_nebula_1_1_bounding_sphere.html#a5fe6be845dfe665481e0ae5b2b7493f4":[9,0,51,4,10],
 "struct_nebula_1_1_bounding_sphere.html#a662146f22b35c210dacbafe97ed82188":[8,0,56,4,28],
 "struct_nebula_1_1_bounding_sphere.html#a662146f22b35c210dacbafe97ed82188":[9,0,51,4,28],
-"struct_nebula_1_1_bounding_sphere.html#a6accdb14597ef7b9f17e0a3fd7eaa80b":[8,0,56,4,17],
-"struct_nebula_1_1_bounding_sphere.html#a6accdb14597ef7b9f17e0a3fd7eaa80b":[9,0,51,4,17],
-"struct_nebula_1_1_bounding_sphere.html#a6afff1183fb79536cca796cd955b9c9e":[8,0,56,4,30],
-"struct_nebula_1_1_bounding_sphere.html#a6afff1183fb79536cca796cd955b9c9e":[9,0,51,4,30],
-"struct_nebula_1_1_bounding_sphere.html#a7a1540c9a590e4fe28234b8207f4b394":[8,0,56,4,1],
-"struct_nebula_1_1_bounding_sphere.html#a7a1540c9a590e4fe28234b8207f4b394":[9,0,51,4,1],
-"struct_nebula_1_1_bounding_sphere.html#a87447559272551142cdcf1416dacfdbd":[8,0,56,4,32],
-"struct_nebula_1_1_bounding_sphere.html#a87447559272551142cdcf1416dacfdbd":[9,0,51,4,32],
-"struct_nebula_1_1_bounding_sphere.html#a94c21daa028456580c406aad6552ed10":[8,0,56,4,11]
+"struct_nebula_1_1_bounding_sphere.html#a6accdb14597ef7b9f17e0a3fd7eaa80b":[8,0,56,4,17]
 };

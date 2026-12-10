@@ -1,5 +1,13 @@
 var NAVTREEINDEX143 =
 {
+"struct_core_graphics_1_1_pinned_buffer.html#a3fb754b5936a0b693b31cf0e4eb8703b":[9,0,12,81,11],
+"struct_core_graphics_1_1_pinned_buffer.html#a552e1b1d6177d1b58cfa84155885098f":[8,0,13,82,4],
+"struct_core_graphics_1_1_pinned_buffer.html#a552e1b1d6177d1b58cfa84155885098f":[9,0,12,81,4],
+"struct_core_graphics_1_1_pinned_buffer.html#a79d495c28b44a5e9d21e41045b6ba527":[8,0,13,82,8],
+"struct_core_graphics_1_1_pinned_buffer.html#a79d495c28b44a5e9d21e41045b6ba527":[9,0,12,81,8],
+"struct_core_graphics_1_1_pinned_buffer.html#a849c2364313c1f4daae77bb8f9e1936a":[8,0,13,82,9],
+"struct_core_graphics_1_1_pinned_buffer.html#a849c2364313c1f4daae77bb8f9e1936a":[9,0,12,81,9],
+"struct_core_graphics_1_1_pinned_buffer.html#abe025c32d6f97dd62a64fa24cc10a203":[8,0,13,82,2],
 "struct_core_graphics_1_1_pinned_buffer.html#abe025c32d6f97dd62a64fa24cc10a203":[9,0,12,81,2],
 "struct_core_graphics_1_1_pinned_buffer.html#acb37bbbe4daa3d237019066517549e01":[8,0,13,82,0],
 "struct_core_graphics_1_1_pinned_buffer.html#acb37bbbe4daa3d237019066517549e01":[9,0,12,81,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX143 =
 "struct_core_graphics_1_1_resource_table_layout_id.html":[9,0,12,106],
 "struct_core_graphics_1_1_resource_table_layout_input_attachment.html":[8,0,13,108],
 "struct_core_graphics_1_1_resource_table_layout_input_attachment.html":[9,0,12,107],
-"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#a4c141d45c98a2fb6132accdf917db0d3":[8,0,13,108,1],
-"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#a4c141d45c98a2fb6132accdf917db0d3":[9,0,12,107,1],
-"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#ad4b2a1fbda4364de779620abe3b8ae68":[8,0,13,108,0],
-"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#ad4b2a1fbda4364de779620abe3b8ae68":[9,0,12,107,0],
-"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#ad8bd6089b97af97228bbda4a16cd7d07":[8,0,13,108,2],
-"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#ad8bd6089b97af97228bbda4a16cd7d07":[9,0,12,107,2],
-"struct_core_graphics_1_1_resource_table_layout_sampler.html":[8,0,13,109],
-"struct_core_graphics_1_1_resource_table_layout_sampler.html":[9,0,12,108],
-"struct_core_graphics_1_1_resource_table_layout_sampler.html#a36fe72d0f664a8b99511cf7c3971e7ec":[8,0,13,109,1]
+"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#a4c141d45c98a2fb6132accdf917db0d3":[8,0,13,108,1]
 };

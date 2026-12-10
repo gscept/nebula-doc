@@ -1,5 +1,13 @@
 var NAVTREEINDEX160 =
 {
+"struct_math_1_1vector.html#aad6bf083e06f2371ba48de09b59b8a6f":[9,0,43,41,12],
+"struct_math_1_1vector.html#ab103beccb8ff043a2ac708a294845267":[8,0,47,41,17],
+"struct_math_1_1vector.html#ab103beccb8ff043a2ac708a294845267":[9,0,43,41,17],
+"struct_math_1_1vector.html#ad1d4188e0dd63a9052baecaa16cbbf92":[8,0,47,41,8],
+"struct_math_1_1vector.html#ad1d4188e0dd63a9052baecaa16cbbf92":[9,0,43,41,8],
+"struct_math_1_1vector.html#ad213cf5468a096a6c00736d5d04008f4":[8,0,47,41,14],
+"struct_math_1_1vector.html#ad213cf5468a096a6c00736d5d04008f4":[9,0,43,41,14],
+"struct_math_1_1vector.html#aeb5f4a6889715c5246cf2f9e77185234":[8,0,47,41,13],
 "struct_math_1_1vector.html#aeb5f4a6889715c5246cf2f9e77185234":[9,0,43,41,13],
 "struct_math_1_1vector.html#aee99e51bce98a39f55a8fdecc4ed62c4":[8,0,47,41,3],
 "struct_math_1_1vector.html#aee99e51bce98a39f55a8fdecc4ed62c4":[9,0,43,41,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX160 =
 "struct_models_1_1_node_instance_range.html#af902a19baa9f375b1e8ee70e4072bb99":[9,0,47,9,1],
 "struct_models_1_1_primitive_node_1_1_load_context.html":[8,0,51,10,0],
 "struct_models_1_1_primitive_node_1_1_load_context.html":[9,0,47,10,0],
-"struct_models_1_1_primitive_node_1_1_load_context.html#a516b6fd5bfdd9ce03ba0e6b42bf0e3d6":[8,0,51,10,0,0],
-"struct_models_1_1_primitive_node_1_1_load_context.html#a516b6fd5bfdd9ce03ba0e6b42bf0e3d6":[9,0,47,10,0,0],
-"struct_models_1_1_primitive_node_1_1_load_context.html#aaf7f0f0d06f527331de16e5bbfb84a9f":[8,0,51,10,0,1],
-"struct_models_1_1_primitive_node_1_1_load_context.html#aaf7f0f0d06f527331de16e5bbfb84a9f":[9,0,47,10,0,1],
-"struct_models_1_1_shader_state_node_1_1_draw_packet.html":[8,0,51,11,0],
-"struct_models_1_1_shader_state_node_1_1_draw_packet.html":[9,0,47,11,0],
-"struct_models_1_1_shader_state_node_1_1_draw_packet.html#a0df11ad1c5b4878cd806c9705e9127fe":[8,0,51,11,0,7],
-"struct_models_1_1_shader_state_node_1_1_draw_packet.html#a0df11ad1c5b4878cd806c9705e9127fe":[9,0,47,11,0,7],
-"struct_models_1_1_shader_state_node_1_1_draw_packet.html#a104404d1b41d7ab803eb3621a0698c38":[8,0,51,11,0,0]
+"struct_models_1_1_primitive_node_1_1_load_context.html#a516b6fd5bfdd9ce03ba0e6b42bf0e3d6":[8,0,51,10,0,0]
 };

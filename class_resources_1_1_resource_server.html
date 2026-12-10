@@ -128,6 +128,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a30f2114f40617d661466a7d7d242d4d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">open manager  <br /></td></tr>
 <tr class="memitem:a205e52a6e48e3589bd7079335631540b" id="r_a205e52a6e48e3589bd7079335631540b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a205e52a6e48e3589bd7079335631540b">Close</a> ()</td></tr>
 <tr class="memdesc:a205e52a6e48e3589bd7079335631540b"><td class="mdescLeft">&#160;</td><td class="mdescRight">close manager  <br /></td></tr>
+<tr class="memitem:af21670f239938f80e40f311199b6c25c" id="r_af21670f239938f80e40f311199b6c25c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af21670f239938f80e40f311199b6c25c">StopResourceLoading</a> ()</td></tr>
+<tr class="memdesc:af21670f239938f80e40f311199b6c25c"><td class="mdescLeft">&#160;</td><td class="mdescRight">stop the worker threads the loaders run their jobs on: a job already running finishes first, jobs still queued are never started.  <br /></td></tr>
 <tr class="memitem:afb9e7b92a49469d46cc6d42f241b4ee9" id="r_afb9e7b92a49469d46cc6d42f241b4ee9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afb9e7b92a49469d46cc6d42f241b4ee9">Update</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> frameIndex)</td></tr>
 <tr class="memdesc:afb9e7b92a49469d46cc6d42f241b4ee9"><td class="mdescLeft">&#160;</td><td class="mdescRight">update resource manager, call each frame  <br /></td></tr>
 <tr class="memitem:a77596f85b5b310a7d8dfc1122f63e361" id="r_a77596f85b5b310a7d8dfc1122f63e361"><td class="memItemLeft">Resources::ResourceId&#160;</td><td class="memItemRight"><a class="el" href="#a77596f85b5b310a7d8dfc1122f63e361">CreateResource</a> (const <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">ResourceName</a> &amp;res, std::function&lt; void(const Resources::ResourceId)&gt; success=nullptr, std::function&lt; void(const Resources::ResourceId)&gt; failed=nullptr, const <a class="el" href="struct_resources_1_1_create_resource_options.html">CreateResourceOptions</a> options={})</td></tr>
@@ -1286,6 +1288,26 @@ template&lt;class POOL_TYPE&gt; </div>
 </div><div class="memdoc">
 
 <p>stream in a new LOD </p>
+
+</div>
+</div>
+<a id="af21670f239938f80e40f311199b6c25c" name="af21670f239938f80e40f311199b6c25c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af21670f239938f80e40f311199b6c25c">&#9670;&#160;</a></span>StopResourceLoading()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Resources::ResourceServer::StopResourceLoading </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>stop the worker threads the loaders run their jobs on: a job already running finishes first, jobs still queued are never started. </p>
+<p>The shutdown sequence calls this before the parts that load resources are torn down, so no worker thread can reach a graphics device that is being destroyed. Afterwards, jobs the loaders are still asked for run on the thread that asks </p>
 
 </div>
 </div>

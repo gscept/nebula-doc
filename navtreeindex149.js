@@ -1,5 +1,13 @@
 var NAVTREEINDEX149 =
 {
+"struct_game_1_1_angular_velocity_1_1_traits.html#a4bc9e1b06c07485d1f3a87a198360dde":[8,0,26,1,0,6],
+"struct_game_1_1_angular_velocity_1_1_traits.html#a4bc9e1b06c07485d1f3a87a198360dde":[9,0,24,0,0,6],
+"struct_game_1_1_angular_velocity_1_1_traits.html#a55c75971a735594433454003810c034a":[8,0,26,1,0,10],
+"struct_game_1_1_angular_velocity_1_1_traits.html#a55c75971a735594433454003810c034a":[9,0,24,0,0,10],
+"struct_game_1_1_angular_velocity_1_1_traits.html#a6459d08e41597b7c0035c2314e539c4f":[8,0,26,1,0,4],
+"struct_game_1_1_angular_velocity_1_1_traits.html#a6459d08e41597b7c0035c2314e539c4f":[9,0,24,0,0,4],
+"struct_game_1_1_angular_velocity_1_1_traits.html#a767e8cd77d863901d4f031eb19977776":[8,0,26,1,0,5],
+"struct_game_1_1_angular_velocity_1_1_traits.html#a767e8cd77d863901d4f031eb19977776":[9,0,24,0,0,5],
 "struct_game_1_1_angular_velocity_1_1_traits.html#a85b15164dc3afb39a930b35b6b66b871":[8,0,26,1,0,1],
 "struct_game_1_1_angular_velocity_1_1_traits.html#a85b15164dc3afb39a930b35b6b66b871":[9,0,24,0,0,1],
 "struct_game_1_1_angular_velocity_1_1_traits.html#a9864a62ce2e3c4be671e0e2dfd279d44":[8,0,26,1,0,7],
@@ -241,13 +249,5 @@ var NAVTREEINDEX149 =
 "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vec4_01_4.html#affb44b8593a529c09d8c27a887c06872":[8,0,26,27,1],
 "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vec4_01_4.html#affb44b8593a529c09d8c27a887c06872":[9,0,24,26,1],
 "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4.html":[8,0,26,28],
-"struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4.html":[9,0,24,27],
-"struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4.html#a3d4d247204952bd45493553e02281a27":[8,0,26,28,0],
-"struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4.html#a3d4d247204952bd45493553e02281a27":[9,0,24,27,0],
-"struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4.html#a96afd26ca78333f58dc3947b08d52ae7":[8,0,26,28,1],
-"struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4.html#a96afd26ca78333f58dc3947b08d52ae7":[9,0,24,27,1],
-"struct_game_1_1_inspector_ranged_type_3_01_t_y_p_e_01_4.html":[8,0,26,29],
-"struct_game_1_1_inspector_ranged_type_3_01_t_y_p_e_01_4.html":[9,0,24,28],
-"struct_game_1_1_inspector_ranged_type_3_01_t_y_p_e_01_4.html#a60866c2059c31a4210a17c071911937b":[8,0,26,29,1],
-"struct_game_1_1_inspector_ranged_type_3_01_t_y_p_e_01_4.html#a60866c2059c31a4210a17c071911937b":[9,0,24,28,1]
+"struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4.html":[9,0,24,27]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX147 =
 {
+"struct_fog_1_1_0fstruct_0e_8fog_state.html#a137d4aabc8663c575e3c79254b521f4e":[8,0,23,1,4],
+"struct_fog_1_1_0fstruct_0e_8fog_state.html#a137d4aabc8663c575e3c79254b521f4e":[9,0,21,1,4],
+"struct_fog_1_1_0fstruct_0e_8fog_state.html#a1960a6bb17a32e9d5e72363183ffdf7e":[8,0,23,1,9],
+"struct_fog_1_1_0fstruct_0e_8fog_state.html#a1960a6bb17a32e9d5e72363183ffdf7e":[9,0,21,1,9],
+"struct_fog_1_1_0fstruct_0e_8fog_state.html#a605d1a660ab3b5a83d61a517f8471597":[8,0,23,1,10],
+"struct_fog_1_1_0fstruct_0e_8fog_state.html#a605d1a660ab3b5a83d61a517f8471597":[9,0,21,1,10],
+"struct_fog_1_1_0fstruct_0e_8fog_state.html#a6741a0a8afc5d5a01abd9d8846c57e7c":[8,0,23,1,3],
+"struct_fog_1_1_0fstruct_0e_8fog_state.html#a6741a0a8afc5d5a01abd9d8846c57e7c":[9,0,21,1,3],
 "struct_fog_1_1_0fstruct_0e_8fog_state.html#a738be39c3ccfd1533ab76462a8bf60a7":[8,0,23,1,1],
 "struct_fog_1_1_0fstruct_0e_8fog_state.html#a738be39c3ccfd1533ab76462a8bf60a7":[9,0,21,1,1],
 "struct_fog_1_1_0fstruct_0e_8fog_state.html#a76e376de19c2bfeac64e4efbba1e8f4b":[8,0,23,1,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX147 =
 "struct_frame_1_1_frame_subpass_1_1_compiled_impl.html#afa9729886aa5649c797c0c2f864c6fa8":[8,0,24,17,0,4],
 "struct_frame_1_1_frame_subpass_1_1_compiled_impl.html#afa9729886aa5649c797c0c2f864c6fa8":[9,0,22,17,0,4],
 "struct_frame_1_1_frame_subpass_batch_1_1_compiled_impl.html":[8,0,24,18,0],
-"struct_frame_1_1_frame_subpass_batch_1_1_compiled_impl.html":[9,0,22,18,0],
-"struct_frame_1_1_frame_subpass_batch_1_1_compiled_impl.html#a396c901323ea4e3e41df52a643696c05":[8,0,24,18,0,1],
-"struct_frame_1_1_frame_subpass_batch_1_1_compiled_impl.html#a396c901323ea4e3e41df52a643696c05":[9,0,22,18,0,1],
-"struct_frame_1_1_frame_subpass_batch_1_1_compiled_impl.html#acfea8c6c98ee423eb10dfba69c7b7123":[8,0,24,18,0,0],
-"struct_frame_1_1_frame_subpass_batch_1_1_compiled_impl.html#acfea8c6c98ee423eb10dfba69c7b7123":[9,0,22,18,0,0],
-"struct_frame_1_1_frame_subpass_fullscreen_effect_1_1_compiled_impl.html":[8,0,24,19,0],
-"struct_frame_1_1_frame_subpass_fullscreen_effect_1_1_compiled_impl.html":[9,0,22,19,0],
-"struct_frame_1_1_frame_subpass_fullscreen_effect_1_1_compiled_impl.html#a0e194e3115c74d5ec9bb3396c9b7251b":[8,0,24,19,0,1],
-"struct_frame_1_1_frame_subpass_fullscreen_effect_1_1_compiled_impl.html#a0e194e3115c74d5ec9bb3396c9b7251b":[9,0,22,19,0,1]
+"struct_frame_1_1_frame_subpass_batch_1_1_compiled_impl.html":[9,0,22,18,0]
 };

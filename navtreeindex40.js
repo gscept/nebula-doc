@@ -1,5 +1,9 @@
 var NAVTREEINDEX40 =
 {
+"class_http_1_1_http_request_handler.html#aa001bda02d5fa5424534a3a5b50902be":[8,0,32,11,17],
+"class_http_1_1_http_request_handler.html#aa001bda02d5fa5424534a3a5b50902be":[9,0,30,11,17],
+"class_http_1_1_http_request_handler.html#ac5c2ad5527c713124f14529267877ec9":[8,0,32,11,7],
+"class_http_1_1_http_request_handler.html#ac5c2ad5527c713124f14529267877ec9":[9,0,30,11,7],
 "class_http_1_1_http_request_handler.html#ac5f9b138d2cbc8dd8adcdf573f7b8b5a":[8,0,32,11,10],
 "class_http_1_1_http_request_handler.html#ac5f9b138d2cbc8dd8adcdf573f7b8b5a":[9,0,30,11,10],
 "class_http_1_1_http_request_handler.html#ad961078e78314388d8b6d7cf3c3f55e7":[8,0,32,11,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX40 =
 "class_http_1_1_nebula_http_client.html#af5e9d808141c4b00cc34a599a25e83dd":[8,0,32,20,11],
 "class_http_1_1_nebula_http_client.html#af5e9d808141c4b00cc34a599a25e83dd":[9,0,30,20,11],
 "class_http_1_1_nebula_http_client.html#af7b75391dabf6ebbfb48f94c2958e9fe":[8,0,32,20,5],
-"class_http_1_1_nebula_http_client.html#af7b75391dabf6ebbfb48f94c2958e9fe":[9,0,30,20,5],
-"class_http_1_1_remove_request_handler.html":[8,0,32,21],
-"class_http_1_1_remove_request_handler.html":[9,0,30,21],
-"class_http_1_1_remove_request_handler.html#a5b44fb9b498346696fb2c8f674c99806":[8,0,32,21,2],
-"class_http_1_1_remove_request_handler.html#a5b44fb9b498346696fb2c8f674c99806":[9,0,30,21,2]
+"class_http_1_1_nebula_http_client.html#af7b75391dabf6ebbfb48f94c2958e9fe":[9,0,30,20,5]
 };

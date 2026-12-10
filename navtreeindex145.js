@@ -1,5 +1,13 @@
 var NAVTREEINDEX145 =
 {
+"struct_core_graphics_1_1_texture_barrier_info.html":[9,0,12,135],
+"struct_core_graphics_1_1_texture_barrier_info.html#abf1740f18e856b9e5c42cb32ae43939d":[8,0,13,136,1],
+"struct_core_graphics_1_1_texture_barrier_info.html#abf1740f18e856b9e5c42cb32ae43939d":[9,0,12,135,1],
+"struct_core_graphics_1_1_texture_barrier_info.html#adf3b5b3a85c253305a6833fc1b772524":[8,0,13,136,0],
+"struct_core_graphics_1_1_texture_barrier_info.html#adf3b5b3a85c253305a6833fc1b772524":[9,0,12,135,0],
+"struct_core_graphics_1_1_texture_copy.html":[8,0,13,137],
+"struct_core_graphics_1_1_texture_copy.html":[9,0,12,136],
+"struct_core_graphics_1_1_texture_copy.html#a28278b1e60e29790e1e05697d17fceb2":[8,0,13,137,0],
 "struct_core_graphics_1_1_texture_copy.html#a28278b1e60e29790e1e05697d17fceb2":[9,0,12,136,0],
 "struct_core_graphics_1_1_texture_copy.html#a9e1e9e21fdd5c7d3f9994cfad29a85c4":[8,0,13,137,2],
 "struct_core_graphics_1_1_texture_copy.html#a9e1e9e21fdd5c7d3f9994cfad29a85c4":[9,0,12,136,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX145 =
 "struct_core_graphics_1_1_vertex_layout_create_info.html":[9,0,12,157],
 "struct_core_graphics_1_1_vertex_layout_create_info.html#a3dcfae6664d4c6a0f007cacb1851422f":[8,0,13,158,0],
 "struct_core_graphics_1_1_vertex_layout_create_info.html#a3dcfae6664d4c6a0f007cacb1851422f":[9,0,12,157,0],
-"struct_core_graphics_1_1_vertex_layout_create_info.html#af4e63e973d5029b012b7b80596593a18":[8,0,13,158,1],
-"struct_core_graphics_1_1_vertex_layout_create_info.html#af4e63e973d5029b012b7b80596593a18":[9,0,12,157,1],
-"struct_core_graphics_1_1_vertex_layout_id.html":[8,0,13,159],
-"struct_core_graphics_1_1_vertex_layout_id.html":[9,0,12,158],
-"struct_core_graphics_1_1_vertex_layout_info.html":[8,0,13,160],
-"struct_core_graphics_1_1_vertex_layout_info.html":[9,0,12,159],
-"struct_core_graphics_1_1_vertex_layout_info.html#a07b21f79c503e1e3d3f4f9611392729c":[8,0,13,160,0],
-"struct_core_graphics_1_1_vertex_layout_info.html#a07b21f79c503e1e3d3f4f9611392729c":[9,0,12,159,0],
-"struct_core_graphics_1_1_vertex_layout_info.html#a1d9b256a805bccf6c67688eeb7f31446":[8,0,13,160,2]
+"struct_core_graphics_1_1_vertex_layout_create_info.html#af4e63e973d5029b012b7b80596593a18":[8,0,13,158,1]
 };

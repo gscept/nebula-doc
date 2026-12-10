@@ -1,5 +1,13 @@
 var NAVTREEINDEX116 =
 {
+"namespace_audio_feature_1_1_script_api.html#a3e2273aea66d136dd613a996fae5ddef":[8,0,4,0,1],
+"namespace_audio_feature_1_1_script_api.html#a3edab6379803706556b5116fdc1f335a":[8,0,4,0,7],
+"namespace_audio_feature_1_1_script_api.html#a531adc817f1750b26307eb4e1ad9a5f6":[8,0,4,0,0],
+"namespace_audio_feature_1_1_script_api.html#a53765fa852a95fb8012e23cbf372f2f5":[8,0,4,0,2],
+"namespace_audio_feature_1_1_script_api.html#a639b45c8b7fa8d0e258fc01aa860c85e":[8,0,4,0,4],
+"namespace_audio_feature_1_1_script_api.html#a7d7b5d8aac4fd0b3621bc25f92aad858":[8,0,4,0,6],
+"namespace_audio_feature_1_1_script_api.html#a7dd705139a4038f35426a6bb1716dbe9":[8,0,4,0,8],
+"namespace_audio_feature_1_1_script_api.html#a87aabf7d4aae640b97314ac41694a11b":[8,0,4,0,3],
 "namespace_audio_feature_1_1_script_api.html#a97970b5cd32e13a2dc6267fd3d9417ab":[8,0,4,0,5],
 "namespace_base.html":[8,0,5],
 "namespace_base.html#a186dae4a6cdc50330b2a3664a1e55ab9":[8,0,5,25],
@@ -241,13 +249,5 @@ var NAVTREEINDEX116 =
 "namespace_core_graphics.html#a209560300a7c07e447e896963e1a1850":[8,0,13,397],
 "namespace_core_graphics.html#a2099d41e708541591339e0da4f215715":[8,0,13,639],
 "namespace_core_graphics.html#a209ecc66e8724a8ad08ee30516d96f84":[8,0,13,663],
-"namespace_core_graphics.html#a216650c21c270adf9da585fe6306b5de":[8,0,13,617],
-"namespace_core_graphics.html#a226e67b7fc4627c06928cf45cbf3f2ff":[8,0,13,705],
-"namespace_core_graphics.html#a22c70d17634e00da7e57b7e29ef500ce":[8,0,13,208],
-"namespace_core_graphics.html#a2302dae5b78966d4108e7651c2a6c111":[8,0,13,462],
-"namespace_core_graphics.html#a2322d1d12409f1e51a8857094a8d40e7":[8,0,13,696],
-"namespace_core_graphics.html#a23dd7fac6dac29f8cf2c5dd4e9652e29":[8,0,13,346],
-"namespace_core_graphics.html#a2498ddf34e79711e93242ee2e896a451":[8,0,13,307],
-"namespace_core_graphics.html#a24a69e09d952540ac22a9fb324e8448a":[8,0,13,607],
-"namespace_core_graphics.html#a251d161861c9c06b6201fa1737f8e589":[8,0,13,758]
+"namespace_core_graphics.html#a216650c21c270adf9da585fe6306b5de":[8,0,13,617]
 };

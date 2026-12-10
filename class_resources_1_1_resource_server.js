@@ -34,6 +34,7 @@ var class_resources_1_1_resource_server =
     [ "RegisterStreamLoader", "class_resources_1_1_resource_server.html#af1615ca601df57d5a244a3f0052c46ff", null ],
     [ "ReloadResource", "class_resources_1_1_resource_server.html#a9442237ed9853adc010b2ee9120d8e74", null ],
     [ "SetMinLod", "class_resources_1_1_resource_server.html#a03823870293eed03ceea4c019fe4fcff", null ],
+    [ "StopResourceLoading", "class_resources_1_1_resource_server.html#af21670f239938f80e40f311199b6c25c", null ],
     [ "Update", "class_resources_1_1_resource_server.html#afb9e7b92a49469d46cc6d42f241b4ee9", null ],
     [ "WaitForLoaderThread", "class_resources_1_1_resource_server.html#afe739db67285ba52f4a9085e6d2bb602", null ],
     [ "ResourceLoader", "class_resources_1_1_resource_server.html#a685a33b83a13f36aceea3ff940994ac9", null ],

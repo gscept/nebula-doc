@@ -1,5 +1,13 @@
 var NAVTREEINDEX170 =
 {
+"struct_nebula_1_1_vector4.html#af6bee9e7a0043577a36e586bae7b7696":[9,0,51,34,69],
+"struct_nebula_1_1_vector4.html#afba469da73ca0badfe75178bee8de381":[8,0,56,34,97],
+"struct_nebula_1_1_vector4.html#afba469da73ca0badfe75178bee8de381":[9,0,51,34,97],
+"struct_nebula_1_1_vector4.html#afd192fc312cdc0554ff563edbe7f0688":[8,0,56,34,33],
+"struct_nebula_1_1_vector4.html#afd192fc312cdc0554ff563edbe7f0688":[9,0,51,34,33],
+"struct_particles_1_1_0fstruct_0e_8state.html":[8,0,61,0],
+"struct_particles_1_1_0fstruct_0e_8state.html":[9,0,55,0],
+"struct_particles_1_1_0fstruct_0e_8state.html#a3e079225e6a96fe6cbb9b887e900ac79":[8,0,61,0,10],
 "struct_particles_1_1_0fstruct_0e_8state.html#a3e079225e6a96fe6cbb9b887e900ac79":[9,0,55,0,10],
 "struct_particles_1_1_0fstruct_0e_8state.html#a42ffca380f77d63519fe4a000586293f":[8,0,61,0,9],
 "struct_particles_1_1_0fstruct_0e_8state.html#a42ffca380f77d63519fe4a000586293f":[9,0,55,0,9],
@@ -241,13 +249,5 @@ var NAVTREEINDEX170 =
 "struct_particles_1_1_particle_emitters.html#a78413bf31373a8bcb94364d1edd7c773":[9,0,55,5,1],
 "struct_particles_1_1_particle_emitters.html#adfe0c2dd03c7c8c5165d262a814d6b3d":[8,0,61,5,0],
 "struct_particles_1_1_particle_emitters.html#adfe0c2dd03c7c8c5165d262a814d6b3d":[9,0,55,5,0],
-"struct_particles_1_1_particle_job_slice_output_data.html":[8,0,61,6],
-"struct_particles_1_1_particle_job_slice_output_data.html":[9,0,55,6],
-"struct_particles_1_1_particle_job_slice_output_data.html#a9c8fa81477aee78eff17814cd10ead9c":[8,0,61,6,0],
-"struct_particles_1_1_particle_job_slice_output_data.html#a9c8fa81477aee78eff17814cd10ead9c":[9,0,55,6,0],
-"struct_particles_1_1_particle_job_slice_output_data.html#a9deca99712f2ebd3e7e388a7617d2e9e":[8,0,61,6,2],
-"struct_particles_1_1_particle_job_slice_output_data.html#a9deca99712f2ebd3e7e388a7617d2e9e":[9,0,55,6,2],
-"struct_particles_1_1_particle_job_slice_output_data.html#aae03ecfc57d97a103af1d3a278714319":[8,0,61,6,1],
-"struct_particles_1_1_particle_job_slice_output_data.html#aae03ecfc57d97a103af1d3a278714319":[9,0,55,6,1],
-"struct_particles_1_1_particle_job_uniform_data.html":[8,0,61,7]
+"struct_particles_1_1_particle_job_slice_output_data.html":[8,0,61,6]
 };

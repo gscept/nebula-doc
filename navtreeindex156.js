@@ -1,5 +1,13 @@
 var NAVTREEINDEX156 =
 {
+"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a3bf5fb80a1281a4869999f6f16156ea2":[9,0,38,0,9],
+"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a44748cdd92b64b17b714905cdbbd902f":[8,0,41,0,7],
+"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a44748cdd92b64b17b714905cdbbd902f":[9,0,38,0,7],
+"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a7fadc7573e895ae145c8f2e56256ac83":[8,0,41,0,8],
+"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a7fadc7573e895ae145c8f2e56256ac83":[9,0,38,0,8],
+"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a97963f78b2948f7272e8ed6309383bb7":[8,0,41,0,6],
+"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a97963f78b2948f7272e8ed6309383bb7":[9,0,38,0,6],
+"struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a9b5b0053aee13ae9b4a4b555265cf842":[8,0,41,0,4],
 "struct_lighting_1_1_0fstruct_0e_8cluster_state.html#a9b5b0053aee13ae9b4a4b555265cf842":[9,0,38,0,4],
 "struct_lighting_1_1_0fstruct_0e_8cluster_state.html#aa71cc077c362c296b31bf03ef3c35e2f":[8,0,41,0,11],
 "struct_lighting_1_1_0fstruct_0e_8cluster_state.html#aa71cc077c362c296b31bf03ef3c35e2f":[9,0,38,0,11],
@@ -241,13 +249,5 @@ var NAVTREEINDEX156 =
 "struct_material_templates_g_p_u_lang_1_1_entry_1_1_pass.html#a760fba008e87e76f28ad1fc19bd0a5a7":[9,0,42,2,0,4],
 "struct_material_templates_g_p_u_lang_1_1_entry_1_1_pass.html#a8150a1e347750f89e0d52e0eb7dd21bd":[8,0,46,2,0,2],
 "struct_material_templates_g_p_u_lang_1_1_entry_1_1_pass.html#a8150a1e347750f89e0d52e0eb7dd21bd":[9,0,42,2,0,2],
-"struct_material_templates_g_p_u_lang_1_1_material_template_texture.html":[8,0,46,1],
-"struct_material_templates_g_p_u_lang_1_1_material_template_texture.html":[9,0,42,1],
-"struct_material_templates_g_p_u_lang_1_1_material_template_texture.html#a0c6ca15a8650a0c123a7793109bbf159":[8,0,46,1,0],
-"struct_material_templates_g_p_u_lang_1_1_material_template_texture.html#a0c6ca15a8650a0c123a7793109bbf159":[9,0,42,1,0],
-"struct_material_templates_g_p_u_lang_1_1_material_template_texture.html#af1a6a7a350c2b4985915117ae49460e9":[8,0,46,1,1],
-"struct_material_templates_g_p_u_lang_1_1_material_template_texture.html#af1a6a7a350c2b4985915117ae49460e9":[9,0,42,1,1],
-"struct_material_templates_g_p_u_lang_1_1_material_template_value.html":[8,0,46,0],
-"struct_material_templates_g_p_u_lang_1_1_material_template_value.html":[9,0,42,0],
-"struct_material_templates_g_p_u_lang_1_1_material_template_value.html#a1699b7a166502ceea824c779f05c8758":[8,0,46,0,2]
+"struct_material_templates_g_p_u_lang_1_1_material_template_texture.html":[8,0,46,1]
 };

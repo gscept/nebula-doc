@@ -1,5 +1,13 @@
 var NAVTREEINDEX163 =
 {
+"struct_nebula_1_1_bounding_sphere.html#a6accdb14597ef7b9f17e0a3fd7eaa80b":[9,0,51,4,17],
+"struct_nebula_1_1_bounding_sphere.html#a6afff1183fb79536cca796cd955b9c9e":[8,0,56,4,30],
+"struct_nebula_1_1_bounding_sphere.html#a6afff1183fb79536cca796cd955b9c9e":[9,0,51,4,30],
+"struct_nebula_1_1_bounding_sphere.html#a7a1540c9a590e4fe28234b8207f4b394":[8,0,56,4,1],
+"struct_nebula_1_1_bounding_sphere.html#a7a1540c9a590e4fe28234b8207f4b394":[9,0,51,4,1],
+"struct_nebula_1_1_bounding_sphere.html#a87447559272551142cdcf1416dacfdbd":[8,0,56,4,32],
+"struct_nebula_1_1_bounding_sphere.html#a87447559272551142cdcf1416dacfdbd":[9,0,51,4,32],
+"struct_nebula_1_1_bounding_sphere.html#a94c21daa028456580c406aad6552ed10":[8,0,56,4,11],
 "struct_nebula_1_1_bounding_sphere.html#a94c21daa028456580c406aad6552ed10":[9,0,51,4,11],
 "struct_nebula_1_1_bounding_sphere.html#a95f1bc34e8749751e69771a7e370e88f":[8,0,56,4,2],
 "struct_nebula_1_1_bounding_sphere.html#a95f1bc34e8749751e69771a7e370e88f":[9,0,51,4,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX163 =
 "struct_nebula_1_1_color.html#aa721583bcc958d7853e75f0033d0ebdf":[9,0,51,5,147],
 "struct_nebula_1_1_color.html#aa7293c17809be70eeaa82339cbe4491c":[8,0,56,5,82],
 "struct_nebula_1_1_color.html#aa7293c17809be70eeaa82339cbe4491c":[9,0,51,5,82],
-"struct_nebula_1_1_color.html#aa75c793092bb90737670ebf722169981":[8,0,56,5,128],
-"struct_nebula_1_1_color.html#aa75c793092bb90737670ebf722169981":[9,0,51,5,128],
-"struct_nebula_1_1_color.html#aa78d4edb353c1a53c8ddef11c136a88a":[8,0,56,5,25],
-"struct_nebula_1_1_color.html#aa78d4edb353c1a53c8ddef11c136a88a":[9,0,51,5,25],
-"struct_nebula_1_1_color.html#aaa08117532e26973cc0f1442e7ab2bb9":[8,0,56,5,16],
-"struct_nebula_1_1_color.html#aaa08117532e26973cc0f1442e7ab2bb9":[9,0,51,5,16],
-"struct_nebula_1_1_color.html#aab15194039c3e252d1ea46b32d10c323":[8,0,56,5,172],
-"struct_nebula_1_1_color.html#aab15194039c3e252d1ea46b32d10c323":[9,0,51,5,172],
-"struct_nebula_1_1_color.html#aac968f920f68176931276214b4877001":[8,0,56,5,32]
+"struct_nebula_1_1_color.html#aa75c793092bb90737670ebf722169981":[8,0,56,5,128]
 };

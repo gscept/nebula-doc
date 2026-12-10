@@ -1,5 +1,13 @@
 var NAVTREEINDEX164 =
 {
+"struct_nebula_1_1_color.html#aa75c793092bb90737670ebf722169981":[9,0,51,5,128],
+"struct_nebula_1_1_color.html#aa78d4edb353c1a53c8ddef11c136a88a":[8,0,56,5,25],
+"struct_nebula_1_1_color.html#aa78d4edb353c1a53c8ddef11c136a88a":[9,0,51,5,25],
+"struct_nebula_1_1_color.html#aaa08117532e26973cc0f1442e7ab2bb9":[8,0,56,5,16],
+"struct_nebula_1_1_color.html#aaa08117532e26973cc0f1442e7ab2bb9":[9,0,51,5,16],
+"struct_nebula_1_1_color.html#aab15194039c3e252d1ea46b32d10c323":[8,0,56,5,172],
+"struct_nebula_1_1_color.html#aab15194039c3e252d1ea46b32d10c323":[9,0,51,5,172],
+"struct_nebula_1_1_color.html#aac968f920f68176931276214b4877001":[8,0,56,5,32],
 "struct_nebula_1_1_color.html#aac968f920f68176931276214b4877001":[9,0,51,5,32],
 "struct_nebula_1_1_color.html#aadcefe21b8dca5a0363f7c3b638616da":[8,0,56,5,162],
 "struct_nebula_1_1_color.html#aadcefe21b8dca5a0363f7c3b638616da":[9,0,51,5,162],
@@ -241,13 +249,5 @@ var NAVTREEINDEX164 =
 "struct_nebula_1_1_matrix.html#a00567225221893a35b3c26997ed76318":[9,0,51,19,3],
 "struct_nebula_1_1_matrix.html#a016a76ffc6be9269b2840ade5803aeed":[8,0,56,19,109],
 "struct_nebula_1_1_matrix.html#a016a76ffc6be9269b2840ade5803aeed":[9,0,51,19,109],
-"struct_nebula_1_1_matrix.html#a03d834fd837fab03fe75094a6930afff":[8,0,56,19,62],
-"struct_nebula_1_1_matrix.html#a03d834fd837fab03fe75094a6930afff":[9,0,51,19,62],
-"struct_nebula_1_1_matrix.html#a077e9118af765db8fd04279944902c3c":[8,0,56,19,24],
-"struct_nebula_1_1_matrix.html#a077e9118af765db8fd04279944902c3c":[9,0,51,19,24],
-"struct_nebula_1_1_matrix.html#a0835bd0fd67b91cb143252ac075cbf91":[8,0,56,19,32],
-"struct_nebula_1_1_matrix.html#a0835bd0fd67b91cb143252ac075cbf91":[9,0,51,19,32],
-"struct_nebula_1_1_matrix.html#a0997983b90947a4ed9e9be016a75482e":[8,0,56,19,4],
-"struct_nebula_1_1_matrix.html#a0997983b90947a4ed9e9be016a75482e":[9,0,51,19,4],
-"struct_nebula_1_1_matrix.html#a0c1ff741684dbf06f94b9af111740cf6":[8,0,56,19,91]
+"struct_nebula_1_1_matrix.html#a03d834fd837fab03fe75094a6930afff":[8,0,56,19,62]
 };

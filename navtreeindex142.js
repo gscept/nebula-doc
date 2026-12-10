@@ -1,5 +1,13 @@
 var NAVTREEINDEX142 =
 {
+"struct_core_graphics_1_1_memory_heap.html":[9,0,12,61],
+"struct_core_graphics_1_1_memory_heap.html#a06be7d810f1118d9cacec0e5ca587ba7":[8,0,13,62,0],
+"struct_core_graphics_1_1_memory_heap.html#a06be7d810f1118d9cacec0e5ca587ba7":[9,0,12,61,0],
+"struct_core_graphics_1_1_memory_pool.html":[8,0,13,63],
+"struct_core_graphics_1_1_memory_pool.html":[9,0,12,62],
+"struct_core_graphics_1_1_memory_pool.html#a1c71746d5ddda8bb8660714db5dccea5":[8,0,13,63,17],
+"struct_core_graphics_1_1_memory_pool.html#a1c71746d5ddda8bb8660714db5dccea5":[9,0,12,62,17],
+"struct_core_graphics_1_1_memory_pool.html#a2a8f623128e06dcb6e7dda74aeb83ba9":[8,0,13,63,13],
 "struct_core_graphics_1_1_memory_pool.html#a2a8f623128e06dcb6e7dda74aeb83ba9":[9,0,12,62,13],
 "struct_core_graphics_1_1_memory_pool.html#a3429829e08b2c1f905091ddc72eaf058":[8,0,13,63,16],
 "struct_core_graphics_1_1_memory_pool.html#a3429829e08b2c1f905091ddc72eaf058":[9,0,12,62,16],
@@ -241,13 +249,5 @@ var NAVTREEINDEX142 =
 "struct_core_graphics_1_1_pinned_buffer.html#a0a2dec230ff8b36bb9585631b2c06957":[9,0,12,81,3],
 "struct_core_graphics_1_1_pinned_buffer.html#a2b14c14eef4118acf60e03634b2b9f28":[8,0,13,82,7],
 "struct_core_graphics_1_1_pinned_buffer.html#a2b14c14eef4118acf60e03634b2b9f28":[9,0,12,81,7],
-"struct_core_graphics_1_1_pinned_buffer.html#a3fb754b5936a0b693b31cf0e4eb8703b":[8,0,13,82,11],
-"struct_core_graphics_1_1_pinned_buffer.html#a3fb754b5936a0b693b31cf0e4eb8703b":[9,0,12,81,11],
-"struct_core_graphics_1_1_pinned_buffer.html#a552e1b1d6177d1b58cfa84155885098f":[8,0,13,82,4],
-"struct_core_graphics_1_1_pinned_buffer.html#a552e1b1d6177d1b58cfa84155885098f":[9,0,12,81,4],
-"struct_core_graphics_1_1_pinned_buffer.html#a79d495c28b44a5e9d21e41045b6ba527":[8,0,13,82,8],
-"struct_core_graphics_1_1_pinned_buffer.html#a79d495c28b44a5e9d21e41045b6ba527":[9,0,12,81,8],
-"struct_core_graphics_1_1_pinned_buffer.html#a849c2364313c1f4daae77bb8f9e1936a":[8,0,13,82,9],
-"struct_core_graphics_1_1_pinned_buffer.html#a849c2364313c1f4daae77bb8f9e1936a":[9,0,12,81,9],
-"struct_core_graphics_1_1_pinned_buffer.html#abe025c32d6f97dd62a64fa24cc10a203":[8,0,13,82,2]
+"struct_core_graphics_1_1_pinned_buffer.html#a3fb754b5936a0b693b31cf0e4eb8703b":[8,0,13,82,11]
 };

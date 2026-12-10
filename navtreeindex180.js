@@ -1,5 +1,13 @@
 var NAVTREEINDEX180 =
 {
+"struct_util_1_1soa__names__unique.html":[8,0,87,56],
+"struct_util_1_1soa__names__unique.html":[9,0,74,56],
+"struct_util_1_1soa__names__unique_3_01_t_y_p_e_00_01_t_y_p_e_s_8_8_8_01_4.html":[8,0,87,57],
+"struct_util_1_1soa__names__unique_3_01_t_y_p_e_00_01_t_y_p_e_s_8_8_8_01_4.html":[9,0,74,57],
+"struct_util_1_1soa__names__unique_3_01_t_y_p_e_00_01_t_y_p_e_s_8_8_8_01_4.html#a69d5b28a6ef66bc13a19b513f3b44182":[8,0,87,57,1],
+"struct_util_1_1soa__names__unique_3_01_t_y_p_e_00_01_t_y_p_e_s_8_8_8_01_4.html#a69d5b28a6ef66bc13a19b513f3b44182":[9,0,74,57,1],
+"struct_util_1_1soa__names__unique_3_01_t_y_p_e_00_01_t_y_p_e_s_8_8_8_01_4.html#a8ab57d0d81f2799dd6ed666fadf4c6f9":[8,0,87,57,0],
+"struct_util_1_1soa__names__unique_3_01_t_y_p_e_00_01_t_y_p_e_s_8_8_8_01_4.html#a8ab57d0d81f2799dd6ed666fadf4c6f9":[9,0,74,57,0],
 "struct_util_1_1soa__names__unique_3_4.html":[8,0,87,58],
 "struct_util_1_1soa__names__unique_3_4.html":[9,0,74,58],
 "struct_util_1_1soa__names__unique_3_4.html#ac8bcba58a4051344bdd8b94224954974":[8,0,87,58,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX180 =
 "struct_vulkan_1_1_buffer_sparse_page_table.html#a56c7c6e81504e669544b79d8a61d5033":[8,0,90,2,2],
 "struct_vulkan_1_1_buffer_sparse_page_table.html#a56c7c6e81504e669544b79d8a61d5033":[9,0,77,2,2],
 "struct_vulkan_1_1_buffer_sparse_page_table.html#a82fac9799a610978fc9184aa45030439":[8,0,90,2,1],
-"struct_vulkan_1_1_buffer_sparse_page_table.html#a82fac9799a610978fc9184aa45030439":[9,0,77,2,1],
-"struct_vulkan_1_1_buffer_sparse_page_table.html#ac853ca4e53ddaf10a05af480146276e6":[8,0,90,2,0],
-"struct_vulkan_1_1_buffer_sparse_page_table.html#ac853ca4e53ddaf10a05af480146276e6":[9,0,77,2,0],
-"struct_vulkan_1_1_command_buffer_pools.html":[8,0,90,3],
-"struct_vulkan_1_1_command_buffer_pools.html":[9,0,77,3],
-"struct_vulkan_1_1_command_buffer_pools.html#a0298d6a5e23fab3ea5ddc5f3d9c1aed7":[8,0,90,3,1],
-"struct_vulkan_1_1_command_buffer_pools.html#a0298d6a5e23fab3ea5ddc5f3d9c1aed7":[9,0,77,3,1],
-"struct_vulkan_1_1_command_buffer_pools.html#a4a5d196a70f432e1cf0e05c25c86edfb":[8,0,90,3,2],
-"struct_vulkan_1_1_command_buffer_pools.html#a4a5d196a70f432e1cf0e05c25c86edfb":[9,0,77,3,2]
+"struct_vulkan_1_1_buffer_sparse_page_table.html#a82fac9799a610978fc9184aa45030439":[9,0,77,2,1]
 };

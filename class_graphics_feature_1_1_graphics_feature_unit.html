@@ -143,6 +143,8 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:ac7e06010d557132310ee543d44aed5ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">called when game debug visualization is on  <br /></td></tr>
 <tr class="memitem:a4e2719dd5440a46e691a75a49898b6ad" id="r_a4e2719dd5440a46e691a75a49898b6ad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4e2719dd5440a46e691a75a49898b6ad">SetWindowTitle</a> (const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;title)</td></tr>
 <tr class="memdesc:a4e2719dd5440a46e691a75a49898b6ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set window title.  <br /></td></tr>
+<tr class="memitem:a034bcf89470aadd4b73a99036b789cd9" id="r_a034bcf89470aadd4b73a99036b789cd9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a034bcf89470aadd4b73a99036b789cd9">SetWindowless</a> (bool enabled)</td></tr>
+<tr class="memdesc:a034bcf89470aadd4b73a99036b789cd9"><td class="mdescLeft">&#160;</td><td class="mdescRight">run without a window and without a view to render into: the graphics contexts, the device and the component registrations all come up, only the window and its main view stay away.  <br /></td></tr>
 <tr class="memitem:a9b26b90dc72e3657c2f6a752d4e1f9b6" id="r_a9b26b90dc72e3657c2f6a752d4e1f9b6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9b26b90dc72e3657c2f6a752d4e1f9b6">SetGraphicsDebugging</a> (bool value)</td></tr>
 <tr class="memdesc:a9b26b90dc72e3657c2f6a752d4e1f9b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set <a class="el" href="namespace_graphics.html" title="Implements the shader server used by Vulkan.">Graphics</a> Debugging on/off.  <br /></td></tr>
 <tr class="memitem:a293ceb0136f4143149933aa0723dec33" id="r_a293ceb0136f4143149933aa0723dec33"><td class="memItemLeft"><a class="el" href="struct_graphics_1_1_view_id.html">Graphics::ViewId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a293ceb0136f4143149933aa0723dec33">GetDefaultView</a> () const</td></tr>
@@ -163,6 +165,7 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a252f842f39eda6bbad986358e55407ee" id="r_a252f842f39eda6bbad986358e55407ee"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a252f842f39eda6bbad986358e55407ee">mainWindow</a></td></tr>
 <tr class="memitem:a63705d2842bae96027ead1cce153977d" id="r_a63705d2842bae96027ead1cce153977d"><td class="memItemLeft"><a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_game_1_1_manager.html">Game::Manager</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a63705d2842bae96027ead1cce153977d">graphicsManager</a></td></tr>
 <tr class="memitem:aa220ebeecff3629862a5dd25f8a54fe5" id="r_aa220ebeecff3629862a5dd25f8a54fe5"><td class="memItemLeft"><a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_game_1_1_manager.html">Game::Manager</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa220ebeecff3629862a5dd25f8a54fe5">cameraManager</a></td></tr>
+<tr class="memitem:a53d3d0a2ad1f86e91ff329e358169640" id="r_a53d3d0a2ad1f86e91ff329e358169640"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a53d3d0a2ad1f86e91ff329e358169640">windowless</a></td></tr>
 <tr class="memitem:a7774ab1f3abc63c43184040c68434943" id="r_a7774ab1f3abc63c43184040c68434943"><td class="memItemLeft"><a class="el" href="namespace_graphics_feature.html#a26fd20dda0cc6c82de211f9331bcf323">ViewHandle</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7774ab1f3abc63c43184040c68434943">defaultViewHandle</a></td></tr>
 <tr class="memitem:ad69b2a11a1aa5c031615e974ebf040bc" id="r_ad69b2a11a1aa5c031615e974ebf040bc"><td class="memItemLeft"><a class="el" href="struct_core_1_1_c_var.html">Core::CVar</a> *&#160;</td><td class="memItemRight"><a class="el" href="#ad69b2a11a1aa5c031615e974ebf040bc">r_debug</a></td></tr>
 <tr class="memitem:a97b34977c5411a682e56bb05e61b0718" id="r_a97b34977c5411a682e56bb05e61b0718"><td class="memItemLeft"><a class="el" href="struct_core_1_1_c_var.html">Core::CVar</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a97b34977c5411a682e56bb05e61b0718">r_show_frame_inspector</a></td></tr>
@@ -575,6 +578,34 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a034bcf89470aadd4b73a99036b789cd9" name="a034bcf89470aadd4b73a99036b789cd9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a034bcf89470aadd4b73a99036b789cd9">&#9670;&#160;</a></span>SetWindowless()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsFeatureUnit::SetWindowless </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>enabled</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>run without a window and without a view to render into: the graphics contexts, the device and the component registrations all come up, only the window and its main view stay away. </p>
+<p>A headless run that needs the project's render components to exist, to read and write scene files for instance, uses this. Must be done before OnActivate! </p>
+
+</div>
+</div>
 <a id="a4e2719dd5440a46e691a75a49898b6ad" name="a4e2719dd5440a46e691a75a49898b6ad"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4e2719dd5440a46e691a75a49898b6ad">&#9670;&#160;</a></span>SetWindowTitle()</h2>
 
@@ -856,6 +887,28 @@ Additional Inherited Members</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> GraphicsFeature::GraphicsFeatureUnit::title</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a53d3d0a2ad1f86e91ff329e358169640" name="a53d3d0a2ad1f86e91ff329e358169640"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53d3d0a2ad1f86e91ff329e358169640">&#9670;&#160;</a></span>windowless</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GraphicsFeature::GraphicsFeatureUnit::windowless</td>
         </tr>
       </table>
   </td>

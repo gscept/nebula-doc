@@ -1,5 +1,13 @@
 var NAVTREEINDEX181 =
 {
+"struct_vulkan_1_1_buffer_sparse_page_table.html#ac853ca4e53ddaf10a05af480146276e6":[8,0,90,2,0],
+"struct_vulkan_1_1_buffer_sparse_page_table.html#ac853ca4e53ddaf10a05af480146276e6":[9,0,77,2,0],
+"struct_vulkan_1_1_command_buffer_pools.html":[8,0,90,3],
+"struct_vulkan_1_1_command_buffer_pools.html":[9,0,77,3],
+"struct_vulkan_1_1_command_buffer_pools.html#a0298d6a5e23fab3ea5ddc5f3d9c1aed7":[8,0,90,3,1],
+"struct_vulkan_1_1_command_buffer_pools.html#a0298d6a5e23fab3ea5ddc5f3d9c1aed7":[9,0,77,3,1],
+"struct_vulkan_1_1_command_buffer_pools.html#a4a5d196a70f432e1cf0e05c25c86edfb":[8,0,90,3,2],
+"struct_vulkan_1_1_command_buffer_pools.html#a4a5d196a70f432e1cf0e05c25c86edfb":[9,0,77,3,2],
 "struct_vulkan_1_1_command_buffer_pools.html#a8ee29ccc0305f24a39ca8de8e177494b":[8,0,90,3,0],
 "struct_vulkan_1_1_command_buffer_pools.html#a8ee29ccc0305f24a39ca8de8e177494b":[9,0,77,3,0],
 "struct_vulkan_1_1_derivative_layout.html":[8,0,90,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX181 =
 "struct_vulkan_1_1_query_bundle.html#ae091b2035955d2f5fc36acf14c6e65ce":[8,0,90,10,4],
 "struct_vulkan_1_1_query_bundle.html#ae091b2035955d2f5fc36acf14c6e65ce":[9,0,77,10,4],
 "struct_vulkan_1_1_query_bundle.html#affc005a043644cafc46ff427a119f41d":[8,0,90,10,3],
-"struct_vulkan_1_1_query_bundle.html#affc005a043644cafc46ff427a119f41d":[9,0,77,10,3],
-"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html":[8,0,90,10,0],
-"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html":[9,0,77,10,0],
-"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html#a1f8f75ef4b8c7b3add2aa882916d6867":[8,0,90,10,0,1],
-"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html#a1f8f75ef4b8c7b3add2aa882916d6867":[9,0,77,10,0,1],
-"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html#a8a643f5dac495cfdf4d961e94568ae05":[8,0,90,10,0,0],
-"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html#a8a643f5dac495cfdf4d961e94568ae05":[9,0,77,10,0,0],
-"struct_vulkan_1_1_query_bundle_1_1_query_state.html":[8,0,90,10,1],
-"struct_vulkan_1_1_query_bundle_1_1_query_state.html":[9,0,77,10,1]
+"struct_vulkan_1_1_query_bundle.html#affc005a043644cafc46ff427a119f41d":[9,0,77,10,3]
 };

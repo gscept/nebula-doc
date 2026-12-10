@@ -1,5 +1,13 @@
 var NAVTREEINDEX144 =
 {
+"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#a4c141d45c98a2fb6132accdf917db0d3":[9,0,12,107,1],
+"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#ad4b2a1fbda4364de779620abe3b8ae68":[8,0,13,108,0],
+"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#ad4b2a1fbda4364de779620abe3b8ae68":[9,0,12,107,0],
+"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#ad8bd6089b97af97228bbda4a16cd7d07":[8,0,13,108,2],
+"struct_core_graphics_1_1_resource_table_layout_input_attachment.html#ad8bd6089b97af97228bbda4a16cd7d07":[9,0,12,107,2],
+"struct_core_graphics_1_1_resource_table_layout_sampler.html":[8,0,13,109],
+"struct_core_graphics_1_1_resource_table_layout_sampler.html":[9,0,12,108],
+"struct_core_graphics_1_1_resource_table_layout_sampler.html#a36fe72d0f664a8b99511cf7c3971e7ec":[8,0,13,109,1],
 "struct_core_graphics_1_1_resource_table_layout_sampler.html#a36fe72d0f664a8b99511cf7c3971e7ec":[9,0,12,108,1],
 "struct_core_graphics_1_1_resource_table_layout_sampler.html#a3faf418107e09d86704c8ec088e8470f":[8,0,13,109,0],
 "struct_core_graphics_1_1_resource_table_layout_sampler.html#a3faf418107e09d86704c8ec088e8470f":[9,0,12,108,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX144 =
 "struct_core_graphics_1_1_texture_barrier.html#ab8ce940233e18a29434c219075d84eba":[9,0,12,134,1],
 "struct_core_graphics_1_1_texture_barrier.html#ac922def4eff9b12f4175a0685c6113cc":[8,0,13,135,0],
 "struct_core_graphics_1_1_texture_barrier.html#ac922def4eff9b12f4175a0685c6113cc":[9,0,12,134,0],
-"struct_core_graphics_1_1_texture_barrier_info.html":[8,0,13,136],
-"struct_core_graphics_1_1_texture_barrier_info.html":[9,0,12,135],
-"struct_core_graphics_1_1_texture_barrier_info.html#abf1740f18e856b9e5c42cb32ae43939d":[8,0,13,136,1],
-"struct_core_graphics_1_1_texture_barrier_info.html#abf1740f18e856b9e5c42cb32ae43939d":[9,0,12,135,1],
-"struct_core_graphics_1_1_texture_barrier_info.html#adf3b5b3a85c253305a6833fc1b772524":[8,0,13,136,0],
-"struct_core_graphics_1_1_texture_barrier_info.html#adf3b5b3a85c253305a6833fc1b772524":[9,0,12,135,0],
-"struct_core_graphics_1_1_texture_copy.html":[8,0,13,137],
-"struct_core_graphics_1_1_texture_copy.html":[9,0,12,136],
-"struct_core_graphics_1_1_texture_copy.html#a28278b1e60e29790e1e05697d17fceb2":[8,0,13,137,0]
+"struct_core_graphics_1_1_texture_barrier_info.html":[8,0,13,136]
 };

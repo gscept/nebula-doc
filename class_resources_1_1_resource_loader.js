@@ -45,6 +45,7 @@ var class_resources_1_1_resource_loader =
     [ "SetMinLod", "class_resources_1_1_resource_loader.html#a9e76875f3d3f514a891e1dbe2d0b6585", null ],
     [ "Setup", "class_resources_1_1_resource_loader.html#a326af86119d282921e5df549ad6d87af", null ],
     [ "SetupIdFromEntry", "class_resources_1_1_resource_loader.html#aaa0b8d6d71f96224a8465c8d9a40efc4", null ],
+    [ "StopAsyncThread", "class_resources_1_1_resource_loader.html#a1037b82090e19bdb79b732172f43589c", null ],
     [ "StreamResource", "class_resources_1_1_resource_loader.html#ab22e674f9e9469a0e0cc68a425e3a9d5", null ],
     [ "Unload", "class_resources_1_1_resource_loader.html#add37fdb996b9b267a3838d641834c7ae", null ],
     [ "Update", "class_resources_1_1_resource_loader.html#a28b9f65fd293434806abfbb7eac186cf", null ],

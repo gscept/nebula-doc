@@ -1,5 +1,13 @@
 var NAVTREEINDEX159 =
 {
+"struct_math_1_1uint2_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#ac8da1fd312f0a4f418464fb1ef2bb81f":[9,0,43,35,0,0,0],
+"struct_math_1_1uint3.html":[8,0,47,36],
+"struct_math_1_1uint3.html":[9,0,43,36],
+"struct_math_1_1uint3_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html":[8,0,47,36,0,0],
+"struct_math_1_1uint3_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html":[9,0,43,36,0,0],
+"struct_math_1_1uint3_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#a44eee25cccdd11fda9160866ddc6efe9":[8,0,47,36,0,0,0],
+"struct_math_1_1uint3_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#a44eee25cccdd11fda9160866ddc6efe9":[9,0,43,36,0,0,0],
+"struct_math_1_1uint3_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#a7b400a37dcb782340cdf26cf3fa3efb2":[8,0,47,36,0,0,1],
 "struct_math_1_1uint3_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#a7b400a37dcb782340cdf26cf3fa3efb2":[9,0,43,36,0,0,1],
 "struct_math_1_1uint3_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#afd7488daee5a5cebd5459afbc56411af":[8,0,47,36,0,0,2],
 "struct_math_1_1uint3_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#afd7488daee5a5cebd5459afbc56411af":[9,0,43,36,0,0,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX159 =
 "struct_math_1_1vector.html#a92a3ba10d34d42943d288314b83b9a75":[9,0,43,41,23],
 "struct_math_1_1vector.html#aaa827034d629246a707063aaa232e57d":[8,0,47,41,11],
 "struct_math_1_1vector.html#aaa827034d629246a707063aaa232e57d":[9,0,43,41,11],
-"struct_math_1_1vector.html#aad6bf083e06f2371ba48de09b59b8a6f":[8,0,47,41,12],
-"struct_math_1_1vector.html#aad6bf083e06f2371ba48de09b59b8a6f":[9,0,43,41,12],
-"struct_math_1_1vector.html#ab103beccb8ff043a2ac708a294845267":[8,0,47,41,17],
-"struct_math_1_1vector.html#ab103beccb8ff043a2ac708a294845267":[9,0,43,41,17],
-"struct_math_1_1vector.html#ad1d4188e0dd63a9052baecaa16cbbf92":[8,0,47,41,8],
-"struct_math_1_1vector.html#ad1d4188e0dd63a9052baecaa16cbbf92":[9,0,43,41,8],
-"struct_math_1_1vector.html#ad213cf5468a096a6c00736d5d04008f4":[8,0,47,41,14],
-"struct_math_1_1vector.html#ad213cf5468a096a6c00736d5d04008f4":[9,0,43,41,14],
-"struct_math_1_1vector.html#aeb5f4a6889715c5246cf2f9e77185234":[8,0,47,41,13]
+"struct_math_1_1vector.html#aad6bf083e06f2371ba48de09b59b8a6f":[8,0,47,41,12]
 };

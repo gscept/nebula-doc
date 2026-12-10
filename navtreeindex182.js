@@ -1,5 +1,13 @@
 var NAVTREEINDEX182 =
 {
+"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html":[8,0,90,10,0],
+"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html":[9,0,77,10,0],
+"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html#a1f8f75ef4b8c7b3add2aa882916d6867":[8,0,90,10,0,1],
+"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html#a1f8f75ef4b8c7b3add2aa882916d6867":[9,0,77,10,0,1],
+"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html#a8a643f5dac495cfdf4d961e94568ae05":[8,0,90,10,0,0],
+"struct_vulkan_1_1_query_bundle_1_1_query_chunk.html#a8a643f5dac495cfdf4d961e94568ae05":[9,0,77,10,0,0],
+"struct_vulkan_1_1_query_bundle_1_1_query_state.html":[8,0,90,10,1],
+"struct_vulkan_1_1_query_bundle_1_1_query_state.html":[9,0,77,10,1],
 "struct_vulkan_1_1_query_bundle_1_1_query_state.html#a02049f7bda0191c6054ed79cffe0e7fd":[8,0,90,10,1,0],
 "struct_vulkan_1_1_query_bundle_1_1_query_state.html#a02049f7bda0191c6054ed79cffe0e7fd":[9,0,77,10,1,0],
 "struct_vulkan_1_1_query_bundle_1_1_query_state.html#a324d15f24e6e0f38ebc97318f51a2af8":[8,0,90,10,1,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX182 =
 "struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html":[8,0,90,21,8],
 "struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html":[9,0,77,21,8],
 "struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#a183979f1337390caaf12abc829c62076":[8,0,90,21,8,4],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#a183979f1337390caaf12abc829c62076":[9,0,77,21,8,4],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#a358cae73cc1ef3384f213ffa8daac6f8":[8,0,90,21,8,0],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#a358cae73cc1ef3384f213ffa8daac6f8":[9,0,77,21,8,0],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#a844ea3a42d3489af7f7406dcaee10467":[8,0,90,21,8,2],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#a844ea3a42d3489af7f7406dcaee10467":[9,0,77,21,8,2],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#abda1a02a6c8dd69ffb83d1d853e9db69":[8,0,90,21,8,1],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#abda1a02a6c8dd69ffb83d1d853e9db69":[9,0,77,21,8,1],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#af16f366569b64a403c18f87e6cbfcbe0":[8,0,90,21,8,3],
-"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#af16f366569b64a403c18f87e6cbfcbe0":[9,0,77,21,8,3]
+"struct_vulkan_1_1_vk_command_buffer_thread_1_1_vk_indirect_draw_command.html#a183979f1337390caaf12abc829c62076":[9,0,77,21,8,4]
 };

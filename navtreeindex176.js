@@ -1,5 +1,13 @@
 var NAVTREEINDEX176 =
 {
+"struct_static_u_i_1_1_logger.html#aeb175fa1f3f83593f3036a4db8b9c8d0":[8,0,79,2,0],
+"struct_static_u_i_1_1_logger.html#aeb175fa1f3f83593f3036a4db8b9c8d0":[9,0,68,2,0],
+"struct_static_u_i_1_1_ultralight_renderer_1_1_geometry_handle.html":[8,0,79,4,2],
+"struct_static_u_i_1_1_ultralight_renderer_1_1_geometry_handle.html":[9,0,68,4,2],
+"struct_static_u_i_1_1_ultralight_renderer_1_1_geometry_handle.html#a6f9364516f4500eed8ec0685393ee4af":[8,0,79,4,2,2],
+"struct_static_u_i_1_1_ultralight_renderer_1_1_geometry_handle.html#a6f9364516f4500eed8ec0685393ee4af":[9,0,68,4,2,2],
+"struct_static_u_i_1_1_ultralight_renderer_1_1_geometry_handle.html#a7f717d10a6ff0d1293d38c7ee1e9c3e2":[8,0,79,4,2,0],
+"struct_static_u_i_1_1_ultralight_renderer_1_1_geometry_handle.html#a7f717d10a6ff0d1293d38c7ee1e9c3e2":[9,0,68,4,2,0],
 "struct_static_u_i_1_1_ultralight_renderer_1_1_geometry_handle.html#ac7018da3c3c7271a9ddccc75d7587e35":[8,0,79,4,2,1],
 "struct_static_u_i_1_1_ultralight_renderer_1_1_geometry_handle.html#ac7018da3c3c7271a9ddccc75d7587e35":[9,0,68,4,2,1],
 "struct_static_u_i_1_1_ultralight_renderer_1_1_render_buffer_handle.html":[8,0,79,4,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX176 =
 "struct_terrain_1_1_biome_settings_builder.html#ac4fedda9a5ba89f7c06fb36266ab80b9afc59618deced6a7f8ef2a4f449a320b2":[8,0,84,7,0,0],
 "struct_terrain_1_1_biome_settings_builder.html#ac4fedda9a5ba89f7c06fb36266ab80b9afc59618deced6a7f8ef2a4f449a320b2":[9,0,72,7,0,0],
 "struct_terrain_1_1_biome_settings_builder.html#ae6eb8808b20e52a73e8c64bad44618a9":[8,0,84,7,6],
-"struct_terrain_1_1_biome_settings_builder.html#ae6eb8808b20e52a73e8c64bad44618a9":[9,0,72,7,6],
-"struct_terrain_1_1_biome_settings_builder.html#af57bb2068f7dabd65faf20942169c058":[8,0,84,7,7],
-"struct_terrain_1_1_biome_settings_builder.html#af57bb2068f7dabd65faf20942169c058":[9,0,72,7,7],
-"struct_terrain_1_1_indirection_entry.html":[8,0,84,8],
-"struct_terrain_1_1_indirection_entry.html":[9,0,72,8],
-"struct_terrain_1_1_indirection_entry.html#a329df6d5821d0ba61b9c47959277a633":[8,0,84,8,2],
-"struct_terrain_1_1_indirection_entry.html#a329df6d5821d0ba61b9c47959277a633":[9,0,72,8,2],
-"struct_terrain_1_1_indirection_entry.html#a4c65efd50b2db3d5a9b6a85a0d2c5015":[8,0,84,8,1],
-"struct_terrain_1_1_indirection_entry.html#a4c65efd50b2db3d5a9b6a85a0d2c5015":[9,0,72,8,1]
+"struct_terrain_1_1_biome_settings_builder.html#ae6eb8808b20e52a73e8c64bad44618a9":[9,0,72,7,6]
 };
