@@ -126,7 +126,7 @@ var searchData=
   ['inputserverbase_123',['InputServerBase',['../class_base_1_1_input_server_base.html',1,'Base']]],
   ['inputsnapshot_124',['InputSnapshot',['../struct_scripting_1_1_api_1_1_input_snapshot.html',1,'Scripting::Api']]],
   ['inspectorbeziertype_125',['InspectorBezierType',['../struct_game_1_1_inspector_bezier_type.html',1,'Game']]],
-  ['inspectorbeziertype_3c_20math_3a_3abeziercurve_3c_20value_2c_20num_5fpoints_20_3e_20_3e_126',['InspectorBezierType&lt; Math::BezierCurve&lt; VALUE, NUM_POINTS &gt; &gt;',['../struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4.html',1,'Game']]],
+  ['inspectorbeziertype_3c_20math_3a_3abeziercurve_3c_20value_2c_20num_5fcontrol_5fpoints_20_3e_20_3e_126',['InspectorBezierType&lt; Math::BezierCurve&lt; VALUE, NUM_CONTROL_POINTS &gt; &gt;',['../struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___c_a98ea0e680e0a3464f8f90e28d87ab60.html',1,'Game']]],
   ['inspectorrangedtype_127',['InspectorRangedType',['../struct_game_1_1_inspector_ranged_type.html',1,'Game']]],
   ['inspectorrangedtype_3c_20math_3a_3aint2_20_3e_128',['InspectorRangedType&lt; Math::int2 &gt;',['../struct_game_1_1_inspector_ranged_type_3_01_math_1_1int2_01_4.html',1,'Game']]],
   ['inspectorrangedtype_3c_20math_3a_3apoint_20_3e_129',['InspectorRangedType&lt; Math::point &gt;',['../struct_game_1_1_inspector_ranged_type_3_01_math_1_1point_01_4.html',1,'Game']]],

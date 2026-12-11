@@ -250,7 +250,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('foundation_2co
 <div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span><span class="preprocessor">#pragma GCC diagnostic ignored &quot;-Wformat-security&quot;</span></div>
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span> </div>
-<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="preprocessor">#if !defined(__GNUC__)</span></div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span><span class="preprocessor">#if !defined(__GNUC__) &amp;&amp; !defined(__clang__)</span></div>
 <div class="line"><a id="l00154" name="l00154"></a><span class="lineno"><a class="line" href="foundation_2core_2config_8h.html#a9d373a9b65ff25b2db84c07394e1c212">  154</a></span><span class="preprocessor">#define  __attribute__(x)  </span><span class="comment">/**/</span></div>
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span> </div>

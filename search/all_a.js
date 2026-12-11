@@ -641,7 +641,7 @@ var searchData=
   ['inside_638',['Inside',['../class_math_1_1_clip_status.html#a1e61b403e4a0c041c5c9a8f07ede10e6a3a4a4b058665673c2827bf29f9b4725a',1,'Math::ClipStatus']]],
   ['inside_639',['inside',['../class_math_1_1frustum.html#a28d3cdee860cc5cac32e0c7230f2ae8f',1,'Math::frustum::inside()'],['../class_math_1_1rectangle.html#a52e09330510d82212df3db8973fc003c',1,'Math::rectangle::inside()'],['../class_math_1_1sphere.html#acec101f89690f1896bf6e51a1edb6ce6',1,'Math::sphere::inside()']]],
   ['inspectorbeziertype_640',['InspectorBezierType',['../struct_game_1_1_inspector_bezier_type.html',1,'Game']]],
-  ['inspectorbeziertype_3c_20math_3a_3abeziercurve_3c_20value_2c_20num_5fpoints_20_3e_20_3e_641',['InspectorBezierType&lt; Math::BezierCurve&lt; VALUE, NUM_POINTS &gt; &gt;',['../struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___p_o_i_n_t_s_01_4_01_4.html',1,'Game']]],
+  ['inspectorbeziertype_3c_20math_3a_3abeziercurve_3c_20value_2c_20num_5fcontrol_5fpoints_20_3e_20_3e_641',['InspectorBezierType&lt; Math::BezierCurve&lt; VALUE, NUM_CONTROL_POINTS &gt; &gt;',['../struct_game_1_1_inspector_bezier_type_3_01_math_1_1_bezier_curve_3_01_v_a_l_u_e_00_01_n_u_m___c_a98ea0e680e0a3464f8f90e28d87ab60.html',1,'Game']]],
   ['inspectordrawfield_642',['InspectorDrawField',['../namespace_game.html#ae68efec6b22e6e4f4a2c4d6f0801f193',1,'Game']]],
   ['inspectorrangedtype_643',['InspectorRangedType',['../struct_game_1_1_inspector_ranged_type.html',1,'Game']]],
   ['inspectorrangedtype_3c_20math_3a_3aint2_20_3e_644',['InspectorRangedType&lt; Math::int2 &gt;',['../struct_game_1_1_inspector_ranged_type_3_01_math_1_1int2_01_4.html',1,'Game']]],

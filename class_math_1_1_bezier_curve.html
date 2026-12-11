@@ -5,7 +5,7 @@
 		<meta http-equiv="X-UA-Compatible" content="IE=9"/>
 		<meta name="generator" content="Doxygen 1.18.0"/>
 		<meta name="viewport" content="width=device-width, initial-scale=1"/>
-		<title>Nebula: Math::BezierCurve&lt; VALUE, NUM_POINTS &gt; Class Template Reference</title>
+		<title>Nebula: Math::BezierCurve&lt; VALUE, NUM_CONTROL_POINTS &gt; Class Template Reference</title>
 		<link href="tabs.css" rel="stylesheet" type="text/css"/>
 		<script type="text/javascript" src="jquery.js"></script>
 		<script type="text/javascript" src="dynsections.js"></script>
@@ -110,15 +110,15 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_math_1_1
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">Math::BezierCurve&lt; VALUE, NUM_POINTS &gt; Class Template Reference</div></div>
+  <div class="headertitle"><div class="title">Math::BezierCurve&lt; VALUE, NUM_CONTROL_POINTS &gt; Class Template Reference</div></div>
 </div><!--header-->
 <div class="contents">
 
 <p><code>#include &lt;<a class="el" href="bezier_8h_source.html">bezier.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;class VALUE, int NUM_POINTS = 3&gt;<br />
-class Math::BezierCurve&lt; VALUE, NUM_POINTS &gt;</div><p>A Bezier curve whose point type and number of control points are known at compile time. </p>
-<p>A curve of NUM_POINTS control points of type VALUE.</p>
+<div class="textblock"><div class="compoundTemplParams">template&lt;class VALUE, int NUM_CONTROL_POINTS = 3&gt;<br />
+class Math::BezierCurve&lt; VALUE, NUM_CONTROL_POINTS &gt;</div><p>A Bezier curve whose point type and number of control points are known at compile time. </p>
+<p>A curve of NUM_CONTROL_POINTS control points of type VALUE.</p>
 <p>The curve goes from its first control point to its last, and the points in between pull the curve towards them. The point type says what one point of the curve holds: a plain number is a curve over time that gives a value, a <a class="el" href="struct_math_1_1vec2.html" title="A 2-component float vector class.">vec2</a> is a line drawn on a plane, and a <a class="el" href="struct_math_1_1vec3.html" title="A 3D vector.">vec3</a> or a <a class="el" href="struct_math_1_1vec4.html" title="A 4D vector.">vec4</a> is a path through space. All that is stored is the control points themselves, so a curve is a block of numbers that can be copied, put in a component, or sent to a script.</p>
 <p>The number of points is at least three, because a curve with fewer has nothing to bend with. Three and four points are the shapes most often used, and those two are evaluated with a form written out for them instead of the general one.</p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file</dd></dl>
@@ -126,61 +126,61 @@ class Math::BezierCurve&lt; VALUE, NUM_POINTS &gt;</div><p>A Bezier curve whose 
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a9174e77b899eb73cbc7aed05fe408d94" id="r_a9174e77b899eb73cbc7aed05fe408d94"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9174e77b899eb73cbc7aed05fe408d94">BezierCurve</a> ()</td></tr>
-<tr class="memdesc:a9174e77b899eb73cbc7aed05fe408d94"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor, every control point at zero  <br /></td></tr>
-<tr class="memitem:a3881a618d9e523e24e79f72f885fc75c" id="r_a3881a618d9e523e24e79f72f885fc75c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3881a618d9e523e24e79f72f885fc75c">BezierCurve</a> (const VALUE &amp;p0, const VALUE &amp;p1, const VALUE &amp;p2)</td></tr>
-<tr class="memdesc:a3881a618d9e523e24e79f72f885fc75c"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor, from the control points in order, start first. Only for a curve of three points  <br /></td></tr>
-<tr class="memitem:abe7bdfc108b23fc4672eec689e39f877" id="r_abe7bdfc108b23fc4672eec689e39f877"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abe7bdfc108b23fc4672eec689e39f877">BezierCurve</a> (const VALUE &amp;p0, const VALUE &amp;p1, const VALUE &amp;p2, const VALUE &amp;p3)</td></tr>
-<tr class="memdesc:abe7bdfc108b23fc4672eec689e39f877"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor, from the control points in order, start first. Only for a curve of four points  <br /></td></tr>
-<tr class="memitem:a82644690e42a12aa540a394f926af83c" id="r_a82644690e42a12aa540a394f926af83c"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a82644690e42a12aa540a394f926af83c">GetNumPoints</a> () const</td></tr>
-<tr class="memdesc:a82644690e42a12aa540a394f926af83c"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the number of control points the curve is drawn with  <br /></td></tr>
-<tr class="memitem:a5c73ea14c79671d4a2abfee3806e0095" id="r_a5c73ea14c79671d4a2abfee3806e0095"><td class="memItemLeft">const VALUE &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a5c73ea14c79671d4a2abfee3806e0095">GetPoint</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> index) const</td></tr>
-<tr class="memdesc:a5c73ea14c79671d4a2abfee3806e0095"><td class="mdescLeft">&#160;</td><td class="mdescRight">the control point at index, the first is where the curve starts  <br /></td></tr>
-<tr class="memitem:a5338168ee469f1db5c11e8d3cf9036ea" id="r_a5338168ee469f1db5c11e8d3cf9036ea"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5338168ee469f1db5c11e8d3cf9036ea">SetPoint</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> index, const VALUE &amp;point)</td></tr>
-<tr class="memdesc:a5338168ee469f1db5c11e8d3cf9036ea"><td class="mdescLeft">&#160;</td><td class="mdescRight">change one control point  <br /></td></tr>
-<tr class="memitem:a655475771874f06127515326065de9e7" id="r_a655475771874f06127515326065de9e7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a655475771874f06127515326065de9e7">SetPoints</a> (VALUE *points, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> count)</td></tr>
-<tr class="memdesc:a655475771874f06127515326065de9e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">set all control points at once, from the start of the curve to its end  <br /></td></tr>
-<tr class="memitem:a624f668f021ed13bd9cfaf0004141b86" id="r_a624f668f021ed13bd9cfaf0004141b86"><td class="memItemLeft">const VALUE *&#160;</td><td class="memItemRight"><a class="el" href="#a624f668f021ed13bd9cfaf0004141b86">GetPoints</a> () const</td></tr>
-<tr class="memdesc:a624f668f021ed13bd9cfaf0004141b86"><td class="mdescLeft">&#160;</td><td class="mdescRight">the control points as they are stored, first is where the curve starts  <br /></td></tr>
-<tr class="memitem:ae614010cdbc93bb35a5b43d1a8917bdc" id="r_ae614010cdbc93bb35a5b43d1a8917bdc"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#ae614010cdbc93bb35a5b43d1a8917bdc">Eval</a> (float t) const</td></tr>
-<tr class="memdesc:ae614010cdbc93bb35a5b43d1a8917bdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">the point of the curve at t, which goes from 0 at the first control point to 1 at the last  <br /></td></tr>
-<tr class="memitem:ab7a89c71387e9c1d3ab25ab628124fa5" id="r_ab7a89c71387e9c1d3ab25ab628124fa5"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#ab7a89c71387e9c1d3ab25ab628124fa5">EvalTangent</a> (float t) const</td></tr>
-<tr class="memdesc:ab7a89c71387e9c1d3ab25ab628124fa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">how fast, and in which direction, the curve moves through the point at t  <br /></td></tr>
+<tr class="memitem:a87bb30d5f8f6fc63fe45e78b05ec304b" id="r_a87bb30d5f8f6fc63fe45e78b05ec304b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a87bb30d5f8f6fc63fe45e78b05ec304b">BezierCurve</a> ()</td></tr>
+<tr class="memdesc:a87bb30d5f8f6fc63fe45e78b05ec304b"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor, every control point at zero  <br /></td></tr>
+<tr class="memitem:aa634da8db1ec501d63544623e2a67fe5" id="r_aa634da8db1ec501d63544623e2a67fe5"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa634da8db1ec501d63544623e2a67fe5">BezierCurve</a> (const VALUE &amp;p0, const VALUE &amp;p1, const VALUE &amp;p2)</td></tr>
+<tr class="memdesc:aa634da8db1ec501d63544623e2a67fe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor, from the control points in order, start first. Only for a curve of three points  <br /></td></tr>
+<tr class="memitem:ac5c067054016c16c58131ad92daefea6" id="r_ac5c067054016c16c58131ad92daefea6"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac5c067054016c16c58131ad92daefea6">BezierCurve</a> (const VALUE &amp;p0, const VALUE &amp;p1, const VALUE &amp;p2, const VALUE &amp;p3)</td></tr>
+<tr class="memdesc:ac5c067054016c16c58131ad92daefea6"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructor, from the control points in order, start first. Only for a curve of four points  <br /></td></tr>
+<tr class="memitem:a3b38e0488de3a54be12a75f14a63e1d8" id="r_a3b38e0488de3a54be12a75f14a63e1d8"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3b38e0488de3a54be12a75f14a63e1d8">GetNumPoints</a> () const</td></tr>
+<tr class="memdesc:a3b38e0488de3a54be12a75f14a63e1d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the number of control points the curve is drawn with  <br /></td></tr>
+<tr class="memitem:a431cc7f75087cb059acb8dd894267737" id="r_a431cc7f75087cb059acb8dd894267737"><td class="memItemLeft">const VALUE &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a431cc7f75087cb059acb8dd894267737">GetPoint</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> index) const</td></tr>
+<tr class="memdesc:a431cc7f75087cb059acb8dd894267737"><td class="mdescLeft">&#160;</td><td class="mdescRight">the control point at index, the first is where the curve starts  <br /></td></tr>
+<tr class="memitem:ae2187f63333943fbf1a820a9b19f1b30" id="r_ae2187f63333943fbf1a820a9b19f1b30"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae2187f63333943fbf1a820a9b19f1b30">SetPoint</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> index, const VALUE &amp;point)</td></tr>
+<tr class="memdesc:ae2187f63333943fbf1a820a9b19f1b30"><td class="mdescLeft">&#160;</td><td class="mdescRight">change one control point  <br /></td></tr>
+<tr class="memitem:aaf6b39b48ac0682822b4c329d2ff4da8" id="r_aaf6b39b48ac0682822b4c329d2ff4da8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf6b39b48ac0682822b4c329d2ff4da8">SetPoints</a> (VALUE *points, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> count)</td></tr>
+<tr class="memdesc:aaf6b39b48ac0682822b4c329d2ff4da8"><td class="mdescLeft">&#160;</td><td class="mdescRight">set all control points at once, from the start of the curve to its end  <br /></td></tr>
+<tr class="memitem:af25a6e23c0826a8b85a51b6213f1793b" id="r_af25a6e23c0826a8b85a51b6213f1793b"><td class="memItemLeft">const VALUE *&#160;</td><td class="memItemRight"><a class="el" href="#af25a6e23c0826a8b85a51b6213f1793b">GetPoints</a> () const</td></tr>
+<tr class="memdesc:af25a6e23c0826a8b85a51b6213f1793b"><td class="mdescLeft">&#160;</td><td class="mdescRight">the control points as they are stored, first is where the curve starts  <br /></td></tr>
+<tr class="memitem:a414e0c47847b82e150c6df8583b28533" id="r_a414e0c47847b82e150c6df8583b28533"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#a414e0c47847b82e150c6df8583b28533">Eval</a> (float t) const</td></tr>
+<tr class="memdesc:a414e0c47847b82e150c6df8583b28533"><td class="mdescLeft">&#160;</td><td class="mdescRight">the point of the curve at t, which goes from 0 at the first control point to 1 at the last  <br /></td></tr>
+<tr class="memitem:a0fd76d473e0d56b3dc6a31638b547be6" id="r_a0fd76d473e0d56b3dc6a31638b547be6"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#a0fd76d473e0d56b3dc6a31638b547be6">EvalTangent</a> (float t) const</td></tr>
+<tr class="memdesc:a0fd76d473e0d56b3dc6a31638b547be6"><td class="mdescLeft">&#160;</td><td class="mdescRight">how fast, and in which direction, the curve moves through the point at t  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
-<tr class="memitem:a996007327c87bbf30a6189c41f3d84e1" id="r_a996007327c87bbf30a6189c41f3d84e1"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a996007327c87bbf30a6189c41f3d84e1">NumPoints</a> = NUM_POINTS</td></tr>
-<tr class="memdesc:a996007327c87bbf30a6189c41f3d84e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">the control points the curve is drawn with  <br /></td></tr>
-<tr class="memitem:a737d17dc0adbe72ce3a35880ec0daa53" id="r_a737d17dc0adbe72ce3a35880ec0daa53"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#a737d17dc0adbe72ce3a35880ec0daa53">NumComponents</a> = <a class="el" href="struct_math_1_1_bezier_num_components.html">BezierNumComponents</a>&lt;VALUE&gt;::value</td></tr>
-<tr class="memdesc:a737d17dc0adbe72ce3a35880ec0daa53"><td class="mdescLeft">&#160;</td><td class="mdescRight">how many numbers one control point holds  <br /></td></tr>
+<tr class="memitem:aad1c2338300d242728242491807cf70e" id="r_aad1c2338300d242728242491807cf70e"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#aad1c2338300d242728242491807cf70e">NumPoints</a> = NUM_CONTROL_POINTS</td></tr>
+<tr class="memdesc:aad1c2338300d242728242491807cf70e"><td class="mdescLeft">&#160;</td><td class="mdescRight">the control points the curve is drawn with  <br /></td></tr>
+<tr class="memitem:ad0e5c31c1efa1e5473342ddab8f58adc" id="r_ad0e5c31c1efa1e5473342ddab8f58adc"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#ad0e5c31c1efa1e5473342ddab8f58adc">NumComponents</a> = <a class="el" href="struct_math_1_1_bezier_num_components.html">BezierNumComponents</a>&lt;VALUE&gt;::value</td></tr>
+<tr class="memdesc:ad0e5c31c1efa1e5473342ddab8f58adc"><td class="mdescLeft">&#160;</td><td class="mdescRight">how many numbers one control point holds  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
-<tr class="memitem:a3dabed966d0d2c8aa517094035d6d37c" id="r_a3dabed966d0d2c8aa517094035d6d37c"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#a3dabed966d0d2c8aa517094035d6d37c">EvalQuadratic</a> (float t) const</td></tr>
-<tr class="memdesc:a3dabed966d0d2c8aa517094035d6d37c"><td class="mdescLeft">&#160;</td><td class="mdescRight">the curve folded up for one evaluation: each point is read once  <br /></td></tr>
-<tr class="memitem:a6118514593e237360827b7389e92af35" id="r_a6118514593e237360827b7389e92af35"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#a6118514593e237360827b7389e92af35">EvalCubic</a> (float t) const</td></tr>
-<tr class="memdesc:a6118514593e237360827b7389e92af35"><td class="mdescLeft">&#160;</td><td class="mdescRight">the same for a cubic, written out so no temporary points are made  <br /></td></tr>
-<tr class="memitem:a8d0b0f1719c696b8be880bd1cb6b5706" id="r_a8d0b0f1719c696b8be880bd1cb6b5706"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#a8d0b0f1719c696b8be880bd1cb6b5706">EvalGeneral</a> (float t) const</td></tr>
-<tr class="memdesc:a8d0b0f1719c696b8be880bd1cb6b5706"><td class="mdescLeft">&#160;</td><td class="mdescRight">the general form, which works for any number of points  <br /></td></tr>
+<tr class="memitem:a083bc6cca1b6e82566af0b77e2c7430a" id="r_a083bc6cca1b6e82566af0b77e2c7430a"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#a083bc6cca1b6e82566af0b77e2c7430a">EvalQuadratic</a> (float t) const</td></tr>
+<tr class="memdesc:a083bc6cca1b6e82566af0b77e2c7430a"><td class="mdescLeft">&#160;</td><td class="mdescRight">the curve folded up for one evaluation: each point is read once  <br /></td></tr>
+<tr class="memitem:a401452b642b35d417a213c8cc4aae1b3" id="r_a401452b642b35d417a213c8cc4aae1b3"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#a401452b642b35d417a213c8cc4aae1b3">EvalCubic</a> (float t) const</td></tr>
+<tr class="memdesc:a401452b642b35d417a213c8cc4aae1b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">the same for a cubic, written out so no temporary points are made  <br /></td></tr>
+<tr class="memitem:a916bfc255fd32774aef3e7041230a545" id="r_a916bfc255fd32774aef3e7041230a545"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#a916bfc255fd32774aef3e7041230a545">EvalGeneral</a> (float t) const</td></tr>
+<tr class="memdesc:a916bfc255fd32774aef3e7041230a545"><td class="mdescLeft">&#160;</td><td class="mdescRight">the general form, which works for any number of points  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:ac8ac43b3df3205281059c4a36229f237" id="r_ac8ac43b3df3205281059c4a36229f237"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#ac8ac43b3df3205281059c4a36229f237">points</a> [NUM_POINTS]</td></tr>
+<tr class="memitem:aed7a0968c8ce0da152db516fbd99ee82" id="r_aed7a0968c8ce0da152db516fbd99ee82"><td class="memItemLeft">VALUE&#160;</td><td class="memItemRight"><a class="el" href="#aed7a0968c8ce0da152db516fbd99ee82">points</a> [NUM_CONTROL_POINTS]</td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a9174e77b899eb73cbc7aed05fe408d94" name="a9174e77b899eb73cbc7aed05fe408d94"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9174e77b899eb73cbc7aed05fe408d94">&#9670;&#160;</a></span>BezierCurve() <span class="overload">[1/3]</span></h2>
+<a id="a87bb30d5f8f6fc63fe45e78b05ec304b" name="a87bb30d5f8f6fc63fe45e78b05ec304b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87bb30d5f8f6fc63fe45e78b05ec304b">&#9670;&#160;</a></span>BezierCurve() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS = 3&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::BezierCurve </td>
+          <td class="memname"><a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::BezierCurve </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -197,19 +197,19 @@ template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
 
 </div>
 </div>
-<a id="a3881a618d9e523e24e79f72f885fc75c" name="a3881a618d9e523e24e79f72f885fc75c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3881a618d9e523e24e79f72f885fc75c">&#9670;&#160;</a></span>BezierCurve() <span class="overload">[2/3]</span></h2>
+<a id="aa634da8db1ec501d63544623e2a67fe5" name="aa634da8db1ec501d63544623e2a67fe5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa634da8db1ec501d63544623e2a67fe5">&#9670;&#160;</a></span>BezierCurve() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS = 3&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::BezierCurve </td>
+          <td class="memname"><a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::BezierCurve </td>
           <td>(</td>
           <td class="paramtype">const VALUE &amp;</td>          <td class="paramname"><span class="paramname"><em>p0</em></span>, </td>
         </tr>
@@ -235,19 +235,19 @@ template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
 
 </div>
 </div>
-<a id="abe7bdfc108b23fc4672eec689e39f877" name="abe7bdfc108b23fc4672eec689e39f877"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abe7bdfc108b23fc4672eec689e39f877">&#9670;&#160;</a></span>BezierCurve() <span class="overload">[3/3]</span></h2>
+<a id="ac5c067054016c16c58131ad92daefea6" name="ac5c067054016c16c58131ad92daefea6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5c067054016c16c58131ad92daefea6">&#9670;&#160;</a></span>BezierCurve() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS = 3&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::BezierCurve </td>
+          <td class="memname"><a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::BezierCurve </td>
           <td>(</td>
           <td class="paramtype">const VALUE &amp;</td>          <td class="paramname"><span class="paramname"><em>p0</em></span>, </td>
         </tr>
@@ -279,19 +279,19 @@ template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="ae614010cdbc93bb35a5b43d1a8917bdc" name="ae614010cdbc93bb35a5b43d1a8917bdc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae614010cdbc93bb35a5b43d1a8917bdc">&#9670;&#160;</a></span>Eval()</h2>
+<a id="a414e0c47847b82e150c6df8583b28533" name="a414e0c47847b82e150c6df8583b28533"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a414e0c47847b82e150c6df8583b28533">&#9670;&#160;</a></span>Eval()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::Eval </td>
+          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::Eval </td>
           <td>(</td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
           <td> const</td>
@@ -310,19 +310,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 
 </div>
 </div>
-<a id="a6118514593e237360827b7389e92af35" name="a6118514593e237360827b7389e92af35"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6118514593e237360827b7389e92af35">&#9670;&#160;</a></span>EvalCubic()</h2>
+<a id="a401452b642b35d417a213c8cc4aae1b3" name="a401452b642b35d417a213c8cc4aae1b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a401452b642b35d417a213c8cc4aae1b3">&#9670;&#160;</a></span>EvalCubic()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::EvalCubic </td>
+          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::EvalCubic </td>
           <td>(</td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
           <td> const</td>
@@ -340,19 +340,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 
 </div>
 </div>
-<a id="a8d0b0f1719c696b8be880bd1cb6b5706" name="a8d0b0f1719c696b8be880bd1cb6b5706"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8d0b0f1719c696b8be880bd1cb6b5706">&#9670;&#160;</a></span>EvalGeneral()</h2>
+<a id="a916bfc255fd32774aef3e7041230a545" name="a916bfc255fd32774aef3e7041230a545"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a916bfc255fd32774aef3e7041230a545">&#9670;&#160;</a></span>EvalGeneral()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::EvalGeneral </td>
+          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::EvalGeneral </td>
           <td>(</td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
           <td> const</td>
@@ -370,19 +370,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 
 </div>
 </div>
-<a id="a3dabed966d0d2c8aa517094035d6d37c" name="a3dabed966d0d2c8aa517094035d6d37c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3dabed966d0d2c8aa517094035d6d37c">&#9670;&#160;</a></span>EvalQuadratic()</h2>
+<a id="a083bc6cca1b6e82566af0b77e2c7430a" name="a083bc6cca1b6e82566af0b77e2c7430a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a083bc6cca1b6e82566af0b77e2c7430a">&#9670;&#160;</a></span>EvalQuadratic()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::EvalQuadratic </td>
+          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::EvalQuadratic </td>
           <td>(</td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
           <td> const</td>
@@ -400,19 +400,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 
 </div>
 </div>
-<a id="ab7a89c71387e9c1d3ab25ab628124fa5" name="ab7a89c71387e9c1d3ab25ab628124fa5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab7a89c71387e9c1d3ab25ab628124fa5">&#9670;&#160;</a></span>EvalTangent()</h2>
+<a id="a0fd76d473e0d56b3dc6a31638b547be6" name="a0fd76d473e0d56b3dc6a31638b547be6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fd76d473e0d56b3dc6a31638b547be6">&#9670;&#160;</a></span>EvalTangent()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::EvalTangent </td>
+          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::EvalTangent </td>
           <td>(</td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
           <td> const</td>
@@ -431,19 +431,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 
 </div>
 </div>
-<a id="a82644690e42a12aa540a394f926af83c" name="a82644690e42a12aa540a394f926af83c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a82644690e42a12aa540a394f926af83c">&#9670;&#160;</a></span>GetNumPoints()</h2>
+<a id="a3b38e0488de3a54be12a75f14a63e1d8" name="a3b38e0488de3a54be12a75f14a63e1d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b38e0488de3a54be12a75f14a63e1d8">&#9670;&#160;</a></span>GetNumPoints()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::GetNumPoints </td>
+          <td class="memname"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::GetNumPoints </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -460,19 +460,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 
 </div>
 </div>
-<a id="a5c73ea14c79671d4a2abfee3806e0095" name="a5c73ea14c79671d4a2abfee3806e0095"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5c73ea14c79671d4a2abfee3806e0095">&#9670;&#160;</a></span>GetPoint()</h2>
+<a id="a431cc7f75087cb059acb8dd894267737" name="a431cc7f75087cb059acb8dd894267737"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a431cc7f75087cb059acb8dd894267737">&#9670;&#160;</a></span>GetPoint()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const VALUE &amp; <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::GetPoint </td>
+          <td class="memname">const VALUE &amp; <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::GetPoint </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
           <td> const</td>
@@ -489,19 +489,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 
 </div>
 </div>
-<a id="a624f668f021ed13bd9cfaf0004141b86" name="a624f668f021ed13bd9cfaf0004141b86"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a624f668f021ed13bd9cfaf0004141b86">&#9670;&#160;</a></span>GetPoints()</h2>
+<a id="af25a6e23c0826a8b85a51b6213f1793b" name="af25a6e23c0826a8b85a51b6213f1793b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af25a6e23c0826a8b85a51b6213f1793b">&#9670;&#160;</a></span>GetPoints()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const VALUE * <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::GetPoints </td>
+          <td class="memname">const VALUE * <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::GetPoints </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>
@@ -518,19 +518,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 
 </div>
 </div>
-<a id="a5338168ee469f1db5c11e8d3cf9036ea" name="a5338168ee469f1db5c11e8d3cf9036ea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5338168ee469f1db5c11e8d3cf9036ea">&#9670;&#160;</a></span>SetPoint()</h2>
+<a id="ae2187f63333943fbf1a820a9b19f1b30" name="ae2187f63333943fbf1a820a9b19f1b30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2187f63333943fbf1a820a9b19f1b30">&#9670;&#160;</a></span>SetPoint()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::SetPoint </td>
+          <td class="memname">void <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::SetPoint </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>index</em></span>, </td>
         </tr>
@@ -551,19 +551,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 
 </div>
 </div>
-<a id="a655475771874f06127515326065de9e7" name="a655475771874f06127515326065de9e7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a655475771874f06127515326065de9e7">&#9670;&#160;</a></span>SetPoints()</h2>
+<a id="aaf6b39b48ac0682822b4c329d2ff4da8" name="aaf6b39b48ac0682822b4c329d2ff4da8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf6b39b48ac0682822b4c329d2ff4da8">&#9670;&#160;</a></span>SetPoints()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::SetPoints </td>
+          <td class="memname">void <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::SetPoints </td>
           <td>(</td>
           <td class="paramtype">VALUE *</td>          <td class="paramname"><span class="paramname"><em>points</em></span>, </td>
         </tr>
@@ -586,19 +586,19 @@ template&lt;class VALUE, int NUM_POINTS&gt; </div>
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a737d17dc0adbe72ce3a35880ec0daa53" name="a737d17dc0adbe72ce3a35880ec0daa53"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a737d17dc0adbe72ce3a35880ec0daa53">&#9670;&#160;</a></span>NumComponents</h2>
+<a id="ad0e5c31c1efa1e5473342ddab8f58adc" name="ad0e5c31c1efa1e5473342ddab8f58adc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0e5c31c1efa1e5473342ddab8f58adc">&#9670;&#160;</a></span>NumComponents</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS = 3&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::NumComponents = <a class="el" href="struct_math_1_1_bezier_num_components.html">BezierNumComponents</a>&lt;VALUE&gt;::value</td>
+          <td class="memname">int <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::NumComponents = <a class="el" href="struct_math_1_1_bezier_num_components.html">BezierNumComponents</a>&lt;VALUE&gt;::value</td>
         </tr>
       </table>
   </td>
@@ -612,19 +612,19 @@ template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
 
 </div>
 </div>
-<a id="a996007327c87bbf30a6189c41f3d84e1" name="a996007327c87bbf30a6189c41f3d84e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a996007327c87bbf30a6189c41f3d84e1">&#9670;&#160;</a></span>NumPoints</h2>
+<a id="aad1c2338300d242728242491807cf70e" name="aad1c2338300d242728242491807cf70e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad1c2338300d242728242491807cf70e">&#9670;&#160;</a></span>NumPoints</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS = 3&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::NumPoints = NUM_POINTS</td>
+          <td class="memname">int <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::NumPoints = NUM_CONTROL_POINTS</td>
         </tr>
       </table>
   </td>
@@ -638,19 +638,19 @@ template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
 
 </div>
 </div>
-<a id="ac8ac43b3df3205281059c4a36229f237" name="ac8ac43b3df3205281059c4a36229f237"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac8ac43b3df3205281059c4a36229f237">&#9670;&#160;</a></span>points</h2>
+<a id="aed7a0968c8ce0da152db516fbd99ee82" name="aed7a0968c8ce0da152db516fbd99ee82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed7a0968c8ce0da152db516fbd99ee82">&#9670;&#160;</a></span>points</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;class VALUE, int NUM_POINTS = 3&gt; </div>
+template&lt;class VALUE, int NUM_CONTROL_POINTS = 3&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_POINTS &gt;::points[NUM_POINTS]</td>
+          <td class="memname">VALUE <a class="el" href="class_math_1_1_bezier_curve.html">Math::BezierCurve</a>&lt; VALUE, NUM_CONTROL_POINTS &gt;::points[NUM_CONTROL_POINTS]</td>
         </tr>
       </table>
   </td>
