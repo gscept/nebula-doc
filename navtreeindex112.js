@@ -1,5 +1,9 @@
 var NAVTREEINDEX112 =
 {
+"framescriptloader_8h_source.html":[10,0,0,7,9,27],
+"framescripts_8cc.html":[10,0,0,7,10,0],
+"framescripts_8h.html":[10,0,0,7,10,1],
+"framescripts_8h_source.html":[10,0,0,7,10,1],
 "frameserver_8cc.html":[10,0,0,7,9,28],
 "frameserver_8h.html":[10,0,0,7,9,29],
 "frameserver_8h_source.html":[10,0,0,7,9,29],
@@ -245,9 +249,5 @@ var NAVTREEINDEX112 =
 "glfwdisplaydevice_8h.html":[10,0,0,7,5,2,1],
 "glfwdisplaydevice_8h_source.html":[10,0,0,7,5,2,1],
 "glfwgamepad_8cc.html":[10,0,0,4,0,1,0],
-"glfwgamepad_8h.html":[10,0,0,4,0,1,1],
-"glfwgamepad_8h_source.html":[10,0,0,4,0,1,1],
-"glfwinputserver_8cc.html":[10,0,0,4,0,1,2],
-"glfwinputserver_8h.html":[10,0,0,4,0,1,3],
-"glfwinputserver_8h_source.html":[10,0,0,4,0,1,3]
+"glfwgamepad_8h.html":[10,0,0,4,0,1,1]
 };

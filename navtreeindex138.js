@@ -1,5 +1,15 @@
 var NAVTREEINDEX138 =
 {
+"struct_base_game_feature_1_1_document_entity.html#ab48c67a4970db6312bfebc9178a0e28b":[9,0,6,3,0],
+"struct_base_game_feature_1_1_document_entity.html#ab98e0975b6caecd01c18fe16c14fe969":[8,0,6,3,1],
+"struct_base_game_feature_1_1_document_entity.html#ab98e0975b6caecd01c18fe16c14fe969":[9,0,6,3,1],
+"struct_base_game_feature_1_1_document_entity.html#ac8639f520444572e0080bb759dab5663":[8,0,6,3,4],
+"struct_base_game_feature_1_1_document_entity.html#ac8639f520444572e0080bb759dab5663":[9,0,6,3,4],
+"struct_base_game_feature_1_1_document_entity_ref.html":[8,0,6,4],
+"struct_base_game_feature_1_1_document_entity_ref.html":[9,0,6,4],
+"struct_base_game_feature_1_1_document_entity_ref.html#a0b29f0d746f52666717b32a11732da76":[8,0,6,4,1],
+"struct_base_game_feature_1_1_document_entity_ref.html#a0b29f0d746f52666717b32a11732da76":[9,0,6,4,1],
+"struct_base_game_feature_1_1_document_entity_ref.html#a97cf7ef75c655d6f4fd51660870f3882":[8,0,6,4,3],
 "struct_base_game_feature_1_1_document_entity_ref.html#a97cf7ef75c655d6f4fd51660870f3882":[9,0,6,4,3],
 "struct_base_game_feature_1_1_document_entity_ref.html#aa198944238c5b964b76d6ce72c7c6262":[8,0,6,4,2],
 "struct_base_game_feature_1_1_document_entity_ref.html#aa198944238c5b964b76d6ce72c7c6262":[9,0,6,4,2],
@@ -239,15 +249,5 @@ var NAVTREEINDEX138 =
 "struct_core_1_1_c_var_create_info.html#a5c898714e6636996842af891b5c81a7e":[9,0,10,2,1],
 "struct_core_1_1_c_var_create_info.html#a9bb07ee507516a9dbed926f5fb65d282":[8,0,11,2,2],
 "struct_core_1_1_c_var_create_info.html#a9bb07ee507516a9dbed926f5fb65d282":[9,0,10,2,2],
-"struct_core_1_1_c_var_value.html":[8,0,11,3],
-"struct_core_1_1_c_var_value.html":[9,0,10,3],
-"struct_core_1_1_c_var_value.html#ab1556729ade186208efbc18258eff0bc":[8,0,11,3,1],
-"struct_core_1_1_c_var_value.html#ab1556729ade186208efbc18258eff0bc":[9,0,10,3,1],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html":[8,0,12,8,0],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html":[9,0,11,8,0],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a05e3db9bdb6ffbf16cac26726dc8a56a":[8,0,12,8,0,2],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a05e3db9bdb6ffbf16cac26726dc8a56a":[9,0,11,8,0,2],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a1a029ed6a2464d08926dda97180bc3ca":[8,0,12,8,0,3],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a1a029ed6a2464d08926dda97180bc3ca":[9,0,11,8,0,3],
-"struct_core_animation_1_1_anim_key_buffer_1_1_interval.html#a7dc2ec84d66ca6fff8f182c82d6bd309":[8,0,12,8,0,1]
+"struct_core_1_1_c_var_value.html":[8,0,11,3]
 };

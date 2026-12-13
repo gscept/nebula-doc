@@ -161,6 +161,7 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memitem:a63b077a2b9e25b5494330620d436c313" id="r_a63b077a2b9e25b5494330620d436c313"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a63b077a2b9e25b5494330620d436c313">PolyFlags</a> : unsigned short { <a class="el" href="#a63b077a2b9e25b5494330620d436c313aff9c9e667d9b204add635ed8beafa01f">PolyFlag_Walk</a> = 1 &lt;&lt; 0
 , <a class="el" href="#a63b077a2b9e25b5494330620d436c313a48d7d9e85cb27be9ff31211cc395fcb1">PolyFlag_Disabled</a> = 1 &lt;&lt; 3
+, <a class="el" href="#a63b077a2b9e25b5494330620d436c313a7dbef6b49f6bf4a21b87459b597b3389">PolyFlag_ClosedToGroup1</a> = 1 &lt;&lt; 4
  }</td></tr>
 <tr class="memdesc:a63b077a2b9e25b5494330620d436c313"><td class="mdescLeft">&#160;</td><td class="mdescRight">polygon flags written into the Detour data  <a href="#a63b077a2b9e25b5494330620d436c313">More...</a><br /></td></tr>
 </table><table class="memberdecls">
@@ -239,6 +240,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a623683f9c3037c0e1780de29b3f8bd98"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a Detour navmesh from built data, the tile data is copied. Free with dtFreeNavMesh. Null for tile cache data  <br /></td></tr>
 <tr class="memitem:a886f6f0f9c330ea4867a97db878eca7c" id="r_a886f6f0f9c330ea4867a97db878eca7c"><td class="memItemLeft"><a class="el" href="class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html">TileCacheNavMesh</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a886f6f0f9c330ea4867a97db878eca7c">CreateTileCacheNavMesh</a> (const <a class="el" href="struct_navigation_1_1_build_1_1_build_output.html">BuildOutput</a> &amp;output)</td></tr>
 <tr class="memdesc:a886f6f0f9c330ea4867a97db878eca7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">create a tile cache navmesh from built tile cache data, the layers are copied. Null for static data  <br /></td></tr>
+<tr class="memitem:a1c7998359fdbd907a43028709f5619c2" id="r_a1c7998359fdbd907a43028709f5619c2"><td class="memItemLeft">unsigned short&#160;</td><td class="memItemRight"><a class="el" href="#a1c7998359fdbd907a43028709f5619c2">ClosedToGroupFlag</a> (int group)</td></tr>
+<tr class="memdesc:a1c7998359fdbd907a43028709f5619c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">the flag of polygons closed to an agent group, 0 for group 0  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -259,6 +262,10 @@ Variables</h2></td></tr>
 <tr class="memdesc:a3c88f7418449c4e25d35ed9bcc163447"><td class="mdescLeft">&#160;</td><td class="mdescRight">physics stores height field samples as signed 16 bit, see <a class="el" href="namespace_physics.html#ac53563e313c26d28f56bf8f4df6cfce4" title="The samples are unsigned, 0 is the bottom of the field and 65535 is heightRange above it,...">Physics::CookHeightField</a>  <br /></td></tr>
 <tr class="memitem:ae17d158a6f3b4ed514d7903b2380c83d" id="r_ae17d158a6f3b4ed514d7903b2380c83d"><td class="memItemLeft">static constexpr unsigned char&#160;</td><td class="memItemRight"><a class="el" href="#ae17d158a6f3b4ed514d7903b2380c83d">DefaultWalkableArea</a> = 63</td></tr>
 <tr class="memdesc:ae17d158a6f3b4ed514d7903b2380c83d"><td class="mdescLeft">&#160;</td><td class="mdescRight">the area of walkable surface which no area volume covers, Recast's RC_WALKABLE_AREA  <br /></td></tr>
+<tr class="memitem:ae73d8e2e95e9d02b1487db62e7acea60" id="r_ae73d8e2e95e9d02b1487db62e7acea60"><td class="memItemLeft">static constexpr int&#160;</td><td class="memItemRight"><a class="el" href="#ae73d8e2e95e9d02b1487db62e7acea60">MaxAgentGroups</a> = 8</td></tr>
+<tr class="memdesc:ae73d8e2e95e9d02b1487db62e7acea60"><td class="mdescLeft">&#160;</td><td class="mdescRight">agent groups which doors can be closed to, 1 to MaxAgentGroups; group 0 is in none  <br /></td></tr>
+<tr class="memitem:ac6bc56f846c167987b6971123764aa1c" id="r_ac6bc56f846c167987b6971123764aa1c"><td class="memItemLeft">static constexpr unsigned short&#160;</td><td class="memItemRight"><a class="el" href="#ac6bc56f846c167987b6971123764aa1c">PolyFlag_DoorMask</a> = <a class="el" href="#a63b077a2b9e25b5494330620d436c313a48d7d9e85cb27be9ff31211cc395fcb1">PolyFlag_Disabled</a> | (((1 &lt;&lt; <a class="el" href="#ae73d8e2e95e9d02b1487db62e7acea60">MaxAgentGroups</a>) - 1) &lt;&lt; 4)</td></tr>
+<tr class="memdesc:ac6bc56f846c167987b6971123764aa1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">every flag a door sets  <br /></td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="ad3c568a4613311ed2bf766b169a2a59b" name="ad3c568a4613311ed2bf766b169a2a59b"></a>
@@ -304,6 +311,8 @@ Variables</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a63b077a2b9e25b5494330620d436c313aff9c9e667d9b204add635ed8beafa01f" name="a63b077a2b9e25b5494330620d436c313aff9c9e667d9b204add635ed8beafa01f"></a>PolyFlag_Walk&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a63b077a2b9e25b5494330620d436c313a48d7d9e85cb27be9ff31211cc395fcb1" name="a63b077a2b9e25b5494330620d436c313a48d7d9e85cb27be9ff31211cc395fcb1"></a>PolyFlag_Disabled&#160;</td><td class="fielddoc"><p>NavAreaFlags::Disabled, set at runtime on the polygons of a closed door; the default query filter excludes it. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a63b077a2b9e25b5494330620d436c313a7dbef6b49f6bf4a21b87459b597b3389" name="a63b077a2b9e25b5494330620d436c313a7dbef6b49f6bf4a21b87459b597b3389"></a>PolyFlag_ClosedToGroup1&#160;</td><td class="fielddoc"><p>closed to agent group 1, the groups up to MaxAgentGroups follow; set at runtime by doors closed to some groups only </p>
 </td></tr>
 </table>
 
@@ -625,6 +634,33 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Builds the compressed tile cache layers of a tile, one per walkable surface above another. </p>
+
+</div>
+</div>
+<a id="a1c7998359fdbd907a43028709f5619c2" name="a1c7998359fdbd907a43028709f5619c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c7998359fdbd907a43028709f5619c2">&#9670;&#160;</a></span>ClosedToGroupFlag()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned short Navigation::Build::ClosedToGroupFlag </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>group</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the flag of polygons closed to an agent group, 0 for group 0 </p>
 
 </div>
 </div>
@@ -1860,6 +1896,30 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="ae73d8e2e95e9d02b1487db62e7acea60" name="ae73d8e2e95e9d02b1487db62e7acea60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae73d8e2e95e9d02b1487db62e7acea60">&#9670;&#160;</a></span>MaxAgentGroups</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Navigation::Build::MaxAgentGroups = 8</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>agent groups which doors can be closed to, 1 to MaxAgentGroups; group 0 is in none </p>
+
+</div>
+</div>
 <a id="aec84f162db1b5153add4a3c4acc3f0e0" name="aec84f162db1b5153add4a3c4acc3f0e0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aec84f162db1b5153add4a3c4acc3f0e0">&#9670;&#160;</a></span>MaxAreas</h2>
 
@@ -2015,6 +2075,30 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac6bc56f846c167987b6971123764aa1c" name="ac6bc56f846c167987b6971123764aa1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6bc56f846c167987b6971123764aa1c">&#9670;&#160;</a></span>PolyFlag_DoorMask</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned short Navigation::Build::PolyFlag_DoorMask = <a class="el" href="#a63b077a2b9e25b5494330620d436c313a48d7d9e85cb27be9ff31211cc395fcb1">PolyFlag_Disabled</a> | (((1 &lt;&lt; <a class="el" href="#ae73d8e2e95e9d02b1487db62e7acea60">MaxAgentGroups</a>) - 1) &lt;&lt; 4)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>every flag a door sets </p>
 
 </div>
 </div>

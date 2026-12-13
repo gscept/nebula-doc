@@ -1,5 +1,9 @@
 var NAVTREEINDEX77 =
 {
+"class_posix_1_1_posix_f_s_wrapper.html#acf8fa1a22b55cc36ca0b4022bbfa4d19":[9,0,59,7,26],
+"class_posix_1_1_posix_f_s_wrapper.html#ad11e07dff0ace33c6145d86af2f19f0c":[8,0,66,7,15],
+"class_posix_1_1_posix_f_s_wrapper.html#ad11e07dff0ace33c6145d86af2f19f0c":[9,0,59,7,15],
+"class_posix_1_1_posix_f_s_wrapper.html#adbbc9173b6739e438feaa4d6cfd198dc":[8,0,66,7,12],
 "class_posix_1_1_posix_f_s_wrapper.html#adbbc9173b6739e438feaa4d6cfd198dc":[9,0,59,7,12],
 "class_posix_1_1_posix_f_s_wrapper.html#ae442d49c4df7b5d9b302f2843cb0ea4a":[8,0,66,7,11],
 "class_posix_1_1_posix_f_s_wrapper.html#ae442d49c4df7b5d9b302f2843cb0ea4a":[9,0,59,7,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX77 =
 "class_posix_1_1_posix_socket.html#a27db66b5295fdc364c544314e85894f9":[9,0,59,16,58],
 "class_posix_1_1_posix_socket.html#a36716dc1834f71e77529348523f1d694":[8,0,66,16,19],
 "class_posix_1_1_posix_socket.html#a36716dc1834f71e77529348523f1d694":[9,0,59,16,19],
-"class_posix_1_1_posix_socket.html#a393b691643c1e696eeb9bf5f860cdc06":[8,0,66,16,29],
-"class_posix_1_1_posix_socket.html#a393b691643c1e696eeb9bf5f860cdc06":[9,0,59,16,29],
-"class_posix_1_1_posix_socket.html#a3a1c24366d411b9a4a17c50678dcbd29":[8,0,66,16,1],
-"class_posix_1_1_posix_socket.html#a3a1c24366d411b9a4a17c50678dcbd29":[9,0,59,16,1],
-"class_posix_1_1_posix_socket.html#a3a1c24366d411b9a4a17c50678dcbd29a1c732e2e36b6e03f4f730de32a794b89":[8,0,66,16,1,1]
+"class_posix_1_1_posix_socket.html#a393b691643c1e696eeb9bf5f860cdc06":[8,0,66,16,29]
 };

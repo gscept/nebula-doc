@@ -1,5 +1,17 @@
 var NAVTREEINDEX163 =
 {
+"struct_nebula_1_1_bounding_sphere.html#a4ec9325628b29af8a7bac739637846b7":[9,0,51,4,14],
+"struct_nebula_1_1_bounding_sphere.html#a51cf9856a2b96588a4f765ae9f3ee0cc":[8,0,56,4,7],
+"struct_nebula_1_1_bounding_sphere.html#a51cf9856a2b96588a4f765ae9f3ee0cc":[9,0,51,4,7],
+"struct_nebula_1_1_bounding_sphere.html#a582f15642ce3a953ce8d4d02a8bf2db8":[8,0,56,4,0],
+"struct_nebula_1_1_bounding_sphere.html#a582f15642ce3a953ce8d4d02a8bf2db8":[9,0,51,4,0],
+"struct_nebula_1_1_bounding_sphere.html#a59df79e67cb65911f51d389cd3996cb0":[8,0,56,4,8],
+"struct_nebula_1_1_bounding_sphere.html#a59df79e67cb65911f51d389cd3996cb0":[9,0,51,4,8],
+"struct_nebula_1_1_bounding_sphere.html#a5fe6be845dfe665481e0ae5b2b7493f4":[8,0,56,4,10],
+"struct_nebula_1_1_bounding_sphere.html#a5fe6be845dfe665481e0ae5b2b7493f4":[9,0,51,4,10],
+"struct_nebula_1_1_bounding_sphere.html#a662146f22b35c210dacbafe97ed82188":[8,0,56,4,28],
+"struct_nebula_1_1_bounding_sphere.html#a662146f22b35c210dacbafe97ed82188":[9,0,51,4,28],
+"struct_nebula_1_1_bounding_sphere.html#a6accdb14597ef7b9f17e0a3fd7eaa80b":[8,0,56,4,17],
 "struct_nebula_1_1_bounding_sphere.html#a6accdb14597ef7b9f17e0a3fd7eaa80b":[9,0,51,4,17],
 "struct_nebula_1_1_bounding_sphere.html#a6afff1183fb79536cca796cd955b9c9e":[8,0,56,4,30],
 "struct_nebula_1_1_bounding_sphere.html#a6afff1183fb79536cca796cd955b9c9e":[9,0,51,4,30],
@@ -237,17 +249,5 @@ var NAVTREEINDEX163 =
 "struct_nebula_1_1_color.html#a97ca9a1bd4f7a91e4ac5c212de269bbd":[9,0,51,5,28],
 "struct_nebula_1_1_color.html#a9b2758a5fa4ef5e9ecfeb9a71990d2e6":[8,0,56,5,39],
 "struct_nebula_1_1_color.html#a9b2758a5fa4ef5e9ecfeb9a71990d2e6":[9,0,51,5,39],
-"struct_nebula_1_1_color.html#a9c95a0ca8ec651a49ae4e5c3cbe54230":[8,0,56,5,124],
-"struct_nebula_1_1_color.html#a9c95a0ca8ec651a49ae4e5c3cbe54230":[9,0,51,5,124],
-"struct_nebula_1_1_color.html#a9fc84a70ebb76eec68ef1deae3cf40a0":[8,0,56,5,18],
-"struct_nebula_1_1_color.html#a9fc84a70ebb76eec68ef1deae3cf40a0":[9,0,51,5,18],
-"struct_nebula_1_1_color.html#aa430d400619ade2a6b7ba0d45131ec74":[8,0,56,5,88],
-"struct_nebula_1_1_color.html#aa430d400619ade2a6b7ba0d45131ec74":[9,0,51,5,88],
-"struct_nebula_1_1_color.html#aa48d63a46db6d8aa29e763c8e18af2f9":[8,0,56,5,21],
-"struct_nebula_1_1_color.html#aa48d63a46db6d8aa29e763c8e18af2f9":[9,0,51,5,21],
-"struct_nebula_1_1_color.html#aa721583bcc958d7853e75f0033d0ebdf":[8,0,56,5,147],
-"struct_nebula_1_1_color.html#aa721583bcc958d7853e75f0033d0ebdf":[9,0,51,5,147],
-"struct_nebula_1_1_color.html#aa7293c17809be70eeaa82339cbe4491c":[8,0,56,5,82],
-"struct_nebula_1_1_color.html#aa7293c17809be70eeaa82339cbe4491c":[9,0,51,5,82],
-"struct_nebula_1_1_color.html#aa75c793092bb90737670ebf722169981":[8,0,56,5,128]
+"struct_nebula_1_1_color.html#a9c95a0ca8ec651a49ae4e5c3cbe54230":[8,0,56,5,124]
 };

@@ -230,6 +230,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a3595b2962787707290bf4fa0b748b990"><td class="mdescLeft">&#160;</td><td class="mdescRight">the velocity the crowd moves the agent with, zero if it isn't moving  <br /></td></tr>
 <tr class="memitem:a39a2e338a90c93841956eb8f67f52aa5" id="r_a39a2e338a90c93841956eb8f67f52aa5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a39a2e338a90c93841956eb8f67f52aa5">SetAgentMaxSpeed</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, float maxSpeed)</td></tr>
 <tr class="memdesc:a39a2e338a90c93841956eb8f67f52aa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The crowd only reads the NavAgent when the agent joins it, so the speed is put in both.  <br /></td></tr>
+<tr class="memitem:a6c17619a89e3b621f8307ff6d8caa962" id="r_a6c17619a89e3b621f8307ff6d8caa962"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6c17619a89e3b621f8307ff6d8caa962">SetAgentGroup</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, int group)</td></tr>
+<tr class="memdesc:a6c17619a89e3b621f8307ff6d8caa962"><td class="mdescLeft">&#160;</td><td class="mdescRight">Like the speed, the group is put in the NavAgent and in the crowd.  <br /></td></tr>
 <tr class="memitem:a4d54dfe5f7f8c70293ea1711dff22826" id="r_a4d54dfe5f7f8c70293ea1711dff22826"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_math_1_1point.html">Math::point</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4d54dfe5f7f8c70293ea1711dff22826">GetAgentCorners</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
 <tr class="memdesc:a4d54dfe5f7f8c70293ea1711dff22826"><td class="mdescLeft">&#160;</td><td class="mdescRight">the corners of the path ahead of the agent, the next few the crowd steers by  <br /></td></tr>
 <tr class="memitem:a24d3d74badb240993844f0b3e365877f" id="r_a24d3d74badb240993844f0b3e365877f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a24d3d74badb240993844f0b3e365877f">DrawAgents</a> ()</td></tr>
@@ -261,8 +263,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:abdd259a97be01b64879309bebe4badc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">draw the loaded navmeshes and the agents walking them, for this frame  <br /></td></tr>
 <tr class="memitem:acf8db598e8ae9eb2eefb70e3413a6393" id="r_acf8db598e8ae9eb2eefb70e3413a6393"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acf8db598e8ae9eb2eefb70e3413a6393">RenderUI</a> (<a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> camera)</td></tr>
 <tr class="memdesc:acf8db598e8ae9eb2eefb70e3413a6393"><td class="mdescLeft">&#160;</td><td class="mdescRight">render editor ui  <br /></td></tr>
-<tr class="memitem:ade72d3c1f68790d7f507f6b20a06d580" id="r_ade72d3c1f68790d7f507f6b20a06d580"><td class="memItemLeft"><a class="el" href="struct_navigation_feature_1_1_query_filter.html">QueryFilter</a>&#160;</td><td class="memItemRight"><a class="el" href="#ade72d3c1f68790d7f507f6b20a06d580">DefaultQueryFilter</a> ()</td></tr>
-<tr class="memdesc:ade72d3c1f68790d7f507f6b20a06d580"><td class="mdescLeft">&#160;</td><td class="mdescRight">a filter with the area costs of the area table, every flag included  <br /></td></tr>
+<tr class="memitem:a12bb1db7c6b78d538d48339225e7a7bf" id="r_a12bb1db7c6b78d538d48339225e7a7bf"><td class="memItemLeft"><a class="el" href="struct_navigation_feature_1_1_query_filter.html">QueryFilter</a>&#160;</td><td class="memItemRight"><a class="el" href="#a12bb1db7c6b78d538d48339225e7a7bf">DefaultQueryFilter</a> (int agentGroup=0)</td></tr>
+<tr class="memdesc:a12bb1db7c6b78d538d48339225e7a7bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">a filter with the area costs of the area table, every flag included but the closed doors, those closed to an agent group too if one is given  <br /></td></tr>
 <tr class="memitem:a00b1317e23ff5c9b51343e9a40e774aa" id="r_a00b1317e23ff5c9b51343e9a40e774aa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a00b1317e23ff5c9b51343e9a40e774aa">SetAreaCost</a> (<a class="el" href="struct_navigation_feature_1_1_query_filter.html">QueryFilter</a> &amp;filter, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;area, float cost)</td></tr>
 <tr class="memdesc:a00b1317e23ff5c9b51343e9a40e774aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the cost of an area by name, false if the area table has no such area  <br /></td></tr>
 <tr class="memitem:afb91b956e4e65232c87480935181d98e" id="r_afb91b956e4e65232c87480935181d98e"><td class="memItemLeft">static dtQueryFilter&#160;</td><td class="memItemRight"><a class="el" href="#afb91b956e4e65232c87480935181d98e">ToDetour</a> (const <a class="el" href="struct_navigation_feature_1_1_query_filter.html">QueryFilter</a> *filter)</td></tr>
@@ -276,8 +278,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a4aeaf4bddd5329f219df096934ee70a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">cut a box out of the surface, turned by yRotation radians around the vertical axis. Returns 0 if the navmesh has no tile cache or no room for it  <br /></td></tr>
 <tr class="memitem:a27b14666cb9e9d7de4d2b0fd4b4bb6e1" id="r_a27b14666cb9e9d7de4d2b0fd4b4bb6e1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a27b14666cb9e9d7de4d2b0fd4b4bb6e1">RemoveObstacle</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, <a class="el" href="#a803cf115a0ed26b71c8ce1c0899d48d9">ObstacleId</a> obstacle)</td></tr>
 <tr class="memdesc:a27b14666cb9e9d7de4d2b0fd4b4bb6e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">give the surface under an obstacle back. Returns false if there is no such obstacle or no room for the change this frame  <br /></td></tr>
-<tr class="memitem:a09f8ee609c94c2c1083251a87c07f63b" id="r_a09f8ee609c94c2c1083251a87c07f63b"><td class="memItemLeft"><a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a09f8ee609c94c2c1083251a87c07f63b">AddDoor</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;area, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;center, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, float yRotation, bool open)</td></tr>
-<tr class="memdesc:a09f8ee609c94c2c1083251a87c07f63b"><td class="mdescLeft">&#160;</td><td class="mdescRight">a door over the polygons of an area whose centre is in a box turned by yRotation radians around the vertical axis.  <br /></td></tr>
+<tr class="memitem:aea101e3c96e6ed5cbc650ca5942bd346" id="r_aea101e3c96e6ed5cbc650ca5942bd346"><td class="memItemLeft"><a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a>&#160;</td><td class="memItemRight"><a class="el" href="#aea101e3c96e6ed5cbc650ca5942bd346">AddDoor</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;area, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;center, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, float yRotation, bool open, unsigned int closedToGroups=0)</td></tr>
+<tr class="memdesc:aea101e3c96e6ed5cbc650ca5942bd346"><td class="mdescLeft">&#160;</td><td class="mdescRight">a door over the polygons of an area whose centre is in a box turned by yRotation radians around the vertical axis.  <br /></td></tr>
 <tr class="memitem:a357ea748009af656f1393ae5924e6e16" id="r_a357ea748009af656f1393ae5924e6e16"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a357ea748009af656f1393ae5924e6e16">SetDoorOpen</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, <a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a> door, bool open)</td></tr>
 <tr class="memdesc:a357ea748009af656f1393ae5924e6e16"><td class="mdescLeft">&#160;</td><td class="mdescRight">open or close a door, false if there is no such door  <br /></td></tr>
 <tr class="memitem:a0472c8a7aa86a091a115fb74cbb50482" id="r_a0472c8a7aa86a091a115fb74cbb50482"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0472c8a7aa86a091a115fb74cbb50482">RemoveDoor</a> (<a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a> navMesh, <a class="el" href="#a8339a801ce4bfb387b7d75c5df3f1fe5">DoorId</a> door)</td></tr>
@@ -674,8 +676,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a09f8ee609c94c2c1083251a87c07f63b" name="a09f8ee609c94c2c1083251a87c07f63b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a09f8ee609c94c2c1083251a87c07f63b">&#9670;&#160;</a></span>AddDoor()</h2>
+<a id="aea101e3c96e6ed5cbc650ca5942bd346" name="aea101e3c96e6ed5cbc650ca5942bd346"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea101e3c96e6ed5cbc650ca5942bd346">&#9670;&#160;</a></span>AddDoor()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -708,13 +710,18 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>closedToGroups</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p>a door over the polygons of an area whose centre is in a box turned by yRotation radians around the vertical axis. </p>
-<p>While it is closed they get the Disabled flag, which the default filter leaves out, without a tile rebuild. The area has to be baked in, so the door's polygons are apart. Returns 0 if the navmesh has no tile cache or there is no such area </p>
+<p>While it is closed they get the Disabled flag, which the default filter leaves out, without a tile rebuild. The area has to be baked in, so the door's polygons are apart. Returns 0 if the navmesh has no tile cache or there is no such area closedToGroups has bit g-1 for the agent group g (NavAgent::group) the door is closed to, 0 closes it to every agent </p>
 
 </div>
 </div>
@@ -774,8 +781,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="ade72d3c1f68790d7f507f6b20a06d580" name="ade72d3c1f68790d7f507f6b20a06d580"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ade72d3c1f68790d7f507f6b20a06d580">&#9670;&#160;</a></span>DefaultQueryFilter()</h2>
+<a id="a12bb1db7c6b78d538d48339225e7a7bf" name="a12bb1db7c6b78d538d48339225e7a7bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12bb1db7c6b78d538d48339225e7a7bf">&#9670;&#160;</a></span>DefaultQueryFilter()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -783,13 +790,13 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="struct_navigation_feature_1_1_query_filter.html">QueryFilter</a> NavigationFeature::DefaultQueryFilter </td>
           <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>agentGroup</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>a filter with the area costs of the area table, every flag included </p>
+<p>a filter with the area costs of the area table, every flag included but the closed doors, those closed to an agent group too if one is given </p>
 
 </div>
 </div>
@@ -1822,6 +1829,36 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>The whole path to the target, handed to the crowd as the agent's corridor. </p>
+
+</div>
+</div>
+<a id="a6c17619a89e3b621f8307ff6d8caa962" name="a6c17619a89e3b621f8307ff6d8caa962"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c17619a89e3b621f8307ff6d8caa962">&#9670;&#160;</a></span>SetAgentGroup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NavigationFeature::SetAgentGroup </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>group</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Like the speed, the group is put in the NavAgent and in the crowd. </p>
+<p>put the agent in an agent group, 0 to MaxAgentGroups: it doesn't walk through doors closed to its group</p>
+<p>The path is searched again, the corridor it has may go through doors closed to the new group </p>
 
 </div>
 </div>

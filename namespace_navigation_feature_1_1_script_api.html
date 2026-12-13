@@ -127,6 +127,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ac41f5e94f9111cbc1c3d188c1691dad7"><td class="mdescLeft">&#160;</td><td class="mdescRight">the velocity the crowd moves the agent with  <br /></td></tr>
 <tr class="memitem:aaadeab00fa0aa32655f080f792e71a8c" id="r_aaadeab00fa0aa32655f080f792e71a8c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaadeab00fa0aa32655f080f792e71a8c">Nav_SetMaxSpeed</a> (uint64_t entity, float maxSpeed)</td></tr>
 <tr class="memdesc:aaadeab00fa0aa32655f080f792e71a8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">change how fast the agent walks  <br /></td></tr>
+<tr class="memitem:af33d1501cba1db2c1fd9068d3a5cfb59" id="r_af33d1501cba1db2c1fd9068d3a5cfb59"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af33d1501cba1db2c1fd9068d3a5cfb59">Nav_SetAgentGroup</a> (uint64_t entity, int group)</td></tr>
+<tr class="memdesc:af33d1501cba1db2c1fd9068d3a5cfb59"><td class="mdescLeft">&#160;</td><td class="mdescRight">put the agent in an agent group, 0 to 8: it doesn't walk through doors closed to its group  <br /></td></tr>
 <tr class="memitem:ab1e3fcd04192b7c49fc9f2a7638f793c" id="r_ab1e3fcd04192b7c49fc9f2a7638f793c"><td class="memItemLeft">static <a class="el" href="struct_navigation_1_1_nav_mesh_id.html">Navigation::NavMeshId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab1e3fcd04192b7c49fc9f2a7638f793c">NavMeshOf</a> (const char *agentKind)</td></tr>
 <tr class="memdesc:ab1e3fcd04192b7c49fc9f2a7638f793c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The navmesh of an agent kind in the default world, invalid if none is loaded.  <br /></td></tr>
 <tr class="memitem:aa01e732254c67336b414da613753ad93" id="r_aa01e732254c67336b414da613753ad93"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#aa01e732254c67336b414da613753ad93">Nav_AddBoxObstacle</a> (const char *agentKind, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> center, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> halfExtents, float yRotation)</td></tr>
@@ -135,16 +137,16 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab6e499fd163a64f6f113f44cedf2f670"><td class="mdescLeft">&#160;</td><td class="mdescRight">cut a vertical cylinder standing on base out of the navmesh of an agent kind; 0 if it can't  <br /></td></tr>
 <tr class="memitem:aac42a54184e28d4470f00ae53f9fc429" id="r_aac42a54184e28d4470f00ae53f9fc429"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aac42a54184e28d4470f00ae53f9fc429">Nav_RemoveObstacle</a> (const char *agentKind, uint32_t obstacle)</td></tr>
 <tr class="memdesc:aac42a54184e28d4470f00ae53f9fc429"><td class="mdescLeft">&#160;</td><td class="mdescRight">give the surface under an obstacle back  <br /></td></tr>
-<tr class="memitem:a64c754b39f9da06a66f8637f226e4656" id="r_a64c754b39f9da06a66f8637f226e4656"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a64c754b39f9da06a66f8637f226e4656">Nav_AddDoor</a> (const char *agentKind, const char *area, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> center, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> halfExtents, float yRotation, bool open)</td></tr>
-<tr class="memdesc:a64c754b39f9da06a66f8637f226e4656"><td class="mdescLeft">&#160;</td><td class="mdescRight">a door over the polygons of a baked area in a box turned by yRotation radians around the vertical axis, closed ones are left out of paths; 0 if it can't  <br /></td></tr>
+<tr class="memitem:afe034fb2cf6bdbbab2553b2ee740627c" id="r_afe034fb2cf6bdbbab2553b2ee740627c"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#afe034fb2cf6bdbbab2553b2ee740627c">Nav_AddDoor</a> (const char *agentKind, const char *area, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> center, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> halfExtents, float yRotation, bool open, uint32_t closedToGroups)</td></tr>
+<tr class="memdesc:afe034fb2cf6bdbbab2553b2ee740627c"><td class="mdescLeft">&#160;</td><td class="mdescRight">a door over the polygons of a baked area in a box turned by yRotation radians around the vertical axis, closed ones are left out of paths; 0 if it can't  <br /></td></tr>
 <tr class="memitem:a6d82342f9898501e9384a72e63344d33" id="r_a6d82342f9898501e9384a72e63344d33"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6d82342f9898501e9384a72e63344d33">Nav_SetDoorOpen</a> (const char *agentKind, uint32_t door, bool open)</td></tr>
 <tr class="memdesc:a6d82342f9898501e9384a72e63344d33"><td class="mdescLeft">&#160;</td><td class="mdescRight">open or close a door  <br /></td></tr>
 <tr class="memitem:ad2e2f2f076409c1bf30588800f43764b" id="r_ad2e2f2f076409c1bf30588800f43764b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad2e2f2f076409c1bf30588800f43764b">Nav_RemoveDoor</a> (const char *agentKind, uint32_t door)</td></tr>
 <tr class="memdesc:ad2e2f2f076409c1bf30588800f43764b"><td class="mdescLeft">&#160;</td><td class="mdescRight">remove a door, its polygons are open again  <br /></td></tr>
-<tr class="memitem:a8a438bee797c6662145327b4b21b868c" id="r_a8a438bee797c6662145327b4b21b868c"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8a438bee797c6662145327b4b21b868c">Nav_FindPath</a> (const char *agentKind, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> start, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> end, float *outPoints, int maxPoints, int *outStatus)</td></tr>
-<tr class="memdesc:a8a438bee797c6662145327b4b21b868c"><td class="mdescLeft">&#160;</td><td class="mdescRight">a path on the navmesh of an agent kind: writes up to maxPoints corners as x, y, z floats and the <a class="el" href="namespace_navigation_feature.html#a432cb248fc1fda57e8ca38755651161c">PathStatus</a>, returns the number of corners  <br /></td></tr>
-<tr class="memitem:a88ee43695470e7b24e341705df019dc1" id="r_a88ee43695470e7b24e341705df019dc1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a88ee43695470e7b24e341705df019dc1">Nav_Raycast</a> (const char *agentKind, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> start, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> end, float *outHit)</td></tr>
-<tr class="memdesc:a88ee43695470e7b24e341705df019dc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">walk along the navmesh from start towards end; true and the point where it stops (x, y, z floats) if an edge is in the way  <br /></td></tr>
+<tr class="memitem:a1a75759a5fecbbc6b4bfa5edde4e53a8" id="r_a1a75759a5fecbbc6b4bfa5edde4e53a8"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1a75759a5fecbbc6b4bfa5edde4e53a8">Nav_FindPath</a> (const char *agentKind, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> start, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> end, float *outPoints, int maxPoints, int *outStatus, int agentGroup)</td></tr>
+<tr class="memdesc:a1a75759a5fecbbc6b4bfa5edde4e53a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">a path on the navmesh of an agent kind: writes up to maxPoints corners as x, y, z floats and the <a class="el" href="namespace_navigation_feature.html#a432cb248fc1fda57e8ca38755651161c">PathStatus</a>, returns the number of corners  <br /></td></tr>
+<tr class="memitem:a10e80bffba866c150bca5ea6e848e447" id="r_a10e80bffba866c150bca5ea6e848e447"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a10e80bffba866c150bca5ea6e848e447">Nav_Raycast</a> (const char *agentKind, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> start, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> end, float *outHit, int agentGroup)</td></tr>
+<tr class="memdesc:a10e80bffba866c150bca5ea6e848e447"><td class="mdescLeft">&#160;</td><td class="mdescRight">walk along the navmesh from start towards end; true and the point where it stops (x, y, z floats) if an edge is in the way  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="aa01e732254c67336b414da613753ad93" name="aa01e732254c67336b414da613753ad93"></a>
@@ -213,8 +215,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a64c754b39f9da06a66f8637f226e4656" name="a64c754b39f9da06a66f8637f226e4656"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a64c754b39f9da06a66f8637f226e4656">&#9670;&#160;</a></span>Nav_AddDoor()</h2>
+<a id="afe034fb2cf6bdbbab2553b2ee740627c" name="afe034fb2cf6bdbbab2553b2ee740627c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe034fb2cf6bdbbab2553b2ee740627c">&#9670;&#160;</a></span>Nav_AddDoor()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -247,7 +249,12 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>closedToGroups</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -256,8 +263,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a8a438bee797c6662145327b4b21b868c" name="a8a438bee797c6662145327b4b21b868c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8a438bee797c6662145327b4b21b868c">&#9670;&#160;</a></span>Nav_FindPath()</h2>
+<a id="a1a75759a5fecbbc6b4bfa5edde4e53a8" name="a1a75759a5fecbbc6b4bfa5edde4e53a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a75759a5fecbbc6b4bfa5edde4e53a8">&#9670;&#160;</a></span>Nav_FindPath()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -290,7 +297,12 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>outStatus</em></span>&#160;)</td>
+          <td class="paramtype">int *</td>          <td class="paramname"><span class="paramname"><em>outStatus</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>agentGroup</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -337,8 +349,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a88ee43695470e7b24e341705df019dc1" name="a88ee43695470e7b24e341705df019dc1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a88ee43695470e7b24e341705df019dc1">&#9670;&#160;</a></span>Nav_Raycast()</h2>
+<a id="a10e80bffba866c150bca5ea6e848e447" name="a10e80bffba866c150bca5ea6e848e447"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10e80bffba866c150bca5ea6e848e447">&#9670;&#160;</a></span>Nav_Raycast()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -361,7 +373,12 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">float *</td>          <td class="paramname"><span class="paramname"><em>outHit</em></span>&#160;)</td>
+          <td class="paramtype">float *</td>          <td class="paramname"><span class="paramname"><em>outHit</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>agentGroup</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -413,6 +430,29 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>give the surface under an obstacle back </p>
+
+</div>
+</div>
+<a id="af33d1501cba1db2c1fd9068d3a5cfb59" name="af33d1501cba1db2c1fd9068d3a5cfb59"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af33d1501cba1db2c1fd9068d3a5cfb59">&#9670;&#160;</a></span>Nav_SetAgentGroup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void NavigationFeature::ScriptApi::Nav_SetAgentGroup </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>group</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>put the agent in an agent group, 0 to 8: it doesn't walk through doors closed to its group </p>
 
 </div>
 </div>

@@ -1,5 +1,15 @@
 var NAVTREEINDEX146 =
 {
+"struct_core_graphics_1_1_vertex_alloc.html#a189ceb74bdf3f1a24e04aa07ebeabd68":[9,0,12,155,2],
+"struct_core_graphics_1_1_vertex_alloc.html#aaf49e692b21bede0307497299455d7d9":[8,0,13,156,0],
+"struct_core_graphics_1_1_vertex_alloc.html#aaf49e692b21bede0307497299455d7d9":[9,0,12,155,0],
+"struct_core_graphics_1_1_vertex_alloc.html#abeac5140e4a030de879a77ca0e559e4f":[8,0,13,156,1],
+"struct_core_graphics_1_1_vertex_alloc.html#abeac5140e4a030de879a77ca0e559e4f":[9,0,12,155,1],
+"struct_core_graphics_1_1_vertex_layout_create_info.html":[8,0,13,158],
+"struct_core_graphics_1_1_vertex_layout_create_info.html":[9,0,12,157],
+"struct_core_graphics_1_1_vertex_layout_create_info.html#a3dcfae6664d4c6a0f007cacb1851422f":[8,0,13,158,0],
+"struct_core_graphics_1_1_vertex_layout_create_info.html#a3dcfae6664d4c6a0f007cacb1851422f":[9,0,12,157,0],
+"struct_core_graphics_1_1_vertex_layout_create_info.html#af4e63e973d5029b012b7b80596593a18":[8,0,13,158,1],
 "struct_core_graphics_1_1_vertex_layout_create_info.html#af4e63e973d5029b012b7b80596593a18":[9,0,12,157,1],
 "struct_core_graphics_1_1_vertex_layout_id.html":[8,0,13,159],
 "struct_core_graphics_1_1_vertex_layout_id.html":[9,0,12,158],
@@ -239,15 +249,5 @@ var NAVTREEINDEX146 =
 "struct_fog_1_1_0fstruct_0e_8blur_state.html#a4fae2bd1c6f62bd6fac521aa03a266bf":[8,0,23,0,4],
 "struct_fog_1_1_0fstruct_0e_8blur_state.html#a4fae2bd1c6f62bd6fac521aa03a266bf":[9,0,21,0,4],
 "struct_fog_1_1_0fstruct_0e_8blur_state.html#a69d75306ee634a7e048d79bade782f84":[8,0,23,0,0],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#a69d75306ee634a7e048d79bade782f84":[9,0,21,0,0],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#aabf0e20fde2a50a4258cdff852ae402c":[8,0,23,0,2],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#aabf0e20fde2a50a4258cdff852ae402c":[9,0,21,0,2],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#ad597152af7b501a065c097fb279c43f0":[8,0,23,0,5],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#ad597152af7b501a065c097fb279c43f0":[9,0,21,0,5],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#aeebc13725d8d2a3dfc9033c5a75d6338":[8,0,23,0,3],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#aeebc13725d8d2a3dfc9033c5a75d6338":[9,0,21,0,3],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html":[8,0,23,1],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html":[9,0,21,1],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a0c788258562b6c6275ba91e1937d195f":[8,0,23,1,13],
-"struct_fog_1_1_0fstruct_0e_8fog_state.html#a0c788258562b6c6275ba91e1937d195f":[9,0,21,1,13]
+"struct_fog_1_1_0fstruct_0e_8blur_state.html#a69d75306ee634a7e048d79bade782f84":[9,0,21,0,0]
 };

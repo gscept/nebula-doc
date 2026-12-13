@@ -147,8 +147,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a3e8b8180f134ad9d8f0743f385591d30"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a box, turned by yRadians around the vertical axis, returns 0 if the request queue or the obstacle pool is full or it covers more than DT_MAX_TOUCHED_TILES tile layers  <br /></td></tr>
 <tr class="memitem:aaff414674f817d8b3b1a3607c52121d1" id="r_aaff414674f817d8b3b1a3607c52121d1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aaff414674f817d8b3b1a3607c52121d1">Remove</a> (<a class="el" href="#a68c4dd3d54ba15b2a90d8c0dbe78c205">ObstacleId</a> obstacle)</td></tr>
 <tr class="memdesc:aaff414674f817d8b3b1a3607c52121d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">remove an obstacle, false if it doesn't exist or the request queue is full  <br /></td></tr>
-<tr class="memitem:aa0dddda2322a4cc1186294e9d2b1526a" id="r_aa0dddda2322a4cc1186294e9d2b1526a"><td class="memItemLeft"><a class="el" href="#af825f146c5637a582179176d2141ea24">DoorId</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa0dddda2322a4cc1186294e9d2b1526a">AddDoor</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;center, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, float yRadians, unsigned char area, bool open)</td></tr>
-<tr class="memdesc:aa0dddda2322a4cc1186294e9d2b1526a"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a door over the polygons of an area whose centre is in a box turned by yRadians around the vertical axis, returns 0 for an invalid area  <br /></td></tr>
+<tr class="memitem:a14dc6ef7f160f1f628ebea764af6fc50" id="r_a14dc6ef7f160f1f628ebea764af6fc50"><td class="memItemLeft"><a class="el" href="#af825f146c5637a582179176d2141ea24">DoorId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a14dc6ef7f160f1f628ebea764af6fc50">AddDoor</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;center, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;halfExtents, float yRadians, unsigned char area, bool open, unsigned int closedToGroups=0)</td></tr>
+<tr class="memdesc:a14dc6ef7f160f1f628ebea764af6fc50"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a door over the polygons of an area whose centre is in a box turned by yRadians around the vertical axis, returns 0 for an invalid area closedToGroups has bit g-1 for agent group g, 0 closes the door to every agent  <br /></td></tr>
 <tr class="memitem:a76ca750397753a0b71905b88b3ee7a34" id="r_a76ca750397753a0b71905b88b3ee7a34"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a76ca750397753a0b71905b88b3ee7a34">SetDoorOpen</a> (<a class="el" href="#af825f146c5637a582179176d2141ea24">DoorId</a> door, bool open)</td></tr>
 <tr class="memdesc:a76ca750397753a0b71905b88b3ee7a34"><td class="mdescLeft">&#160;</td><td class="mdescRight">open or close a door, false if it doesn't exist  <br /></td></tr>
 <tr class="memitem:a55b8f410437b1371018ea3703e870994" id="r_a55b8f410437b1371018ea3703e870994"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a55b8f410437b1371018ea3703e870994">RemoveDoor</a> (<a class="el" href="#af825f146c5637a582179176d2141ea24">DoorId</a> door)</td></tr>
@@ -339,8 +339,8 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="aa0dddda2322a4cc1186294e9d2b1526a" name="aa0dddda2322a4cc1186294e9d2b1526a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa0dddda2322a4cc1186294e9d2b1526a">&#9670;&#160;</a></span>AddDoor()</h2>
+<a id="a14dc6ef7f160f1f628ebea764af6fc50" name="a14dc6ef7f160f1f628ebea764af6fc50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14dc6ef7f160f1f628ebea764af6fc50">&#9670;&#160;</a></span>AddDoor()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -368,12 +368,17 @@ Static Private Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>open</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned int</td>          <td class="paramname"><span class="paramname"><em>closedToGroups</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>add a door over the polygons of an area whose centre is in a box turned by yRadians around the vertical axis, returns 0 for an invalid area </p>
+<p>add a door over the polygons of an area whose centre is in a box turned by yRadians around the vertical axis, returns 0 for an invalid area closedToGroups has bit g-1 for agent group g, 0 closes the door to every agent </p>
 
 </div>
 </div>

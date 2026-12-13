@@ -1,5 +1,17 @@
 var NAVTREEINDEX164 =
 {
+"struct_nebula_1_1_color.html#a9c95a0ca8ec651a49ae4e5c3cbe54230":[9,0,51,5,124],
+"struct_nebula_1_1_color.html#a9fc84a70ebb76eec68ef1deae3cf40a0":[8,0,56,5,18],
+"struct_nebula_1_1_color.html#a9fc84a70ebb76eec68ef1deae3cf40a0":[9,0,51,5,18],
+"struct_nebula_1_1_color.html#aa430d400619ade2a6b7ba0d45131ec74":[8,0,56,5,88],
+"struct_nebula_1_1_color.html#aa430d400619ade2a6b7ba0d45131ec74":[9,0,51,5,88],
+"struct_nebula_1_1_color.html#aa48d63a46db6d8aa29e763c8e18af2f9":[8,0,56,5,21],
+"struct_nebula_1_1_color.html#aa48d63a46db6d8aa29e763c8e18af2f9":[9,0,51,5,21],
+"struct_nebula_1_1_color.html#aa721583bcc958d7853e75f0033d0ebdf":[8,0,56,5,147],
+"struct_nebula_1_1_color.html#aa721583bcc958d7853e75f0033d0ebdf":[9,0,51,5,147],
+"struct_nebula_1_1_color.html#aa7293c17809be70eeaa82339cbe4491c":[8,0,56,5,82],
+"struct_nebula_1_1_color.html#aa7293c17809be70eeaa82339cbe4491c":[9,0,51,5,82],
+"struct_nebula_1_1_color.html#aa75c793092bb90737670ebf722169981":[8,0,56,5,128],
 "struct_nebula_1_1_color.html#aa75c793092bb90737670ebf722169981":[9,0,51,5,128],
 "struct_nebula_1_1_color.html#aa78d4edb353c1a53c8ddef11c136a88a":[8,0,56,5,25],
 "struct_nebula_1_1_color.html#aa78d4edb353c1a53c8ddef11c136a88a":[9,0,51,5,25],
@@ -237,17 +249,5 @@ var NAVTREEINDEX164 =
 "struct_nebula_1_1_game_1_1_time_source_snapshot.html#aa98110bad4287d6536946beaedcada72":[9,0,51,0,23,4],
 "struct_nebula_1_1_game_1_1_time_source_snapshot.html#ab670ea6fad527c5afccb6914ef5c6754":[8,0,56,0,23,9],
 "struct_nebula_1_1_game_1_1_time_source_snapshot.html#ab670ea6fad527c5afccb6914ef5c6754":[9,0,51,0,23,9],
-"struct_nebula_1_1_game_1_1_time_source_snapshot.html#ad71002f82f3ae491d519125495af6dcb":[8,0,56,0,23,1],
-"struct_nebula_1_1_game_1_1_time_source_snapshot.html#ad71002f82f3ae491d519125495af6dcb":[9,0,51,0,23,1],
-"struct_nebula_1_1_game_1_1_time_source_snapshot.html#ad7195bb247456cf8569b3afcd2fe766f":[8,0,56,0,23,7],
-"struct_nebula_1_1_game_1_1_time_source_snapshot.html#ad7195bb247456cf8569b3afcd2fe766f":[9,0,51,0,23,7],
-"struct_nebula_1_1_game_1_1_time_source_snapshot.html#adee654b0cc2491cbffda4879cd35ec8e":[8,0,56,0,23,0],
-"struct_nebula_1_1_game_1_1_time_source_snapshot.html#adee654b0cc2491cbffda4879cd35ec8e":[9,0,51,0,23,0],
-"struct_nebula_1_1_matrix.html":[8,0,56,19],
-"struct_nebula_1_1_matrix.html":[9,0,51,19],
-"struct_nebula_1_1_matrix.html#a00567225221893a35b3c26997ed76318":[8,0,56,19,3],
-"struct_nebula_1_1_matrix.html#a00567225221893a35b3c26997ed76318":[9,0,51,19,3],
-"struct_nebula_1_1_matrix.html#a016a76ffc6be9269b2840ade5803aeed":[8,0,56,19,109],
-"struct_nebula_1_1_matrix.html#a016a76ffc6be9269b2840ade5803aeed":[9,0,51,19,109],
-"struct_nebula_1_1_matrix.html#a03d834fd837fab03fe75094a6930afff":[8,0,56,19,62]
+"struct_nebula_1_1_game_1_1_time_source_snapshot.html#ad71002f82f3ae491d519125495af6dcb":[8,0,56,0,23,1]
 };

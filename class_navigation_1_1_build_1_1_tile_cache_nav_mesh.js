@@ -8,7 +8,7 @@ var class_navigation_1_1_build_1_1_tile_cache_nav_mesh =
     [ "~TileCacheNavMesh", "class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html#aa6d8778e2abbfe336006f7f16bfcaab1", null ],
     [ "AddBox", "class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html#a3e8b8180f134ad9d8f0743f385591d30", null ],
     [ "AddCylinder", "class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html#abc8d4314001767f63e9d639cbd094f4a", null ],
-    [ "AddDoor", "class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html#aa0dddda2322a4cc1186294e9d2b1526a", null ],
+    [ "AddDoor", "class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html#a14dc6ef7f160f1f628ebea764af6fc50", null ],
     [ "ApplyDoor", "class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html#abd6e9336e72b1d6dd017ea392d9fcb83", null ],
     [ "ApplyDoors", "class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html#a5d1c7562ab28c3608a30346771ecbcaf", null ],
     [ "FitsTouchedTiles", "class_navigation_1_1_build_1_1_tile_cache_nav_mesh.html#aac51dfd925d3c174aa1143a9ef5c569f", null ],

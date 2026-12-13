@@ -25,7 +25,8 @@ var namespace_navigation_1_1_build =
     ] ],
     [ "PolyFlags", "namespace_navigation_1_1_build.html#a63b077a2b9e25b5494330620d436c313", [
       [ "PolyFlag_Walk", "namespace_navigation_1_1_build.html#a63b077a2b9e25b5494330620d436c313aff9c9e667d9b204add635ed8beafa01f", null ],
-      [ "PolyFlag_Disabled", "namespace_navigation_1_1_build.html#a63b077a2b9e25b5494330620d436c313a48d7d9e85cb27be9ff31211cc395fcb1", null ]
+      [ "PolyFlag_Disabled", "namespace_navigation_1_1_build.html#a63b077a2b9e25b5494330620d436c313a48d7d9e85cb27be9ff31211cc395fcb1", null ],
+      [ "PolyFlag_ClosedToGroup1", "namespace_navigation_1_1_build.html#a63b077a2b9e25b5494330620d436c313a7dbef6b49f6bf4a21b87459b597b3389", null ]
     ] ],
     [ "TileResult", "namespace_navigation_1_1_build.html#ac215107cb7fb06e090eecc9f48e233a1", [
       [ "Built", "namespace_navigation_1_1_build.html#ac215107cb7fb06e090eecc9f48e233a1a2d9f7fa495972ca9d3c905d6546a2a2b", null ],
@@ -39,6 +40,7 @@ var namespace_navigation_1_1_build =
     [ "BuildNavMesh", "namespace_navigation_1_1_build.html#abe6b76603614cc9c43a8f3d33e702f15", null ],
     [ "BuildTile", "namespace_navigation_1_1_build.html#a1c709efc11264d234de2c830c28effed", null ],
     [ "BuildTileLayers", "namespace_navigation_1_1_build.html#a981cb844f912abe3626923974b40c260", null ],
+    [ "ClosedToGroupFlag", "namespace_navigation_1_1_build.html#a1c7998359fdbd907a43028709f5619c2", null ],
     [ "ColliderTransform", "namespace_navigation_1_1_build.html#afe3c0467c9cbb07f5014d2a37fc898dd", null ],
     [ "CompileAreaTable", "namespace_navigation_1_1_build.html#a8af870979e992e25f672245682316f38", null ],
     [ "ConvexHullXZ", "namespace_navigation_1_1_build.html#a619648d360eabb510ba9798cdc289b13", null ],
@@ -79,11 +81,13 @@ var namespace_navigation_1_1_build =
     [ "AreaTableSource", "namespace_navigation_1_1_build.html#a9fb17a1d53acf1bb04dba108bc27883b", null ],
     [ "BuilderVersion", "namespace_navigation_1_1_build.html#ae1b03ebd2cdeb7a82f2e1005009ed52e", null ],
     [ "DefaultWalkableArea", "namespace_navigation_1_1_build.html#ae17d158a6f3b4ed514d7903b2380c83d", null ],
+    [ "MaxAgentGroups", "namespace_navigation_1_1_build.html#ae73d8e2e95e9d02b1487db62e7acea60", null ],
     [ "MaxAreas", "namespace_navigation_1_1_build.html#aec84f162db1b5153add4a3c4acc3f0e0", null ],
     [ "MaxStoredHeight", "namespace_navigation_1_1_build.html#a3c88f7418449c4e25d35ed9bcc163447", null ],
     [ "MaxTileBits", "namespace_navigation_1_1_build.html#aebf57b20cf00e0574d56e24a69a79475", null ],
     [ "MaxTileCacheLayerSize", "namespace_navigation_1_1_build.html#a28b0ee249613e63411b3ffab7a42fced", null ],
     [ "MaxVertsPerPoly", "namespace_navigation_1_1_build.html#a393c2aeff43d9271766762e210e81baf", null ],
     [ "MinTileSize", "namespace_navigation_1_1_build.html#a6ed1ddae33076c4330a3b3a4361350eb", null ],
-    [ "NoArea", "namespace_navigation_1_1_build.html#a604670f33f6aa98a5dc948fe735aca10", null ]
+    [ "NoArea", "namespace_navigation_1_1_build.html#a604670f33f6aa98a5dc948fe735aca10", null ],
+    [ "PolyFlag_DoorMask", "namespace_navigation_1_1_build.html#ac6bc56f846c167987b6971123764aa1c", null ]
 ];

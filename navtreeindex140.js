@@ -1,5 +1,15 @@
 var NAVTREEINDEX140 =
 {
+"struct_core_graphics_1_1_barrier_create_info.html#adada0e6950cce0b15cf66658dd4f79ec":[9,0,12,9,7],
+"struct_core_graphics_1_1_barrier_create_info.html#af2a14241056a9adfd94038796861104a":[8,0,13,10,3],
+"struct_core_graphics_1_1_barrier_create_info.html#af2a14241056a9adfd94038796861104a":[9,0,12,9,3],
+"struct_core_graphics_1_1_barrier_create_info.html#af6838cedf391c8dba3245009c910f74c":[8,0,13,10,5],
+"struct_core_graphics_1_1_barrier_create_info.html#af6838cedf391c8dba3245009c910f74c":[9,0,12,9,5],
+"struct_core_graphics_1_1_barrier_id.html":[8,0,13,11],
+"struct_core_graphics_1_1_barrier_id.html":[9,0,12,10],
+"struct_core_graphics_1_1_barrier_scope.html":[8,0,13,12],
+"struct_core_graphics_1_1_barrier_scope.html":[9,0,12,11],
+"struct_core_graphics_1_1_barrier_scope.html#a3472600f9f38fe9afb3143f6543525de":[8,0,13,12,9],
 "struct_core_graphics_1_1_barrier_scope.html#a3472600f9f38fe9afb3143f6543525de":[9,0,12,11,9],
 "struct_core_graphics_1_1_barrier_scope.html#a4652632c9343d3e56888e60d96f2b678":[8,0,13,12,6],
 "struct_core_graphics_1_1_barrier_scope.html#a4652632c9343d3e56888e60d96f2b678":[9,0,12,11,6],
@@ -239,15 +249,5 @@ var NAVTREEINDEX140 =
 "struct_core_graphics_1_1_depth_stencil_clear.html":[9,0,12,36],
 "struct_core_graphics_1_1_depth_stencil_clear.html#a3e2216f78b7070a507ff892db70590d5":[8,0,13,37,1],
 "struct_core_graphics_1_1_depth_stencil_clear.html#a3e2216f78b7070a507ff892db70590d5":[9,0,12,36,1],
-"struct_core_graphics_1_1_depth_stencil_clear.html#aeee58dea424b7912880b0efd82edfa88":[8,0,13,37,0],
-"struct_core_graphics_1_1_depth_stencil_clear.html#aeee58dea424b7912880b0efd82edfa88":[9,0,12,36,0],
-"struct_core_graphics_1_1_derivative_state_id.html":[8,0,13,38],
-"struct_core_graphics_1_1_derivative_state_id.html":[9,0,12,37],
-"struct_core_graphics_1_1_draw_thread_1_1_command.html":[8,0,13,42,0],
-"struct_core_graphics_1_1_draw_thread_1_1_command.html":[9,0,12,41,0],
-"struct_core_graphics_1_1_draw_thread_1_1_command.html#a21f1b2fcce9e854b20f47f4f299cd9d0":[8,0,13,42,0,1],
-"struct_core_graphics_1_1_draw_thread_1_1_command.html#a21f1b2fcce9e854b20f47f4f299cd9d0":[9,0,12,41,0,1],
-"struct_core_graphics_1_1_draw_thread_1_1_command.html#ab8e3fed05dea2a92cdf6e8e7da968b4b":[8,0,13,42,0,0],
-"struct_core_graphics_1_1_draw_thread_1_1_command.html#ab8e3fed05dea2a92cdf6e8e7da968b4b":[9,0,12,41,0,0],
-"struct_core_graphics_1_1_draw_thread_1_1_command_buffer.html":[8,0,13,42,2]
+"struct_core_graphics_1_1_depth_stencil_clear.html#aeee58dea424b7912880b0efd82edfa88":[8,0,13,37,0]
 };

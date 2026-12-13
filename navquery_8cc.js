@@ -2,8 +2,8 @@ var navquery_8cc =
 [
     [ "NavigationFeature::AddBoxObstacle", "namespace_navigation_feature.html#a4aeaf4bddd5329f219df096934ee70a8", null ],
     [ "NavigationFeature::AddCylinderObstacle", "namespace_navigation_feature.html#ab6217379538e95de112817fd4405f126", null ],
-    [ "NavigationFeature::AddDoor", "namespace_navigation_feature.html#a09f8ee609c94c2c1083251a87c07f63b", null ],
-    [ "NavigationFeature::DefaultQueryFilter", "namespace_navigation_feature.html#ade72d3c1f68790d7f507f6b20a06d580", null ],
+    [ "NavigationFeature::AddDoor", "namespace_navigation_feature.html#aea101e3c96e6ed5cbc650ca5942bd346", null ],
+    [ "NavigationFeature::DefaultQueryFilter", "namespace_navigation_feature.html#a12bb1db7c6b78d538d48339225e7a7bf", null ],
     [ "NavigationFeature::FindNearestPoint", "namespace_navigation_feature.html#a07a1314cbf3de9ba3095dd0a179c0de8", null ],
     [ "NavigationFeature::FindPath", "namespace_navigation_feature.html#aa436efed2932ce646fa0bbef3969910a", null ],
     [ "NavigationFeature::GetQuery", "namespace_navigation_feature.html#a43472f453c1c4e4775c13bf33ea65635", null ],
