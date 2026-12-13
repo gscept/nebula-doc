@@ -1,5 +1,9 @@
 var NAVTREEINDEX176 =
 {
+"struct_static_u_i_1_1_0fstruct_0e_8ultralight_state.html#a0b6cfcced28f232d1786e4d893bbc193":[8,0,79,1,8],
+"struct_static_u_i_1_1_0fstruct_0e_8ultralight_state.html#a0b6cfcced28f232d1786e4d893bbc193":[9,0,68,1,8],
+"struct_static_u_i_1_1_0fstruct_0e_8ultralight_state.html#a1aec0da543788341951a3f9fad93118b":[8,0,79,1,0],
+"struct_static_u_i_1_1_0fstruct_0e_8ultralight_state.html#a1aec0da543788341951a3f9fad93118b":[9,0,68,1,0],
 "struct_static_u_i_1_1_0fstruct_0e_8ultralight_state.html#a503420f0f20a3d2923dd991a3fd32897":[8,0,79,1,1],
 "struct_static_u_i_1_1_0fstruct_0e_8ultralight_state.html#a503420f0f20a3d2923dd991a3fd32897":[9,0,68,1,1],
 "struct_static_u_i_1_1_0fstruct_0e_8ultralight_state.html#a5be5c11576702bf247f49af78bb29272":[8,0,79,1,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX176 =
 "struct_terrain_1_1_biome_settings_builder.html#abc44db5b014cffe3813cf8e666aa291e":[8,0,84,7,3],
 "struct_terrain_1_1_biome_settings_builder.html#abc44db5b014cffe3813cf8e666aa291e":[9,0,72,7,3],
 "struct_terrain_1_1_biome_settings_builder.html#ac4fedda9a5ba89f7c06fb36266ab80b9":[8,0,84,7,0],
-"struct_terrain_1_1_biome_settings_builder.html#ac4fedda9a5ba89f7c06fb36266ab80b9":[9,0,72,7,0],
-"struct_terrain_1_1_biome_settings_builder.html#ac4fedda9a5ba89f7c06fb36266ab80b9a3af34f7d2401214dd9cdd7de94f711c7":[8,0,84,7,0,5],
-"struct_terrain_1_1_biome_settings_builder.html#ac4fedda9a5ba89f7c06fb36266ab80b9a3af34f7d2401214dd9cdd7de94f711c7":[9,0,72,7,0,5],
-"struct_terrain_1_1_biome_settings_builder.html#ac4fedda9a5ba89f7c06fb36266ab80b9a4aa13c25d86d77a6ca61d465d569958b":[8,0,84,7,0,4],
-"struct_terrain_1_1_biome_settings_builder.html#ac4fedda9a5ba89f7c06fb36266ab80b9a4aa13c25d86d77a6ca61d465d569958b":[9,0,72,7,0,4]
+"struct_terrain_1_1_biome_settings_builder.html#ac4fedda9a5ba89f7c06fb36266ab80b9":[9,0,72,7,0]
 };

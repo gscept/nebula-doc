@@ -1,5 +1,9 @@
 var NAVTREEINDEX169 =
 {
+"struct_nebula_1_1_vector3.html#abaf6ce2d8edcfc53a48c8eb3136934c6":[9,0,51,33,43],
+"struct_nebula_1_1_vector3.html#abbd6739e1fec511ac14b4734575182ed":[8,0,56,33,103],
+"struct_nebula_1_1_vector3.html#abbd6739e1fec511ac14b4734575182ed":[9,0,51,33,103],
+"struct_nebula_1_1_vector3.html#abd823c578bb8f2937635e8c0d216d8e7":[8,0,56,33,19],
 "struct_nebula_1_1_vector3.html#abd823c578bb8f2937635e8c0d216d8e7":[9,0,51,33,19],
 "struct_nebula_1_1_vector3.html#ac16f5edb9bae23c39f12a64a53353ccf":[8,0,56,33,89],
 "struct_nebula_1_1_vector3.html#ac16f5edb9bae23c39f12a64a53353ccf":[9,0,51,33,89],
@@ -245,9 +249,5 @@ var NAVTREEINDEX169 =
 "struct_nebula_1_1_vector4.html#adfa8a98cb94fefed3b5791e2a7f74377":[9,0,51,34,95],
 "struct_nebula_1_1_vector4.html#ae2a10d8d0e35797b4ddc54bcbc3c8b04":[8,0,56,34,15],
 "struct_nebula_1_1_vector4.html#ae2a10d8d0e35797b4ddc54bcbc3c8b04":[9,0,51,34,15],
-"struct_nebula_1_1_vector4.html#ae427325811aa56194da31adfbd8fc8cd":[8,0,56,34,47],
-"struct_nebula_1_1_vector4.html#ae427325811aa56194da31adfbd8fc8cd":[9,0,51,34,47],
-"struct_nebula_1_1_vector4.html#ae42ebf36851463167363bb512b15b027":[8,0,56,34,70],
-"struct_nebula_1_1_vector4.html#ae42ebf36851463167363bb512b15b027":[9,0,51,34,70],
-"struct_nebula_1_1_vector4.html#ae53450104b819bd6891243cc6d26243d":[8,0,56,34,73]
+"struct_nebula_1_1_vector4.html#ae427325811aa56194da31adfbd8fc8cd":[8,0,56,34,47]
 };

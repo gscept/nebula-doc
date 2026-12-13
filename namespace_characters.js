@@ -27,7 +27,7 @@ var namespace_characters =
     [ "DestroySkeleton", "namespace_characters.html#ad6bbec5c5582bd44ff0825bcdaf6c21a", null ],
     [ "DestroySkeletonResource", "namespace_characters.html#a60528ce5baad4ee12c5806bb53ead0eb", null ],
     [ "EvalCharacter", "namespace_characters.html#ac883e3ed3ac83bd705ce8f00b014fdf7", null ],
-    [ "FadeWeight", "namespace_characters.html#a61f89eaa1ee1482d2206e8c1e8bfc7eb", null ],
+    [ "FadeWeight", "namespace_characters.html#a576ebc5a979371ad197b9d0b1c879816", null ],
     [ "FetchJointMasks", "namespace_characters.html#ab418e27b5399e9626d731338c7555b1c", null ],
     [ "GetAbsoluteStopTime", "namespace_characters.html#a21e80b2d8993ce540b525aa8e7c7390a", null ],
     [ "IdleSamples", "namespace_characters.html#acc7b65cfba1ee69931297171a7273eee", null ],

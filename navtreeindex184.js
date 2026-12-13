@@ -1,5 +1,9 @@
 var NAVTREEINDEX184 =
 {
+"struct_vulkan_1_1_vk_deferred_command_1_1_delegate_1_1_0fstruct_0e_8____unnamed0_____8buffer_upd.html#af51f84ef993978ab2fd5c7b70504f405":[8,0,90,22,0,0,4,1],
+"struct_vulkan_1_1_vk_deferred_command_1_1_delegate_1_1_0fstruct_0e_8____unnamed0_____8buffer_upd.html#af51f84ef993978ab2fd5c7b70504f405":[9,0,77,22,0,0,4,1],
+"struct_vulkan_1_1_vk_deferred_command_1_1_delegate_1_1_0fstruct_0e_8____unnamed0_____8cmdbufferfree.html":[8,0,90,22,0,0,0],
+"struct_vulkan_1_1_vk_deferred_command_1_1_delegate_1_1_0fstruct_0e_8____unnamed0_____8cmdbufferfree.html":[9,0,77,22,0,0,0],
 "struct_vulkan_1_1_vk_deferred_command_1_1_delegate_1_1_0fstruct_0e_8____unnamed0_____8cmdbufferfree.html#a0f8d0d315104d3e16685028067bf7ede":[8,0,90,22,0,0,0,0],
 "struct_vulkan_1_1_vk_deferred_command_1_1_delegate_1_1_0fstruct_0e_8____unnamed0_____8cmdbufferfree.html#a0f8d0d315104d3e16685028067bf7ede":[9,0,77,22,0,0,0,0],
 "struct_vulkan_1_1_vk_deferred_command_1_1_delegate_1_1_0fstruct_0e_8____unnamed0_____8cmdbufferfree.html#ae07711b240aead856c0a21a1c22d1d32":[8,0,90,22,0,0,0,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX184 =
 "struct_vulkan_1_1_vk_reflection_info_1_1_variable.html#a981c4131c7482dc4e059333bc55c2816":[8,0,90,34,1,3],
 "struct_vulkan_1_1_vk_reflection_info_1_1_variable.html#a981c4131c7482dc4e059333bc55c2816":[9,0,77,34,1,3],
 "struct_vulkan_1_1_vk_reflection_info_1_1_variable.html#ad9a783c93092a9aa54f05617c4de31db":[8,0,90,34,1,1],
-"struct_vulkan_1_1_vk_reflection_info_1_1_variable.html#ad9a783c93092a9aa54f05617c4de31db":[9,0,77,34,1,1],
-"struct_vulkan_1_1_vk_shader_program_runtime_info.html":[8,0,90,36],
-"struct_vulkan_1_1_vk_shader_program_runtime_info.html":[9,0,77,36],
-"struct_vulkan_1_1_vk_shader_program_runtime_info.html#a0958698080ee083d073d2df80e3e7ceb":[8,0,90,36,16],
-"struct_vulkan_1_1_vk_shader_program_runtime_info.html#a0958698080ee083d073d2df80e3e7ceb":[9,0,77,36,16]
+"struct_vulkan_1_1_vk_reflection_info_1_1_variable.html#ad9a783c93092a9aa54f05617c4de31db":[9,0,77,34,1,1]
 };

@@ -135,6 +135,10 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a28acde6c0221917e0c4ff92b87c71433" id="r_a28acde6c0221917e0c4ff92b87c71433"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a28acde6c0221917e0c4ff92b87c71433">paused</a></td></tr>
 <tr class="memitem:a9a6a8a52693810761331eb423711e608" id="r_a9a6a8a52693810761331eb423711e608"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a9a6a8a52693810761331eb423711e608">started</a></td></tr>
 <tr class="memdesc:a9a6a8a52693810761331eb423711e608"><td class="mdescLeft">&#160;</td><td class="mdescRight">the base time is set once the clip starts playing, a clip replacing the playing one starts on the next update  <br /></td></tr>
+<tr class="memitem:a441a5edfec6362469b02e025a333a769" id="r_a441a5edfec6362469b02e025a333a769"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a441a5edfec6362469b02e025a333a769">stopping</a></td></tr>
+<tr class="memdesc:a441a5edfec6362469b02e025a333a769"><td class="mdescLeft">&#160;</td><td class="mdescRight">StopTrack ends the clip, it fades out to the pose under it and isn't held.  <br /></td></tr>
+<tr class="memitem:afc8a9b0b8805b77ae3e1e33582b6cf7e" id="r_afc8a9b0b8805b77ae3e1e33582b6cf7e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afc8a9b0b8805b77ae3e1e33582b6cf7e">held</a></td></tr>
+<tr class="memdesc:afc8a9b0b8805b77ae3e1e33582b6cf7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">a clip that ended holds its last pose in the fading slot until a clip takes the track over  <br /></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a23353552bfbd4f40a47547deef154b8c" name="a23353552bfbd4f40a47547deef154b8c"></a>
@@ -263,6 +267,22 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="afc8a9b0b8805b77ae3e1e33582b6cf7e" name="afc8a9b0b8805b77ae3e1e33582b6cf7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc8a9b0b8805b77ae3e1e33582b6cf7e">&#9670;&#160;</a></span>held</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Characters::CharacterContext::AnimationRuntime::held</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>a clip that ended holds its last pose in the fading slot until a clip takes the track over </p>
+
+</div>
+</div>
 <a id="a159ca7020511dfb3dd402711040ed37b" name="a159ca7020511dfb3dd402711040ed37b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a159ca7020511dfb3dd402711040ed37b">&#9670;&#160;</a></span>mask</h2>
 
@@ -360,6 +380,22 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a441a5edfec6362469b02e025a333a769" name="a441a5edfec6362469b02e025a333a769"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a441a5edfec6362469b02e025a333a769">&#9670;&#160;</a></span>stopping</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Characters::CharacterContext::AnimationRuntime::stopping</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>StopTrack ends the clip, it fades out to the pose under it and isn't held. </p>
 
 </div>
 </div>

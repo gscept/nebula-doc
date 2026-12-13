@@ -1,5 +1,9 @@
 var NAVTREEINDEX159 =
 {
+"struct_math_1_1quat_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#a899333a00b3c1bc42ec86f75418705ec":[9,0,43,29,0,0,3],
+"struct_math_1_1quat_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#aa131d4a3d99fd644e161a42a80e7d3a3":[8,0,47,29,0,0,2],
+"struct_math_1_1quat_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#aa131d4a3d99fd644e161a42a80e7d3a3":[9,0,43,29,0,0,2],
+"struct_math_1_1quat_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#ae8402cf14023ba7dc1f7201eabd784a3":[8,0,47,29,0,0,0],
 "struct_math_1_1quat_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#ae8402cf14023ba7dc1f7201eabd784a3":[9,0,43,29,0,0,0],
 "struct_math_1_1randxorstate.html":[8,0,47,30],
 "struct_math_1_1randxorstate.html":[9,0,43,30],
@@ -245,9 +249,5 @@ var NAVTREEINDEX159 =
 "struct_math_1_1vector.html#a5605535db505100d18ed88dc0c64acad":[9,0,43,41,7],
 "struct_math_1_1vector.html#a630fc8b97539e5fe966a9b3d13423334":[8,0,47,41,26],
 "struct_math_1_1vector.html#a630fc8b97539e5fe966a9b3d13423334":[9,0,43,41,26],
-"struct_math_1_1vector.html#a663d185dffa0c1d95e2544ed1661e030":[8,0,47,41,25],
-"struct_math_1_1vector.html#a663d185dffa0c1d95e2544ed1661e030":[9,0,43,41,25],
-"struct_math_1_1vector.html#a685fca13f20e0d78d1f2c9c04721fbc4":[8,0,47,41,15],
-"struct_math_1_1vector.html#a685fca13f20e0d78d1f2c9c04721fbc4":[9,0,43,41,15],
-"struct_math_1_1vector.html#a6c2c133eb639c92f3dd5c0b3b56208c1":[8,0,47,41,9]
+"struct_math_1_1vector.html#a663d185dffa0c1d95e2544ed1661e030":[8,0,47,41,25]
 };

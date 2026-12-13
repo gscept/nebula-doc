@@ -1,5 +1,9 @@
 var NAVTREEINDEX166 =
 {
+"struct_nebula_1_1_memory_profile_1_1_sample.html#a75fb2f73f4e5fc7811942d971417d203":[9,0,51,20,0,14],
+"struct_nebula_1_1_memory_profile_1_1_sample.html#a83b6a1ef4f1bad48889f3b8358457745":[8,0,56,20,0,4],
+"struct_nebula_1_1_memory_profile_1_1_sample.html#a83b6a1ef4f1bad48889f3b8358457745":[9,0,51,20,0,4],
+"struct_nebula_1_1_memory_profile_1_1_sample.html#a95700ef1b0f513100b7959a5eef01be5":[8,0,56,20,0,9],
 "struct_nebula_1_1_memory_profile_1_1_sample.html#a95700ef1b0f513100b7959a5eef01be5":[9,0,51,20,0,9],
 "struct_nebula_1_1_memory_profile_1_1_sample.html#a95f7f25268ac9d1d3a367ccdeef57f7f":[8,0,56,20,0,0],
 "struct_nebula_1_1_memory_profile_1_1_sample.html#a95f7f25268ac9d1d3a367ccdeef57f7f":[9,0,51,20,0,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX166 =
 "struct_nebula_1_1_quaternion.html#acf8db130bc9511916be8cec91a51d561":[9,0,51,28,18],
 "struct_nebula_1_1_quaternion.html#ad4d5caeceb5dd5537c1f848c5dc6989b":[8,0,56,28,54],
 "struct_nebula_1_1_quaternion.html#ad4d5caeceb5dd5537c1f848c5dc6989b":[9,0,51,28,54],
-"struct_nebula_1_1_quaternion.html#ad57fc98133cac33c7c68db2b3b2acc7e":[8,0,56,28,38],
-"struct_nebula_1_1_quaternion.html#ad57fc98133cac33c7c68db2b3b2acc7e":[9,0,51,28,38],
-"struct_nebula_1_1_quaternion.html#ad9fd47fc8069587570773a1062862066":[8,0,56,28,48],
-"struct_nebula_1_1_quaternion.html#ad9fd47fc8069587570773a1062862066":[9,0,51,28,48],
-"struct_nebula_1_1_quaternion.html#addee425e3b3590d6ad92167be14938e6":[8,0,56,28,53]
+"struct_nebula_1_1_quaternion.html#ad57fc98133cac33c7c68db2b3b2acc7e":[8,0,56,28,38]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX146 =
 {
+"struct_core_graphics_1_1_tlas_create_info.html#abd10e01c79b8f7732d34c15b330bb795":[9,0,12,153,0],
+"struct_core_graphics_1_1_tlas_id.html":[8,0,13,155],
+"struct_core_graphics_1_1_tlas_id.html":[9,0,12,154],
+"struct_core_graphics_1_1_vertex_alloc.html":[8,0,13,156],
 "struct_core_graphics_1_1_vertex_alloc.html":[9,0,12,155],
 "struct_core_graphics_1_1_vertex_alloc.html#a189ceb74bdf3f1a24e04aa07ebeabd68":[8,0,13,156,2],
 "struct_core_graphics_1_1_vertex_alloc.html#a189ceb74bdf3f1a24e04aa07ebeabd68":[9,0,12,155,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX146 =
 "struct_fibers_1_1fiber__t.html#a8d7a8f204bdd30e70418d958008ca895":[8,0,20,2,0],
 "struct_fibers_1_1fiber__t.html#a8d7a8f204bdd30e70418d958008ca895":[9,0,19,2,0],
 "struct_fog_1_1_0fstruct_0e_8blur_state.html":[8,0,23,0],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html":[9,0,21,0],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#a3a5d49146f093f7900c2c7df980f47a8":[8,0,23,0,1],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#a3a5d49146f093f7900c2c7df980f47a8":[9,0,21,0,1],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#a4fae2bd1c6f62bd6fac521aa03a266bf":[8,0,23,0,4],
-"struct_fog_1_1_0fstruct_0e_8blur_state.html#a4fae2bd1c6f62bd6fac521aa03a266bf":[9,0,21,0,4]
+"struct_fog_1_1_0fstruct_0e_8blur_state.html":[9,0,21,0]
 };

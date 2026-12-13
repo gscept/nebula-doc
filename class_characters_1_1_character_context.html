@@ -275,8 +275,8 @@ Friends</h2></td></tr>
 <tr class="memdesc:aa7d119f47a5b1e3afe12d73b8ed48201"><td class="mdescLeft">&#160;</td><td class="mdescRight">A clip takes the track over.  <br /></td></tr>
 <tr class="memitem:a98915fb8535ffad6da8b0383ad25abb5" id="r_a98915fb8535ffad6da8b0383ad25abb5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a98915fb8535ffad6da8b0383ad25abb5">AdvanceRuntime</a> (<a class="el" href="struct_characters_1_1_character_context_1_1_animation_runtime.html">CharacterContext::AnimationRuntime</a> &amp;runtime, const <a class="el" href="namespace_timing.html#a1884fd8969a4a431040692fbcf9f5f1e">Timing::Tick</a> ticks)</td></tr>
 <tr class="memdesc:a98915fb8535ffad6da8b0383ad25abb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move a clip on to the time of the update.  <br /></td></tr>
-<tr class="memitem:ac4481f57d5d8375415a065c93d73a29f" id="r_ac4481f57d5d8375415a065c93d73a29f"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ac4481f57d5d8375415a065c93d73a29f">FadeWeight</a> (const <a class="el" href="struct_characters_1_1_character_context_1_1_animation_runtime.html">CharacterContext::AnimationRuntime</a> &amp;runtime)</td></tr>
-<tr class="memdesc:ac4481f57d5d8375415a065c93d73a29f"><td class="mdescLeft">&#160;</td><td class="mdescRight">How far a clip is faded in, and out as it ends if it isn't infinite, from 0 to 1.  <br /></td></tr>
+<tr class="memitem:a85d243b52f0229dd32d5719a0efbe1c2" id="r_a85d243b52f0229dd32d5719a0efbe1c2"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a85d243b52f0229dd32d5719a0efbe1c2">FadeWeight</a> (const <a class="el" href="struct_characters_1_1_character_context_1_1_animation_runtime.html">CharacterContext::AnimationRuntime</a> &amp;runtime, const bool fadeOut)</td></tr>
+<tr class="memdesc:a85d243b52f0229dd32d5719a0efbe1c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">How far a clip is faded in, and out as it ends if it isn't infinite, from 0 to 1.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -1595,8 +1595,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="ac4481f57d5d8375415a065c93d73a29f" name="ac4481f57d5d8375415a065c93d73a29f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac4481f57d5d8375415a065c93d73a29f">&#9670;&#160;</a></span>FadeWeight</h2>
+<a id="a85d243b52f0229dd32d5719a0efbe1c2" name="a85d243b52f0229dd32d5719a0efbe1c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85d243b52f0229dd32d5719a0efbe1c2">&#9670;&#160;</a></span>FadeWeight</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1607,8 +1607,12 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">float FadeWeight </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="struct_characters_1_1_character_context_1_1_animation_runtime.html">CharacterContext::AnimationRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="struct_characters_1_1_character_context_1_1_animation_runtime.html">CharacterContext::AnimationRuntime</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>fadeOut</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -1619,7 +1623,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>How far a clip is faded in, and out as it ends if it isn't infinite, from 0 to 1. </p>
-<p>The fades go by the time since the clip started, not its own time, so they take as long whatever the clip's speed </p>
+<p>The fades go by the time since the clip started, not its own time, so they take as long whatever the clip's speed. A clip only fades out if it's stopped or a clip follows it, otherwise it holds its last pose once it ends </p>
 
 </div>
 </div>
