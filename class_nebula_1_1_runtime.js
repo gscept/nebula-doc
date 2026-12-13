@@ -12,6 +12,7 @@ var class_nebula_1_1_runtime =
     [ "OverrideNebulaApp", "class_nebula_1_1_runtime.html#a396878fece459ec0e9814bb65d365e13", null ],
     [ "RegisterFaultHandlers", "class_nebula_1_1_runtime.html#a087dcb12527b55660b1f689e1f785dfa", null ],
     [ "ResetNebulaApp", "class_nebula_1_1_runtime.html#a7b4b054de48388a41c5189446b50cbce", null ],
+    [ "ResumeApp", "class_nebula_1_1_runtime.html#a7a02243ab9974af915ed428b18553370", null ],
     [ "Setup", "class_nebula_1_1_runtime.html#acff17ca332a89e26ca706cedb921dd9d", null ],
     [ "Start", "class_nebula_1_1_runtime.html#a8db845e91f0f047130db490467dd8551", null ],
     [ "faultHandlersRegistered", "class_nebula_1_1_runtime.html#ae3bbee1e6c5225edd64d32c1528528a0", null ],

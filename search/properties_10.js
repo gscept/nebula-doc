@@ -1,21 +1,10 @@
 var searchData=
 [
-  ['saddlebrown_0',['SaddleBrown',['../struct_nebula_1_1_color.html#a8ce9426852976e7e6b6fa036754b1c10',1,'Nebula::Color']]],
-  ['salmon_1',['Salmon',['../struct_nebula_1_1_color.html#af5b5884f7b22c7f865317725862fedb9',1,'Nebula::Color']]],
-  ['sandybrown_2',['SandyBrown',['../struct_nebula_1_1_color.html#a3c88b1bdcb2cf77341f0f816cf1c8ad6',1,'Nebula::Color']]],
-  ['seagreen_3',['SeaGreen',['../struct_nebula_1_1_color.html#ab35afee6c425f8d6cee2d396fb6e08f8',1,'Nebula::Color']]],
-  ['seashell_4',['SeaShell',['../struct_nebula_1_1_color.html#a2b75e1122d5af4c18d1f99ebc4d38bf7',1,'Nebula::Color']]],
-  ['sienna_5',['Sienna',['../struct_nebula_1_1_color.html#a549a48c9386c14143e456d45ec8607bf',1,'Nebula::Color']]],
-  ['silver_6',['Silver',['../struct_nebula_1_1_color.html#ae38a806fd7b2ac67c27c61b734fbd7cc',1,'Nebula::Color']]],
-  ['size_7',['Size',['../class_graphics_feature_1_1_window.html#a76f048a22f0d658246c1b6c3e6dd53a3',1,'GraphicsFeature.Window.Size'],['../struct_nebula_1_1_rectangle.html#aa100089b8dae0099f1063f542bb5fb7d',1,'Nebula.Rectangle.Size']]],
-  ['skyblue_8',['SkyBlue',['../struct_nebula_1_1_color.html#a913f2ebc103e16c81fa0d5398d5cf0be',1,'Nebula::Color']]],
-  ['slateblue_9',['SlateBlue',['../struct_nebula_1_1_color.html#a30fb19201a733572d90911634b1e864c',1,'Nebula::Color']]],
-  ['slategray_10',['SlateGray',['../struct_nebula_1_1_color.html#af2454d901c6cdd59afb48fdc59fbbcc9',1,'Nebula::Color']]],
-  ['snapshotsize_11',['SnapshotSize',['../class_nebula_1_1_game_1_1_input.html#a847c58ecb3402462dc0cfdcf4efd03e9',1,'Nebula::Game::Input']]],
-  ['snow_12',['Snow',['../struct_nebula_1_1_color.html#ad2b391cd21f47e8a488d3276f70da68f',1,'Nebula::Color']]],
-  ['springgreen_13',['SpringGreen',['../struct_nebula_1_1_color.html#aadcefe21b8dca5a0363f7c3b638616da',1,'Nebula::Color']]],
-  ['state_14',['State',['../class_multiplayer_1_1_net.html#ad5b9d151c788c0f131aff84af2a361a4',1,'Multiplayer::Net']]],
-  ['steelblue_15',['SteelBlue',['../struct_nebula_1_1_color.html#ad4c1acd9087f03698bc2b32ff4eb4942',1,'Nebula::Color']]],
-  ['stepdelta_16',['StepDelta',['../class_nebula_1_1_game_1_1_time_source.html#a9c8fc725dbc27003530ca665934781b7',1,'Nebula::Game::TimeSource']]],
-  ['system_17',['System',['../class_nebula_1_1_game_1_1_time_manager.html#aa739676f8577d402a48d708ab790d501',1,'Nebula::Game::TimeManager']]]
+  ['r_0',['R',['../struct_nebula_1_1_color.html#aa721583bcc958d7853e75f0033d0ebdf',1,'Nebula::Color']]],
+  ['red_1',['Red',['../struct_nebula_1_1_color.html#a4999c5e144411566f7d6f49419bc296d',1,'Nebula::Color']]],
+  ['reportcount_2',['ReportCount',['../class_nebula_1_1_fault_reporter.html#aa8cc357bf8878ec6f1b08f40a90a91fc',1,'Nebula::FaultReporter']]],
+  ['requestedactive_3',['RequestedActive',['../class_nebula_1_1_game_1_1_property.html#ade2d129a658dffd66682ff0e5222c0a7',1,'Nebula::Game::Property']]],
+  ['right_4',['Right',['../class_nebula_1_1_bounding_frustum.html#a0d50354a0e1f5015df3094a3f9e6bc78',1,'Nebula.BoundingFrustum.Right'],['../struct_nebula_1_1_matrix.html#ad5dbf0c3d19a93238d998dc832f6e2e7',1,'Nebula.Matrix.Right'],['../struct_nebula_1_1_rectangle.html#a81a15ba36b60f05b1e9a48e8186d2241',1,'Nebula.Rectangle.Right'],['../struct_nebula_1_1_vector3.html#a7d73deaa91cc4ec7865b7881ae459836',1,'Nebula.Vector3.Right']]],
+  ['rosybrown_5',['RosyBrown',['../struct_nebula_1_1_color.html#abc893e592b301312020a70dffb538bee',1,'Nebula::Color']]],
+  ['royalblue_6',['RoyalBlue',['../struct_nebula_1_1_color.html#ac6e1f7e016fc2ec68e85289f932a22d0',1,'Nebula::Color']]]
 ];

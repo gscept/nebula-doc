@@ -26,5 +26,6 @@ var searchData=
   ['quicksort_23',['QuickSort',['../class_util_1_1_array.html#a62ee8fd97c1f21c66a70825deef22c6b',1,'Util::Array']]],
   ['quicksortwithfunc_24',['QuickSortWithFunc',['../class_util_1_1_array.html#ae158c93fbf3ec7525c25aa406c9536d0',1,'Util::Array']]],
   ['quiet_5fnan_25',['quiet_NaN',['../classstd_1_1numeric__limits_3_01_math_1_1half_01_4.html#a62425c49e1a4c2a70413d312d0c1e6be',1,'std::numeric_limits&lt; Math::half &gt;']]],
-  ['quit_26',['quit',['../class_ti_xml_string.html#aa6008ae51286a342cd366fbf1e3eeafc',1,'TiXmlString']]]
+  ['quit_26',['quit',['../class_ti_xml_string.html#aa6008ae51286a342cd366fbf1e3eeafc',1,'TiXmlString']]],
+  ['quitrequested_27',['QuitRequested',['../class_nebula_1_1_game_1_1_nebula_api_v1.html#aac58b4d24a0fc1d6326f571d448ccbdb',1,'Nebula::Game::NebulaApiV1']]]
 ];

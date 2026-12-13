@@ -1,8 +1,18 @@
 var searchData=
 [
-  ['unitw_0',['UnitW',['../struct_nebula_1_1_vector4.html#a564a7a0c094665ef56a467a25eea71b7',1,'Nebula::Vector4']]],
-  ['unitx_1',['UnitX',['../struct_nebula_1_1_vector2.html#a6d0e0b39324d17134f1f59d59483b029',1,'Nebula.Vector2.UnitX'],['../struct_nebula_1_1_vector3.html#a0795fc42982e3b373580396262580654',1,'Nebula.Vector3.UnitX'],['../struct_nebula_1_1_vector4.html#ab6086d345140baf9b163d6b658f06b21',1,'Nebula.Vector4.UnitX']]],
-  ['unity_2',['UnitY',['../struct_nebula_1_1_vector2.html#ab6559eaac1c255aaec4f9ddd598da7bb',1,'Nebula.Vector2.UnitY'],['../struct_nebula_1_1_vector3.html#a6de215e7038808f1f8fb5b8a53355732',1,'Nebula.Vector3.UnitY'],['../struct_nebula_1_1_vector4.html#aca3725061f2e67390f671d65b84a8333',1,'Nebula.Vector4.UnitY']]],
-  ['unitz_3',['UnitZ',['../struct_nebula_1_1_vector3.html#ade4d376855b80b4e59739ce59f865d89',1,'Nebula.Vector3.UnitZ'],['../struct_nebula_1_1_vector4.html#aaa023341d6a275d00d75c79f2fec9afe',1,'Nebula.Vector4.UnitZ']]],
-  ['up_4',['Up',['../struct_nebula_1_1_matrix.html#aae7a4f038b04367be263920f4cd5c036',1,'Nebula.Matrix.Up'],['../struct_nebula_1_1_vector3.html#aeee5a9504afbc897f402b7e58bb9844c',1,'Nebula.Vector3.Up']]]
+  ['tan_0',['Tan',['../struct_nebula_1_1_color.html#a674afb3b844e928024fbd15c5885b58e',1,'Nebula::Color']]],
+  ['target_1',['Target',['../struct_nebula_1_1_ui_1_1_ui_event.html#abbaa8c2bdea18b9ff039f7ea54f310e5',1,'Nebula::Ui::UiEvent']]],
+  ['teal_2',['Teal',['../struct_nebula_1_1_color.html#a7759f39126fb8edbe5dc079208c2b287',1,'Nebula::Color']]],
+  ['this_5bint_20index_5d_3',['this[int index]',['../struct_nebula_1_1_matrix.html#a016a76ffc6be9269b2840ade5803aeed',1,'Nebula::Matrix']]],
+  ['this_5bint_20row_2c_20int_20column_5d_4',['this[int row, int column]',['../struct_nebula_1_1_matrix.html#a9c140f6c52d4d69e5051fba3562aecc1',1,'Nebula::Matrix']]],
+  ['thistle_5',['Thistle',['../struct_nebula_1_1_color.html#af2401af65867abe5fe1ddbae7a8856eb',1,'Nebula::Color']]],
+  ['ticks_6',['Ticks',['../class_nebula_1_1_game_1_1_time_source.html#a6b5113d711afb8ec883b8adccf0d1ad9',1,'Nebula::Game::TimeSource']]],
+  ['time_7',['Time',['../class_nebula_1_1_game_1_1_time_source.html#a49443b102156414144c0a34d12e84b82',1,'Nebula::Game::TimeSource']]],
+  ['timefactor_8',['TimeFactor',['../class_nebula_1_1_game_1_1_time_source.html#a3f67ec2e6b481b0d193afd6815fef99a',1,'Nebula::Game::TimeSource']]],
+  ['tomato_9',['Tomato',['../struct_nebula_1_1_color.html#ac5ebf4e0b89d13cfe8500ce7409d0271',1,'Nebula::Color']]],
+  ['top_10',['Top',['../class_nebula_1_1_bounding_frustum.html#a1610fdc64c1d3ca9d2a42194a48e15fe',1,'Nebula.BoundingFrustum.Top'],['../struct_nebula_1_1_rectangle.html#a3be45e8cc59b533fcf9e614880b3858a',1,'Nebula.Rectangle.Top']]],
+  ['translation_11',['Translation',['../struct_nebula_1_1_matrix.html#aeb3ac743ce610dd2b89ef49632b2ad5d',1,'Nebula::Matrix']]],
+  ['transparent_12',['Transparent',['../struct_nebula_1_1_color.html#a0219e96a4fce76b13f601ca3d12a8c26',1,'Nebula::Color']]],
+  ['transparentblack_13',['TransparentBlack',['../struct_nebula_1_1_color.html#a1c2b5553470968303ba0889ed401a900',1,'Nebula::Color']]],
+  ['turquoise_14',['Turquoise',['../struct_nebula_1_1_color.html#afe915e15d8c7c76bd3f02e718bca91b0',1,'Nebula::Color']]]
 ];

@@ -120,12 +120,202 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_nebula_1
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ad7734c4af5fa523a674cd54f90d46bce" id="r_ad7734c4af5fa523a674cd54f90d46bce"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ad7734c4af5fa523a674cd54f90d46bce">SetInt</a> (string name, int value)</td></tr>
 <tr class="memdesc:ad7734c4af5fa523a674cd54f90d46bce"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> an integer console variable. False if there is no such variable.  <br /></td></tr>
+<tr class="memitem:a43674d35d85a1324abb5e7a37336f93a" id="r_a43674d35d85a1324abb5e7a37336f93a"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a43674d35d85a1324abb5e7a37336f93a">GetInt</a> (string name, int defaultValue=0)</td></tr>
+<tr class="memdesc:a43674d35d85a1324abb5e7a37336f93a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read an integer console variable. defaultValue if there is no such variable.  <br /></td></tr>
+<tr class="memitem:a8463245d43a574e6a212bf2353a02a1e" id="r_a8463245d43a574e6a212bf2353a02a1e"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a8463245d43a574e6a212bf2353a02a1e">GetFloat</a> (string name, float defaultValue=0)</td></tr>
+<tr class="memdesc:a8463245d43a574e6a212bf2353a02a1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read a float console variable. defaultValue if there is no such variable.  <br /></td></tr>
+<tr class="memitem:a0c6bbbeb18d8c318a26af9e7a812d37f" id="r_a0c6bbbeb18d8c318a26af9e7a812d37f"><td class="memItemLeft">static string&#160;</td><td class="memItemRight"><a class="el" href="#a0c6bbbeb18d8c318a26af9e7a812d37f">GetString</a> (string name)</td></tr>
+<tr class="memdesc:a0c6bbbeb18d8c318a26af9e7a812d37f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read a string console variable. empty string if there is no such variable.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:a565976d45c048f57ceba4d84f4fd5885" id="r_a565976d45c048f57ceba4d84f4fd5885"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a565976d45c048f57ceba4d84f4fd5885">SetIntNative</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string name, int value)</td></tr>
+<tr class="memitem:a13371cdd4348eea2d8b83d2edf6e507c" id="r_a13371cdd4348eea2d8b83d2edf6e507c"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a13371cdd4348eea2d8b83d2edf6e507c">GetIntNative</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string name, int defaultValue)</td></tr>
+<tr class="memitem:a82ae5327c5e5681b1e0f3dc7c8208082" id="r_a82ae5327c5e5681b1e0f3dc7c8208082"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a82ae5327c5e5681b1e0f3dc7c8208082">GetFloatNative</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string name, float defaultValue)</td></tr>
+<tr class="memitem:a28e595828fd7bb5877b95512276e246e" id="r_a28e595828fd7bb5877b95512276e246e"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a28e595828fd7bb5877b95512276e246e">GetStringNative</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string name, byte[] buffer, int bufferSize)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a8463245d43a574e6a212bf2353a02a1e" name="a8463245d43a574e6a212bf2353a02a1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8463245d43a574e6a212bf2353a02a1e">&#9670;&#160;</a></span>GetFloat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Nebula.CVars.GetFloat </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read a float console variable. defaultValue if there is no such variable. </p>
+
+</div>
+</div>
+<a id="a82ae5327c5e5681b1e0f3dc7c8208082" name="a82ae5327c5e5681b1e0f3dc7c8208082"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82ae5327c5e5681b1e0f3dc7c8208082">&#9670;&#160;</a></span>GetFloatNative()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Nebula.CVars.GetFloatNative </td>
+          <td>(</td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.LPUTF8Str)] string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a43674d35d85a1324abb5e7a37336f93a" name="a43674d35d85a1324abb5e7a37336f93a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43674d35d85a1324abb5e7a37336f93a">&#9670;&#160;</a></span>GetInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.CVars.GetInt </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read an integer console variable. defaultValue if there is no such variable. </p>
+
+</div>
+</div>
+<a id="a13371cdd4348eea2d8b83d2edf6e507c" name="a13371cdd4348eea2d8b83d2edf6e507c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13371cdd4348eea2d8b83d2edf6e507c">&#9670;&#160;</a></span>GetIntNative()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.CVars.GetIntNative </td>
+          <td>(</td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.LPUTF8Str)] string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0c6bbbeb18d8c318a26af9e7a812d37f" name="a0c6bbbeb18d8c318a26af9e7a812d37f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c6bbbeb18d8c318a26af9e7a812d37f">&#9670;&#160;</a></span>GetString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">string Nebula.CVars.GetString </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read a string console variable. empty string if there is no such variable. </p>
+
+</div>
+</div>
+<a id="a28e595828fd7bb5877b95512276e246e" name="a28e595828fd7bb5877b95512276e246e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28e595828fd7bb5877b95512276e246e">&#9670;&#160;</a></span>GetStringNative()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.CVars.GetStringNative </td>
+          <td>(</td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.LPUTF8Str)] string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">byte[]</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bufferSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ad7734c4af5fa523a674cd54f90d46bce" name="ad7734c4af5fa523a674cd54f90d46bce"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad7734c4af5fa523a674cd54f90d46bce">&#9670;&#160;</a></span>SetInt()</h2>
 

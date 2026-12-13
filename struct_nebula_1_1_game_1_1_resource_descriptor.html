@@ -117,10 +117,82 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_nebula_
 <div class="textblock"><p>Represents a native descriptor for a resource name. </p>
 <p>You should only construct these by loading a descriptor from native/unmanaged api. </p>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:a2af1fb1f3a98faf76611b051faa131d9" id="r_a2af1fb1f3a98faf76611b051faa131d9"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a2af1fb1f3a98faf76611b051faa131d9">AsString</a> ()</td></tr>
+<tr class="memdesc:a2af1fb1f3a98faf76611b051faa131d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The text the atom stands for.  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a00e8229761d578bd93eb30ef2fd1d7fb" id="r_a00e8229761d578bd93eb30ef2fd1d7fb"><td class="memItemLeft">readonly IntPtr&#160;</td><td class="memItemRight"><a class="el" href="#a00e8229761d578bd93eb30ef2fd1d7fb">descriptor</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Private Member Functions</h2></td></tr>
+<tr class="memitem:a1f657730bde4f1999fdb6d56d3f23598" id="r_a1f657730bde4f1999fdb6d56d3f23598"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a1f657730bde4f1999fdb6d56d3f23598">ReadStringNative</a> (IntPtr atomValue, byte[] buffer, int bufferSize)</td></tr>
 </table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a2af1fb1f3a98faf76611b051faa131d9" name="a2af1fb1f3a98faf76611b051faa131d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2af1fb1f3a98faf76611b051faa131d9">&#9670;&#160;</a></span>AsString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">string Nebula.Game.ResourceDescriptor.AsString </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The text the atom stands for. </p>
+<p>Empty for an atom that holds nothing. This builds a string, so it belongs on setup and log paths, not in a frame loop. </p>
+
+</div>
+</div>
+<a id="a1f657730bde4f1999fdb6d56d3f23598" name="a1f657730bde4f1999fdb6d56d3f23598"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f657730bde4f1999fdb6d56d3f23598">&#9670;&#160;</a></span>ReadStringNative()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Nebula.Game.ResourceDescriptor.ReadStringNative </td>
+          <td>(</td>
+          <td class="paramtype">IntPtr</td>          <td class="paramname"><span class="paramname"><em>atomValue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">byte[]</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bufferSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a00e8229761d578bd93eb30ef2fd1d7fb" name="a00e8229761d578bd93eb30ef2fd1d7fb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a00e8229761d578bd93eb30ef2fd1d7fb">&#9670;&#160;</a></span>descriptor</h2>

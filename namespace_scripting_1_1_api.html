@@ -131,6 +131,16 @@ Functions</h2></td></tr>
 <tr class="memdesc:aeb5b414474e6385d75677b16c317cbe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve the assigns of a path ("proj:work/data/tables/game.json") into a local file system path, written to buffer as UTF-8 with a terminating zero.  <br /></td></tr>
 <tr class="memitem:a1ea6c9f9f5a6ea7c6438b52c41662d28" id="r_a1ea6c9f9f5a6ea7c6438b52c41662d28"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1ea6c9f9f5a6ea7c6438b52c41662d28">CVarSetInt</a> (const char *name, int value)</td></tr>
 <tr class="memdesc:a1ea6c9f9f5a6ea7c6438b52c41662d28"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> an integer console variable by name, for example r_debug.  <br /></td></tr>
+<tr class="memitem:a6db0c0a0dbe61a3b4f3688b58a036084" id="r_a6db0c0a0dbe61a3b4f3688b58a036084"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a6db0c0a0dbe61a3b4f3688b58a036084">CVarGetInt</a> (const char *name, int defaultValue)</td></tr>
+<tr class="memdesc:a6db0c0a0dbe61a3b4f3688b58a036084"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read an integer console variable by name.  <br /></td></tr>
+<tr class="memitem:af5ec68a3ac360a44084d347b5125c8df" id="r_af5ec68a3ac360a44084d347b5125c8df"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#af5ec68a3ac360a44084d347b5125c8df">CVarGetFloat</a> (const char *name, float defaultValue)</td></tr>
+<tr class="memdesc:af5ec68a3ac360a44084d347b5125c8df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read a float console variable by name.  <br /></td></tr>
+<tr class="memitem:a8718977fa2d9876aca282549d16dd025" id="r_a8718977fa2d9876aca282549d16dd025"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8718977fa2d9876aca282549d16dd025">CVarGetString</a> (const char *name, char *buffer, int bufferSize)</td></tr>
+<tr class="memdesc:a8718977fa2d9876aca282549d16dd025"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read a string console variable by name into buffer as UTF-8 with a terminating zero.  <br /></td></tr>
+<tr class="memitem:a2402a71093dd96aad3e870bc2e512d2c" id="r_a2402a71093dd96aad3e870bc2e512d2c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2402a71093dd96aad3e870bc2e512d2c">AppRequestQuit</a> ()</td></tr>
+<tr class="memdesc:a2402a71093dd96aad3e870bc2e512d2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ask the running application to quit at the end of the frame, the same request a window close makes.  <br /></td></tr>
+<tr class="memitem:ae7a909ae4251ffbfde00b9d9edb08918" id="r_ae7a909ae4251ffbfde00b9d9edb08918"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae7a909ae4251ffbfde00b9d9edb08918">AppQuitRequested</a> ()</td></tr>
+<tr class="memdesc:ae7a909ae4251ffbfde00b9d9edb08918"><td class="mdescLeft">&#160;</td><td class="mdescRight">True once a quit has been requested, either through AppRequestQuit or the window close.  <br /></td></tr>
 <tr class="memitem:ae7e7e7607dfa8de2332c799fc80068c8" id="r_ae7e7e7607dfa8de2332c799fc80068c8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae7e7e7607dfa8de2332c799fc80068c8">EntityIsValid</a> (uint64_t entity)</td></tr>
 <tr class="memitem:a232bb181c95d762263ebbf235cd74dd4" id="r_a232bb181c95d762263ebbf235cd74dd4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a232bb181c95d762263ebbf235cd74dd4">EntityHasInstance</a> (uint64_t entity)</td></tr>
 <tr class="memdesc:a232bb181c95d762263ebbf235cd74dd4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the entity has an instance.  <br /></td></tr>
@@ -168,6 +178,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:aefca1a83e50e0c5e23a403c909fe5974"><td class="mdescLeft">&#160;</td><td class="mdescRight">Give up one reference to a preloaded scene, as the returned handles' owner must do once each.  <br /></td></tr>
 <tr class="memitem:a0ce461e2423677915028cc237902ac0e" id="r_a0ce461e2423677915028cc237902ac0e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0ce461e2423677915028cc237902ac0e">WorldUnloadScene</a> (uint32_t worldId, uint64_t scene)</td></tr>
 <tr class="memdesc:a0ce461e2423677915028cc237902ac0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drop a preloaded scene from the world's lookup, so preloading its file again reads it fresh.  <br /></td></tr>
+<tr class="memitem:aae07bf618f583c6456d39dc9ca75768a" id="r_aae07bf618f583c6456d39dc9ca75768a"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aae07bf618f583c6456d39dc9ca75768a">AtomReadString</a> (const void *atomValue, char *buffer, int bufferSize)</td></tr>
+<tr class="memdesc:aae07bf618f583c6456d39dc9ca75768a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read the text of a component's string atom field.  <br /></td></tr>
 <tr class="memitem:a1137a4b25d3f867b1549ec09b4ff9f82" id="r_a1137a4b25d3f867b1549ec09b4ff9f82"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1137a4b25d3f867b1549ec09b4ff9f82">InputSync</a> (void *buffer, int bufferSize)</td></tr>
 <tr class="memdesc:a1137a4b25d3f867b1549ec09b4ff9f82"><td class="mdescLeft">&#160;</td><td class="mdescRight">The state is read as it stands when the call is made, which is why the managed side calls this at the beginning of its frame and not anywhere else.  <br /></td></tr>
 <tr class="memitem:a7d04ba43e356f0bca80114cbc4a56917" id="r_a7d04ba43e356f0bca80114cbc4a56917"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a7d04ba43e356f0bca80114cbc4a56917">InputCharInput</a> (char *outBuffer, int outLen)</td></tr>
@@ -315,6 +327,75 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ae7a909ae4251ffbfde00b9d9edb08918" name="ae7a909ae4251ffbfde00b9d9edb08918"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7a909ae4251ffbfde00b9d9edb08918">&#9670;&#160;</a></span>AppQuitRequested()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> bool Scripting::Api::AppQuitRequested </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>True once a quit has been requested, either through AppRequestQuit or the window close. </p>
+<p>The frame loop is still running when this first reads true, which is the last safe point for a game to finish its own business, like writing a save, before the shutdown begins. </p>
+
+</div>
+</div>
+<a id="a2402a71093dd96aad3e870bc2e512d2c" name="a2402a71093dd96aad3e870bc2e512d2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2402a71093dd96aad3e870bc2e512d2c">&#9670;&#160;</a></span>AppRequestQuit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void Scripting::Api::AppRequestQuit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ask the running application to quit at the end of the frame, the same request a window close makes. </p>
+<p>The game loop unwinds on its own, so feature units deactivate and the application shuts down through its own path rather than through a kill. </p>
+
+</div>
+</div>
+<a id="aae07bf618f583c6456d39dc9ca75768a" name="aae07bf618f583c6456d39dc9ca75768a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae07bf618f583c6456d39dc9ca75768a">&#9670;&#160;</a></span>AtomReadString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::AtomReadString </td>
+          <td>(</td>
+          <td class="paramtype">const void *</td>          <td class="paramname"><span class="paramname"><em>atomValue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bufferSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Read the text of a component's string atom field. </p>
+<p>The bytes of a <a class="el" href="class_util_1_1_string_atom.html" title="A StringAtom.">Util::StringAtom</a> stored in component data are the interned text pointer, so this takes that pointer (the descriptor field of a managed component struct) and writes the text into buffer as UTF-8 with a terminating zero. Returns the length the text needs without the zero, which can be more than the buffer holds; the caller then asks again with a bigger one. Returns 0 when the atom is empty. </p>
+
+</div>
+</div>
 <a id="a3016420c8e45f373f958f6c6be3ebbc5" name="a3016420c8e45f373f958f6c6be3ebbc5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3016420c8e45f373f958f6c6be3ebbc5">&#9670;&#160;</a></span>ComponentGetData()</h2>
 
@@ -412,6 +493,83 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="af5ec68a3ac360a44084d347b5125c8df" name="af5ec68a3ac360a44084d347b5125c8df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5ec68a3ac360a44084d347b5125c8df">&#9670;&#160;</a></span>CVarGetFloat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> float Scripting::Api::CVarGetFloat </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Read a float console variable by name. </p>
+<p>Returns defaultValue if there is no such variable. </p>
+
+</div>
+</div>
+<a id="a6db0c0a0dbe61a3b4f3688b58a036084" name="a6db0c0a0dbe61a3b4f3688b58a036084"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6db0c0a0dbe61a3b4f3688b58a036084">&#9670;&#160;</a></span>CVarGetInt()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::CVarGetInt </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>defaultValue</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Read an integer console variable by name. </p>
+<p>Returns defaultValue if there is no such variable. </p>
+
+</div>
+</div>
+<a id="a8718977fa2d9876aca282549d16dd025" name="a8718977fa2d9876aca282549d16dd025"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8718977fa2d9876aca282549d16dd025">&#9670;&#160;</a></span>CVarGetString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> int Scripting::Api::CVarGetString </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>buffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bufferSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Read a string console variable by name into buffer as UTF-8 with a terminating zero. </p>
+<p>Returns the length the value needs without the zero, which can be more than the buffer holds; the caller then asks again with a bigger one. Returns 0 if there is no such variable. </p>
 
 </div>
 </div>

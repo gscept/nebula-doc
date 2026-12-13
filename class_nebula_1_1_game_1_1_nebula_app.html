@@ -118,6 +118,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_nebula_1
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a4d30aacc74ea2cf7977a5d2afe1369ca" id="r_a4d30aacc74ea2cf7977a5d2afe1369ca"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a4d30aacc74ea2cf7977a5d2afe1369ca">OnStart</a> ()</td></tr>
 <tr class="memitem:a15d5346349332895740280f978e6e0c6" id="r_a15d5346349332895740280f978e6e0c6"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a15d5346349332895740280f978e6e0c6">OnShutdown</a> ()</td></tr>
+<tr class="memitem:ab612fd8e456f31d6e83cf5be0b024c28" id="r_ab612fd8e456f31d6e83cf5be0b024c28"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab612fd8e456f31d6e83cf5be0b024c28">RequestQuit</a> ()</td></tr>
+<tr class="memdesc:ab612fd8e456f31d6e83cf5be0b024c28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ask the application to quit at the end of the frame.  <br /></td></tr>
 <tr class="memitem:a0846a9de1d9f89d315f8def96c6666ed" id="r_a0846a9de1d9f89d315f8def96c6666ed"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a0846a9de1d9f89d315f8def96c6666ed">OnBeginFrame</a> ()</td></tr>
 <tr class="memitem:a276ce6c65d4b0047c457fc5326f9db31" id="r_a276ce6c65d4b0047c457fc5326f9db31"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a276ce6c65d4b0047c457fc5326f9db31">OnFrame</a> ()</td></tr>
 <tr class="memitem:aba545baadbfe0b967f3ca0383db522c9" id="r_aba545baadbfe0b967f3ca0383db522c9"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#aba545baadbfe0b967f3ca0383db522c9">OnPhysicsFrame</a> ()</td></tr>
@@ -131,6 +133,8 @@ Package Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
 <tr class="memitem:af6e4a895495fce382b7f6d4a5721f4a0" id="r_af6e4a895495fce382b7f6d4a5721f4a0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af6e4a895495fce382b7f6d4a5721f4a0">IsRunning</a><code> [get]</code></td></tr>
+<tr class="memitem:a5faf2555be76f742f22916a773470a49" id="r_a5faf2555be76f742f22916a773470a49"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5faf2555be76f742f22916a773470a49">QuitRequested</a><code> [get]</code></td></tr>
+<tr class="memdesc:a5faf2555be76f742f22916a773470a49"><td class="mdescLeft">&#160;</td><td class="mdescRight">True once a quit has been requested, the app's own or a window close.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -290,6 +294,34 @@ Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ab612fd8e456f31d6e83cf5be0b024c28" name="ab612fd8e456f31d6e83cf5be0b024c28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab612fd8e456f31d6e83cf5be0b024c28">&#9670;&#160;</a></span>RequestQuit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Nebula.Game.NebulaApp.RequestQuit </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ask the application to quit at the end of the frame. </p>
+<p>The game loop unwinds on its own, so the feature units deactivate and this app sees its OnShutdown. </p>
+
+</div>
+</div>
 <a id="ac4e830687d9aa8c81bb749567de0e8ff" name="ac4e830687d9aa8c81bb749567de0e8ff"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac4e830687d9aa8c81bb749567de0e8ff">&#9670;&#160;</a></span>Resume()</h2>
 
@@ -358,6 +390,31 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5faf2555be76f742f22916a773470a49" name="a5faf2555be76f742f22916a773470a49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5faf2555be76f742f22916a773470a49">&#9670;&#160;</a></span>QuitRequested</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.Game.NebulaApp.QuitRequested</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>True once a quit has been requested, the app's own or a window close. </p>
+<p>The frame loop still runs when this first reads true, so it is the last point where the world can still be read before the shutdown tears it down. </p>
 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var game_8h =
 [
+    [ "Scripting::Api::AtomReadString", "namespace_scripting_1_1_api.html#aae07bf618f583c6456d39dc9ca75768a", null ],
     [ "Scripting::Api::ComponentGetData", "namespace_scripting_1_1_api.html#a3016420c8e45f373f958f6c6be3ebbc5", null ],
     [ "Scripting::Api::ComponentGetId", "namespace_scripting_1_1_api.html#ad1c7a241f123fa83b81b69805f4e8b0d", null ],
     [ "Scripting::Api::ComponentGetIdUtf8", "namespace_scripting_1_1_api.html#a00b56f1f3a8d896cfb81773621d1c1fd", null ],
