@@ -1,5 +1,13 @@
 var NAVTREEINDEX179 =
 {
+"struct_threading_1_1_critical_scope.html#aa7fde064c0737ef43ed32ac065b64f22":[8,0,85,3,1],
+"struct_threading_1_1_critical_scope.html#aa7fde064c0737ef43ed32ac065b64f22":[9,0,73,3,1],
+"struct_threading_1_1_critical_scope.html#adec7ef7f39fd610f21214d8d3155a31f":[8,0,85,3,0],
+"struct_threading_1_1_critical_scope.html#adec7ef7f39fd610f21214d8d3155a31f":[9,0,73,3,0],
+"struct_threading_1_1_interlocked_1_1_atomic_counter.html":[8,0,85,0,3],
+"struct_threading_1_1_interlocked_1_1_atomic_counter.html":[9,0,73,0,3],
+"struct_threading_1_1_interlocked_1_1_atomic_counter.html#a0dfe507eb1e11941f27b5669d4d7154a":[8,0,85,0,3,12],
+"struct_threading_1_1_interlocked_1_1_atomic_counter.html#a0dfe507eb1e11941f27b5669d4d7154a":[9,0,73,0,3,12],
 "struct_threading_1_1_interlocked_1_1_atomic_counter.html#a3fc1b4ff14c7b760d17322f9033bbd89":[8,0,85,0,3,10],
 "struct_threading_1_1_interlocked_1_1_atomic_counter.html#a3fc1b4ff14c7b760d17322f9033bbd89":[9,0,73,0,3,10],
 "struct_threading_1_1_interlocked_1_1_atomic_counter.html#a5323d2ae3969a1ba49b22ab716066dca":[8,0,85,0,3,11],
@@ -241,13 +249,5 @@ var NAVTREEINDEX179 =
 "struct_util_1_1_priority_array_1_1_element.html":[9,0,74,42,0],
 "struct_util_1_1_priority_array_1_1_element.html#a518aca4e8c3615d9aadc11961b705024":[8,0,87,42,0,0],
 "struct_util_1_1_priority_array_1_1_element.html#a518aca4e8c3615d9aadc11961b705024":[9,0,74,42,0,0],
-"struct_util_1_1_priority_array_1_1_element.html#a893f6a833b4eab1593cf845eb293870e":[8,0,87,42,0,1],
-"struct_util_1_1_priority_array_1_1_element.html#a893f6a833b4eab1593cf845eb293870e":[9,0,74,42,0,1],
-"struct_util_1_1_sparse_table_1_1_table_entry.html":[8,0,87,67,0],
-"struct_util_1_1_sparse_table_1_1_table_entry.html":[9,0,74,67,0],
-"struct_util_1_1_sparse_table_1_1_table_entry.html#a1610cf1ad5731d6a6ea1cb95f18b4134":[8,0,87,67,0,2],
-"struct_util_1_1_sparse_table_1_1_table_entry.html#a1610cf1ad5731d6a6ea1cb95f18b4134":[9,0,74,67,0,2],
-"struct_util_1_1_sparse_table_1_1_table_entry.html#a1c5d58d4c95b6523728d110715f8a4fe":[8,0,87,67,0,0],
-"struct_util_1_1_sparse_table_1_1_table_entry.html#a1c5d58d4c95b6523728d110715f8a4fe":[9,0,74,67,0,0],
-"struct_util_1_1_sparse_table_1_1_table_entry.html#a5195a3343091445840e784cf11a286b0":[8,0,87,67,0,1]
+"struct_util_1_1_priority_array_1_1_element.html#a893f6a833b4eab1593cf845eb293870e":[8,0,87,42,0,1]
 };

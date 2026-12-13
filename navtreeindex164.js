@@ -1,5 +1,13 @@
 var NAVTREEINDEX164 =
 {
+"struct_nebula_1_1_color.html#a803eacc333b2b0a84c733e49cbe15194":[8,0,56,5,15],
+"struct_nebula_1_1_color.html#a803eacc333b2b0a84c733e49cbe15194":[9,0,51,5,15],
+"struct_nebula_1_1_color.html#a821adc8f3e77108157f02628d8c1e0cc":[8,0,56,5,42],
+"struct_nebula_1_1_color.html#a821adc8f3e77108157f02628d8c1e0cc":[9,0,51,5,42],
+"struct_nebula_1_1_color.html#a84cd18df68c058969e6d036647c5c738":[8,0,56,5,104],
+"struct_nebula_1_1_color.html#a84cd18df68c058969e6d036647c5c738":[9,0,51,5,104],
+"struct_nebula_1_1_color.html#a8589aac2ff1afa65fadd847ada720513":[8,0,56,5,101],
+"struct_nebula_1_1_color.html#a8589aac2ff1afa65fadd847ada720513":[9,0,51,5,101],
 "struct_nebula_1_1_color.html#a85b169d33f637c640eefd64289c270e6":[8,0,56,5,58],
 "struct_nebula_1_1_color.html#a85b169d33f637c640eefd64289c270e6":[9,0,51,5,58],
 "struct_nebula_1_1_color.html#a87cba74a7a55453d35ff6f0ef1743134":[8,0,56,5,91],
@@ -241,13 +249,5 @@ var NAVTREEINDEX164 =
 "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a516c5018414d9997569112059f376818":[8,0,56,0,8,1,12],
 "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a516c5018414d9997569112059f376818":[9,0,51,0,8,1,12],
 "struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a685b0c08f71d88f73ae3237827c9f325":[8,0,56,0,8,1,4],
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a685b0c08f71d88f73ae3237827c9f325":[9,0,51,0,8,1,4],
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a6e2b5917d2713d0db611e925e616613f":[8,0,56,0,8,1,3],
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a6e2b5917d2713d0db611e925e616613f":[9,0,51,0,8,1,3],
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a7148932fbcd2698c96932936110da307":[8,0,56,0,8,1,0],
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a7148932fbcd2698c96932936110da307":[9,0,51,0,8,1,0],
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a7812dd903d247ff7da6b9212fbd33241":[8,0,56,0,8,1,6],
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a7812dd903d247ff7da6b9212fbd33241":[9,0,51,0,8,1,6],
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a911cfcc43539412cc36709860454deb0":[8,0,56,0,8,1,1],
-"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a911cfcc43539412cc36709860454deb0":[9,0,51,0,8,1,1]
+"struct_nebula_1_1_game_1_1_input_1_1_snapshot.html#a685b0c08f71d88f73ae3237827c9f325":[9,0,51,0,8,1,4]
 };

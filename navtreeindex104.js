@@ -1,5 +1,9 @@
 var NAVTREEINDEX104 =
 {
+"class_vulkan_1_1_vk_scheduler.html#ac6457f014fea16ea29e6e5176273d175":[8,0,90,35,27],
+"class_vulkan_1_1_vk_scheduler.html#ac6457f014fea16ea29e6e5176273d175":[9,0,77,35,27],
+"class_vulkan_1_1_vk_scheduler.html#ac9d0a377d9809884337278e9951baa21":[8,0,90,35,24],
+"class_vulkan_1_1_vk_scheduler.html#ac9d0a377d9809884337278e9951baa21":[9,0,77,35,24],
 "class_vulkan_1_1_vk_scheduler.html#aca915352779a2d408f83dfa785174998":[8,0,90,35,18],
 "class_vulkan_1_1_vk_scheduler.html#aca915352779a2d408f83dfa785174998":[9,0,77,35,18],
 "class_vulkan_1_1_vk_scheduler.html#acbb13b689bcdc31499c20ce1d86a8cc7":[8,0,90,35,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX104 =
 "class_vulkan_1_1_vk_types.html#a22dfa7a3fa4206e081446ad890249fd6":[8,0,90,50,10],
 "class_vulkan_1_1_vk_types.html#a22dfa7a3fa4206e081446ad890249fd6":[9,0,77,50,10],
 "class_vulkan_1_1_vk_types.html#a2a1d86e150f95adf69d0ffe52ee809f4":[8,0,90,50,1],
-"class_vulkan_1_1_vk_types.html#a2a1d86e150f95adf69d0ffe52ee809f4":[9,0,77,50,1],
-"class_vulkan_1_1_vk_types.html#a544c0e26d04ab1161db0419ff50d5fd0":[8,0,90,50,7],
-"class_vulkan_1_1_vk_types.html#a544c0e26d04ab1161db0419ff50d5fd0":[9,0,77,50,7],
-"class_vulkan_1_1_vk_types.html#a5563d011d12cc9b3d6449631c75afa06":[8,0,90,50,19],
-"class_vulkan_1_1_vk_types.html#a5563d011d12cc9b3d6449631c75afa06":[9,0,77,50,19]
+"class_vulkan_1_1_vk_types.html#a2a1d86e150f95adf69d0ffe52ee809f4":[9,0,77,50,1]
 };

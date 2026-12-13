@@ -1,5 +1,13 @@
 var NAVTREEINDEX143 =
 {
+"struct_core_graphics_1_1_nvx3_header.html#ae1c6f66376bf9a9233adcee98d7cabc1":[8,0,13,76,3],
+"struct_core_graphics_1_1_nvx3_header.html#ae1c6f66376bf9a9233adcee98d7cabc1":[9,0,12,75,3],
+"struct_core_graphics_1_1_nvx3_header.html#ae9f82ed65d2abc4206a486d98bcfc707":[8,0,13,76,4],
+"struct_core_graphics_1_1_nvx3_header.html#ae9f82ed65d2abc4206a486d98bcfc707":[9,0,12,75,4],
+"struct_core_graphics_1_1_nvx3_header.html#af350918e5fbd99d1f787a5444b7516cf":[8,0,13,76,5],
+"struct_core_graphics_1_1_nvx3_header.html#af350918e5fbd99d1f787a5444b7516cf":[9,0,12,75,5],
+"struct_core_graphics_1_1_nvx3_meshlet.html":[8,0,13,77],
+"struct_core_graphics_1_1_nvx3_meshlet.html":[9,0,12,76],
 "struct_core_graphics_1_1_nvx3_meshlet.html#a50d1b897a9e7c9eee2a05003041218cf":[8,0,13,77,0],
 "struct_core_graphics_1_1_nvx3_meshlet.html#a50d1b897a9e7c9eee2a05003041218cf":[9,0,12,76,0],
 "struct_core_graphics_1_1_nvx3_meshlet.html#aa33aaf4129d55f211b10a5c348599012":[8,0,13,77,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX143 =
 "struct_core_graphics_1_1_resource_table_input_attachment.html#a08ff7438349ef0af0dd4034718cda347":[8,0,13,103,0],
 "struct_core_graphics_1_1_resource_table_input_attachment.html#a08ff7438349ef0af0dd4034718cda347":[9,0,12,102,0],
 "struct_core_graphics_1_1_resource_table_input_attachment.html#a17d9aa9bcb81ae9bceb5c69a70673110":[8,0,13,103,3],
-"struct_core_graphics_1_1_resource_table_input_attachment.html#a17d9aa9bcb81ae9bceb5c69a70673110":[9,0,12,102,3],
-"struct_core_graphics_1_1_resource_table_input_attachment.html#a1ea4227e4ddfcc24ce233780b94f4f90":[8,0,13,103,1],
-"struct_core_graphics_1_1_resource_table_input_attachment.html#a1ea4227e4ddfcc24ce233780b94f4f90":[9,0,12,102,1],
-"struct_core_graphics_1_1_resource_table_input_attachment.html#a201795b646c6d580b2c24fee46920b6a":[8,0,13,103,8],
-"struct_core_graphics_1_1_resource_table_input_attachment.html#a201795b646c6d580b2c24fee46920b6a":[9,0,12,102,8],
-"struct_core_graphics_1_1_resource_table_input_attachment.html#a5ab4b9046cad739c8fe4dec6113207c4":[8,0,13,103,7],
-"struct_core_graphics_1_1_resource_table_input_attachment.html#a5ab4b9046cad739c8fe4dec6113207c4":[9,0,12,102,7],
-"struct_core_graphics_1_1_resource_table_input_attachment.html#a6d0d9fa0ca4931a6dcb3e09ce386877d":[8,0,13,103,4],
-"struct_core_graphics_1_1_resource_table_input_attachment.html#a6d0d9fa0ca4931a6dcb3e09ce386877d":[9,0,12,102,4]
+"struct_core_graphics_1_1_resource_table_input_attachment.html#a17d9aa9bcb81ae9bceb5c69a70673110":[9,0,12,102,3]
 };

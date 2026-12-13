@@ -1,5 +1,13 @@
 var NAVTREEINDEX177 =
 {
+"struct_terrain_1_1_biome_parameters.html#a221daa738bd1f4a332c495da1db6447c":[9,0,72,5,3],
+"struct_terrain_1_1_biome_parameters.html#a42e0905d953867b714ab95b0979018d2":[8,0,84,5,4],
+"struct_terrain_1_1_biome_parameters.html#a42e0905d953867b714ab95b0979018d2":[9,0,72,5,4],
+"struct_terrain_1_1_biome_parameters.html#a9d35c8db3399d8f1b6675d7ab9691bd3":[8,0,84,5,0],
+"struct_terrain_1_1_biome_parameters.html#a9d35c8db3399d8f1b6675d7ab9691bd3":[9,0,72,5,0],
+"struct_terrain_1_1_biome_settings.html":[8,0,84,6],
+"struct_terrain_1_1_biome_settings.html":[9,0,72,6],
+"struct_terrain_1_1_biome_settings.html#a4c28ff094914661661176c2f38a8a90a":[8,0,84,6,1],
 "struct_terrain_1_1_biome_settings.html#a4c28ff094914661661176c2f38a8a90a":[9,0,72,6,1],
 "struct_terrain_1_1_biome_settings.html#a8c06c4cacc0de9cae63519aa949f8bbb":[8,0,84,6,0],
 "struct_terrain_1_1_biome_settings.html#a8c06c4cacc0de9cae63519aa949f8bbb":[9,0,72,6,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX177 =
 "struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a8e2c423be306d3fda964d24244270a8b":[9,0,72,16,2,75],
 "struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a8f274b2eaa6bfcfce526bf6efacadae8":[8,0,84,16,2,56],
 "struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a8f274b2eaa6bfcfce526bf6efacadae8":[9,0,72,16,2,56],
-"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a925f20bd2b4e55c239bf560d21d62531":[8,0,84,16,2,41],
-"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a925f20bd2b4e55c239bf560d21d62531":[9,0,72,16,2,41],
-"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a9651b7cdfaaa67759cb62bb93475b899":[8,0,84,16,2,49],
-"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a9651b7cdfaaa67759cb62bb93475b899":[9,0,72,16,2,49],
-"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a9cdbdb548a21ad524842f3ecdceb9801":[8,0,84,16,2,15],
-"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a9cdbdb548a21ad524842f3ecdceb9801":[9,0,72,16,2,15],
-"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#aab239f7aadbc73ec772155b99b5109ed":[8,0,84,16,2,8],
-"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#aab239f7aadbc73ec772155b99b5109ed":[9,0,72,16,2,8],
-"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#aac168989720a5a10d6ac6f75ce194f69":[8,0,84,16,2,10]
+"struct_terrain_1_1_terrain_context_1_1_terrain_instance_info.html#a925f20bd2b4e55c239bf560d21d62531":[8,0,84,16,2,41]
 };

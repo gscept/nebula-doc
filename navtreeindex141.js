@@ -1,5 +1,13 @@
 var NAVTREEINDEX141 =
 {
+"struct_core_graphics_1_1_cmd_buffer_clear_info.html":[8,0,13,30],
+"struct_core_graphics_1_1_cmd_buffer_clear_info.html":[9,0,12,29],
+"struct_core_graphics_1_1_cmd_buffer_clear_info.html#aa6b3b762b3f309d6599cd4e1e42e9e3e":[8,0,13,30,0],
+"struct_core_graphics_1_1_cmd_buffer_clear_info.html#aa6b3b762b3f309d6599cd4e1e42e9e3e":[9,0,12,29,0],
+"struct_core_graphics_1_1_cmd_buffer_create_info.html":[8,0,13,31],
+"struct_core_graphics_1_1_cmd_buffer_create_info.html":[9,0,12,30],
+"struct_core_graphics_1_1_cmd_buffer_create_info.html#a0bb30cf8e6b6b327e56f2257af114a7c":[8,0,13,31,2],
+"struct_core_graphics_1_1_cmd_buffer_create_info.html#a0bb30cf8e6b6b327e56f2257af114a7c":[9,0,12,30,2],
 "struct_core_graphics_1_1_cmd_buffer_create_info.html#a11f7ee2a369187c3bd687473a6d3163d":[8,0,13,31,3],
 "struct_core_graphics_1_1_cmd_buffer_create_info.html#a11f7ee2a369187c3bd687473a6d3163d":[9,0,12,30,3],
 "struct_core_graphics_1_1_cmd_buffer_create_info.html#a20143ceb4d88d8892462f8f475fcca25":[8,0,13,31,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX141 =
 "struct_core_graphics_1_1_graphics_device_thread_state.html#af8b1fcfe518a4b26bd3aac5d0e590eed":[8,0,13,53,7],
 "struct_core_graphics_1_1_graphics_device_thread_state.html#af8b1fcfe518a4b26bd3aac5d0e590eed":[9,0,12,52,7],
 "struct_core_graphics_1_1_graphics_device_thread_state.html#aff4f6fbcac19f6e1994b847f81d66cae":[8,0,13,53,0],
-"struct_core_graphics_1_1_graphics_device_thread_state.html#aff4f6fbcac19f6e1994b847f81d66cae":[9,0,12,52,0],
-"struct_core_graphics_1_1_image_create_info_data.html":[8,0,13,54],
-"struct_core_graphics_1_1_image_create_info_data.html":[9,0,12,53],
-"struct_core_graphics_1_1_image_create_info_data.html#a3d43d77a6cd6d766b2ca78220a9dde06":[8,0,13,54,0],
-"struct_core_graphics_1_1_image_create_info_data.html#a3d43d77a6cd6d766b2ca78220a9dde06":[9,0,12,53,0],
-"struct_core_graphics_1_1_image_create_info_data.html#a6363c2115dbad61f37f1105988baf046":[8,0,13,54,4],
-"struct_core_graphics_1_1_image_create_info_data.html#a6363c2115dbad61f37f1105988baf046":[9,0,12,53,4],
-"struct_core_graphics_1_1_image_create_info_data.html#a7c5f276222576501ab8a19a3d7c64482":[8,0,13,54,2],
-"struct_core_graphics_1_1_image_create_info_data.html#a7c5f276222576501ab8a19a3d7c64482":[9,0,12,53,2]
+"struct_core_graphics_1_1_graphics_device_thread_state.html#aff4f6fbcac19f6e1994b847f81d66cae":[9,0,12,52,0]
 };

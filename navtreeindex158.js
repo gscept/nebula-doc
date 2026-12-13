@@ -1,5 +1,13 @@
 var NAVTREEINDEX158 =
 {
+"struct_math_1_1float2.html":[8,0,47,13],
+"struct_math_1_1float2.html":[9,0,43,13],
+"struct_math_1_1float2_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html":[8,0,47,13,0,0],
+"struct_math_1_1float2_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html":[9,0,43,13,0,0],
+"struct_math_1_1float2_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#a0fcbf4b2f9b1bd2f02cf7b9b43b1fd87":[8,0,47,13,0,0,1],
+"struct_math_1_1float2_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#a0fcbf4b2f9b1bd2f02cf7b9b43b1fd87":[9,0,43,13,0,0,1],
+"struct_math_1_1float2_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#ac221fc410f2e66e3b1f97e544c3681f1":[8,0,47,13,0,0,0],
+"struct_math_1_1float2_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#ac221fc410f2e66e3b1f97e544c3681f1":[9,0,43,13,0,0,0],
 "struct_math_1_1float3.html":[8,0,47,14],
 "struct_math_1_1float3.html":[9,0,43,14],
 "struct_math_1_1float3_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html":[8,0,47,14,0,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX158 =
 "struct_math_1_1quat.html#a135466e423cca475b014d98871a1ac4f":[8,0,47,29,2],
 "struct_math_1_1quat.html#a135466e423cca475b014d98871a1ac4f":[9,0,43,29,2],
 "struct_math_1_1quat.html#a163ddf76bfca7d2213e2ec63e496b1b1":[8,0,47,29,17],
-"struct_math_1_1quat.html#a163ddf76bfca7d2213e2ec63e496b1b1":[9,0,43,29,17],
-"struct_math_1_1quat.html#a186a3ae66c236cf10f192b99a8d31fc1":[8,0,47,29,5],
-"struct_math_1_1quat.html#a186a3ae66c236cf10f192b99a8d31fc1":[9,0,43,29,5],
-"struct_math_1_1quat.html#a2fce55b556e2fff2fb4006734174de8c":[8,0,47,29,1],
-"struct_math_1_1quat.html#a2fce55b556e2fff2fb4006734174de8c":[9,0,43,29,1],
-"struct_math_1_1quat.html#a5288be7caaa02f267843c2d09e5492ad":[8,0,47,29,15],
-"struct_math_1_1quat.html#a5288be7caaa02f267843c2d09e5492ad":[9,0,43,29,15],
-"struct_math_1_1quat.html#a558b73e99444357eadaba19fc46a9de8":[8,0,47,29,9],
-"struct_math_1_1quat.html#a558b73e99444357eadaba19fc46a9de8":[9,0,43,29,9]
+"struct_math_1_1quat.html#a163ddf76bfca7d2213e2ec63e496b1b1":[9,0,43,29,17]
 };

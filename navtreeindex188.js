@@ -1,5 +1,13 @@
 var NAVTREEINDEX188 =
 {
+"union_math_1_1quat_1_1_0funion_0e_8____unnamed0____.html#a179c9ddb1afc75eed255141684e88223":[8,0,47,29,0,1],
+"union_math_1_1quat_1_1_0funion_0e_8____unnamed0____.html#a179c9ddb1afc75eed255141684e88223":[9,0,43,29,0,1],
+"union_math_1_1uint2_1_1_0funion_0e_8____unnamed0____.html":[8,0,47,35,0],
+"union_math_1_1uint2_1_1_0funion_0e_8____unnamed0____.html":[9,0,43,35,0],
+"union_math_1_1uint2_1_1_0funion_0e_8____unnamed0____.html#a95af70ee94c8a3f750ed2903b9cae410":[8,0,47,35,0,1],
+"union_math_1_1uint2_1_1_0funion_0e_8____unnamed0____.html#a95af70ee94c8a3f750ed2903b9cae410":[9,0,43,35,0,1],
+"union_math_1_1uint3_1_1_0funion_0e_8____unnamed0____.html":[8,0,47,36,0],
+"union_math_1_1uint3_1_1_0funion_0e_8____unnamed0____.html":[9,0,43,36,0],
 "union_math_1_1uint3_1_1_0funion_0e_8____unnamed0____.html#aeef6f0a4155f41b276f062f7efc94e39":[8,0,47,36,0,1],
 "union_math_1_1uint3_1_1_0funion_0e_8____unnamed0____.html#aeef6f0a4155f41b276f062f7efc94e39":[9,0,43,36,0,1],
 "union_math_1_1uint4_1_1_0funion_0e_8____unnamed0____.html":[8,0,47,37,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX188 =
 "vkloader_8cc.html#a1f707cea543771c440fef066af947158":[10,0,0,7,5,6,22,158],
 "vkloader_8cc.html#a203a624b9bdf36d06a5757b2cd96e4e9":[10,0,0,7,5,6,22,42],
 "vkloader_8cc.html#a20dfca2de15d9323ef2889a64bc6616a":[10,0,0,7,5,6,22,65],
-"vkloader_8cc.html#a2375299a8e261537eac01c266598870d":[10,0,0,7,5,6,22,15],
-"vkloader_8cc.html#a25cfcdf1cf8333ab87931cec28c430bf":[10,0,0,7,5,6,22,53],
-"vkloader_8cc.html#a263141c310f16a350da0a23161871cb4":[10,0,0,7,5,6,22,129],
-"vkloader_8cc.html#a2a86200aaa76762416f8e11ec85f17fd":[10,0,0,7,5,6,22,112],
-"vkloader_8cc.html#a2d15adf29de45abea677c37af1bb662a":[10,0,0,7,5,6,22,107],
-"vkloader_8cc.html#a2e397cc4ab7ddf5528423a9b6d051073":[10,0,0,7,5,6,22,71],
-"vkloader_8cc.html#a2ed4f5cef6b409ce9b5e014af4e82194":[10,0,0,7,5,6,22,150],
-"vkloader_8cc.html#a30dfa2c98e1657aced8e345da3964013":[10,0,0,7,5,6,22,139],
-"vkloader_8cc.html#a313a87660623157d672fec698e2b92f0":[10,0,0,7,5,6,22,48]
+"vkloader_8cc.html#a2375299a8e261537eac01c266598870d":[10,0,0,7,5,6,22,15]
 };

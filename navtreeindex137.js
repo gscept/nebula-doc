@@ -1,5 +1,11 @@
 var NAVTREEINDEX137 =
 {
+"shadersemantics_8h.html#ad714312d98facfbb7cd5ace9017a74fc":[10,0,0,7,5,75,16],
+"shadersemantics_8h.html#ad808e70c9f8698e400e23d892b5cbf70":[10,0,0,7,5,75,54],
+"shadersemantics_8h.html#adb85954a69a8cee881b8e837b9b611f8":[10,0,0,7,5,75,46],
+"shadersemantics_8h.html#ade5b5c5af4827214a1bc00f915608777":[10,0,0,7,5,75,120],
+"shadersemantics_8h.html#ae446442a674d573d3d395f3de0d9524f":[10,0,0,7,5,75,31],
+"shadersemantics_8h.html#ae49824715a5e484243074d5225e84c53":[10,0,0,7,5,75,15],
 "shadersemantics_8h.html#ae5d73e95e2152925f7aaeda85fac3702":[10,0,0,7,5,75,86],
 "shadersemantics_8h.html#ae7099910a60652a71f4c7a18bbc6bfe1":[10,0,0,7,5,75,57],
 "shadersemantics_8h.html#ae9957066f851f78f0f3ab1de42596fdb":[10,0,0,7,5,75,117],
@@ -243,11 +249,5 @@ var NAVTREEINDEX137 =
 "struct_base_1_1_mouse_base_1_1_button_state.html#ab14889d561e4a4f4f08f6c0d0663a2d3":[8,0,5,10,0,4],
 "struct_base_1_1_mouse_base_1_1_button_state.html#ab14889d561e4a4f4f08f6c0d0663a2d3":[9,0,5,10,0,4],
 "struct_base_game_feature_1_1_document_collection.html":[8,0,6,1],
-"struct_base_game_feature_1_1_document_collection.html":[9,0,6,1],
-"struct_base_game_feature_1_1_document_collection.html#a3074c8abfc9d5f6f18ae5674540ced2a":[8,0,6,1,3],
-"struct_base_game_feature_1_1_document_collection.html#a3074c8abfc9d5f6f18ae5674540ced2a":[9,0,6,1,3],
-"struct_base_game_feature_1_1_document_collection.html#a865e7532832350ee00df076437f9c82b":[8,0,6,1,0],
-"struct_base_game_feature_1_1_document_collection.html#a865e7532832350ee00df076437f9c82b":[9,0,6,1,0],
-"struct_base_game_feature_1_1_document_collection.html#aeac0b643d818f4f6f983e6115f4755d0":[8,0,6,1,2],
-"struct_base_game_feature_1_1_document_collection.html#aeac0b643d818f4f6f983e6115f4755d0":[9,0,6,1,2]
+"struct_base_game_feature_1_1_document_collection.html":[9,0,6,1]
 };

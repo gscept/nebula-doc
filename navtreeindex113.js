@@ -1,5 +1,9 @@
 var NAVTREEINDEX113 =
 {
+"gamecontentserverbase_8h_source.html":[10,0,0,3,9,1,1],
+"gamepad_8cc.html":[10,0,0,4,0,5],
+"gamepad_8h.html":[10,0,0,4,0,6],
+"gamepad_8h_source.html":[10,0,0,4,0,6],
 "gamepadbase_8cc.html":[10,0,0,4,0,0,0],
 "gamepadbase_8h.html":[10,0,0,4,0,0,1],
 "gamepadbase_8h.html#ad761fc433a36d1adba0eb03bda34f047":[10,0,0,4,0,0,1,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX113 =
 "httpserver_8h.html#a1f7c980378473761029fa9aee9498a9f":[10,0,0,3,6,33,2],
 "httpserver_8h_source.html":[10,0,0,3,6,33],
 "httpserverproxy_8cc.html":[10,0,0,3,6,34],
-"httpserverproxy_8h.html":[10,0,0,3,6,35],
-"httpserverproxy_8h.html#a1018c97d8cd2f3bebdbd9f6374c5b163":[10,0,0,3,6,35,1],
-"httpserverproxy_8h_source.html":[10,0,0,3,6,35],
-"httpstatus_8cc.html":[10,0,0,3,6,36],
-"httpstatus_8h.html":[10,0,0,3,6,37]
+"httpserverproxy_8h.html":[10,0,0,3,6,35]
 };

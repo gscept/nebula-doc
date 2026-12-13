@@ -42,6 +42,7 @@ var namespace_characters =
     [ "SkeletonGetNumJoints", "namespace_characters.html#aa28d1580aaffac047ba177ed74796f13", null ],
     [ "SkeletonResourceGetSkeleton", "namespace_characters.html#a615d055efe816e297a0d16f01d276e96", null ],
     [ "TakeOverTrack", "namespace_characters.html#a5f3de9cc5fc52c11bc10d920dddd20e4", null ],
+    [ "Nsk3JointNameLength", "namespace_characters.html#a75d95f769e27a0d49cdc5da8f4b2660e", null ],
     [ "skeletonAllocator", "namespace_characters.html#a88addc38496cb1faa7cbf01a561f045c", null ],
     [ "skeletonResourceAllocator", "namespace_characters.html#a268f6b590623440a51786c72fbbd9e8f", null ]
 ];

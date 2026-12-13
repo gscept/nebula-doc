@@ -137,6 +137,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a1c06395cce4916b80875420c127f087d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The variant of a material is the material's own resource with the suffix before its extension: mat:Units/Unit_Archer.mat with "_team0" is mat:Units/Unit_Archer_team0.mat.  <br /></td></tr>
 <tr class="memitem:a9e917fbceb92602c7c25d86b72c76835" id="r_a9e917fbceb92602c7c25d86b72c76835"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a9e917fbceb92602c7c25d86b72c76835">Model_SetMaterialVariant</a> (uint64_t entity, const char *suffix)</td></tr>
 <tr class="memdesc:a9e917fbceb92602c7c25d86b72c76835"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every node is compared by the material its model node loaded, not the one it draws now, so variants can be swapped back and forth and an empty suffix goes back to the model's own materials.  <br /></td></tr>
+<tr class="memitem:ac7ade934a54993d3edfcda4f88fe28c7" id="r_ac7ade934a54993d3edfcda4f88fe28c7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac7ade934a54993d3edfcda4f88fe28c7">Model_GetJointTransform</a> (uint64_t entity, const char *joint, float *out)</td></tr>
+<tr class="memdesc:ac7ade934a54993d3edfcda4f88fe28c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">The scaled palette is the joints in model space, before the inverse bind pose, which is where an attachment goes: a sword at the hand joint is placed by that joint's matrix.  <br /></td></tr>
 <tr class="memitem:acead06e32d06c04ed1c9858e88e7b005" id="r_acead06e32d06c04ed1c9858e88e7b005"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#acead06e32d06c04ed1c9858e88e7b005">Window_GetSize</a> (int *width, int *height)</td></tr>
 <tr class="memdesc:acead06e32d06c04ed1c9858e88e7b005"><td class="mdescLeft">&#160;</td><td class="mdescRight">the main window's size in pixels, false if there is no window  <br /></td></tr>
 <tr class="memitem:a50556b1dbe22f5b219d7b9267814a2f0" id="r_a50556b1dbe22f5b219d7b9267814a2f0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a50556b1dbe22f5b219d7b9267814a2f0">Window_Resize</a> (int width, int height)</td></tr>
@@ -389,6 +391,37 @@ Functions</h2></td></tr>
 
 <p>The variant of a material is the material's own resource with the suffix before its extension: mat:Units/Unit_Archer.mat with "_team0" is mat:Units/Unit_Archer_team0.mat. </p>
 <p>Variants are loaded once, on first use, and kept: a game swaps between few of them, for many entities. </p>
+
+</div>
+</div>
+<a id="ac7ade934a54993d3edfcda4f88fe28c7" name="ac7ade934a54993d3edfcda4f88fe28c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7ade934a54993d3edfcda4f88fe28c7">&#9670;&#160;</a></span>Model_GetJointTransform()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> bool GraphicsFeature::ScriptApi::Model_GetJointTransform </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>joint</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float *</td>          <td class="paramname"><span class="paramname"><em>out</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The scaled palette is the joints in model space, before the inverse bind pose, which is where an attachment goes: a sword at the hand joint is placed by that joint's matrix. </p>
+<p>the animated transform of a joint of the entity's character in model space, relative to the entity, as the last animation update left it.</p>
+<p>It stays in model space, relative to the entity, so a child entity (Game::HTransform) can take it as its local transform and move with the entity without waiting for the model's transform to catch up</p>
+<p>Writes 16 floats, column major, to out. Returns false without a character, while its skeleton is still loading, or when it has no joint of that name </p>
 
 </div>
 </div>

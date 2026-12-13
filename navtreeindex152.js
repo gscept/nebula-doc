@@ -1,5 +1,13 @@
 var NAVTREEINDEX152 =
 {
+"struct_i_o_1_1_file_watcher_platform.html#a828a925d38dd037ba5127434ec5cfd10":[8,0,38,24,4],
+"struct_i_o_1_1_file_watcher_platform.html#a828a925d38dd037ba5127434ec5cfd10":[9,0,35,23,4],
+"struct_i_o_1_1_file_watcher_platform.html#a8aac60d91519cbc34da07753c6554bc5":[8,0,38,24,5],
+"struct_i_o_1_1_file_watcher_platform.html#a8aac60d91519cbc34da07753c6554bc5":[9,0,35,23,5],
+"struct_i_o_1_1_file_watcher_platform.html#a8c2a025904d0435dfae908251abc8e0d":[8,0,38,24,8],
+"struct_i_o_1_1_file_watcher_platform.html#a8c2a025904d0435dfae908251abc8e0d":[9,0,35,23,8],
+"struct_i_o_1_1_file_watcher_platform.html#ab52e9ea9ec051c351cfb68dda05432f7":[8,0,38,24,0],
+"struct_i_o_1_1_file_watcher_platform.html#ab52e9ea9ec051c351cfb68dda05432f7":[9,0,35,23,0],
 "struct_i_o_1_1_file_watcher_platform.html#abee16fff8da747ae5112c66b3801fc7f":[8,0,38,24,3],
 "struct_i_o_1_1_file_watcher_platform.html#abee16fff8da747ae5112c66b3801fc7f":[9,0,35,23,3],
 "struct_i_o_1_1_file_watcher_platform.html#adf3e2edbb74534a8f8bcc8dfe990f4c9":[8,0,38,24,7],
@@ -241,13 +249,5 @@ var NAVTREEINDEX152 =
 "struct_im3d_1_1_context.html#a593d69524762434126ae3c14ad22f4c2":[8,0,34,4,20],
 "struct_im3d_1_1_context.html#a593d69524762434126ae3c14ad22f4c2":[9,0,32,4,20],
 "struct_im3d_1_1_context.html#a5d9c2d5e800252a8d4a8ce28fa616116":[8,0,34,4,9],
-"struct_im3d_1_1_context.html#a5d9c2d5e800252a8d4a8ce28fa616116":[9,0,32,4,9],
-"struct_im3d_1_1_context.html#a62da6e6f4e2eb5577f7ef34e4dd70175":[8,0,34,4,1],
-"struct_im3d_1_1_context.html#a62da6e6f4e2eb5577f7ef34e4dd70175":[9,0,32,4,1],
-"struct_im3d_1_1_context.html#a62e0cea6af1f9d1d91fa9b541d9ec975":[8,0,34,4,25],
-"struct_im3d_1_1_context.html#a62e0cea6af1f9d1d91fa9b541d9ec975":[9,0,32,4,25],
-"struct_im3d_1_1_context.html#a64630db88ffbfed43fa4814455d9c4dc":[8,0,34,4,37],
-"struct_im3d_1_1_context.html#a64630db88ffbfed43fa4814455d9c4dc":[9,0,32,4,37],
-"struct_im3d_1_1_context.html#a652cdcd2eedc8dbd9110bd284c5d5cf0":[8,0,34,4,2],
-"struct_im3d_1_1_context.html#a652cdcd2eedc8dbd9110bd284c5d5cf0":[9,0,32,4,2]
+"struct_im3d_1_1_context.html#a5d9c2d5e800252a8d4a8ce28fa616116":[9,0,32,4,9]
 };

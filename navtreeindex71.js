@@ -1,5 +1,9 @@
 var NAVTREEINDEX71 =
 {
+"class_net_1_1_debug_packet.html#a4a685f0d4e38144f292998deb35db4b9":[8,0,58,1,6],
+"class_net_1_1_debug_packet.html#a4a685f0d4e38144f292998deb35db4b9":[9,0,53,1,6],
+"class_net_1_1_debug_packet.html#a54d61adb23cbe7d3864eab0770bee871":[8,0,58,1,15],
+"class_net_1_1_debug_packet.html#a54d61adb23cbe7d3864eab0770bee871":[9,0,53,1,15],
 "class_net_1_1_debug_packet.html#a598874632b74ca1d7c3d138bf2b00eba":[8,0,58,1,19],
 "class_net_1_1_debug_packet.html#a598874632b74ca1d7c3d138bf2b00eba":[9,0,53,1,19],
 "class_net_1_1_debug_packet.html#a62e8e031c8220b8cca21cd1ebac67223":[8,0,58,1,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX71 =
 "class_net_1_1_tcp_message_codec.html#a574f476c5f5f59b78259c474f1c03fcf":[8,0,58,7,11],
 "class_net_1_1_tcp_message_codec.html#a574f476c5f5f59b78259c474f1c03fcf":[9,0,53,7,11],
 "class_net_1_1_tcp_message_codec.html#a6cd32072d774775220de120feb6d871b":[8,0,58,7,3],
-"class_net_1_1_tcp_message_codec.html#a6cd32072d774775220de120feb6d871b":[9,0,53,7,3],
-"class_net_1_1_tcp_message_codec.html#a8d980822d9d5d249c4fd26648249b77a":[8,0,58,7,0],
-"class_net_1_1_tcp_message_codec.html#a8d980822d9d5d249c4fd26648249b77a":[9,0,53,7,0],
-"class_net_1_1_tcp_message_codec.html#a8d980822d9d5d249c4fd26648249b77aa2a2aadb37cf2647816f806e4e2845453":[8,0,58,7,0,1],
-"class_net_1_1_tcp_message_codec.html#a8d980822d9d5d249c4fd26648249b77aa2a2aadb37cf2647816f806e4e2845453":[9,0,53,7,0,1]
+"class_net_1_1_tcp_message_codec.html#a6cd32072d774775220de120feb6d871b":[9,0,53,7,3]
 };

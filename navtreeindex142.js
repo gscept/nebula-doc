@@ -1,5 +1,13 @@
 var NAVTREEINDEX142 =
 {
+"struct_core_graphics_1_1_image_create_info_data.html":[8,0,13,54],
+"struct_core_graphics_1_1_image_create_info_data.html":[9,0,12,53],
+"struct_core_graphics_1_1_image_create_info_data.html#a3d43d77a6cd6d766b2ca78220a9dde06":[8,0,13,54,0],
+"struct_core_graphics_1_1_image_create_info_data.html#a3d43d77a6cd6d766b2ca78220a9dde06":[9,0,12,53,0],
+"struct_core_graphics_1_1_image_create_info_data.html#a6363c2115dbad61f37f1105988baf046":[8,0,13,54,4],
+"struct_core_graphics_1_1_image_create_info_data.html#a6363c2115dbad61f37f1105988baf046":[9,0,12,53,4],
+"struct_core_graphics_1_1_image_create_info_data.html#a7c5f276222576501ab8a19a3d7c64482":[8,0,13,54,2],
+"struct_core_graphics_1_1_image_create_info_data.html#a7c5f276222576501ab8a19a3d7c64482":[9,0,12,53,2],
 "struct_core_graphics_1_1_image_create_info_data.html#ae1bccff7a95d861e40e00f26fb61651f":[8,0,13,54,1],
 "struct_core_graphics_1_1_image_create_info_data.html#ae1bccff7a95d861e40e00f26fb61651f":[9,0,12,53,1],
 "struct_core_graphics_1_1_image_create_info_data.html#af938fdfa13d84e8306864c9a57d45b87":[8,0,13,54,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX142 =
 "struct_core_graphics_1_1_nvx3_header.html#ac3192da8cc5abcf9918a028110ab36d4":[8,0,13,76,8],
 "struct_core_graphics_1_1_nvx3_header.html#ac3192da8cc5abcf9918a028110ab36d4":[9,0,12,75,8],
 "struct_core_graphics_1_1_nvx3_header.html#ad0718d1562bbb513fc17682967218115":[8,0,13,76,2],
-"struct_core_graphics_1_1_nvx3_header.html#ad0718d1562bbb513fc17682967218115":[9,0,12,75,2],
-"struct_core_graphics_1_1_nvx3_header.html#ae1c6f66376bf9a9233adcee98d7cabc1":[8,0,13,76,3],
-"struct_core_graphics_1_1_nvx3_header.html#ae1c6f66376bf9a9233adcee98d7cabc1":[9,0,12,75,3],
-"struct_core_graphics_1_1_nvx3_header.html#ae9f82ed65d2abc4206a486d98bcfc707":[8,0,13,76,4],
-"struct_core_graphics_1_1_nvx3_header.html#ae9f82ed65d2abc4206a486d98bcfc707":[9,0,12,75,4],
-"struct_core_graphics_1_1_nvx3_header.html#af350918e5fbd99d1f787a5444b7516cf":[8,0,13,76,5],
-"struct_core_graphics_1_1_nvx3_header.html#af350918e5fbd99d1f787a5444b7516cf":[9,0,12,75,5],
-"struct_core_graphics_1_1_nvx3_meshlet.html":[8,0,13,77],
-"struct_core_graphics_1_1_nvx3_meshlet.html":[9,0,12,76]
+"struct_core_graphics_1_1_nvx3_header.html#ad0718d1562bbb513fc17682967218115":[9,0,12,75,2]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX146 =
 {
+"struct_core_graphics_1_1_texture_swizzle.html#a2ab7f3d62285baa15d4149ce2ea4b9a6":[8,0,13,149,0],
+"struct_core_graphics_1_1_texture_swizzle.html#a2ab7f3d62285baa15d4149ce2ea4b9a6":[9,0,12,148,0],
+"struct_core_graphics_1_1_texture_swizzle.html#a3c3aba008a082c7007d293d07bf35b62":[8,0,13,149,3],
+"struct_core_graphics_1_1_texture_swizzle.html#a3c3aba008a082c7007d293d07bf35b62":[9,0,12,148,3],
+"struct_core_graphics_1_1_texture_swizzle.html#add0344aa161512c44a669303b5d73389":[8,0,13,149,1],
+"struct_core_graphics_1_1_texture_swizzle.html#add0344aa161512c44a669303b5d73389":[9,0,12,148,1],
+"struct_core_graphics_1_1_texture_swizzle.html#af51e3b47f02d8267dc1522f804fbf277":[8,0,13,149,2],
+"struct_core_graphics_1_1_texture_swizzle.html#af51e3b47f02d8267dc1522f804fbf277":[9,0,12,148,2],
 "struct_core_graphics_1_1_texture_view_create_info.html":[8,0,13,150],
 "struct_core_graphics_1_1_texture_view_create_info.html":[9,0,12,149],
 "struct_core_graphics_1_1_texture_view_create_info.html#a00ee587280447aac0847066e713d7a4a":[8,0,13,150,8],
@@ -241,13 +249,5 @@ var NAVTREEINDEX146 =
 "struct_fibers_1_1_fiber_context.html#abbda8041387f9cceb095a2e0f2ae07e2":[9,0,19,3,0],
 "struct_fibers_1_1_fiber_queue_1_1_job.html":[8,0,20,4,0],
 "struct_fibers_1_1_fiber_queue_1_1_job.html":[9,0,19,4,0],
-"struct_fibers_1_1_fiber_queue_1_1_job.html#a4ecd72f4a822458d3f1d629d68735f9f":[8,0,20,4,0,3],
-"struct_fibers_1_1_fiber_queue_1_1_job.html#a4ecd72f4a822458d3f1d629d68735f9f":[9,0,19,4,0,3],
-"struct_fibers_1_1_fiber_queue_1_1_job.html#a7fcbe5246507d50c549a4e39b093a188":[8,0,20,4,0,1],
-"struct_fibers_1_1_fiber_queue_1_1_job.html#a7fcbe5246507d50c549a4e39b093a188":[9,0,19,4,0,1],
-"struct_fibers_1_1_fiber_queue_1_1_job.html#a8115402a8a0f1bc71738e2b50a57abf6":[8,0,20,4,0,2],
-"struct_fibers_1_1_fiber_queue_1_1_job.html#a8115402a8a0f1bc71738e2b50a57abf6":[9,0,19,4,0,2],
-"struct_fibers_1_1_fiber_queue_1_1_job.html#aea95086926df35489eceeddb8f00ec87":[8,0,20,4,0,0],
-"struct_fibers_1_1_fiber_queue_1_1_job.html#aea95086926df35489eceeddb8f00ec87":[9,0,19,4,0,0],
-"struct_fibers_1_1_fiber_queue_create_info.html":[8,0,20,5]
+"struct_fibers_1_1_fiber_queue_1_1_job.html#a4ecd72f4a822458d3f1d629d68735f9f":[8,0,20,4,0,3]
 };

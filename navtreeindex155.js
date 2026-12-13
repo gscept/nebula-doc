@@ -1,5 +1,13 @@
 var NAVTREEINDEX155 =
 {
+"struct_im3d_1_1internal_1_1_scalar_t.html":[8,0,34,0,0],
+"struct_im3d_1_1internal_1_1_scalar_t.html":[9,0,32,0,0],
+"struct_im3d_1_1internal_1_1_type_traits.html":[8,0,34,0,6],
+"struct_im3d_1_1internal_1_1_type_traits.html":[9,0,32,0,6],
+"struct_im3d_1_1internal_1_1_type_traits.html#a8088b4b14e512505879a34ee04749110":[8,0,34,0,6,0],
+"struct_im3d_1_1internal_1_1_type_traits.html#a8088b4b14e512505879a34ee04749110":[9,0,32,0,6,0],
+"struct_im3d_1_1internal_1_1_type_traits_3_01_mat4_01_4.html":[8,0,34,0,12],
+"struct_im3d_1_1internal_1_1_type_traits_3_01_mat4_01_4.html":[9,0,32,0,12],
 "struct_im3d_1_1internal_1_1_type_traits_3_01_mat4_01_4.html#a4bf936192bfc5161950def73211267f1":[8,0,34,0,12,0],
 "struct_im3d_1_1internal_1_1_type_traits_3_01_mat4_01_4.html#a4bf936192bfc5161950def73211267f1":[9,0,32,0,12,0],
 "struct_im3d_1_1internal_1_1_type_traits_3_01_vec2_01_4.html":[8,0,34,0,9],
@@ -241,13 +249,5 @@ var NAVTREEINDEX155 =
 "struct_jobs_1_1_job_id.html":[8,0,39,5],
 "struct_jobs_1_1_job_id.html":[9,0,36,5],
 "struct_jobs_1_1_job_port_id.html":[8,0,39,6],
-"struct_jobs_1_1_job_port_id.html":[9,0,36,6],
-"struct_jobs_1_1_job_sync_id.html":[8,0,39,7],
-"struct_jobs_1_1_job_sync_id.html":[9,0,36,7],
-"struct_jobs_1_1_job_thread_1_1_job_thread_command.html":[8,0,39,4,0],
-"struct_jobs_1_1_job_thread_1_1_job_thread_command.html":[9,0,36,4,0],
-"struct_jobs_1_1_job_thread_1_1_job_thread_command.html#ac19bb89792900316769083434dbb8330":[8,0,39,4,0,1],
-"struct_jobs_1_1_job_thread_1_1_job_thread_command.html#ac19bb89792900316769083434dbb8330":[9,0,36,4,0,1],
-"struct_jobs_1_1_job_thread_1_1_job_thread_command_1_1_0fstruct_0e_8____unnamed0_____8run.html":[8,0,39,4,0,0,0],
-"struct_jobs_1_1_job_thread_1_1_job_thread_command_1_1_0fstruct_0e_8____unnamed0_____8run.html":[9,0,36,4,0,0,0]
+"struct_jobs_1_1_job_port_id.html":[9,0,36,6]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX168 =
 {
+"struct_nebula_1_1_vector2.html#a5e90a77d986f7cec9734d08bbf780442":[8,0,56,32,12],
+"struct_nebula_1_1_vector2.html#a5e90a77d986f7cec9734d08bbf780442":[9,0,51,32,12],
+"struct_nebula_1_1_vector2.html#a603e1fcc557e8191f61097c4b0052a21":[8,0,56,32,87],
+"struct_nebula_1_1_vector2.html#a603e1fcc557e8191f61097c4b0052a21":[9,0,51,32,87],
+"struct_nebula_1_1_vector2.html#a61a15d64b091df18c5a3eb5d6240aa8a":[8,0,56,32,40],
+"struct_nebula_1_1_vector2.html#a61a15d64b091df18c5a3eb5d6240aa8a":[9,0,51,32,40],
+"struct_nebula_1_1_vector2.html#a6280fc8fcf855c8c569009e906c2748b":[8,0,56,32,28],
+"struct_nebula_1_1_vector2.html#a6280fc8fcf855c8c569009e906c2748b":[9,0,51,32,28],
 "struct_nebula_1_1_vector2.html#a62f48f742737edb6689a114748c89852":[8,0,56,32,26],
 "struct_nebula_1_1_vector2.html#a62f48f742737edb6689a114748c89852":[9,0,51,32,26],
 "struct_nebula_1_1_vector2.html#a64e37d7737a4eef04e6407be04ee45cf":[8,0,56,32,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX168 =
 "struct_nebula_1_1_vector3.html#a9069e001da41e934d3e71dc6343d6143":[8,0,56,33,50],
 "struct_nebula_1_1_vector3.html#a9069e001da41e934d3e71dc6343d6143":[9,0,51,33,50],
 "struct_nebula_1_1_vector3.html#a91f152edbfbc453b59124be262d2e626":[8,0,56,33,58],
-"struct_nebula_1_1_vector3.html#a91f152edbfbc453b59124be262d2e626":[9,0,51,33,58],
-"struct_nebula_1_1_vector3.html#a92d2acb102f4a51cc7654546f4f00195":[8,0,56,33,75],
-"struct_nebula_1_1_vector3.html#a92d2acb102f4a51cc7654546f4f00195":[9,0,51,33,75],
-"struct_nebula_1_1_vector3.html#a980c9a6a187b7f5b9ffe9ad4b81eb737":[8,0,56,33,92],
-"struct_nebula_1_1_vector3.html#a980c9a6a187b7f5b9ffe9ad4b81eb737":[9,0,51,33,92],
-"struct_nebula_1_1_vector3.html#a98bc2bec5415ce0a6bfabc54066b163a":[8,0,56,33,28],
-"struct_nebula_1_1_vector3.html#a98bc2bec5415ce0a6bfabc54066b163a":[9,0,51,33,28],
-"struct_nebula_1_1_vector3.html#a9b311bda45b0503e15c8b83db13e51ea":[8,0,56,33,7],
-"struct_nebula_1_1_vector3.html#a9b311bda45b0503e15c8b83db13e51ea":[9,0,51,33,7]
+"struct_nebula_1_1_vector3.html#a91f152edbfbc453b59124be262d2e626":[9,0,51,33,58]
 };

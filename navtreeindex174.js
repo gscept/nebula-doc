@@ -1,5 +1,13 @@
 var NAVTREEINDEX174 =
 {
+"struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a6fd0b2846e1294306b464dacb3801fa8":[8,0,67,3,0,5],
+"struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a6fd0b2846e1294306b464dacb3801fa8":[9,0,60,3,0,5],
+"struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a792926482dc5334c6a31956b2f3df4e9":[8,0,67,3,0,6],
+"struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a792926482dc5334c6a31956b2f3df4e9":[9,0,60,3,0,6],
+"struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a9ca3d07cf38c13633c3c4e106a59d274":[8,0,67,3,0,10],
+"struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#a9ca3d07cf38c13633c3c4e106a59d274":[9,0,60,3,0,10],
+"struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#aaa505a131adf2c63ed6d51ae1ffbfd3d":[8,0,67,3,0,16],
+"struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#aaa505a131adf2c63ed6d51ae1ffbfd3d":[9,0,60,3,0,16],
 "struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#ab0d2d10da2a26434b621f889f0d3b217":[8,0,67,3,0,11],
 "struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#ab0d2d10da2a26434b621f889f0d3b217":[9,0,60,3,0,11],
 "struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#ab309ad90c476055966f577f10ed3483d":[8,0,67,3,0,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX174 =
 "struct_resources_1_1_resource_loader_1_1_load_state.html#ae118ad41095b99c7f00fad6fbf57bef6":[9,0,65,2,5,1],
 "struct_resources_1_1_resource_loader_1_1_resource_init_output.html":[8,0,72,2,3],
 "struct_resources_1_1_resource_loader_1_1_resource_init_output.html":[9,0,65,2,3],
-"struct_resources_1_1_resource_loader_1_1_resource_init_output.html#a02400af4886bf98a2a2377e7b3558bc5":[8,0,72,2,3,0],
-"struct_resources_1_1_resource_loader_1_1_resource_init_output.html#a02400af4886bf98a2a2377e7b3558bc5":[9,0,65,2,3,0],
-"struct_resources_1_1_resource_loader_1_1_resource_init_output.html#a3627a45b0973ebd3c8065aecfab70ed4":[8,0,72,2,3,1],
-"struct_resources_1_1_resource_loader_1_1_resource_init_output.html#a3627a45b0973ebd3c8065aecfab70ed4":[9,0,65,2,3,1],
-"struct_resources_1_1_resource_loader_1_1_resource_init_output.html#af82832b459a57e4d07aac50abf608cb7":[8,0,72,2,3,2],
-"struct_resources_1_1_resource_loader_1_1_resource_init_output.html#af82832b459a57e4d07aac50abf608cb7":[9,0,65,2,3,2],
-"struct_resources_1_1_resource_loader_1_1_resource_load_job.html":[8,0,72,2,6],
-"struct_resources_1_1_resource_loader_1_1_resource_load_job.html":[9,0,65,2,6],
-"struct_resources_1_1_resource_loader_1_1_resource_load_job.html#a0b942a84c72caa2eca5e7a1665331c6a":[8,0,72,2,6,5]
+"struct_resources_1_1_resource_loader_1_1_resource_init_output.html#a02400af4886bf98a2a2377e7b3558bc5":[8,0,72,2,3,0]
 };

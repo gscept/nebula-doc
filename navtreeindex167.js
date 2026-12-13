@@ -1,5 +1,13 @@
 var NAVTREEINDEX167 =
 {
+"struct_nebula_1_1_quaternion.html#a8b8c215ea7de4d438f7f42018cec174a":[8,0,56,28,43],
+"struct_nebula_1_1_quaternion.html#a8b8c215ea7de4d438f7f42018cec174a":[9,0,51,28,43],
+"struct_nebula_1_1_quaternion.html#a8e92cfe9f7d37a3465d948f18d69dd4f":[8,0,56,28,58],
+"struct_nebula_1_1_quaternion.html#a8e92cfe9f7d37a3465d948f18d69dd4f":[9,0,51,28,58],
+"struct_nebula_1_1_quaternion.html#a8f04ce681f3df66d3e2d58bee08dbe86":[8,0,56,28,23],
+"struct_nebula_1_1_quaternion.html#a8f04ce681f3df66d3e2d58bee08dbe86":[9,0,51,28,23],
+"struct_nebula_1_1_quaternion.html#a8f883c737225024d5d89910d068bb6c7":[8,0,56,28,50],
+"struct_nebula_1_1_quaternion.html#a8f883c737225024d5d89910d068bb6c7":[9,0,51,28,50],
 "struct_nebula_1_1_quaternion.html#a95a70d6f5c93fc1a843c7fc2212f04c9":[8,0,56,28,31],
 "struct_nebula_1_1_quaternion.html#a95a70d6f5c93fc1a843c7fc2212f04c9":[9,0,51,28,31],
 "struct_nebula_1_1_quaternion.html#a9713681da6b1da7ee71d54b374cd10b5":[8,0,56,28,51],
@@ -241,13 +249,5 @@ var NAVTREEINDEX167 =
 "struct_nebula_1_1_vector2.html#a500aaaf849461f24ea27cfae7b081509":[8,0,56,32,14],
 "struct_nebula_1_1_vector2.html#a500aaaf849461f24ea27cfae7b081509":[9,0,51,32,14],
 "struct_nebula_1_1_vector2.html#a5bb9dcce07d66a23f91dc2ef4775c45c":[8,0,56,32,84],
-"struct_nebula_1_1_vector2.html#a5bb9dcce07d66a23f91dc2ef4775c45c":[9,0,51,32,84],
-"struct_nebula_1_1_vector2.html#a5e90a77d986f7cec9734d08bbf780442":[8,0,56,32,12],
-"struct_nebula_1_1_vector2.html#a5e90a77d986f7cec9734d08bbf780442":[9,0,51,32,12],
-"struct_nebula_1_1_vector2.html#a603e1fcc557e8191f61097c4b0052a21":[8,0,56,32,87],
-"struct_nebula_1_1_vector2.html#a603e1fcc557e8191f61097c4b0052a21":[9,0,51,32,87],
-"struct_nebula_1_1_vector2.html#a61a15d64b091df18c5a3eb5d6240aa8a":[8,0,56,32,40],
-"struct_nebula_1_1_vector2.html#a61a15d64b091df18c5a3eb5d6240aa8a":[9,0,51,32,40],
-"struct_nebula_1_1_vector2.html#a6280fc8fcf855c8c569009e906c2748b":[8,0,56,32,28],
-"struct_nebula_1_1_vector2.html#a6280fc8fcf855c8c569009e906c2748b":[9,0,51,32,28]
+"struct_nebula_1_1_vector2.html#a5bb9dcce07d66a23f91dc2ef4775c45c":[9,0,51,32,84]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX166 =
 {
+"struct_nebula_1_1_matrix.html#adbc55854970d5abe7c652f1871147c02":[8,0,56,19,59],
+"struct_nebula_1_1_matrix.html#adbc55854970d5abe7c652f1871147c02":[9,0,51,19,59],
+"struct_nebula_1_1_matrix.html#add71c8230b6249044b2443b3dc32d6e9":[8,0,56,19,75],
+"struct_nebula_1_1_matrix.html#add71c8230b6249044b2443b3dc32d6e9":[9,0,51,19,75],
+"struct_nebula_1_1_matrix.html#ae1c52f63dae5e31dc689d8c72b16cc21":[8,0,56,19,71],
+"struct_nebula_1_1_matrix.html#ae1c52f63dae5e31dc689d8c72b16cc21":[9,0,51,19,71],
+"struct_nebula_1_1_matrix.html#ae27dd2c9c1ed6e6b7866fa2cd878ad77":[8,0,56,19,50],
+"struct_nebula_1_1_matrix.html#ae27dd2c9c1ed6e6b7866fa2cd878ad77":[9,0,51,19,50],
 "struct_nebula_1_1_matrix.html#ae58de02fe56a71f9cdfab25e087879ac":[8,0,56,19,100],
 "struct_nebula_1_1_matrix.html#ae58de02fe56a71f9cdfab25e087879ac":[9,0,51,19,100],
 "struct_nebula_1_1_matrix.html#aeae812af275a13327a3cab0ad54ae941":[8,0,56,19,19],
@@ -241,13 +249,5 @@ var NAVTREEINDEX166 =
 "struct_nebula_1_1_quaternion.html#a8725d1fdd3234f6e8bcf8adb6dc7695b":[8,0,56,28,7],
 "struct_nebula_1_1_quaternion.html#a8725d1fdd3234f6e8bcf8adb6dc7695b":[9,0,51,28,7],
 "struct_nebula_1_1_quaternion.html#a8a9b2cce495415d13ec64380936890b4":[8,0,56,28,35],
-"struct_nebula_1_1_quaternion.html#a8a9b2cce495415d13ec64380936890b4":[9,0,51,28,35],
-"struct_nebula_1_1_quaternion.html#a8b8c215ea7de4d438f7f42018cec174a":[8,0,56,28,43],
-"struct_nebula_1_1_quaternion.html#a8b8c215ea7de4d438f7f42018cec174a":[9,0,51,28,43],
-"struct_nebula_1_1_quaternion.html#a8e92cfe9f7d37a3465d948f18d69dd4f":[8,0,56,28,58],
-"struct_nebula_1_1_quaternion.html#a8e92cfe9f7d37a3465d948f18d69dd4f":[9,0,51,28,58],
-"struct_nebula_1_1_quaternion.html#a8f04ce681f3df66d3e2d58bee08dbe86":[8,0,56,28,23],
-"struct_nebula_1_1_quaternion.html#a8f04ce681f3df66d3e2d58bee08dbe86":[9,0,51,28,23],
-"struct_nebula_1_1_quaternion.html#a8f883c737225024d5d89910d068bb6c7":[8,0,56,28,50],
-"struct_nebula_1_1_quaternion.html#a8f883c737225024d5d89910d068bb6c7":[9,0,51,28,50]
+"struct_nebula_1_1_quaternion.html#a8a9b2cce495415d13ec64380936890b4":[9,0,51,28,35]
 };

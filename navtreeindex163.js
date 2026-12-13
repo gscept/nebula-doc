@@ -1,5 +1,13 @@
 var NAVTREEINDEX163 =
 {
+"struct_nebula_1_1_bounding_box.html#ad314f472e837ad7399bd314346a93e52":[8,0,56,2,35],
+"struct_nebula_1_1_bounding_box.html#ad314f472e837ad7399bd314346a93e52":[9,0,51,2,35],
+"struct_nebula_1_1_bounding_box.html#ad5357b1d1e70461269542a4c3bc22003":[8,0,56,2,14],
+"struct_nebula_1_1_bounding_box.html#ad5357b1d1e70461269542a4c3bc22003":[9,0,51,2,14],
+"struct_nebula_1_1_bounding_box.html#ae120a376c1a2ae61d65315aa1ccbfc60":[8,0,56,2,31],
+"struct_nebula_1_1_bounding_box.html#ae120a376c1a2ae61d65315aa1ccbfc60":[9,0,51,2,31],
+"struct_nebula_1_1_bounding_box.html#aec47ca11c890f937cb0c9b716ba27a72":[8,0,56,2,16],
+"struct_nebula_1_1_bounding_box.html#aec47ca11c890f937cb0c9b716ba27a72":[9,0,51,2,16],
 "struct_nebula_1_1_bounding_box.html#aee265f1c310731eb1ae2e50f83771ed5":[8,0,56,2,20],
 "struct_nebula_1_1_bounding_box.html#aee265f1c310731eb1ae2e50f83771ed5":[9,0,51,2,20],
 "struct_nebula_1_1_bounding_box.html#aeece3e5aae9a29f3301f8a06d6a7123c":[8,0,56,2,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX163 =
 "struct_nebula_1_1_color.html#a7f9de012f49d218a9a86bbc248908cab":[8,0,56,5,36],
 "struct_nebula_1_1_color.html#a7f9de012f49d218a9a86bbc248908cab":[9,0,51,5,36],
 "struct_nebula_1_1_color.html#a801b9c3076823047be5c64421a553ab9":[8,0,56,5,53],
-"struct_nebula_1_1_color.html#a801b9c3076823047be5c64421a553ab9":[9,0,51,5,53],
-"struct_nebula_1_1_color.html#a803eacc333b2b0a84c733e49cbe15194":[8,0,56,5,15],
-"struct_nebula_1_1_color.html#a803eacc333b2b0a84c733e49cbe15194":[9,0,51,5,15],
-"struct_nebula_1_1_color.html#a821adc8f3e77108157f02628d8c1e0cc":[8,0,56,5,42],
-"struct_nebula_1_1_color.html#a821adc8f3e77108157f02628d8c1e0cc":[9,0,51,5,42],
-"struct_nebula_1_1_color.html#a84cd18df68c058969e6d036647c5c738":[8,0,56,5,104],
-"struct_nebula_1_1_color.html#a84cd18df68c058969e6d036647c5c738":[9,0,51,5,104],
-"struct_nebula_1_1_color.html#a8589aac2ff1afa65fadd847ada720513":[8,0,56,5,101],
-"struct_nebula_1_1_color.html#a8589aac2ff1afa65fadd847ada720513":[9,0,51,5,101]
+"struct_nebula_1_1_color.html#a801b9c3076823047be5c64421a553ab9":[9,0,51,5,53]
 };
