@@ -1,5 +1,7 @@
 var NAVTREEINDEX106 =
 {
+"class_win32_1_1_win32_f_s_wrapper.html#a31eef267335d05a0d4828d0d8894115f":[8,0,91,10,38],
+"class_win32_1_1_win32_f_s_wrapper.html#a31eef267335d05a0d4828d0d8894115f":[9,0,78,10,38],
 "class_win32_1_1_win32_f_s_wrapper.html#a37fee4fb443cb298a334d8a17febaa8d":[8,0,91,10,37],
 "class_win32_1_1_win32_f_s_wrapper.html#a37fee4fb443cb298a334d8a17febaa8d":[9,0,78,10,37],
 "class_win32_1_1_win32_f_s_wrapper.html#a3de251a2448fb2a909732f2c2fd16f50":[8,0,91,10,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX106 =
 "class_win32_1_1_win32_memory_pool.html#a8696f711ff86739607adedb64fab75a8":[9,0,78,15,5],
 "class_win32_1_1_win32_memory_pool.html#a86acf52af6bd3e053712fbda44839039":[8,0,91,15,2],
 "class_win32_1_1_win32_memory_pool.html#a86acf52af6bd3e053712fbda44839039":[9,0,78,15,2],
-"class_win32_1_1_win32_memory_pool.html#aa565e06ea17e27ab1098916513187e7d":[8,0,91,15,15],
-"class_win32_1_1_win32_memory_pool.html#aa565e06ea17e27ab1098916513187e7d":[9,0,78,15,15],
-"class_win32_1_1_win32_memory_pool.html#aa5dde6df9a1175a242b5e79059233335":[8,0,91,15,12]
+"class_win32_1_1_win32_memory_pool.html#aa565e06ea17e27ab1098916513187e7d":[8,0,91,15,15]
 };

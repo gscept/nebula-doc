@@ -1,5 +1,7 @@
 var NAVTREEINDEX159 =
 {
+"struct_math_1_1quat_1_1_0fstruct_0e_8____unnamed0_____8____unnamed0____.html#ae8402cf14023ba7dc1f7201eabd784a3":[9,0,43,29,0,0,0],
+"struct_math_1_1randxorstate.html":[8,0,47,30],
 "struct_math_1_1randxorstate.html":[9,0,43,30],
 "struct_math_1_1randxorstate.html#a37124aee0ecaeb84843344a951ef9e36":[8,0,47,30,0],
 "struct_math_1_1randxorstate.html#a37124aee0ecaeb84843344a951ef9e36":[9,0,43,30,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX159 =
 "struct_math_1_1vector.html#a663d185dffa0c1d95e2544ed1661e030":[9,0,43,41,25],
 "struct_math_1_1vector.html#a685fca13f20e0d78d1f2c9c04721fbc4":[8,0,47,41,15],
 "struct_math_1_1vector.html#a685fca13f20e0d78d1f2c9c04721fbc4":[9,0,43,41,15],
-"struct_math_1_1vector.html#a6c2c133eb639c92f3dd5c0b3b56208c1":[8,0,47,41,9],
-"struct_math_1_1vector.html#a6c2c133eb639c92f3dd5c0b3b56208c1":[9,0,43,41,9],
-"struct_math_1_1vector.html#a73a001aff94f476cc1e78f0518101823":[8,0,47,41,5]
+"struct_math_1_1vector.html#a6c2c133eb639c92f3dd5c0b3b56208c1":[8,0,47,41,9]
 };

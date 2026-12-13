@@ -1,5 +1,7 @@
 var NAVTREEINDEX113 =
 {
+"glfwgamepad_8cc.html":[10,0,0,4,0,1,0],
+"glfwgamepad_8h.html":[10,0,0,4,0,1,1],
 "glfwgamepad_8h_source.html":[10,0,0,4,0,1,1],
 "glfwinputserver_8cc.html":[10,0,0,4,0,1,2],
 "glfwinputserver_8h.html":[10,0,0,4,0,1,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX113 =
 "ids_2id_8h.html#a32443a9b8baee9883348a631cf5c2f37":[10,0,0,3,7,0,1],
 "ids_2id_8h.html#a4235c5ac56c4d81970d369dcae60c903":[10,0,0,3,7,0,8],
 "ids_2id_8h.html#a49318f0a0216b0fa604408196df3722a":[10,0,0,3,7,0,5],
-"ids_2id_8h.html#a49908b05a21bc2b92dfd781f7b657dca":[10,0,0,3,7,0,3],
-"ids_2id_8h.html#a4eb9e65a7426e96ece4cc85034269d37":[10,0,0,3,7,0,4],
-"ids_2id_8h.html#a650698330f908eff7f8d9aeb58703c40":[10,0,0,3,7,0,6]
+"ids_2id_8h.html#a49908b05a21bc2b92dfd781f7b657dca":[10,0,0,3,7,0,3]
 };

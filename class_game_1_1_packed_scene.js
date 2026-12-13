@@ -7,6 +7,7 @@ var class_game_1_1_packed_scene =
     [ "PackedScene", "class_game_1_1_packed_scene.html#a5e5faf1e1fb67633668b84a5717b6872", null ],
     [ "~PackedScene", "class_game_1_1_packed_scene.html#acf71249ddcea079b625a3d1389ebc864", null ],
     [ "__DeclareClass", "class_game_1_1_packed_scene.html#a8037cc4be509e950f99df73528e6937d", null ],
+    [ "Create", "class_game_1_1_packed_scene.html#ada96e8eb5c1d3fc18c468fa9c9f00cfc", null ],
     [ "Instantiate", "class_game_1_1_packed_scene.html#a2ad3ae527b24ad2f76f8a1ed9f09b6cc", null ],
     [ "Instantiate", "class_game_1_1_packed_scene.html#a77d9235de11f9e085e536213d66ac57a", null ],
     [ "World", "class_game_1_1_packed_scene.html#a7b4bcdf992c21ae83363f25df05b1d25", null ],

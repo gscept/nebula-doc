@@ -1,5 +1,7 @@
 var NAVTREEINDEX138 =
 {
+"struct_base_game_feature_1_1_document_entity.html#a9843c4a8d6d6dbf280a6bc33fd06d9dd":[9,0,6,3,2],
+"struct_base_game_feature_1_1_document_entity.html#ab48c67a4970db6312bfebc9178a0e28b":[8,0,6,3,0],
 "struct_base_game_feature_1_1_document_entity.html#ab48c67a4970db6312bfebc9178a0e28b":[9,0,6,3,0],
 "struct_base_game_feature_1_1_document_entity.html#ab98e0975b6caecd01c18fe16c14fe969":[8,0,6,3,1],
 "struct_base_game_feature_1_1_document_entity.html#ab98e0975b6caecd01c18fe16c14fe969":[9,0,6,3,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX138 =
 "struct_core_1_1_c_var_create_info.html#a15b7e67b71426cde3f049d3b173de7ab":[9,0,10,2,3],
 "struct_core_1_1_c_var_create_info.html#a5c898714e6636996842af891b5c81a7e":[8,0,11,2,1],
 "struct_core_1_1_c_var_create_info.html#a5c898714e6636996842af891b5c81a7e":[9,0,10,2,1],
-"struct_core_1_1_c_var_create_info.html#a9bb07ee507516a9dbed926f5fb65d282":[8,0,11,2,2],
-"struct_core_1_1_c_var_create_info.html#a9bb07ee507516a9dbed926f5fb65d282":[9,0,10,2,2],
-"struct_core_1_1_c_var_value.html":[8,0,11,3]
+"struct_core_1_1_c_var_create_info.html#a9bb07ee507516a9dbed926f5fb65d282":[8,0,11,2,2]
 };

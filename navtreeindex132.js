@@ -1,5 +1,7 @@
 var NAVTREEINDEX132 =
 {
+"namespace_vulkan.html#a51da7dde0a3a1b7eb845fbe1204f9be8":[8,0,90,66],
+"namespace_vulkan.html#a52e71a4b4144ffe4d9ff135f7a6544a8":[8,0,90,130],
 "namespace_vulkan.html#a5353f3e05af056786c638c7c29343150":[8,0,90,92],
 "namespace_vulkan.html#a569001130e05e4bbcb30e4bd59bad595":[8,0,90,238],
 "namespace_vulkan.html#a57701d5ed070d6ccf53f09937d698cb4":[8,0,90,64],
@@ -247,7 +249,5 @@ var NAVTREEINDEX132 =
 "namespacemembers_func_v.html":[8,1,1,22],
 "namespacemembers_func_w.html":[8,1,1,23],
 "namespacemembers_func_x.html":[8,1,1,24],
-"namespacemembers_g.html":[8,1,0,7],
-"namespacemembers_h.html":[8,1,0,8],
-"namespacemembers_i.html":[8,1,0,9]
+"namespacemembers_g.html":[8,1,0,7]
 };

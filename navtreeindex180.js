@@ -1,5 +1,7 @@
 var NAVTREEINDEX180 =
 {
+"struct_util_1_1get__template__type_3_01const_01_c_3_01_t_01_4_01_6_01_4.html":[8,0,87,32],
+"struct_util_1_1get__template__type_3_01const_01_c_3_01_t_01_4_01_6_01_4.html":[9,0,74,32],
 "struct_util_1_1get__template__type_3_01const_01_c_3_01_t_01_4_01_6_01_4.html#a21c9e0d9c953aac64ef1264c51ad8a62":[8,0,87,32,0],
 "struct_util_1_1get__template__type_3_01const_01_c_3_01_t_01_4_01_6_01_4.html#a21c9e0d9c953aac64ef1264c51ad8a62":[9,0,74,32,0],
 "struct_util_1_1soa__named__slot__count.html":[8,0,87,53],
@@ -247,7 +249,5 @@ var NAVTREEINDEX180 =
 "struct_vulkan_1_1_bind_info.html#ab62035fa9032a10efa287ce6dbb2da58":[8,0,90,0,1],
 "struct_vulkan_1_1_bind_info.html#ab62035fa9032a10efa287ce6dbb2da58":[9,0,77,0,1],
 "struct_vulkan_1_1_bind_info.html#ae493624b90e5fab3b92ae109c9c06075":[8,0,90,0,0],
-"struct_vulkan_1_1_bind_info.html#ae493624b90e5fab3b92ae109c9c06075":[9,0,77,0,0],
-"struct_vulkan_1_1_buffer_mapping.html":[8,0,90,1],
-"struct_vulkan_1_1_buffer_mapping.html":[9,0,77,1]
+"struct_vulkan_1_1_bind_info.html#ae493624b90e5fab3b92ae109c9c06075":[9,0,77,0,0]
 };

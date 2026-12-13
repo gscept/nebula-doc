@@ -1,5 +1,7 @@
 var NAVTREEINDEX145 =
 {
+"struct_core_graphics_1_1_swapchain_id.html":[9,0,12,132],
+"struct_core_graphics_1_1_texture_barrier.html":[8,0,13,135],
 "struct_core_graphics_1_1_texture_barrier.html":[9,0,12,134],
 "struct_core_graphics_1_1_texture_barrier.html#a276f32f269719e48f2e0676398cf6988":[8,0,13,135,3],
 "struct_core_graphics_1_1_texture_barrier.html#a276f32f269719e48f2e0676398cf6988":[9,0,12,134,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX145 =
 "struct_core_graphics_1_1_tlas_create_info.html#abd10e01c79b8f7732d34c15b330bb795":[9,0,12,153,0],
 "struct_core_graphics_1_1_tlas_id.html":[8,0,13,155],
 "struct_core_graphics_1_1_tlas_id.html":[9,0,12,154],
-"struct_core_graphics_1_1_vertex_alloc.html":[8,0,13,156],
-"struct_core_graphics_1_1_vertex_alloc.html":[9,0,12,155],
-"struct_core_graphics_1_1_vertex_alloc.html#a189ceb74bdf3f1a24e04aa07ebeabd68":[8,0,13,156,2]
+"struct_core_graphics_1_1_vertex_alloc.html":[8,0,13,156]
 };

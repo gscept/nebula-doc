@@ -1,5 +1,7 @@
 var NAVTREEINDEX111 =
 {
+"embeddedmemorystream_8h.html":[10,0,0,3,9,23],
+"embeddedmemorystream_8h_source.html":[10,0,0,3,9,23],
 "emitterdesc_8cc.html":[10,0,0,7,18,0],
 "emitterdesc_8h.html":[10,0,0,7,18,1],
 "emitterdesc_8h_source.html":[10,0,0,7,18,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX111 =
 "framescript_8h_source.html":[10,0,0,7,9,25],
 "framescriptinspector_8cc.html":[10,0,0,7,6,0],
 "framescriptinspector_8h.html":[10,0,0,7,6,1],
-"framescriptinspector_8h_source.html":[10,0,0,7,6,1],
-"framescriptloader_8cc.html":[10,0,0,7,9,26],
-"framescriptloader_8h.html":[10,0,0,7,9,27]
+"framescriptinspector_8h_source.html":[10,0,0,7,6,1]
 };

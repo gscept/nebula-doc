@@ -1,5 +1,7 @@
 var NAVTREEINDEX69 =
 {
+"class_nebula_1_1_paths.html#ac86d8bed7d64ebf61e68ecb59b82f59b":[8,0,56,23,0],
+"class_nebula_1_1_paths.html#ac86d8bed7d64ebf61e68ecb59b82f59b":[9,0,51,23,0],
 "class_nebula_1_1_plane_helper.html":[8,0,56,25],
 "class_nebula_1_1_plane_helper.html":[9,0,51,25],
 "class_nebula_1_1_plane_helper.html#a1b628b78815da5bac4fd7a2a28bb03f0":[8,0,56,25,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX69 =
 "class_nebula_1_1_ui_1_1_element.html#a2b08d8883aa22c89ff9971acd22cdd0f":[8,0,56,1,2,11],
 "class_nebula_1_1_ui_1_1_element.html#a2b08d8883aa22c89ff9971acd22cdd0f":[9,0,51,1,2,11],
 "class_nebula_1_1_ui_1_1_element.html#a303a0fac9dd9cf48415bea8c5617e33e":[8,0,56,1,2,8],
-"class_nebula_1_1_ui_1_1_element.html#a303a0fac9dd9cf48415bea8c5617e33e":[9,0,51,1,2,8],
-"class_nebula_1_1_ui_1_1_element.html#a32ade6c04b497c24b2e8b0151bf84cdf":[8,0,56,1,2,15],
-"class_nebula_1_1_ui_1_1_element.html#a32ade6c04b497c24b2e8b0151bf84cdf":[9,0,51,1,2,15]
+"class_nebula_1_1_ui_1_1_element.html#a303a0fac9dd9cf48415bea8c5617e33e":[9,0,51,1,2,8]
 };

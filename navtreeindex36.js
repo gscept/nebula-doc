@@ -1,5 +1,7 @@
 var NAVTREEINDEX36 =
 {
+"class_game_1_1_world.html#a6f49601e3f3bbceacf19523d2fcfcecf":[9,0,24,50,34],
+"class_game_1_1_world.html#a70bb8b0bdc861f858f47c33e191a3484":[8,0,26,51,110],
 "class_game_1_1_world.html#a70bb8b0bdc861f858f47c33e191a3484":[9,0,24,50,110],
 "class_game_1_1_world.html#a749d5b7e753cd0073ffc42051ad1701e":[8,0,26,51,100],
 "class_game_1_1_world.html#a749d5b7e753cd0073ffc42051ad1701e":[9,0,24,50,100],
@@ -247,7 +249,5 @@ var NAVTREEINDEX36 =
 "class_graphics_1_1_camera_settings.html#abf30585eeca6f64a09fc67cb9f124bf6":[8,0,30,5,20],
 "class_graphics_1_1_camera_settings.html#abf30585eeca6f64a09fc67cb9f124bf6":[9,0,28,5,20],
 "class_graphics_1_1_camera_settings.html#ac98181a07b16afd0c780b89e78baad43":[8,0,30,5,12],
-"class_graphics_1_1_camera_settings.html#ac98181a07b16afd0c780b89e78baad43":[9,0,28,5,12],
-"class_graphics_1_1_camera_settings.html#acaefdd209912f92248a8c24f53cbca20":[8,0,30,5,23],
-"class_graphics_1_1_camera_settings.html#acaefdd209912f92248a8c24f53cbca20":[9,0,28,5,23]
+"class_graphics_1_1_camera_settings.html#ac98181a07b16afd0c780b89e78baad43":[9,0,28,5,12]
 };

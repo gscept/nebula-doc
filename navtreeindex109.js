@@ -1,5 +1,7 @@
 var NAVTREEINDEX109 =
 {
+"classstd_1_1numeric__limits_3_01_math_1_1half_01_4.html#afafea22aebd4c37f22a6524100f51a7d":[9,0,69,0,8],
+"classstd_1_1numeric__limits_3_01_math_1_1half_01_4.html#afb4a652ec9ced87ea10b3a66bb7cb842":[8,0,80,0,7],
 "classstd_1_1numeric__limits_3_01_math_1_1half_01_4.html#afb4a652ec9ced87ea10b3a66bb7cb842":[9,0,69,0,7],
 "clientconnection_8cc.html":[10,0,0,0,7,2,2],
 "clientconnection_8h.html":[10,0,0,0,7,2,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX109 =
 "debugui_8h_source.html":[10,0,0,6,0,10],
 "decalcontext_8cc.html":[10,0,0,7,7,0],
 "decalcontext_8h.html":[10,0,0,7,7,1],
-"decalcontext_8h_source.html":[10,0,0,7,7,1],
-"default_8json_8h.html":[10,0,0,7,9,0],
-"default_8json_8h_source.html":[10,0,0,7,9,0]
+"decalcontext_8h_source.html":[10,0,0,7,7,1]
 };

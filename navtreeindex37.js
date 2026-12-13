@@ -1,5 +1,7 @@
 var NAVTREEINDEX37 =
 {
+"class_graphics_1_1_camera_settings.html#acaefdd209912f92248a8c24f53cbca20":[8,0,30,5,23],
+"class_graphics_1_1_camera_settings.html#acaefdd209912f92248a8c24f53cbca20":[9,0,28,5,23],
 "class_graphics_1_1_environment_context.html":[8,0,30,8],
 "class_graphics_1_1_environment_context.html":[9,0,28,8],
 "class_graphics_1_1_environment_context.html#a20c9b3d0f13fa03b0f29dd82326beb26":[8,0,30,8,17],
@@ -247,7 +249,5 @@ var NAVTREEINDEX37 =
 "class_graphics_feature_1_1_animation_1_1_native.html#a214e77e77472c79a4885f60fb7d28c4e":[8,0,31,2,0,4],
 "class_graphics_feature_1_1_animation_1_1_native.html#a214e77e77472c79a4885f60fb7d28c4e":[9,0,29,1,0,4],
 "class_graphics_feature_1_1_animation_1_1_native.html#a8a39b0904e769a0695c06ea357396adf":[8,0,31,2,0,2],
-"class_graphics_feature_1_1_animation_1_1_native.html#a8a39b0904e769a0695c06ea357396adf":[9,0,29,1,0,2],
-"class_graphics_feature_1_1_animation_1_1_native.html#ad70a23486105a481a0b23bcae69ec9aa":[8,0,31,2,0,0],
-"class_graphics_feature_1_1_animation_1_1_native.html#ad70a23486105a481a0b23bcae69ec9aa":[9,0,29,1,0,0]
+"class_graphics_feature_1_1_animation_1_1_native.html#a8a39b0904e769a0695c06ea357396adf":[9,0,29,1,0,2]
 };

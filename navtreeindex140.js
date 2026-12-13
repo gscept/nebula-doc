@@ -1,5 +1,7 @@
 var NAVTREEINDEX140 =
 {
+"struct_core_graphics_1_1_barrier_create_info.html#ac97148307e3e81e529c8555620c6b6cb":[9,0,12,9,4],
+"struct_core_graphics_1_1_barrier_create_info.html#adada0e6950cce0b15cf66658dd4f79ec":[8,0,13,10,7],
 "struct_core_graphics_1_1_barrier_create_info.html#adada0e6950cce0b15cf66658dd4f79ec":[9,0,12,9,7],
 "struct_core_graphics_1_1_barrier_create_info.html#af2a14241056a9adfd94038796861104a":[8,0,13,10,3],
 "struct_core_graphics_1_1_barrier_create_info.html#af2a14241056a9adfd94038796861104a":[9,0,12,9,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX140 =
 "struct_core_graphics_1_1_color_vertex.html#ae9927df420380f9b49d22f1c8c2b2357":[9,0,12,35,0],
 "struct_core_graphics_1_1_depth_stencil_clear.html":[8,0,13,37],
 "struct_core_graphics_1_1_depth_stencil_clear.html":[9,0,12,36],
-"struct_core_graphics_1_1_depth_stencil_clear.html#a3e2216f78b7070a507ff892db70590d5":[8,0,13,37,1],
-"struct_core_graphics_1_1_depth_stencil_clear.html#a3e2216f78b7070a507ff892db70590d5":[9,0,12,36,1],
-"struct_core_graphics_1_1_depth_stencil_clear.html#aeee58dea424b7912880b0efd82edfa88":[8,0,13,37,0]
+"struct_core_graphics_1_1_depth_stencil_clear.html#a3e2216f78b7070a507ff892db70590d5":[8,0,13,37,1]
 };
