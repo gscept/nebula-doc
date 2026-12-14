@@ -135,6 +135,8 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:a595b5f45b683b9d4c545b617ebc48aa1"><td class="mdescLeft">&#160;</td><td class="mdescRight">called from within GameServer::NotifyBeforeCleanup()  <br /></td></tr>
 <tr class="memitem:a791a9d346d02ad49a6df068efb843ab3" id="r_a791a9d346d02ad49a6df068efb843ab3"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a791a9d346d02ad49a6df068efb843ab3">OnRenderDebug</a> ()</td></tr>
 <tr class="memdesc:a791a9d346d02ad49a6df068efb843ab3"><td class="mdescLeft">&#160;</td><td class="mdescRight">called when game debug visualization is on  <br /></td></tr>
+<tr class="memitem:ad73159e02687a214774615dee59581e2" id="r_ad73159e02687a214774615dee59581e2"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad73159e02687a214774615dee59581e2">OnEndFrame</a> ()</td></tr>
+<tr class="memdesc:ad73159e02687a214774615dee59581e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">called at the end of every frame  <br /></td></tr>
 <tr class="memitem:a090a86ed2881e80b82df422436f08906" id="r_a090a86ed2881e80b82df422436f08906"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a090a86ed2881e80b82df422436f08906">SceneForWorld</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world)</td></tr>
 <tr class="memdesc:a090a86ed2881e80b82df422436f08906"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the physics scene belonging to a game world  <br /></td></tr>
 </table><table class="memberdecls">
@@ -327,6 +329,36 @@ Additional Inherited Members</h2></td></tr>
 <p>Called upon deactivation of feature unit. </p>
 
 <p>Reimplemented from <a class="el" href="class_game_1_1_feature_unit.html#af03a5ac6e0b0b2af97b6d4b1639e0fc7">Game::FeatureUnit</a>.</p>
+
+</div>
+</div>
+<a id="ad73159e02687a214774615dee59581e2" name="ad73159e02687a214774615dee59581e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad73159e02687a214774615dee59581e2">&#9670;&#160;</a></span>OnEndFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsFeatureUnit::OnEndFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>called at the end of every frame </p>
+<p>Objects created outside a simulation step (levels loaded in the editor, which never steps) would otherwise wait in the OmniPVD send buffer. </p>
+
+<p>Reimplemented from <a class="el" href="class_game_1_1_feature_unit.html#ab1ebcc1baeb2aa06d1f331425c90aaae">Game::FeatureUnit</a>.</p>
 
 </div>
 </div>

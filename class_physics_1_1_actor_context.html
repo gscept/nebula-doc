@@ -142,6 +142,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ae89b59f38bce2b0c456f424b34155d53" id="r_ae89b59f38bce2b0c456f424b34155d53"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vector.html">Math::vector</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae89b59f38bce2b0c456f424b34155d53">GetAngularVelocity</a> (<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> id)</td></tr>
 <tr class="memitem:a39eccc951d304a457424b0c0bd2d964e" id="r_a39eccc951d304a457424b0c0bd2d964e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a39eccc951d304a457424b0c0bd2d964e">ApplyImpulseAtPos</a> (<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> id, const <a class="el" href="struct_math_1_1vector.html">Math::vector</a> &amp;impulse, const <a class="el" href="struct_math_1_1point.html">Math::point</a> &amp;pos)</td></tr>
 <tr class="memdesc:a39eccc951d304a457424b0c0bd2d964e"><td class="mdescLeft">&#160;</td><td class="mdescRight">apply a global impulse vector at the next time step at a global position  <br /></td></tr>
+<tr class="memitem:a6ecf5781657fc54a2bfdb9d90d09e47a" id="r_a6ecf5781657fc54a2bfdb9d90d09e47a"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a6ecf5781657fc54a2bfdb9d90d09e47a">ApplyForce</a> (<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> id, <a class="el" href="struct_math_1_1vector.html">Math::vector</a> const &amp;force, <a class="el" href="struct_math_1_1vector.html">Math::vector</a> const &amp;torque)</td></tr>
+<tr class="memdesc:a6ecf5781657fc54a2bfdb9d90d09e47a"><td class="mdescLeft">&#160;</td><td class="mdescRight">add a world space force and torque to the next step and wake the body. Returns false and adds nothing for an actor which takes no forces: a static or kinematic one, or one outside a scene  <br /></td></tr>
 <tr class="memitem:a0e685a53b2e7fddd062d9a8b0d6d0684" id="r_a0e685a53b2e7fddd062d9a8b0d6d0684"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a0e685a53b2e7fddd062d9a8b0d6d0684">SetCollisionFeedback</a> (<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> id, CollisionFeedback feedback)</td></tr>
 <tr class="memdesc:a0e685a53b2e7fddd062d9a8b0d6d0684"><td class="mdescLeft">&#160;</td><td class="mdescRight">modify collision callback handling  <br /></td></tr>
 <tr class="memitem:aeb85330db1acb12ec480983962c3baad" id="r_aeb85330db1acb12ec480983962c3baad"><td class="memItemLeft">static <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#aeb85330db1acb12ec480983962c3baad">GetShapeCount</a> (<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> id)</td></tr>
@@ -347,6 +349,44 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6ecf5781657fc54a2bfdb9d90d09e47a" name="a6ecf5781657fc54a2bfdb9d90d09e47a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ecf5781657fc54a2bfdb9d90d09e47a">&#9670;&#160;</a></span>ApplyForce()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::ActorContext::ApplyForce </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vector.html">Math::vector</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>force</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vector.html">Math::vector</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>torque</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>add a world space force and torque to the next step and wake the body. Returns false and adds nothing for an actor which takes no forces: a static or kinematic one, or one outside a scene </p>
+<p>PhysX reports an error for a force on a kinematic body or on one outside a scene, so those are checked here.</p>
+<p>The force is summed with any other force of the step and cleared after it. </p>
 
 </div>
 </div>

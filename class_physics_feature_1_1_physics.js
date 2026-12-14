@@ -15,12 +15,15 @@ var class_physics_feature_1_1_physics =
     [ "GetAngularVelocity", "class_physics_feature_1_1_physics.html#ab1319266e9019722d635dda8feaa2c6d", null ],
     [ "GetCharacterCenterPosition", "class_physics_feature_1_1_physics.html#abd4033dba4ad854fcc8dfcc42d79feb1", null ],
     [ "GetCharacterFootPosition", "class_physics_feature_1_1_physics.html#aefcf681ea0836d64da680f4428f61fb6", null ],
+    [ "GetJointAngle", "class_physics_feature_1_1_physics.html#ad025a177a2f5b007803f0bb27fcf0bc3", null ],
     [ "GetMass", "class_physics_feature_1_1_physics.html#af133b046c447e8af9ea8c538b14b2027", null ],
     [ "GetSceneForWorld", "class_physics_feature_1_1_physics.html#a36c903eeae45769183a1e10efb8f89e6", null ],
     [ "GetVelocity", "class_physics_feature_1_1_physics.html#a336a7a27d3050d12e54e4ad4a588c116", null ],
     [ "IsActorValid", "class_physics_feature_1_1_physics.html#ad2cd6526ad2edaa042be383627878b29", null ],
     [ "IsCharacterValid", "class_physics_feature_1_1_physics.html#aa872e15e87d0e47f27eac2f125b44cbf", null ],
+    [ "IsJointValid", "class_physics_feature_1_1_physics.html#a61051048161d786c2388296c761a5615", null ],
     [ "IsSleeping", "class_physics_feature_1_1_physics.html#a863c5944564e51c50d4b1795f7fc1310", null ],
+    [ "MarkChanged< T >", "class_physics_feature_1_1_physics.html#a197312297a25253be2c91158076b18e8", null ],
     [ "MoveCharacter", "class_physics_feature_1_1_physics.html#ae458dd48cc4a3b424b6b66a6d1f58d1a", null ],
     [ "NewQueryFilter", "class_physics_feature_1_1_physics.html#a1cbe7204ccad5cc6ed769f299b8a19c5", null ],
     [ "OverlapBox", "class_physics_feature_1_1_physics.html#a0bbe62a66948baf6bd2177c19c98b198", null ],
@@ -52,6 +55,7 @@ var class_physics_feature_1_1_physics =
     [ "defaultScene", "class_physics_feature_1_1_physics.html#ae3e37a60e182942aa0e51c6370c57421", null ],
     [ "InvalidActorId", "class_physics_feature_1_1_physics.html#af6a7da7fc64da403642620273d2fb817", null ],
     [ "InvalidCharacterId", "class_physics_feature_1_1_physics.html#a1a702082298d9a003d13fe0b099bfbae", null ],
+    [ "InvalidJointId", "class_physics_feature_1_1_physics.html#adc108aa0e33b6720c80bd4eaddefa07a", null ],
     [ "InvalidScene", "class_physics_feature_1_1_physics.html#a57afe255d6580599791d9355c7fd8740", null ],
     [ "DefaultScene", "class_physics_feature_1_1_physics.html#a62b57649f69870275fe7bb0dd92a4587", null ]
 ];

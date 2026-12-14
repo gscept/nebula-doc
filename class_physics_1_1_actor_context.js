@@ -5,6 +5,7 @@ var class_physics_1_1_actor_context =
     [ "AllocateActorId", "class_physics_1_1_actor_context.html#ac3f81a6cf4d4eb411f7e6ffcb68dd328", null ],
     [ "AllocateActorId", "class_physics_1_1_actor_context.html#a8a4a8203c0b13021d8a0506e5b0582a6", null ],
     [ "AllocateShapeId", "class_physics_1_1_actor_context.html#a3b24dff3bf10629cc5a5003f62133cb4", null ],
+    [ "ApplyForce", "class_physics_1_1_actor_context.html#a6ecf5781657fc54a2bfdb9d90d09e47a", null ],
     [ "ApplyImpulseAtPos", "class_physics_1_1_actor_context.html#a39eccc951d304a457424b0c0bd2d964e", null ],
     [ "CreateActor", "class_physics_1_1_actor_context.html#a2347e4aa5369c343d939544cce239b77", null ],
     [ "CreateBox", "class_physics_1_1_actor_context.html#a3a11e2401472a49514b6a61676e07053", null ],

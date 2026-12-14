@@ -124,6 +124,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a41c869282d3c439579ce926dcae65771" id="r_a41c869282d3c439579ce926dcae65771"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a41c869282d3c439579ce926dcae65771">ownsActor</a> = true</td></tr>
 <tr class="memdesc:a41c869282d3c439579ce926dcae65771"><td class="mdescLeft">&#160;</td><td class="mdescRight">false when this context only holds a record for the actor and not the actor itself, which is the case for the actor a character controller owns  <br /></td></tr>
 <tr class="memitem:a1bd5e785271119dd9aaebd2e131ce92c" id="r_a1bd5e785271119dd9aaebd2e131ce92c"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_physics_1_1_shape_id.html">ShapeId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1bd5e785271119dd9aaebd2e131ce92c">shapes</a></td></tr>
+<tr class="memitem:a5a79051cb9f064956de8ab1bcb008cd9" id="r_a5a79051cb9f064956de8ab1bcb008cd9"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_physics_1_1_constraint_id.html">ConstraintId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5a79051cb9f064956de8ab1bcb008cd9">joints</a></td></tr>
+<tr class="memdesc:a5a79051cb9f064956de8ab1bcb008cd9"><td class="mdescLeft">&#160;</td><td class="mdescRight">the joints attached to the actor, on either side.  <br /></td></tr>
 <tr class="memitem:abae93f6408e5cf92497ff0b362dc3349" id="r_abae93f6408e5cf92497ff0b362dc3349"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#abae93f6408e5cf92497ff0b362dc3349">mass</a></td></tr>
 <tr class="memitem:abfe5debf6cd747c54c0df7aec1002a04" id="r_abfe5debf6cd747c54c0df7aec1002a04"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#abfe5debf6cd747c54c0df7aec1002a04">collisionGroup</a></td></tr>
 <tr class="memitem:acc7dff1fbf677f08aad7899d88e4a0b8" id="r_acc7dff1fbf677f08aad7899d88e4a0b8"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#acc7dff1fbf677f08aad7899d88e4a0b8">feedback</a></td></tr>
@@ -198,6 +200,23 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5a79051cb9f064956de8ab1bcb008cd9" name="a5a79051cb9f064956de8ab1bcb008cd9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a79051cb9f064956de8ab1bcb008cd9">&#9670;&#160;</a></span>joints</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_physics_1_1_constraint_id.html">ConstraintId</a>&gt; Physics::Actor::joints</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the joints attached to the actor, on either side. </p>
+<p>PhysX takes a joint out of the scene when one of its actors is released, so the actor has to know which joints to release with it </p>
 
 </div>
 </div>

@@ -188,6 +188,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a2c497ecac897e3223a9a73f7bbde133b" id="r_a2c497ecac897e3223a9a73f7bbde133b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2c497ecac897e3223a9a73f7bbde133b">DeregisterEnvironment</a> (const <a class="el" href="class_system_1_1_environment.html">Environment</a> *environment)</td></tr>
 <tr class="memdesc:a2c497ecac897e3223a9a73f7bbde133b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Goes back to the renderer's own settings, unless another <a class="el" href="class_system_1_1_environment.html" title="Provides read-access to environment variables.">Environment</a> has taken over already.  <br /></td></tr>
 <tr class="memitem:a7bfbf8b96db0915dac8162075618e327" id="r_a7bfbf8b96db0915dac8162075618e327"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7bfbf8b96db0915dac8162075618e327">DeregisterDDGIVolume</a> (<a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> gfxId)</td></tr>
+<tr class="memitem:ab64562310784e0e746a38f79c3f42a69" id="r_ab64562310784e0e746a38f79c3f42a69"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ab64562310784e0e746a38f79c3f42a69">FindSkeletonBoneJoint</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, SkeletonBone const &amp;bone, <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> &amp;outCharacter, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &amp;outJoint)</td></tr>
+<tr class="memdesc:ab64562310784e0e746a38f79c3f42a69"><td class="mdescLeft">&#160;</td><td class="mdescRight">The graphics entity of a skeleton bone's character and the index of its joint, false while the character isn't set up with its skeleton or has no joint of the name.  <br /></td></tr>
 <tr class="memitem:ad4964dc8412e9fb6a77639871f0470ab" id="r_ad4964dc8412e9fb6a77639871f0470ab"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad4964dc8412e9fb6a77639871f0470ab">RegisterTerrainPathMappings</a> ()</td></tr>
 <tr class="memdesc:ad4964dc8412e9fb6a77639871f0470ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">bind the ter type to its file extension, for the work and the export folder  <br /></td></tr>
 <tr class="memitem:a39f8e15d23bcd5494f176b6b4f87b0f5" id="r_a39f8e15d23bcd5494f176b6b4f87b0f5"><td class="memItemLeft">static <a class="el" href="class_i_o_1_1_path.html">IO::Path</a>&#160;</td><td class="memItemRight"><a class="el" href="#a39f8e15d23bcd5494f176b6b4f87b0f5">ResourcePath</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;name, const char *type, const char *fallback)</td></tr>
@@ -530,6 +532,47 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab64562310784e0e746a38f79c3f42a69" name="ab64562310784e0e746a38f79c3f42a69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab64562310784e0e746a38f79c3f42a69">&#9670;&#160;</a></span>FindSkeletonBoneJoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GraphicsFeature::FindSkeletonBoneJoint </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SkeletonBone const &amp;</td>          <td class="paramname"><span class="paramname"><em>bone</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>outCharacter</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>outJoint</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The graphics entity of a skeleton bone's character and the index of its joint, false while the character isn't set up with its skeleton or has no joint of the name. </p>
 
 </div>
 </div>

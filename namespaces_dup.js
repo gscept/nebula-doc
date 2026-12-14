@@ -89,6 +89,7 @@ var namespaces_dup =
     [ "Particles", "namespace_particles.html", "namespace_particles" ],
     [ "Physics", "namespace_physics.html", "namespace_physics" ],
     [ "PhysicsFeature", "namespace_physics_feature.html", "namespace_physics_feature" ],
+    [ "physx", "namespacephysx.html", null ],
     [ "Picking", "namespace_picking.html", "namespace_picking" ],
     [ "pjson", "namespacepjson.html", null ],
     [ "Posix", "namespace_posix.html", "namespace_posix" ],

@@ -30,6 +30,9 @@ var namespace_physics =
     [ "ErrorCallback", "class_physics_1_1_error_callback.html", "class_physics_1_1_error_callback" ],
     [ "GeometryLoader", "struct_physics_1_1_geometry_loader.html", "struct_physics_1_1_geometry_loader" ],
     [ "HeightFieldInput", "struct_physics_1_1_height_field_input.html", "struct_physics_1_1_height_field_input" ],
+    [ "JointBreakEvent", "struct_physics_1_1_joint_break_event.html", "struct_physics_1_1_joint_break_event" ],
+    [ "JointContext", "class_physics_1_1_joint_context.html", "class_physics_1_1_joint_context" ],
+    [ "JointDescription", "struct_physics_1_1_joint_description.html", "struct_physics_1_1_joint_description" ],
     [ "Material", "struct_physics_1_1_material.html", "struct_physics_1_1_material" ],
     [ "MeshGeometryInput", "struct_physics_1_1_mesh_geometry_input.html", "struct_physics_1_1_mesh_geometry_input" ],
     [ "OverlapHit", "struct_physics_1_1_overlap_hit.html", "struct_physics_1_1_overlap_hit" ],
@@ -50,6 +53,7 @@ var namespace_physics =
     [ "CharacterCollision", "namespace_physics.html#a069b2bc96207046ed3fc8d45f7e7a912", null ],
     [ "CharacterHitCallbackType", "namespace_physics.html#a2473d1dfc1ed953e54e46c790f190f46", null ],
     [ "EventCallbackType", "namespace_physics.html#aec146a67924686f56d93c0b669414d1d", null ],
+    [ "JointBreakCallbackType", "namespace_physics.html#aab47ba5b5375107d692ab154ee09dd2a", null ],
     [ "TriggerEventCallbackType", "namespace_physics.html#adabd905800564dc5d95020894ab7fe8b", null ],
     [ "UpdateFunctionType", "namespace_physics.html#ac4be4935a750e3efb636ec09c8724869", null ],
     [ "ActorType", "namespace_physics.html#a303c363e8dc20be9dd9232685b2e81e3", [
@@ -77,6 +81,17 @@ var namespace_physics =
       [ "Index16", "namespace_physics.html#a7ef6431140459ed72bd0b295d6233250a55b2bbd812328d22ef56f63a0378f449", null ],
       [ "Index32", "namespace_physics.html#a7ef6431140459ed72bd0b295d6233250a21b2dbe40c0a4d42d10d722828b2d30d", null ]
     ] ],
+    [ "JointMotion", "namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32", [
+      [ "JointMotion_Locked", "namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32a6917f93964113722430e82a684a54510", null ],
+      [ "JointMotion_Limited", "namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32a9ccf6842f2b4b6a0a140d4b3d866f063", null ],
+      [ "JointMotion_Free", "namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32ab927830f92434b068dd45c803c659da3", null ]
+    ] ],
+    [ "JointType", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722a", [
+      [ "JointType_Fixed", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aaf3702db3ed7a36c96d875a4eca9edc7d", null ],
+      [ "JointType_Distance", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aa7d5ba092bdeb1a26cfbc70cf93bfdb09", null ],
+      [ "JointType_Hinge", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aadb6e431e29da26a0bd4f590ffe1318e2", null ],
+      [ "JointType_D6", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aa8ec29cc4c429334caca6d23691ca2f72", null ]
+    ] ],
     [ "PhysicsIdType", "namespace_physics.html#a84683982878b1fb79fdf30ea55833d3c", [
       [ "ActorIdType", "namespace_physics.html#a84683982878b1fb79fdf30ea55833d3ca4d3aa4c4cd1766a1773ebde235478393", null ],
       [ "MeshIdType", "namespace_physics.html#a84683982878b1fb79fdf30ea55833d3caf576a98f2daf26915c616e54e98750c2", null ]
@@ -91,6 +106,7 @@ var namespace_physics =
     [ "AddHeightField", "namespace_physics.html#a255144b12ece46b5160920396b69c8e5", null ],
     [ "AddMeshColliders", "namespace_physics.html#a897f1f5067b2dd2a2fb0913fcd3995f0", null ],
     [ "ApplyBounds", "namespace_physics.html#a8057fd9bff1aedbc154d0b04ab63b6e0", null ],
+    [ "ApplyJoint", "namespace_physics.html#ac56673c005eaf9a410e9818706bfe162", null ],
     [ "ApplyMass", "namespace_physics.html#a3ef175b4d4d1132089b19bebd6fcf9c0", null ],
     [ "ApplyShapeFilterData", "namespace_physics.html#a2393009f641b1e396bf1f14ee775afd6", null ],
     [ "ApplyShapeFlags", "namespace_physics.html#aa0c51bb655001f89043800d3d4bb2579", null ],
@@ -112,8 +128,10 @@ var namespace_physics =
     [ "DebugVisualizeScene", "namespace_physics.html#a45fc01cb1762cca3d002be8b74e03001", null ],
     [ "DestroyActorInstance", "namespace_physics.html#ab23ccb60b91a7e41592288f856e68ef2", null ],
     [ "DestroyScene", "namespace_physics.html#ab7a3d44ccfd6366c4d4aeafd2aabc0df", null ],
+    [ "DetachFromActor", "namespace_physics.html#a934d4f86acf329bda05598f7cabcaeb1", null ],
     [ "DrawPhysicsDebug", "namespace_physics.html#a125e0679c185e5a40d863da0bd186290", null ],
     [ "EnableDebugDrawing", "namespace_physics.html#a9a0c090f69cd4d143229060fab3a663c", null ],
+    [ "FlushOmniPvd", "namespace_physics.html#a564ea7c4442fe3557594a224c9680550", null ],
     [ "GetGeometryLoader", "namespace_physics.html#a65cd5d5e4ad0e44aabc99778d79ea6cb", null ],
     [ "GetMaterial", "namespace_physics.html#a7d4b133f6964b0e8a1d0f25e472ccb8a", null ],
     [ "GetNrMaterials", "namespace_physics.html#a3b0738dc40f8ee43d14b350d394ba542", null ],
@@ -137,6 +155,7 @@ var namespace_physics =
     [ "RenderMaterialsUI", "namespace_physics.html#a65bfab3b3a913500b671e66bbc35affb", null ],
     [ "RenderUI", "namespace_physics.html#a2c27c1c624f2695bec045014a76040cb", null ],
     [ "ResolveEntity", "namespace_physics.html#a45a998bb7cba5b9500e21585a193943e", null ],
+    [ "ResolveJointActor", "namespace_physics.html#affb75778e1b73a338322be76be523ffe", null ],
     [ "ResolveShapeDensity", "namespace_physics.html#ac0907fc8261b85e8ef6e09da3e30ad51", null ],
     [ "ResolveShapeMaterial", "namespace_physics.html#abc29b9cd4f332900de62f761a9dfa6f9", null ],
     [ "SegmentCast", "namespace_physics.html#ac3860b9b0ce6ce090afe130575849721", null ],
@@ -144,6 +163,7 @@ var namespace_physics =
     [ "SetDebugDrawInterface", "namespace_physics.html#a74f874abae75269e04cb9e2d69087efd", null ],
     [ "SetEventCallback", "namespace_physics.html#a5d8a186d066bc76626cea4e607f5a3fc", null ],
     [ "SetGeometryLoader", "namespace_physics.html#a25ef71f62be57d9fe42b56efa7743f4b", null ],
+    [ "SetJointBreakCallback", "namespace_physics.html#a68d14c0ae19a68f83ae34ea06be6d059", null ],
     [ "SetOnSleepCallback", "namespace_physics.html#a9af299c4259dad92ae554d3a2c2a8b79", null ],
     [ "SetOnWakeCallback", "namespace_physics.html#ac9faf5b2dec3610772037a5bff6b639f", null ],
     [ "SetPhysicsMaterial", "namespace_physics.html#ae2ac4d01d9f2cd314c02e4ddabfa789f", null ],
@@ -156,6 +176,8 @@ var namespace_physics =
     [ "SphereCastAny", "namespace_physics.html#a9d771516261d9b01bb9b7bc18c42a00c", null ],
     [ "Step", "namespace_physics.html#ad19e742e5717c4534cfe183afe7029d1", null ],
     [ "Step", "namespace_physics.html#a36a138b2363962edf4ef761196685266", null ],
+    [ "ToPxMotion", "namespace_physics.html#ab9db151cb13c8fa35050a8d361d88555", null ],
+    [ "ToTwistLimit", "namespace_physics.html#a8d8131509d25b0f8e777125d88e519f8", null ],
     [ "UpdateDebugDrawingParameters", "namespace_physics.html#a618fc67a7de06855288928cea8475c4c", null ],
     [ "actorLoader", "namespace_physics.html#adad68cb669aa5266930053ee0d79ac04", null ],
     [ "actorPool", "namespace_physics.html#a1c7349cf74a45ddd8711ccea28d9cc1a", null ],
@@ -190,5 +212,9 @@ var namespace_physics =
     [ "controllers", "namespace_physics.html#a6dcca2dc00ff5be82b67a0d810db35f6", null ],
     [ "dstate", "namespace_physics.html#a4f2e2e34dd6422f73fcd1878e79a42ac", null ],
     [ "geometryLoader", "namespace_physics.html#ae94c6fedf9576a273d1fdcdd0c4b87c1", null ],
+    [ "MaxTwistLimit", "namespace_physics.html#a8fe572ca9450f1af80f48fd41c5c76be", null ],
+    [ "MinLinearLimit", "namespace_physics.html#af6d159bb31b637bd52ce379b5840608a", null ],
+    [ "MinSwingLimit", "namespace_physics.html#adba2f19166ed5c9a656f8957d954c36a", null ],
+    [ "MotorDamping", "namespace_physics.html#ac5f147f28667bcaefafd61e24704468f", null ],
     [ "state", "namespace_physics.html#a5d7e67f29d053fb99802313566779814", null ]
 ];

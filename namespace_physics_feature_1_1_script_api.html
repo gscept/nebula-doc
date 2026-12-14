@@ -167,6 +167,12 @@ Functions</h2></td></tr>
 <tr class="memitem:af070906b55f86cdaea718bc1238bd9bf" id="r_af070906b55f86cdaea718bc1238bd9bf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af070906b55f86cdaea718bc1238bd9bf">Physics_SetCharacterPosition</a> (uint32_t characterId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> footPosition)</td></tr>
 <tr class="memdesc:af070906b55f86cdaea718bc1238bd9bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">A teleport, which is what PhysX documents this as: it does not check for collisions.  <br /></td></tr>
 <tr class="memitem:ad6eea2025784de7d23a4d3f49800e160" id="r_ad6eea2025784de7d23a4d3f49800e160"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad6eea2025784de7d23a4d3f49800e160">Physics_SetCharacterHeight</a> (uint32_t characterId, float newHeight)</td></tr>
+<tr class="memitem:a1af5ed23f052c56f00da3a3e25c00e47" id="r_a1af5ed23f052c56f00da3a3e25c00e47"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1af5ed23f052c56f00da3a3e25c00e47">Physics_IsJointValid</a> (uint32_t jointId)</td></tr>
+<tr class="memdesc:a1af5ed23f052c56f00da3a3e25c00e47"><td class="mdescLeft">&#160;</td><td class="mdescRight">A joint id a script hands in can name a joint which broke or was rebuilt since the script read it, so it is checked against the pool like an actor id.  <br /></td></tr>
+<tr class="memitem:ac04393e77ef5a73fca4f7c94ac274890" id="r_ac04393e77ef5a73fca4f7c94ac274890"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ac04393e77ef5a73fca4f7c94ac274890">Physics_GetJointAngle</a> (uint32_t jointId)</td></tr>
+<tr class="memdesc:ac04393e77ef5a73fca4f7c94ac274890"><td class="mdescLeft">&#160;</td><td class="mdescRight">The angle of a hinge or the angle around the X axis of a D6 or fixed joint, in degrees. 0 for a distance joint or an id which names no joint.  <br /></td></tr>
+<tr class="memitem:a0667e96e12dba62a713ead048be526b8" id="r_a0667e96e12dba62a713ead048be526b8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0667e96e12dba62a713ead048be526b8">Physics_MarkComponentChanged</a> (uint64_t entity, uint32_t componentId)</td></tr>
+<tr class="memdesc:a0667e96e12dba62a713ead048be526b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The entity names its world, so a script working in any world reaches the right one.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -571,6 +577,25 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="ac04393e77ef5a73fca4f7c94ac274890" name="ac04393e77ef5a73fca4f7c94ac274890"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac04393e77ef5a73fca4f7c94ac274890">&#9670;&#160;</a></span>Physics_GetJointAngle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> float PhysicsFeature::ScriptApi::Physics_GetJointAngle </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>jointId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The angle of a hinge or the angle around the X axis of a D6 or fixed joint, in degrees. 0 for a distance joint or an id which names no joint. </p>
+
+</div>
+</div>
 <a id="afecde8650cb9190b6bd1dc6dcad3b0b1" name="afecde8650cb9190b6bd1dc6dcad3b0b1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afecde8650cb9190b6bd1dc6dcad3b0b1">&#9670;&#160;</a></span>Physics_GetMass()</h2>
 
@@ -659,6 +684,25 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a1af5ed23f052c56f00da3a3e25c00e47" name="a1af5ed23f052c56f00da3a3e25c00e47"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1af5ed23f052c56f00da3a3e25c00e47">&#9670;&#160;</a></span>Physics_IsJointValid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> bool PhysicsFeature::ScriptApi::Physics_IsJointValid </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>jointId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>A joint id a script hands in can name a joint which broke or was rebuilt since the script read it, so it is checked against the pool like an actor id. </p>
+
+</div>
+</div>
 <a id="a87e78b65ba48f92a250dacf1641f520a" name="a87e78b65ba48f92a250dacf1641f520a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a87e78b65ba48f92a250dacf1641f520a">&#9670;&#160;</a></span>Physics_IsSleeping()</h2>
 
@@ -673,6 +717,31 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0667e96e12dba62a713ead048be526b8" name="a0667e96e12dba62a713ead048be526b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0667e96e12dba62a713ead048be526b8">&#9670;&#160;</a></span>Physics_MarkComponentChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void PhysicsFeature::ScriptApi::Physics_MarkComponentChanged </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t</td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>componentId</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The entity names its world, so a script working in any world reaches the right one. </p>
+<p>Tells the feature that a script wrote a physics component of the entity, which a write from a script does not do by itself.</p>
+<p>An entity which is gone is ignored, like the other calls ignore an id which names nothing. </p>
 
 </div>
 </div>

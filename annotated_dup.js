@@ -1044,6 +1044,9 @@ var annotated_dup =
       [ "ErrorCallback", "class_physics_1_1_error_callback.html", "class_physics_1_1_error_callback" ],
       [ "GeometryLoader", "struct_physics_1_1_geometry_loader.html", "struct_physics_1_1_geometry_loader" ],
       [ "HeightFieldInput", "struct_physics_1_1_height_field_input.html", "struct_physics_1_1_height_field_input" ],
+      [ "JointBreakEvent", "struct_physics_1_1_joint_break_event.html", "struct_physics_1_1_joint_break_event" ],
+      [ "JointContext", "class_physics_1_1_joint_context.html", "class_physics_1_1_joint_context" ],
+      [ "JointDescription", "struct_physics_1_1_joint_description.html", "struct_physics_1_1_joint_description" ],
       [ "Material", "struct_physics_1_1_material.html", "struct_physics_1_1_material" ],
       [ "MeshGeometryInput", "struct_physics_1_1_mesh_geometry_input.html", "struct_physics_1_1_mesh_geometry_input" ],
       [ "OverlapHit", "struct_physics_1_1_overlap_hit.html", "struct_physics_1_1_overlap_hit" ],
@@ -1063,6 +1066,7 @@ var annotated_dup =
     ] ],
     [ "PhysicsFeature", "namespace_physics_feature.html", [
       [ "CharacterManager", "class_physics_feature_1_1_character_manager.html", "class_physics_feature_1_1_character_manager" ],
+      [ "JointPlacement", "struct_physics_feature_1_1_joint_placement.html", "struct_physics_feature_1_1_joint_placement" ],
       [ "Physics", "class_physics_feature_1_1_physics.html", "class_physics_feature_1_1_physics" ],
       [ "PhysicsFeatureUnit", "class_physics_feature_1_1_physics_feature_unit.html", "class_physics_feature_1_1_physics_feature_unit" ],
       [ "PhysicsManager", "class_physics_feature_1_1_physics_manager.html", "class_physics_feature_1_1_physics_manager" ]
@@ -1493,6 +1497,7 @@ var annotated_dup =
     [ "NebulaSettings", "class_system_1_1_nebula_settings.html", null ],
     [ "Nvx2StreamReader", "class_legacy_1_1_nvx2_stream_reader.html", null ],
     [ "Nvx3StreamReader", "class_legacy_1_1_nvx3_stream_reader.html", null ],
+    [ "OmniPvdSocketStream", "class_omni_pvd_socket_stream.html", "class_omni_pvd_socket_stream" ],
     [ "OSXThreadId", "class_o_s_x_1_1_o_s_x_thread_id.html", null ],
     [ "ParticleDocument", "class_graphics_feature_1_1_particle_document.html", null ],
     [ "Pass", "class_core_graphics_1_1_pass.html", null ],

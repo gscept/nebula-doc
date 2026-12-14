@@ -1,6 +1,7 @@
 var class_graphics_feature_1_1_graphics_manager =
 [
     [ "~GraphicsManager", "class_graphics_feature_1_1_graphics_manager.html#ab6af21899c225c999443b48c7b04826c", null ],
+    [ "DecaySkeletonBone", "class_graphics_feature_1_1_graphics_manager.html#a6bce5d5d93485cded694865a8df6d456", null ],
     [ "InitAreaLight", "class_graphics_feature_1_1_graphics_manager.html#a7e91ceab9abb147a21f6019f0b301181", null ],
     [ "InitDDGIVolume", "class_graphics_feature_1_1_graphics_manager.html#a3575832ff2221d121e6882df08d173e5", null ],
     [ "InitDecal", "class_graphics_feature_1_1_graphics_manager.html#afa2505924192bbe650a4c4fe16c90aa7", null ],
@@ -16,6 +17,7 @@ var class_graphics_feature_1_1_graphics_manager =
     [ "InitUpdateLightTransformProcessor", "class_graphics_feature_1_1_graphics_manager.html#a4e5d9b9a8666dec6f3085c19b91c060c", null ],
     [ "InitUpdateModelTransformProcessor", "class_graphics_feature_1_1_graphics_manager.html#a814f5f30c6b7a8c3b5c37decf5b2b61c", null ],
     [ "InitUpdateParticleTransformProcessor", "class_graphics_feature_1_1_graphics_manager.html#a8d73c4735a8f1d8c4328fff337d3024f", null ],
+    [ "InitUpdateSkeletonBoneProcessor", "class_graphics_feature_1_1_graphics_manager.html#ae7df048d347dc747316bc1219a97bc65", null ],
     [ "OnActivate", "class_graphics_feature_1_1_graphics_manager.html#a0a5bb89cb8cfd2ba1d44837194ed79ac", null ],
     [ "OnCleanup", "class_graphics_feature_1_1_graphics_manager.html#a36f01f0d2e029b9240bccc72f2a962aa", null ],
     [ "OnDeactivate", "class_graphics_feature_1_1_graphics_manager.html#a155a99fb73524790c2ca688928ccd566", null ],

@@ -126,6 +126,8 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:CharacterManager" id="r_CharacterManager"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_feature_1_1_character_manager.html">CharacterManager</a></td></tr>
+<tr class="memitem:JointPlacement" id="r_JointPlacement"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_feature_1_1_joint_placement.html">JointPlacement</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a joint component puts its joint.  <a href="struct_physics_feature_1_1_joint_placement.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Physics" id="r_Physics"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_feature_1_1_physics.html">Physics</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The managed side of the physics feature.  <a href="class_physics_feature_1_1_physics.html#details">More...</a><br /></td></tr>
 <tr class="memitem:PhysicsFeatureUnit" id="r_PhysicsFeatureUnit"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_feature_1_1_physics_feature_unit.html">PhysicsFeatureUnit</a></td></tr>
@@ -142,7 +144,8 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa27c617e04fd65aedbf83d3c6e72572bf">PendingStructural</a> = 1 &lt;&lt; 3
 , <a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa1ef686f50e318474f8d172d832102599">PendingController</a> = 1 &lt;&lt; 4
-, <a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823">PendingAll</a> = PendingPose | PendingShape | PendingBody | PendingStructural | PendingController
+, <a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa450be3df632b98222cbd07cf1bf60c1d">PendingJoint</a> = 1 &lt;&lt; 5
+, <a class="el" href="#af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823">PendingAll</a> = PendingPose | PendingShape | PendingBody | PendingStructural | PendingController | PendingJoint
 <br />
  }</td></tr>
 <tr class="memdesc:af88793e135c380d1c5ef8e4e949ef3df"><td class="mdescLeft">&#160;</td><td class="mdescRight">what the physics manager has queued for an entity, mixed together in the pending field of the PhysicsActor component.  <a href="#af88793e135c380d1c5ef8e4e949ef3df">More...</a><br /></td></tr>
@@ -177,6 +180,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:a88cf62c13044c53ee27647e685dd39b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Releases the shapes of an actor whose collider component is gone, or whose collider entity has been moved to another body.  <br /></td></tr>
 <tr class="memitem:a7c5dbc06e5198142e09a43b171e077b4" id="r_a7c5dbc06e5198142e09a43b171e077b4"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7c5dbc06e5198142e09a43b171e077b4">MarkOwnedShapes</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_physics_1_1_actor_id.html">Physics::ActorId</a> actorId)</td></tr>
 <tr class="memdesc:a7c5dbc06e5198142e09a43b171e077b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Queues the entities whose shapes hang off an actor which is about to be released, so that their shapes get built again on whichever actor they end up on.  <br /></td></tr>
+<tr class="memitem:a8c8d6d9b1cd3d2100c34fe5fb018597a" id="r_a8c8d6d9b1cd3d2100c34fe5fb018597a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8c8d6d9b1cd3d2100c34fe5fb018597a">MarkAttachedJoints</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_physics_1_1_actor_id.html">Physics::ActorId</a> actorId)</td></tr>
+<tr class="memdesc:a8c8d6d9b1cd3d2100c34fe5fb018597a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Queues the entities whose joints are attached to an actor which is about to be released.  <br /></td></tr>
+<tr class="memitem:ac87deeb8be8c4135cfb48809980c378b" id="r_ac87deeb8be8c4135cfb48809980c378b"><td class="memItemLeft">static <a class="el" href="class_math_1_1transform.html">Math::transform</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac87deeb8be8c4135cfb48809980c378b">TransformToBody</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> bodyEntity)</td></tr>
+<tr class="memdesc:ac87deeb8be8c4135cfb48809980c378b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The transform from an entity into the space of the body it hangs off, which is the entity local transforms from the body down to the entity.  <br /></td></tr>
 <tr class="memitem:aac73b7bb4263056abaccd3e7b72f9c0c" id="r_aac73b7bb4263056abaccd3e7b72f9c0c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aac73b7bb4263056abaccd3e7b72f9c0c">BuildActorFromPhysicsResource</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::PhysicsActor &amp;self)</td></tr>
 <tr class="memitem:a5ce7a7cd3c7ad559b19865be7a7dc144" id="r_a5ce7a7cd3c7ad559b19865be7a7dc144"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a5ce7a7cd3c7ad559b19865be7a7dc144">BuildRigidbody</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::PhysicsActor &amp;actor)</td></tr>
 <tr class="memitem:a62dbdef99f6278e5c2d5ca6c48d434a9" id="r_a62dbdef99f6278e5c2d5ca6c48d434a9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a62dbdef99f6278e5c2d5ca6c48d434a9">BuildStaticBody</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::PhysicsActor &amp;actor)</td></tr>
@@ -194,6 +201,24 @@ Functions</h2></td></tr>
 <tr class="memitem:a13b296fc4623402f738c0c76902b1a7a" id="r_a13b296fc4623402f738c0c76902b1a7a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a13b296fc4623402f738c0c76902b1a7a">OnCharacterHit</a> (<a class="el" href="struct_physics_1_1_character_hit_event.html">Physics::CharacterHitEvent</a> const &amp;event)</td></tr>
 <tr class="memitem:ac9ef7af815f0ef508f11c6361baf8a6d" id="r_ac9ef7af815f0ef508f11c6361baf8a6d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ac9ef7af815f0ef508f11c6361baf8a6d">BuildCharacter</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::PhysicsActor &amp;actor)</td></tr>
 <tr class="memdesc:ac9ef7af815f0ef508f11c6361baf8a6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds the controller of an entity from its component.  <br /></td></tr>
+<tr class="memitem:a92a58bd7889b4514b847e456c93b3f6a" id="r_a92a58bd7889b4514b847e456c93b3f6a"><td class="memItemLeft">static <a class="el" href="struct_physics_1_1_constraint_id.html">Physics::ConstraintId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a92a58bd7889b4514b847e456c93b3f6a">ResolveJoint</a> (<a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, uint32_t jointId)</td></tr>
+<tr class="memdesc:a92a58bd7889b4514b847e456c93b3f6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The joint a joint component names, or invalid when the id names nothing or a joint of another entity, which is the case for a component copied from another world.  <br /></td></tr>
+<tr class="memitem:a08b95f3f02b979b743ff9042505dc601" id="r_a08b95f3f02b979b743ff9042505dc601"><td class="memItemLeft">static <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>&#160;</td><td class="memItemRight"><a class="el" href="#a08b95f3f02b979b743ff9042505dc601">ResolveJointBody</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
+<tr class="memdesc:a08b95f3f02b979b743ff9042505dc601"><td class="mdescLeft">&#160;</td><td class="mdescRight">The body a joint on the entity is held by: the entity itself when it is a body of any kind, otherwise the body it hangs off as a collider.  <br /></td></tr>
+<tr class="memitem:aaa996d73020263d294d00047dc22bdb1" id="r_aaa996d73020263d294d00047dc22bdb1"><td class="memItemLeft">static <a class="el" href="struct_math_1_1quat.html">Math::quat</a>&#160;</td><td class="memItemRight"><a class="el" href="#aaa996d73020263d294d00047dc22bdb1">JointRotation</a> (<a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> const &amp;axis, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> const &amp;secondary)</td></tr>
+<tr class="memdesc:aaa996d73020263d294d00047dc22bdb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The rotation of a joint frame whose X axis is the axis and whose Y axis is the part of the secondary axis at a right angle to it.  <br /></td></tr>
+<tr class="memitem:ad35c3b6d8c216422a617f644555a740c" id="r_ad35c3b6d8c216422a617f644555a740c"><td class="memItemLeft">static <a class="el" href="struct_physics_feature_1_1_joint_placement.html">JointPlacement</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad35c3b6d8c216422a617f644555a740c">DescribeJoint</a> (PhysicsFeature::FixedJoint const &amp;, <a class="el" href="struct_physics_1_1_joint_description.html">Physics::JointDescription</a> &amp;desc)</td></tr>
+<tr class="memdesc:ad35c3b6d8c216422a617f644555a740c"><td class="mdescLeft">&#160;</td><td class="mdescRight">A fixed joint holds the bodies the way they are to each other when it is built, so where the joint is does not matter to it.  <br /></td></tr>
+<tr class="memitem:a34b20f032f11f22e829969fa15e1895c" id="r_a34b20f032f11f22e829969fa15e1895c"><td class="memItemLeft">static <a class="el" href="struct_physics_feature_1_1_joint_placement.html">JointPlacement</a>&#160;</td><td class="memItemRight"><a class="el" href="#a34b20f032f11f22e829969fa15e1895c">DescribeJoint</a> (PhysicsFeature::DistanceJoint const &amp;joint, <a class="el" href="struct_physics_1_1_joint_description.html">Physics::JointDescription</a> &amp;desc)</td></tr>
+<tr class="memitem:acf7c6725b490d066261091b130ec6601" id="r_acf7c6725b490d066261091b130ec6601"><td class="memItemLeft">static <a class="el" href="struct_physics_feature_1_1_joint_placement.html">JointPlacement</a>&#160;</td><td class="memItemRight"><a class="el" href="#acf7c6725b490d066261091b130ec6601">DescribeJoint</a> (PhysicsFeature::HingeJoint const &amp;joint, <a class="el" href="struct_physics_1_1_joint_description.html">Physics::JointDescription</a> &amp;desc)</td></tr>
+<tr class="memdesc:acf7c6725b490d066261091b130ec6601"><td class="mdescLeft">&#160;</td><td class="mdescRight">The spring and the motor are one drive in the physics layer, and the motor replaces the spring when both are on.  <br /></td></tr>
+<tr class="memitem:acc3de5487d4d8839a85831dd54271e12" id="r_acc3de5487d4d8839a85831dd54271e12"><td class="memItemLeft">static <a class="el" href="struct_physics_feature_1_1_joint_placement.html">JointPlacement</a>&#160;</td><td class="memItemRight"><a class="el" href="#acc3de5487d4d8839a85831dd54271e12">DescribeJoint</a> (PhysicsFeature::D6Joint const &amp;joint, <a class="el" href="struct_physics_1_1_joint_description.html">Physics::JointDescription</a> &amp;desc)</td></tr>
+<tr class="memitem:a8c95b3b25e4fabcdc6d691f2e9193fa8" id="r_a8c95b3b25e4fabcdc6d691f2e9193fa8"><td class="memTemplParams" colspan="2">template&lt;typename JOINT&gt; </td></tr>
+<tr class="memitem:a8c95b3b25e4fabcdc6d691f2e9193fa8 template"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a8c95b3b25e4fabcdc6d691f2e9193fa8">BuildJoint</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
+<tr class="memdesc:a8c95b3b25e4fabcdc6d691f2e9193fa8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Builds, updates or releases the joint of one joint component.  <br /></td></tr>
+<tr class="memitem:a2ef7f76dce39fac34804b87a902dfc7c" id="r_a2ef7f76dce39fac34804b87a902dfc7c"><td class="memTemplParams" colspan="2">template&lt;typename JOINT&gt; </td></tr>
+<tr class="memitem:a2ef7f76dce39fac34804b87a902dfc7c template"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a2ef7f76dce39fac34804b87a902dfc7c">BreakJointComponent</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, <a class="el" href="struct_physics_1_1_joint_break_event.html">Physics::JointBreakEvent</a> const &amp;event)</td></tr>
+<tr class="memdesc:a2ef7f76dce39fac34804b87a902dfc7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">A joint which broke is released, and the component which built it says so.  <br /></td></tr>
 <tr class="memitem:a47a03071290c3aff81ee201064f6385c" id="r_a47a03071290c3aff81ee201064f6385c"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a47a03071290c3aff81ee201064f6385c">RebuildPhysicsEntity</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::PhysicsActor &amp;actor, uint32_t const pending)</td></tr>
 <tr class="memdesc:a47a03071290c3aff81ee201064f6385c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates, updates and releases physx actors and shapes for one entity, according to what is queued for it.  <br /></td></tr>
 <tr class="memitem:a3da308b808b019087d44955c76ab9b1a" id="r_a3da308b808b019087d44955c76ab9b1a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3da308b808b019087d44955c76ab9b1a">EnsureHandle</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
@@ -201,6 +226,8 @@ Functions</h2></td></tr>
 <tr class="memitem:ad2afadd76384f5e3b2aec7c5ffa06b7b" id="r_ad2afadd76384f5e3b2aec7c5ffa06b7b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad2afadd76384f5e3b2aec7c5ffa06b7b">PassKinematicTransforms</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, <a class="el" href="struct_game_1_1_position.html">Game::Position</a> const &amp;position, <a class="el" href="struct_game_1_1_orientation.html">Game::Orientation</a> const &amp;orientation, PhysicsFeature::PhysicsResource const &amp;, PhysicsFeature::IsKinematic, PhysicsFeature::PhysicsActor const &amp;handle)</td></tr>
 <tr class="memitem:a82b4d1d373bc2477066ec1816397ea53" id="r_a82b4d1d373bc2477066ec1816397ea53"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a82b4d1d373bc2477066ec1816397ea53">PollRigidbodyTransform</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::Rigidbody const &amp;body, <a class="el" href="struct_game_1_1_position.html">Game::Position</a> &amp;position, <a class="el" href="struct_game_1_1_orientation.html">Game::Orientation</a> &amp;orientation, PhysicsFeature::PhysicsActor const &amp;handle)</td></tr>
 <tr class="memitem:aceb6dd78399ffabbdcaa84668c306465" id="r_aceb6dd78399ffabbdcaa84668c306465"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aceb6dd78399ffabbdcaa84668c306465">WriteKinematicRigidbody</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::Rigidbody const &amp;body, <a class="el" href="struct_game_1_1_position.html">Game::Position</a> const &amp;position, <a class="el" href="struct_game_1_1_orientation.html">Game::Orientation</a> const &amp;orientation, PhysicsFeature::PhysicsActor const &amp;handle)</td></tr>
+<tr class="memitem:a1285f2dcab17cf4bdb876fd10a7202cc" id="r_a1285f2dcab17cf4bdb876fd10a7202cc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1285f2dcab17cf4bdb876fd10a7202cc">ApplyConstantForce</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PhysicsFeature::ConstantForce const &amp;constantForce, PhysicsFeature::PhysicsActor const &amp;handle)</td></tr>
+<tr class="memdesc:a1285f2dcab17cf4bdb876fd10a7202cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">PhysX clears the forces of a body after each step, so the force is added again inside the physics frame, which runs once for every step.  <br /></td></tr>
 <tr class="memitem:ab558b8ecc28d6ccad9082d9ba1adb06e" id="r_ab558b8ecc28d6ccad9082d9ba1adb06e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab558b8ecc28d6ccad9082d9ba1adb06e">__ImplementClass</a> (<a class="el" href="class_physics_feature_1_1_physics_feature_unit.html">PhysicsFeature::PhysicsFeatureUnit</a>, 'PXFU', <a class="el" href="class_game_1_1_feature_unit.html">Game::FeatureUnit</a>)</td></tr>
 <tr class="memitem:abd2a70e6bf713ffbe4bca760e77b3bdc" id="r_abd2a70e6bf713ffbe4bca760e77b3bdc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abd2a70e6bf713ffbe4bca760e77b3bdc">__ImplementSingleton</a> (<a class="el" href="class_physics_feature_1_1_physics_feature_unit.html">PhysicsFeatureUnit</a>)</td></tr>
 </table>
@@ -231,6 +258,8 @@ Functions</h2></td></tr>
 <tr><td class="fieldname"><a id="af88793e135c380d1c5ef8e4e949ef3dfa27c617e04fd65aedbf83d3c6e72572bf" name="af88793e135c380d1c5ef8e4e949ef3dfa27c617e04fd65aedbf83d3c6e72572bf"></a>PendingStructural&#160;</td><td class="fielddoc"><p>the actor has to look through its shapes for owners which no longer have a component. Only needed when the handle of an entity cannot name the shape it built, because a handle which can name its shape releases that shape itself </p>
 </td></tr>
 <tr><td class="fieldname"><a id="af88793e135c380d1c5ef8e4e949ef3dfa1ef686f50e318474f8d172d832102599" name="af88793e135c380d1c5ef8e4e949ef3dfa1ef686f50e318474f8d172d832102599"></a>PendingController&#160;</td><td class="fielddoc"><p>build or rebuild the character controller of the entity. A controller reads its shape parameters when it is created, so a change to them means making a new one </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af88793e135c380d1c5ef8e4e949ef3dfa450be3df632b98222cbd07cf1bf60c1d" name="af88793e135c380d1c5ef8e4e949ef3dfa450be3df632b98222cbd07cf1bf60c1d"></a>PendingJoint&#160;</td><td class="fielddoc"><p>build or update the joints of the joint components. Joints are built after every body of the pass, because a joint needs the actors on both of its sides </p>
 </td></tr>
 <tr><td class="fieldname"><a id="af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823" name="af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823"></a>PendingAll&#160;</td><td class="fielddoc"></td></tr>
 </table>
@@ -374,6 +403,78 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>True if the actor is a rigid body, which covers both the kinematic and the dynamic actor type. </p>
+
+</div>
+</div>
+<a id="a1285f2dcab17cf4bdb876fd10a7202cc" name="a1285f2dcab17cf4bdb876fd10a7202cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1285f2dcab17cf4bdb876fd10a7202cc">&#9670;&#160;</a></span>ApplyConstantForce()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::ApplyConstantForce </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::ConstantForce const &amp;</td>          <td class="paramname"><span class="paramname"><em>constantForce</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PhysicsFeature::PhysicsActor const &amp;</td>          <td class="paramname"><span class="paramname"><em>handle</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>PhysX clears the forces of a body after each step, so the force is added again inside the physics frame, which runs once for every step. </p>
+
+</div>
+</div>
+<a id="a2ef7f76dce39fac34804b87a902dfc7c" name="a2ef7f76dce39fac34804b87a902dfc7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ef7f76dce39fac34804b87a902dfc7c">&#9670;&#160;</a></span>BreakJointComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename JOINT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::BreakJointComponent </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_joint_break_event.html">Physics::JointBreakEvent</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>event</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A joint which broke is released, and the component which built it says so. </p>
+<p>The component keeps its values, so clearing the broken field and marking the joint changed builds it again. </p>
 
 </div>
 </div>
@@ -586,6 +687,41 @@ Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8c95b3b25e4fabcdc6d691f2e9193fa8" name="a8c95b3b25e4fabcdc6d691f2e9193fa8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c95b3b25e4fabcdc6d691f2e9193fa8">&#9670;&#160;</a></span>BuildJoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename JOINT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PhysicsFeature::BuildJoint </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Builds, updates or releases the joint of one joint component. </p>
+<p>Returns true while the joint waits for an actor which is not built yet.</p>
+<p>The connected frame is where the joint is on the connected side when the joint is built, which is what makes the joint start out satisfied, and its angles start at 0. It is kept as long as the joint joins the same actors at the same place on its own body, because working it out again from where the bodies are now would move the rest pose of the joint to wherever the bodies have swung to. </p>
 
 </div>
 </div>
@@ -853,6 +989,126 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="acc3de5487d4d8839a85831dd54271e12" name="acc3de5487d4d8839a85831dd54271e12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc3de5487d4d8839a85831dd54271e12">&#9670;&#160;</a></span>DescribeJoint() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_feature_1_1_joint_placement.html">JointPlacement</a> PhysicsFeature::DescribeJoint </td>
+          <td>(</td>
+          <td class="paramtype">PhysicsFeature::D6Joint const &amp;</td>          <td class="paramname"><span class="paramname"><em>joint</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_joint_description.html">Physics::JointDescription</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a34b20f032f11f22e829969fa15e1895c" name="a34b20f032f11f22e829969fa15e1895c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a34b20f032f11f22e829969fa15e1895c">&#9670;&#160;</a></span>DescribeJoint() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_feature_1_1_joint_placement.html">JointPlacement</a> PhysicsFeature::DescribeJoint </td>
+          <td>(</td>
+          <td class="paramtype">PhysicsFeature::DistanceJoint const &amp;</td>          <td class="paramname"><span class="paramname"><em>joint</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_joint_description.html">Physics::JointDescription</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad35c3b6d8c216422a617f644555a740c" name="ad35c3b6d8c216422a617f644555a740c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad35c3b6d8c216422a617f644555a740c">&#9670;&#160;</a></span>DescribeJoint() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_feature_1_1_joint_placement.html">JointPlacement</a> PhysicsFeature::DescribeJoint </td>
+          <td>(</td>
+          <td class="paramtype">PhysicsFeature::FixedJoint const &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_joint_description.html">Physics::JointDescription</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A fixed joint holds the bodies the way they are to each other when it is built, so where the joint is does not matter to it. </p>
+
+</div>
+</div>
+<a id="acf7c6725b490d066261091b130ec6601" name="acf7c6725b490d066261091b130ec6601"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf7c6725b490d066261091b130ec6601">&#9670;&#160;</a></span>DescribeJoint() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_feature_1_1_joint_placement.html">JointPlacement</a> PhysicsFeature::DescribeJoint </td>
+          <td>(</td>
+          <td class="paramtype">PhysicsFeature::HingeJoint const &amp;</td>          <td class="paramname"><span class="paramname"><em>joint</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_joint_description.html">Physics::JointDescription</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The spring and the motor are one drive in the physics layer, and the motor replaces the spring when both are on. </p>
+
+</div>
+</div>
 <a id="a3da308b808b019087d44955c76ab9b1a" name="a3da308b808b019087d44955c76ab9b1a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3da308b808b019087d44955c76ab9b1a">&#9670;&#160;</a></span>EnsureHandle()</h2>
 
@@ -1048,6 +1304,70 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>True when the entity has a collider component other than this one. </p>
+
+</div>
+</div>
+<a id="aaa996d73020263d294d00047dc22bdb1" name="aaa996d73020263d294d00047dc22bdb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa996d73020263d294d00047dc22bdb1">&#9670;&#160;</a></span>JointRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1quat.html">Math::quat</a> PhysicsFeature::JointRotation </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>axis</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>secondary</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The rotation of a joint frame whose X axis is the axis and whose Y axis is the part of the secondary axis at a right angle to it. </p>
+<p>A zero axis is X, and a secondary axis along the axis is replaced by whichever of Y and Z is further from it. </p>
+
+</div>
+</div>
+<a id="a8c8d6d9b1cd3d2100c34fe5fb018597a" name="a8c8d6d9b1cd3d2100c34fe5fb018597a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c8d6d9b1cd3d2100c34fe5fb018597a">&#9670;&#160;</a></span>MarkAttachedJoints()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::MarkAttachedJoints </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_physics_1_1_actor_id.html">Physics::ActorId</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Queues the entities whose joints are attached to an actor which is about to be released. </p>
+<p>Releasing the actor releases the joints on either side of it, and their owners build them again once there are actors on both sides again. </p>
 
 </div>
 </div>
@@ -1409,6 +1729,68 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a92a58bd7889b4514b847e456c93b3f6a" name="a92a58bd7889b4514b847e456c93b3f6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92a58bd7889b4514b847e456c93b3f6a">&#9670;&#160;</a></span>ResolveJoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_physics_1_1_constraint_id.html">Physics::ConstraintId</a> PhysicsFeature::ResolveJoint </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>jointId</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The joint a joint component names, or invalid when the id names nothing or a joint of another entity, which is the case for a component copied from another world. </p>
+
+</div>
+</div>
+<a id="a08b95f3f02b979b743ff9042505dc601" name="a08b95f3f02b979b743ff9042505dc601"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08b95f3f02b979b743ff9042505dc601">&#9670;&#160;</a></span>ResolveJointBody()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> PhysicsFeature::ResolveJointBody </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The body a joint on the entity is held by: the entity itself when it is a body of any kind, otherwise the body it hangs off as a collider. </p>
+
+</div>
+</div>
 <a id="ae7eef30bfa407110b6b50115b074b06f" name="ae7eef30bfa407110b6b50115b074b06f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae7eef30bfa407110b6b50115b074b06f">&#9670;&#160;</a></span>ShapeBelongsTo()</h2>
 
@@ -1464,6 +1846,43 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Converts from pxshape to our internal collider type enum. </p>
+
+</div>
+</div>
+<a id="ac87deeb8be8c4135cfb48809980c378b" name="ac87deeb8be8c4135cfb48809980c378b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac87deeb8be8c4135cfb48809980c378b">&#9670;&#160;</a></span>TransformToBody()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_math_1_1transform.html">Math::transform</a> PhysicsFeature::TransformToBody </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>bodyEntity</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The transform from an entity into the space of the body it hangs off, which is the entity local transforms from the body down to the entity. </p>
+<p>The body itself is the identity. </p>
 
 </div>
 </div>

@@ -192,6 +192,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a9b095e0e52fa4d95121c9c2c3cf951ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Move the character to a foot position without checking for collisions.  <br /></td></tr>
 <tr class="memitem:a77b480b1cc9abfaae4b720fae8277b86" id="r_a77b480b1cc9abfaae4b720fae8277b86"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a77b480b1cc9abfaae4b720fae8277b86">SetCharacterHeight</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> characterId, float newHeight)</td></tr>
 <tr class="memdesc:a77b480b1cc9abfaae4b720fae8277b86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resize the character.  <br /></td></tr>
+<tr class="memitem:a61051048161d786c2388296c761a5615" id="r_a61051048161d786c2388296c761a5615"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a61051048161d786c2388296c761a5615">IsJointValid</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> jointId)</td></tr>
+<tr class="memdesc:a61051048161d786c2388296c761a5615"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the id is in the joint pool.  <br /></td></tr>
+<tr class="memitem:ad025a177a2f5b007803f0bb27fcf0bc3" id="r_ad025a177a2f5b007803f0bb27fcf0bc3"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#ad025a177a2f5b007803f0bb27fcf0bc3">GetJointAngle</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> jointId)</td></tr>
+<tr class="memdesc:ad025a177a2f5b007803f0bb27fcf0bc3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The angle of a hinge in degrees, or the angle around the X axis of a D6 joint.  <br /></td></tr>
+<tr class="memitem:a197312297a25253be2c91158076b18e8" id="r_a197312297a25253be2c91158076b18e8"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a197312297a25253be2c91158076b18e8">MarkChanged&lt; T &gt;</a> (<a class="el" href="class_nebula_1_1_game_1_1_entity.html">Entity</a> entity)</td></tr>
+<tr class="memdesc:a197312297a25253be2c91158076b18e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tell the physics feature that a physics component of the entity was written.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-attribs" class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
@@ -201,6 +207,7 @@ Static Public Attributes</h2></td></tr>
 <tr class="memitem:aaf437acca2c5a812f286fa55888728cf" id="r_aaf437acca2c5a812f286fa55888728cf"><td class="memItemLeft">const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#aaf437acca2c5a812f286fa55888728cf">CharacterCollisionSides</a> = 1 &lt;&lt; 0</td></tr>
 <tr class="memitem:a2ca327b3385c73a37ef09e960b022b95" id="r_a2ca327b3385c73a37ef09e960b022b95"><td class="memItemLeft">const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2ca327b3385c73a37ef09e960b022b95">CharacterCollisionUp</a> = 1 &lt;&lt; 1</td></tr>
 <tr class="memitem:ab88ee7b1b9ca8f2e4a24799b894e889c" id="r_ab88ee7b1b9ca8f2e4a24799b894e889c"><td class="memItemLeft">const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab88ee7b1b9ca8f2e4a24799b894e889c">CharacterCollisionDown</a> = 1 &lt;&lt; 2</td></tr>
+<tr class="memitem:adc108aa0e33b6720c80bd4eaddefa07a" id="r_adc108aa0e33b6720c80bd4eaddefa07a"><td class="memItemLeft">const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#adc108aa0e33b6720c80bd4eaddefa07a">InvalidJointId</a> = 0xFFFFFFFF</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
@@ -750,6 +757,35 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ad025a177a2f5b007803f0bb27fcf0bc3" name="ad025a177a2f5b007803f0bb27fcf0bc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad025a177a2f5b007803f0bb27fcf0bc3">&#9670;&#160;</a></span>GetJointAngle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PhysicsFeature.Physics.GetJointAngle </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>jointId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The angle of a hinge in degrees, or the angle around the X axis of a D6 joint. </p>
+<p>The angle is 0 where the bodies were when the joint was built.</p>
+<p>A distance joint has no angle and an id which names no joint answers with 0. </p>
+
+</div>
+</div>
 <a id="af133b046c447e8af9ea8c538b14b2027" name="af133b046c447e8af9ea8c538b14b2027"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af133b046c447e8af9ea8c538b14b2027">&#9670;&#160;</a></span>GetMass()</h2>
 
@@ -886,6 +922,34 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a61051048161d786c2388296c761a5615" name="a61051048161d786c2388296c761a5615"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61051048161d786c2388296c761a5615">&#9670;&#160;</a></span>IsJointValid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PhysicsFeature.Physics.IsJointValid </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>jointId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the id is in the joint pool. </p>
+<p>The jointId field of a joint component is filled by the feature on the physics frame, and a joint which broke or was released is not in the pool. </p>
+
+</div>
+</div>
 <a id="a863c5944564e51c50d4b1795f7fc1310" name="a863c5944564e51c50d4b1795f7fc1310"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a863c5944564e51c50d4b1795f7fc1310">&#9670;&#160;</a></span>IsSleeping()</h2>
 
@@ -908,6 +972,44 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a197312297a25253be2c91158076b18e8" name="a197312297a25253be2c91158076b18e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a197312297a25253be2c91158076b18e8">&#9670;&#160;</a></span>MarkChanged&lt; T &gt;()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.MarkChanged&lt; T &gt; </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_nebula_1_1_game_1_1_entity.html">Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tell the physics feature that a physics component of the entity was written. </p>
+<p>A component written with Entity.SetComponent is only stored. The feature builds bodies, colliders, characters and joints from their components when it is told that they changed, and this is how a script tells it. Adding and removing a component needs no call. </p>
+<p>A joint which broke has its broken field set and is not built again until a script clears the field and calls this. </p>
+<div class="typeconstraint">
+<dl><dt><b>Type Constraints</b></dt><dd>
+<table border="0" cellspacing="2" cellpadding="0">
+<tr><td valign="top"><em>T</em></td><td>&#160;:</td><td valign="top"><em>struct</em></td><td>&#160;</td></tr>
+<tr><td valign="top"><em>T</em></td><td>&#160;:</td><td valign="top"><em>NativeComponent</em></td><td>&#160;</td></tr>
+</table>
+</dd>
+</dl>
+</div>
 
 </div>
 </div>
@@ -2060,6 +2162,28 @@ Static Private Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> PhysicsFeature.Physics.InvalidCharacterId = 0xFFFFFFFF</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adc108aa0e33b6720c80bd4eaddefa07a" name="adc108aa0e33b6720c80bd4eaddefa07a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc108aa0e33b6720c80bd4eaddefa07a">&#9670;&#160;</a></span>InvalidJointId</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> PhysicsFeature.Physics.InvalidJointId = 0xFFFFFFFF</td>
         </tr>
       </table>
   </td>

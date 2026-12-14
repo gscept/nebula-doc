@@ -1,5 +1,11 @@
 var NAVTREEINDEX19 =
 {
+"class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0ae4537a886883f44ba870a0105250e7ea":[8,0,13,86,0,2],
+"class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0ae4537a886883f44ba870a0105250e7ea":[9,0,12,85,0,2],
+"class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0af3764b7526df442983e260f594203cc7":[8,0,13,86,0,40],
+"class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0af3764b7526df442983e260f594203cc7":[9,0,12,85,0,40],
+"class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0af4a46420ffbd805cb47ac83235b65af6":[8,0,13,86,0,54],
+"class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0af4a46420ffbd805cb47ac83235b65af6":[9,0,12,85,0,54],
 "class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0af7cd20ac8002a50fb8723392974802a1":[8,0,13,86,0,4],
 "class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0af7cd20ac8002a50fb8723392974802a1":[9,0,12,85,0,4],
 "class_core_graphics_1_1_pixel_format.html#a24b206428fd09eedaa91cd3e34bfc7d0af8ad2f2e7a1eed0d6de4a6f21e222cd6":[8,0,13,86,0,39],
@@ -243,11 +249,5 @@ var NAVTREEINDEX19 =
 "class_core_graphics_1_1_render_shape.html#ad376ab6d7a044ac34036d5dcb4ef6af7":[8,0,13,95,39],
 "class_core_graphics_1_1_render_shape.html#ad376ab6d7a044ac34036d5dcb4ef6af7":[9,0,12,94,39],
 "class_core_graphics_1_1_render_shape.html#adafc7cc99f9a4ca9e9e5b91f63acc3b0":[8,0,13,95,32],
-"class_core_graphics_1_1_render_shape.html#adafc7cc99f9a4ca9e9e5b91f63acc3b0":[9,0,12,94,32],
-"class_core_graphics_1_1_render_shape.html#ade9015aa5ae0d9d8b29f3df93f002d3f":[8,0,13,95,21],
-"class_core_graphics_1_1_render_shape.html#ade9015aa5ae0d9d8b29f3df93f002d3f":[9,0,12,94,21],
-"class_core_graphics_1_1_render_shape.html#ae1cc68c54e4f4c09556f769c6d8b40b0":[8,0,13,95,18],
-"class_core_graphics_1_1_render_shape.html#ae1cc68c54e4f4c09556f769c6d8b40b0":[9,0,12,94,18],
-"class_core_graphics_1_1_render_shape.html#ae7aeade253f336718394f58d0865af42":[8,0,13,95,24],
-"class_core_graphics_1_1_render_shape.html#ae7aeade253f336718394f58d0865af42":[9,0,12,94,24]
+"class_core_graphics_1_1_render_shape.html#adafc7cc99f9a4ca9e9e5b91f63acc3b0":[9,0,12,94,32]
 };

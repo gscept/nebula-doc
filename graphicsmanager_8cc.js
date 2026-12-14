@@ -9,6 +9,7 @@ var graphicsmanager_8cc =
     [ "GraphicsFeature::DeregisterModelEntity", "namespace_graphics_feature.html#a3970d9c01daef3582c895e23b0702add", null ],
     [ "GraphicsFeature::DeregisterParticleEntity", "namespace_graphics_feature.html#aba3335750398cbc438664f5b20ee52b1", null ],
     [ "GraphicsFeature::DeregisterTerrain", "namespace_graphics_feature.html#a115e305d8b9e4bd6c080ac8efbbe5529", null ],
+    [ "GraphicsFeature::FindSkeletonBoneJoint", "namespace_graphics_feature.html#ab64562310784e0e746a38f79c3f42a69", null ],
     [ "Game::ComponentDrawFuncT< GraphicsFeature::AreaLightShape >", "graphicsmanager_8cc.html#a586fa374a7fa662c24e1e1c5097c4ca8", null ],
     [ "IO::JsonReader::Get< Graphics::GraphicsEntityId >", "graphicsmanager_8cc.html#a612dbaba526f0b21cb57e40ff782b31a", null ],
     [ "IO::JsonWriter::Add< Graphics::GraphicsEntityId >", "graphicsmanager_8cc.html#a85243f8dab7fdaf1ed21c3b430877daf", null ],

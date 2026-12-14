@@ -124,6 +124,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('physicsmanager
 <code>#include &quot;<a class="el" href="tablesignature_8h_source.html">memdb/tablesignature.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="physicsinterface_8h_source.html">physicsinterface.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="actorcontext_8h_source.html">physics/actorcontext.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="jointcontext_8h_source.html">physics/jointcontext.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="resourceserver_8h_source.html">resources/resourceserver.h</a>&quot;</code><br />
 <code>#include &quot;components/physicsfeature.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="api_8h_source.html">game/api.h</a>&quot;</code><br />
@@ -149,7 +150,8 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="namespace_physics_feature.html#af88793e135c380d1c5ef8e4e949ef3dfa27c617e04fd65aedbf83d3c6e72572bf">PhysicsFeature::PendingStructural</a> = 1 &lt;&lt; 3
 , <a class="el" href="namespace_physics_feature.html#af88793e135c380d1c5ef8e4e949ef3dfa1ef686f50e318474f8d172d832102599">PhysicsFeature::PendingController</a> = 1 &lt;&lt; 4
-, <a class="el" href="namespace_physics_feature.html#af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823">PhysicsFeature::PendingAll</a> = PendingPose | PendingShape | PendingBody | PendingStructural | PendingController
+, <a class="el" href="namespace_physics_feature.html#af88793e135c380d1c5ef8e4e949ef3dfa450be3df632b98222cbd07cf1bf60c1d">PhysicsFeature::PendingJoint</a> = 1 &lt;&lt; 5
+, <a class="el" href="namespace_physics_feature.html#af88793e135c380d1c5ef8e4e949ef3dfa315ae253cd0a4477f272aed3e1ddf823">PhysicsFeature::PendingAll</a> = PendingPose | PendingShape | PendingBody | PendingStructural | PendingController | PendingJoint
 <br />
  }</td></tr>
 <tr class="memdesc:af88793e135c380d1c5ef8e4e949ef3df"><td class="mdescLeft">&#160;</td><td class="mdescRight">what the physics manager has queued for an entity, mixed together in the pending field of the PhysicsActor component.  <a href="namespace_physics_feature.html#af88793e135c380d1c5ef8e4e949ef3df">More...</a><br /></td></tr>

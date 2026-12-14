@@ -10,10 +10,17 @@ var searchData=
   ['jobport_5fnextthreadindex_7',['JobPort_NextThreadIndex',['../namespace_jobs.html#a592427d02378ee1b57dc0a6e047267a5aa8291328ee4ec75cd3679dcefdbdcdab',1,'Jobs']]],
   ['jobport_5fthreads_8',['JobPort_Threads',['../namespace_jobs.html#a592427d02378ee1b57dc0a6e047267a5a9917a7e2d8a77bede0b32730a58ff043',1,'Jobs']]],
   ['jointmasks_9',['JointMasks',['../class_characters_1_1_character_context.html#a9391489899b5ce4a6928e244bcc8599da69b5e787c74c46ebc978efe0bfd2ee25',1,'Characters::CharacterContext']]],
-  ['jointpalette_10',['JointPalette',['../class_characters_1_1_character_context.html#a9391489899b5ce4a6928e244bcc8599da1b00bc8acfe5bca711171f296e7e5e1f',1,'Characters::CharacterContext']]],
-  ['jointpalettescaled_11',['JointPaletteScaled',['../class_characters_1_1_character_context.html#a9391489899b5ce4a6928e244bcc8599dad4c5e1908a245e24c3065a24ebd035e2',1,'Characters::CharacterContext']]],
-  ['jpeg_12',['JPEG',['../namespace_core_graphics.html#ab1f14818932ccbe546b651b341302c88a4ad81f49f97eaa35905a1c0e76fcebc9',1,'CoreGraphics']]],
-  ['jpg_13',['JPG',['../class_core_graphics_1_1_image_file_format.html#a3d6599ecffd28b4c78ccb3aa0a9767c7ababdb06bb693b43639ad08393a7928a0',1,'CoreGraphics::ImageFileFormat']]],
-  ['july_14',['July',['../class_base_1_1_calendar_time_base.html#ae1f166cb8ce8e6cd1a937188eeaef49ba33dee03d07cbe55186ce98516c6fde94',1,'Base::CalendarTimeBase']]],
-  ['june_15',['June',['../class_base_1_1_calendar_time_base.html#ae1f166cb8ce8e6cd1a937188eeaef49ba97ad7e06deda69d54c3a0ec011e348c6',1,'Base::CalendarTimeBase']]]
+  ['jointmotion_5ffree_10',['JointMotion_Free',['../namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32ab927830f92434b068dd45c803c659da3',1,'Physics']]],
+  ['jointmotion_5flimited_11',['JointMotion_Limited',['../namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32a9ccf6842f2b4b6a0a140d4b3d866f063',1,'Physics']]],
+  ['jointmotion_5flocked_12',['JointMotion_Locked',['../namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32a6917f93964113722430e82a684a54510',1,'Physics']]],
+  ['jointpalette_13',['JointPalette',['../class_characters_1_1_character_context.html#a9391489899b5ce4a6928e244bcc8599da1b00bc8acfe5bca711171f296e7e5e1f',1,'Characters::CharacterContext']]],
+  ['jointpalettescaled_14',['JointPaletteScaled',['../class_characters_1_1_character_context.html#a9391489899b5ce4a6928e244bcc8599dad4c5e1908a245e24c3065a24ebd035e2',1,'Characters::CharacterContext']]],
+  ['jointtype_5fd6_15',['JointType_D6',['../namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aa8ec29cc4c429334caca6d23691ca2f72',1,'Physics']]],
+  ['jointtype_5fdistance_16',['JointType_Distance',['../namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aa7d5ba092bdeb1a26cfbc70cf93bfdb09',1,'Physics']]],
+  ['jointtype_5ffixed_17',['JointType_Fixed',['../namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aaf3702db3ed7a36c96d875a4eca9edc7d',1,'Physics']]],
+  ['jointtype_5fhinge_18',['JointType_Hinge',['../namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aadb6e431e29da26a0bd4f590ffe1318e2',1,'Physics']]],
+  ['jpeg_19',['JPEG',['../namespace_core_graphics.html#ab1f14818932ccbe546b651b341302c88a4ad81f49f97eaa35905a1c0e76fcebc9',1,'CoreGraphics']]],
+  ['jpg_20',['JPG',['../class_core_graphics_1_1_image_file_format.html#a3d6599ecffd28b4c78ccb3aa0a9767c7ababdb06bb693b43639ad08393a7928a0',1,'CoreGraphics::ImageFileFormat']]],
+  ['july_21',['July',['../class_base_1_1_calendar_time_base.html#ae1f166cb8ce8e6cd1a937188eeaef49ba33dee03d07cbe55186ce98516c6fde94',1,'Base::CalendarTimeBase']]],
+  ['june_22',['June',['../class_base_1_1_calendar_time_base.html#ae1f166cb8ce8e6cd1a937188eeaef49ba97ad7e06deda69d54c3a0ec011e348c6',1,'Base::CalendarTimeBase']]]
 ];

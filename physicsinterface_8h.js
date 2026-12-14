@@ -14,10 +14,15 @@ var physicsinterface_8h =
     [ "Physics::Shape", "struct_physics_1_1_shape.html", "struct_physics_1_1_shape" ],
     [ "Physics::CharacterHitEvent", "struct_physics_1_1_character_hit_event.html", "struct_physics_1_1_character_hit_event" ],
     [ "Physics::Character", "struct_physics_1_1_character.html", "struct_physics_1_1_character" ],
+    [ "Physics::JointDescription", "struct_physics_1_1_joint_description.html", "struct_physics_1_1_joint_description" ],
+    [ "Physics::JointDescription::DistanceParams", "struct_physics_1_1_joint_description_1_1_distance_params.html", "struct_physics_1_1_joint_description_1_1_distance_params" ],
+    [ "Physics::JointDescription::HingeParams", "struct_physics_1_1_joint_description_1_1_hinge_params.html", "struct_physics_1_1_joint_description_1_1_hinge_params" ],
+    [ "Physics::JointDescription::D6Params", "struct_physics_1_1_joint_description_1_1_d6_params.html", "struct_physics_1_1_joint_description_1_1_d6_params" ],
     [ "Physics::Constraint", "struct_physics_1_1_constraint.html", "struct_physics_1_1_constraint" ],
     [ "Physics::Aggregate", "struct_physics_1_1_aggregate.html", "struct_physics_1_1_aggregate" ],
     [ "Physics::ContactEvent", "struct_physics_1_1_contact_event.html", "struct_physics_1_1_contact_event" ],
     [ "Physics::TriggerEvent", "struct_physics_1_1_trigger_event.html", "struct_physics_1_1_trigger_event" ],
+    [ "Physics::JointBreakEvent", "struct_physics_1_1_joint_break_event.html", "struct_physics_1_1_joint_break_event" ],
     [ "Physics::CharacterCreateInfo", "struct_physics_1_1_character_create_info.html", "struct_physics_1_1_character_create_info" ],
     [ "Physics::CharacterCreateInfo::CapsuleInfo", "struct_physics_1_1_character_create_info_1_1_capsule_info.html", "struct_physics_1_1_character_create_info_1_1_capsule_info" ],
     [ "Physics::CharacterCreateInfo::BoxInfo", "struct_physics_1_1_character_create_info_1_1_box_info.html", "struct_physics_1_1_character_create_info_1_1_box_info" ],
@@ -28,6 +33,7 @@ var physicsinterface_8h =
     [ "Physics::CharacterCollision", "namespace_physics.html#a069b2bc96207046ed3fc8d45f7e7a912", null ],
     [ "Physics::CharacterHitCallbackType", "namespace_physics.html#a2473d1dfc1ed953e54e46c790f190f46", null ],
     [ "Physics::EventCallbackType", "namespace_physics.html#aec146a67924686f56d93c0b669414d1d", null ],
+    [ "Physics::JointBreakCallbackType", "namespace_physics.html#aab47ba5b5375107d692ab154ee09dd2a", null ],
     [ "Physics::TriggerEventCallbackType", "namespace_physics.html#adabd905800564dc5d95020894ab7fe8b", null ],
     [ "Physics::UpdateFunctionType", "namespace_physics.html#ac4be4935a750e3efb636ec09c8724869", null ],
     [ "Physics::ActorType", "namespace_physics.html#a303c363e8dc20be9dd9232685b2e81e3", [
@@ -50,6 +56,17 @@ var physicsinterface_8h =
       [ "Physics::Down", "namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1af5260d31d0a3d55a6a748b0af0fe1ff5", null ],
       [ "Physics::CharacterCollisionBitsMax", "namespace_physics.html#aa1d54ea11338b8a55acf106743180ab1a91c47bab0930a83b7f984bd4f3117aee", null ]
     ] ],
+    [ "Physics::JointMotion", "namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32", [
+      [ "Physics::JointMotion_Locked", "namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32a6917f93964113722430e82a684a54510", null ],
+      [ "Physics::JointMotion_Limited", "namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32a9ccf6842f2b4b6a0a140d4b3d866f063", null ],
+      [ "Physics::JointMotion_Free", "namespace_physics.html#ae9778a50b38c1982bccdac9cb024ab32ab927830f92434b068dd45c803c659da3", null ]
+    ] ],
+    [ "Physics::JointType", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722a", [
+      [ "Physics::JointType_Fixed", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aaf3702db3ed7a36c96d875a4eca9edc7d", null ],
+      [ "Physics::JointType_Distance", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aa7d5ba092bdeb1a26cfbc70cf93bfdb09", null ],
+      [ "Physics::JointType_Hinge", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aadb6e431e29da26a0bd4f590ffe1318e2", null ],
+      [ "Physics::JointType_D6", "namespace_physics.html#a002ee944ce0b229eb88ce4228c5e722aa8ec29cc4c429334caca6d23691ca2f72", null ]
+    ] ],
     [ "Physics::TriggerStatus", "namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918d", [
       [ "Physics::TriggerStatus_Invalid", "namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918da8339f95c7f7fb70128f7362349b80b9b", null ],
       [ "Physics::TriggerStatus_Enter", "namespace_physics.html#a097e564eb9fd6dc780eb1e5464ed918da0c789b749fa906f7f7254be70d574c60", null ],
@@ -59,6 +76,7 @@ var physicsinterface_8h =
     [ "Physics::CreateScene", "namespace_physics.html#ae73f5a76a7de9f0607733be67e604fe8", null ],
     [ "Physics::DestroyActorInstance", "namespace_physics.html#ab23ccb60b91a7e41592288f856e68ef2", null ],
     [ "Physics::DestroyScene", "namespace_physics.html#ab7a3d44ccfd6366c4d4aeafd2aabc0df", null ],
+    [ "Physics::FlushOmniPvd", "namespace_physics.html#a564ea7c4442fe3557594a224c9680550", null ],
     [ "Physics::GetMaterial", "namespace_physics.html#a7d4b133f6964b0e8a1d0f25e472ccb8a", null ],
     [ "Physics::GetNrMaterials", "namespace_physics.html#a3b0738dc40f8ee43d14b350d394ba542", null ],
     [ "Physics::GetScene", "namespace_physics.html#a06a97b72f4565260a296050f0559b9c2", null ],
@@ -66,6 +84,7 @@ var physicsinterface_8h =
     [ "Physics::RenderDebug", "namespace_physics.html#a325331d3ad9046ad39aefd9b16c88e9b", null ],
     [ "Physics::SetActiveActorCallback", "namespace_physics.html#a029c6f67c107be1b1d2506b2f90863f6", null ],
     [ "Physics::SetEventCallback", "namespace_physics.html#a5d8a186d066bc76626cea4e607f5a3fc", null ],
+    [ "Physics::SetJointBreakCallback", "namespace_physics.html#a68d14c0ae19a68f83ae34ea06be6d059", null ],
     [ "Physics::SetOnSleepCallback", "namespace_physics.html#a9af299c4259dad92ae554d3a2c2a8b79", null ],
     [ "Physics::SetOnWakeCallback", "namespace_physics.html#ac9faf5b2dec3610772037a5bff6b639f", null ],
     [ "Physics::SetPhysicsMaterial", "namespace_physics.html#ae2ac4d01d9f2cd314c02e4ddabfa789f", null ],

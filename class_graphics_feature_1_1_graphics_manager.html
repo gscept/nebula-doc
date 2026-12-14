@@ -134,6 +134,8 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:a36f01f0d2e029b9240bccc72f2a962aa" id="r_a36f01f0d2e029b9240bccc72f2a962aa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a36f01f0d2e029b9240bccc72f2a962aa">OnCleanup</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world) override</td></tr>
 <tr class="memdesc:a36f01f0d2e029b9240bccc72f2a962aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cleanup all graphics entities.  <br /></td></tr>
 <tr class="memitem:a814f5f30c6b7a8c3b5c37decf5b2b61c" id="r_a814f5f30c6b7a8c3b5c37decf5b2b61c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a814f5f30c6b7a8c3b5c37decf5b2b61c">InitUpdateModelTransformProcessor</a> ()</td></tr>
+<tr class="memitem:ae7df048d347dc747316bc1219a97bc65" id="r_ae7df048d347dc747316bc1219a97bc65"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae7df048d347dc747316bc1219a97bc65">InitUpdateSkeletonBoneProcessor</a> ()</td></tr>
+<tr class="memdesc:ae7df048d347dc747316bc1219a97bc65"><td class="mdescLeft">&#160;</td><td class="mdescRight">A skeleton bone sets its joint after the physics of the frame.  <br /></td></tr>
 <tr class="memitem:a8d73c4735a8f1d8c4328fff337d3024f" id="r_a8d73c4735a8f1d8c4328fff337d3024f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8d73c4735a8f1d8c4328fff337d3024f">InitUpdateParticleTransformProcessor</a> ()</td></tr>
 <tr class="memdesc:a8d73c4735a8f1d8c4328fff337d3024f"><td class="mdescLeft">&#160;</td><td class="mdescRight">A particle effect follows its entity like a model, the particle context reads the world transform from the model context.  <br /></td></tr>
 <tr class="memitem:a4e5d9b9a8666dec6f3085c19b91c060c" id="r_a4e5d9b9a8666dec6f3085c19b91c060c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4e5d9b9a8666dec6f3085c19b91c060c">InitUpdateLightTransformProcessor</a> ()</td></tr>
@@ -162,6 +164,8 @@ Static Private Member Functions</h2></td></tr>
 <tr class="memdesc:a06b2214373378f43bb360c27b1c47849"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called automatically when a terrain needs to be initialized.  <br /></td></tr>
 <tr class="memitem:af064e9ff3b1b6031ecbb95bf4d8d2a4b" id="r_af064e9ff3b1b6031ecbb95bf4d8d2a4b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#af064e9ff3b1b6031ecbb95bf4d8d2a4b">InitEnvironment</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, <a class="el" href="class_system_1_1_environment.html">Environment</a> *environment)</td></tr>
 <tr class="memdesc:af064e9ff3b1b6031ecbb95bf4d8d2a4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called automatically when an environment needs to be initialized.  <br /></td></tr>
+<tr class="memitem:a6bce5d5d93485cded694865a8df6d456" id="r_a6bce5d5d93485cded694865a8df6d456"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6bce5d5d93485cded694865a8df6d456">DecaySkeletonBone</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, SkeletonBone *bone)</td></tr>
+<tr class="memdesc:a6bce5d5d93485cded694865a8df6d456"><td class="mdescLeft">&#160;</td><td class="mdescRight">called automatically when a skeleton bone is removed, its joint goes back to the character's clips  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -224,6 +228,42 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a6bce5d5d93485cded694865a8df6d456" name="a6bce5d5d93485cded694865a8df6d456"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bce5d5d93485cded694865a8df6d456">&#9670;&#160;</a></span>DecaySkeletonBone()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecaySkeletonBone </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SkeletonBone *</td>          <td class="paramname"><span class="paramname"><em>bone</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>called automatically when a skeleton bone is removed, its joint goes back to the character's clips </p>
+
+</div>
+</div>
 <a id="a7e91ceab9abb147a21f6019f0b301181" name="a7e91ceab9abb147a21f6019f0b301181"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7e91ceab9abb147a21f6019f0b301181">&#9670;&#160;</a></span>InitAreaLight()</h2>
 
@@ -703,6 +743,34 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>A particle effect follows its entity like a model, the particle context reads the world transform from the model context. </p>
+
+</div>
+</div>
+<a id="ae7df048d347dc747316bc1219a97bc65" name="ae7df048d347dc747316bc1219a97bc65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7df048d347dc747316bc1219a97bc65">&#9670;&#160;</a></span>InitUpdateSkeletonBoneProcessor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitUpdateSkeletonBoneProcessor </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A skeleton bone sets its joint after the physics of the frame. </p>
+<p>The joint is set in the model space of the transform the model context has for the character, which is the one the next frame draws it with, so the skin is drawn where the bone entity is. The joints are read by the next frame's character update </p>
 
 </div>
 </div>

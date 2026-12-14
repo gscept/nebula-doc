@@ -138,6 +138,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a9c678894c0b977fd2936f77159c96118"><td class="mdescLeft">&#160;</td><td class="mdescRight">connect to an instance of pvd  <br /></td></tr>
 <tr class="memitem:a4dca2e7deb4367e4ee9a35f536680e6b" id="r_a4dca2e7deb4367e4ee9a35f536680e6b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4dca2e7deb4367e4ee9a35f536680e6b">DisconnectPVD</a> ()</td></tr>
 <tr class="memdesc:a4dca2e7deb4367e4ee9a35f536680e6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">disconnect from pvd again  <br /></td></tr>
+<tr class="memitem:a4b28af1e699897ed9e46fbe20a906077" id="r_a4b28af1e699897ed9e46fbe20a906077"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4b28af1e699897ed9e46fbe20a906077">SetupOmniPvd</a> (<a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;address)</td></tr>
+<tr class="memdesc:a4b28af1e699897ed9e46fbe20a906077"><td class="mdescLeft">&#160;</td><td class="mdescRight">connect to opvd-viewer and create OmniPVD if it answers, must happen before PxCreatePhysics  <br /></td></tr>
+<tr class="memitem:af893be61ea1792eee1d72fd1dcf84bf6" id="r_af893be61ea1792eee1d72fd1dcf84bf6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af893be61ea1792eee1d72fd1dcf84bf6">FlushOmniPvd</a> ()</td></tr>
+<tr class="memdesc:af893be61ea1792eee1d72fd1dcf84bf6"><td class="mdescLeft">&#160;</td><td class="mdescRight">send what OmniPVD recorded during the last step  <br /></td></tr>
 <tr class="memitem:aa687d3c85c8f60fcaad72ceae42eabfa" id="r_aa687d3c85c8f60fcaad72ceae42eabfa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa687d3c85c8f60fcaad72ceae42eabfa">onConstraintBreak</a> (physx::PxConstraintInfo *constraints, physx::PxU32 count)</td></tr>
 <tr class="memdesc:aa687d3c85c8f60fcaad72ceae42eabfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">these are implementations of PxSimulationEventCallback  <br /></td></tr>
 <tr class="memitem:ac1cbb05f6cc4df35bda3441256cbf170" id="r_ac1cbb05f6cc4df35bda3441256cbf170"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac1cbb05f6cc4df35bda3441256cbf170">onWake</a> (physx::PxActor **actors, physx::PxU32 count)</td></tr>
@@ -152,6 +156,10 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:abc5dc9a028b5a60b2e859319baf22e5e" id="r_abc5dc9a028b5a60b2e859319baf22e5e"><td class="memItemLeft">physx::PxPhysics *&#160;</td><td class="memItemRight"><a class="el" href="#abc5dc9a028b5a60b2e859319baf22e5e">physics</a></td></tr>
 <tr class="memitem:a552f3df0d7f362157357dfc71ee4b5ee" id="r_a552f3df0d7f362157357dfc71ee4b5ee"><td class="memItemLeft">physx::PxPvd *&#160;</td><td class="memItemRight"><a class="el" href="#a552f3df0d7f362157357dfc71ee4b5ee">pvd</a></td></tr>
 <tr class="memitem:a01d616200a67e348f66aebf8562828fd" id="r_a01d616200a67e348f66aebf8562828fd"><td class="memItemLeft">physx::PxPvdTransport *&#160;</td><td class="memItemRight"><a class="el" href="#a01d616200a67e348f66aebf8562828fd">transport</a></td></tr>
+<tr class="memitem:a0ae43188ff7056cbaa953fe355c7b791" id="r_a0ae43188ff7056cbaa953fe355c7b791"><td class="memItemLeft">physx::PxOmniPvd *&#160;</td><td class="memItemRight"><a class="el" href="#a0ae43188ff7056cbaa953fe355c7b791">omniPvd</a></td></tr>
+<tr class="memdesc:a0ae43188ff7056cbaa953fe355c7b791"><td class="mdescLeft">&#160;</td><td class="mdescRight">OmniPVD streaming to opvd-viewer, when one was listening at startup.  <br /></td></tr>
+<tr class="memitem:afac39c1daad2476d7a3268e173f1f370" id="r_afac39c1daad2476d7a3268e173f1f370"><td class="memItemLeft"><a class="el" href="class_omni_pvd_socket_stream.html">OmniPvdSocketStream</a> *&#160;</td><td class="memItemRight"><a class="el" href="#afac39c1daad2476d7a3268e173f1f370">omniPvdStream</a></td></tr>
+<tr class="memitem:afd2d1f38cd4c2ad1a60a00c553d8208c" id="r_afd2d1f38cd4c2ad1a60a00c553d8208c"><td class="memItemLeft"><a class="el" href="namespace_system.html#afeb8cc67f96af7a67ee3bdac62e6fb88">System::Library</a>&#160;</td><td class="memItemRight"><a class="el" href="#afd2d1f38cd4c2ad1a60a00c553d8208c">omniPvdRuntime</a></td></tr>
 <tr class="memitem:af6157b9c5bb5cbac05c056d37f79cd3b" id="r_af6157b9c5bb5cbac05c056d37f79cd3b"><td class="memItemLeft"><a class="el" href="class_util_1_1_delegate.html">Util::Delegate</a>&lt; void(<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> *, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>)&gt;&#160;</td><td class="memItemRight"><a class="el" href="#af6157b9c5bb5cbac05c056d37f79cd3b">onSleepCallback</a></td></tr>
 <tr class="memitem:a981aaaa2f7b9e0c5c7c7e94ef7e7967c" id="r_a981aaaa2f7b9e0c5c7c7e94ef7e7967c"><td class="memItemLeft"><a class="el" href="class_util_1_1_delegate.html">Util::Delegate</a>&lt; void(<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> *, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>)&gt;&#160;</td><td class="memItemRight"><a class="el" href="#a981aaaa2f7b9e0c5c7c7e94ef7e7967c">onWakeCallback</a></td></tr>
 <tr class="memitem:a6ff440ced8270872bc341107da96ddb3" id="r_a6ff440ced8270872bc341107da96ddb3"><td class="memItemLeft"><a class="el" href="class_physics_1_1_allocator.html">Physics::Allocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6ff440ced8270872bc341107da96ddb3">allocator</a></td></tr>
@@ -292,6 +300,25 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="af893be61ea1792eee1d72fd1dcf84bf6" name="af893be61ea1792eee1d72fd1dcf84bf6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af893be61ea1792eee1d72fd1dcf84bf6">&#9670;&#160;</a></span>FlushOmniPvd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Physics::PhysxState::FlushOmniPvd </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>send what OmniPVD recorded during the last step </p>
+
+</div>
+</div>
 <a id="a1146658a8351e05a52fcd70378588d3b" name="a1146658a8351e05a52fcd70378588d3b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1146658a8351e05a52fcd70378588d3b">&#9670;&#160;</a></span>onAdvance()</h2>
 
@@ -331,9 +358,6 @@ Public Attributes</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void Physics::PhysxState::onConstraintBreak </td>
@@ -346,14 +370,11 @@ Public Attributes</h2></td></tr>
           <td class="paramtype">physx::PxU32</td>          <td class="paramname"><span class="paramname"><em>count</em></span>&#160;)</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>these are implementations of PxSimulationEventCallback </p>
+<p>PhysX reports a break from inside fetchResults, where the joint must not be released, so the break is only recorded here and handed on after the step.</p>
+<p>A joint created outside of the joint context does not name a record in its user data and is not reported. </p>
 
 </div>
 </div>
@@ -462,6 +483,27 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Setup Px subsystems. </p>
+
+</div>
+</div>
+<a id="a4b28af1e699897ed9e46fbe20a906077" name="a4b28af1e699897ed9e46fbe20a906077"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b28af1e699897ed9e46fbe20a906077">&#9670;&#160;</a></span>SetupOmniPvd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Physics::PhysxState::SetupOmniPvd </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_string.html">Util::String</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>address</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>connect to opvd-viewer and create OmniPVD if it answers, must happen before PxCreatePhysics </p>
+<p>Streams OmniPVD to opvd-viewer at address (host:port), if one is listening there.</p>
+<p>PhysX loads the OmniPVD runtime library by its bare file name, which the executable's search path does not cover on <a class="el" href="namespace_linux.html">Linux</a>, so it is loaded from bin: first and PhysX then finds it among the loaded libraries. </p>
 
 </div>
 </div>
@@ -659,6 +701,50 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="namespace_util.html#a87b3071227d8c725c43e4263dd4e91b6">Util::StackArray</a>&lt;<a class="el" href="struct_physics_1_1_material.html">Physics::Material</a>, 16&gt; Physics::PhysxState::materials</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0ae43188ff7056cbaa953fe355c7b791" name="a0ae43188ff7056cbaa953fe355c7b791"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ae43188ff7056cbaa953fe355c7b791">&#9670;&#160;</a></span>omniPvd</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">physx::PxOmniPvd* Physics::PhysxState::omniPvd</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>OmniPVD streaming to opvd-viewer, when one was listening at startup. </p>
+
+</div>
+</div>
+<a id="afd2d1f38cd4c2ad1a60a00c553d8208c" name="afd2d1f38cd4c2ad1a60a00c553d8208c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd2d1f38cd4c2ad1a60a00c553d8208c">&#9670;&#160;</a></span>omniPvdRuntime</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_system.html#afeb8cc67f96af7a67ee3bdac62e6fb88">System::Library</a> Physics::PhysxState::omniPvdRuntime</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afac39c1daad2476d7a3268e173f1f370" name="afac39c1daad2476d7a3268e173f1f370"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afac39c1daad2476d7a3268e173f1f370">&#9670;&#160;</a></span>omniPvdStream</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_omni_pvd_socket_stream.html">OmniPvdSocketStream</a>* Physics::PhysxState::omniPvdStream</td>
         </tr>
       </table>
 </div><div class="memdoc">

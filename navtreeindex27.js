@@ -1,5 +1,11 @@
 var NAVTREEINDEX27 =
 {
+"class_debug_1_1_io_page_handler.html#a9c28da487e86fccbcc674dc1104a9b0b":[9,0,16,13,3],
+"class_debug_1_1_io_page_handler.html#a9e4bc0fb68292ec748c9e35e8e6f7e97":[8,0,17,13,0],
+"class_debug_1_1_io_page_handler.html#a9e4bc0fb68292ec748c9e35e8e6f7e97":[9,0,16,13,0],
+"class_debug_1_1_memory_page_handler.html":[8,0,17,14],
+"class_debug_1_1_memory_page_handler.html":[9,0,16,14],
+"class_debug_1_1_memory_page_handler.html#a0358de831f711ca9e8991c5d1a9012b0":[8,0,17,14,2],
 "class_debug_1_1_memory_page_handler.html#a0358de831f711ca9e8991c5d1a9012b0":[9,0,16,14,2],
 "class_debug_1_1_memory_page_handler.html#a41518c234c341e295ecee7c7d579646b":[8,0,17,14,0],
 "class_debug_1_1_memory_page_handler.html#a41518c234c341e295ecee7c7d579646b":[9,0,16,14,0],
@@ -30,7 +36,7 @@ var NAVTREEINDEX27 =
 "class_debug_1_1_shader_page_handler.html#a9cc3984ea4fdc47b32c0037eb1cecf5e":[9,0,16,16,0],
 "class_debug_1_1_shader_page_handler.html#aa1f6a6c38afb97fd80bc46992e637964":[8,0,17,16,2],
 "class_debug_1_1_shader_page_handler.html#aa1f6a6c38afb97fd80bc46992e637964":[9,0,16,16,2],
-"class_debug_1_1_stack_trace.html":[9,0,168],
+"class_debug_1_1_stack_trace.html":[9,0,169],
 "class_debug_1_1_string_atom_page_handler.html":[8,0,17,17],
 "class_debug_1_1_string_atom_page_handler.html":[9,0,16,17],
 "class_debug_1_1_string_atom_page_handler.html#a1de981a7d2fdd077d098b9b697d008e2":[8,0,17,17,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX27 =
 "class_dynui_1_1_imgui_console_handler.html#a8c18c3e604f36c4729922683acbb2c76":[9,0,18,4,0],
 "class_dynui_1_1_imgui_console_handler.html#a8cd9f356c974ed4fe5a1034547fd25e2":[8,0,19,4,10],
 "class_dynui_1_1_imgui_console_handler.html#a8cd9f356c974ed4fe5a1034547fd25e2":[9,0,18,4,10],
-"class_dynui_1_1_imgui_console_handler.html#abba8927d064c7e54f4c91e66148e3727":[8,0,19,4,5],
-"class_dynui_1_1_imgui_console_handler.html#abba8927d064c7e54f4c91e66148e3727":[9,0,18,4,5],
-"class_dynui_1_1_imgui_console_handler.html#abf1f67c1c859870c738da613a5f8935e":[8,0,19,4,8],
-"class_dynui_1_1_imgui_console_handler.html#abf1f67c1c859870c738da613a5f8935e":[9,0,18,4,8],
-"class_dynui_1_1_imgui_console_handler.html#ada32753cbccca289be6bf90a6b45b54d":[8,0,19,4,6],
-"class_dynui_1_1_imgui_console_handler.html#ada32753cbccca289be6bf90a6b45b54d":[9,0,18,4,6],
-"class_dynui_1_1_imgui_context.html":[8,0,19,5]
+"class_dynui_1_1_imgui_console_handler.html#abba8927d064c7e54f4c91e66148e3727":[8,0,19,4,5]
 };

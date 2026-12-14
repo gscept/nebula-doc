@@ -9,6 +9,7 @@ var class_physics_feature_1_1_physics_manager =
     [ "InitCapsuleCollider", "class_physics_feature_1_1_physics_manager.html#a43efa9d7e4dacee6cf1f78ca7de2e43e", null ],
     [ "InitCharacter", "class_physics_feature_1_1_physics_manager.html#ae4f75256a1851f17c506c06aef0161dc", null ],
     [ "InitHeightFieldCollider", "class_physics_feature_1_1_physics_manager.html#a47d353473c03b397ad948af65f53bda5", null ],
+    [ "InitJointComponent", "class_physics_feature_1_1_physics_manager.html#af6e015bfc84e61039ab0242ef410537f", null ],
     [ "InitMeshCollider", "class_physics_feature_1_1_physics_manager.html#a6bff2174964799f8b16003104664133e", null ],
     [ "InitPhysicsActor", "class_physics_feature_1_1_physics_manager.html#a66d57f5ef8e4d29e31dc5465f0374a40", null ],
     [ "InitPhysicsFrameEvent", "class_physics_feature_1_1_physics_manager.html#a812497a2f8c493efa8b615222bec8d24", null ],
@@ -23,6 +24,7 @@ var class_physics_feature_1_1_physics_manager =
     [ "MarkBodyChanged", "class_physics_feature_1_1_physics_manager.html#a578c5c6e7b6f29cf64e4d6dffce368ce", null ],
     [ "MarkCharacterChanged", "class_physics_feature_1_1_physics_manager.html#a24e5d29ee218e9e910f9225fb42e7b3e", null ],
     [ "MarkComponentChange", "class_physics_feature_1_1_physics_manager.html#a65a65562ca1e695faacd98461e4169dd", null ],
+    [ "MarkJointChanged", "class_physics_feature_1_1_physics_manager.html#aea2e7387fd25ca58057937f43d4d98f6", null ],
     [ "MarkPoseChanged", "class_physics_feature_1_1_physics_manager.html#a73d177e34910f85b6acce998987c6cfa", null ],
     [ "MarkShapeChanged", "class_physics_feature_1_1_physics_manager.html#a8f0ac14e5a97b45084eedcfc0f82a38b", null ],
     [ "OnActivate", "class_physics_feature_1_1_physics_manager.html#aab636be565bff8e5e8b40f7ca51319b1", null ],
@@ -32,8 +34,11 @@ var class_physics_feature_1_1_physics_manager =
     [ "OnColliderComponentDecay", "class_physics_feature_1_1_physics_manager.html#add9a387d7a223b0084e019c6f19e97e1", null ],
     [ "OnDeactivate", "class_physics_feature_1_1_physics_manager.html#a3adec5d05b41eaf7f7cbdf52da4145ed", null ],
     [ "OnDecay", "class_physics_feature_1_1_physics_manager.html#a038031ac69754108e47b7c74095e7935", null ],
+    [ "OnJointBreak", "class_physics_feature_1_1_physics_manager.html#a89f339b8019e6c23b1efd9965133f3c5", null ],
+    [ "OnJointComponentDecay", "class_physics_feature_1_1_physics_manager.html#adad04475d1aff009f876159e090ac2db", null ],
     [ "OnTriggerVolumeDecay", "class_physics_feature_1_1_physics_manager.html#adba194f6298be7f7b6dd2e27941a69a9", null ],
     [ "RebuildQueued", "class_physics_feature_1_1_physics_manager.html#aa6c1e14d7043a305c9e6a544a47ccaea", null ],
+    [ "ReleaseJoint", "class_physics_feature_1_1_physics_manager.html#ada719fca646113f58d923dcb61c1ef84", null ],
     [ "ReleaseShapeForEntity", "class_physics_feature_1_1_physics_manager.html#aa6c50455c52790bf04d9ffcc2f9c2438", null ],
     [ "rebuildQueue", "class_physics_feature_1_1_physics_manager.html#aa1a6bd8d0717647d9a76ff9551fc7e65", null ]
 ];

@@ -1,5 +1,15 @@
 var NAVTREEINDEX69 =
 {
+"class_nebula_1_1_mathf.html#ad104e454ebc7a6e341289dbb4da6d499":[8,0,56,18,12],
+"class_nebula_1_1_mathf.html#ad104e454ebc7a6e341289dbb4da6d499":[9,0,51,18,12],
+"class_nebula_1_1_mathf.html#af2527219cc877ded55f53dc4679e3f13":[8,0,56,18,0],
+"class_nebula_1_1_mathf.html#af2527219cc877ded55f53dc4679e3f13":[9,0,51,18,0],
+"class_nebula_1_1_mathf.html#af3168681e1a00d5b88c2c9cd31058673":[8,0,56,18,25],
+"class_nebula_1_1_mathf.html#af3168681e1a00d5b88c2c9cd31058673":[9,0,51,18,25],
+"class_nebula_1_1_mathf.html#afb1b8d4ec05ae633e0f864570762ee92":[8,0,56,18,10],
+"class_nebula_1_1_mathf.html#afb1b8d4ec05ae633e0f864570762ee92":[9,0,51,18,10],
+"class_nebula_1_1_mathf.html#aff76c01910108e753b9c275e1adf364e":[8,0,56,18,28],
+"class_nebula_1_1_mathf.html#aff76c01910108e753b9c275e1adf364e":[9,0,51,18,28],
 "class_nebula_1_1_memory_profile.html":[8,0,56,20],
 "class_nebula_1_1_memory_profile.html":[9,0,51,20],
 "class_nebula_1_1_memory_profile.html#a6d8700cb684f7e05a4ecca28f936425a":[8,0,56,20,2],
@@ -239,15 +249,5 @@ var NAVTREEINDEX69 =
 "class_nebula_1_1_ui_1_1_data_model.html#a28911c2e50df651ee4d82197f7bf1df3":[8,0,56,1,5,6],
 "class_nebula_1_1_ui_1_1_data_model.html#a28911c2e50df651ee4d82197f7bf1df3":[9,0,51,1,5,6],
 "class_nebula_1_1_ui_1_1_data_model.html#a61f374939857674d977fc9b2bfdfc973":[8,0,56,1,5,5],
-"class_nebula_1_1_ui_1_1_data_model.html#a61f374939857674d977fc9b2bfdfc973":[9,0,51,1,5,5],
-"class_nebula_1_1_ui_1_1_data_model.html#a627e1bedb5a57620fbe84a1dcf260935":[8,0,56,1,5,4],
-"class_nebula_1_1_ui_1_1_data_model.html#a627e1bedb5a57620fbe84a1dcf260935":[9,0,51,1,5,4],
-"class_nebula_1_1_ui_1_1_data_model.html#a71db4c576af649f708e76e2ece0efbf0":[8,0,56,1,5,2],
-"class_nebula_1_1_ui_1_1_data_model.html#a71db4c576af649f708e76e2ece0efbf0":[9,0,51,1,5,2],
-"class_nebula_1_1_ui_1_1_data_model.html#a8e59da1b1e376014c3ced1c8ff125d1c":[8,0,56,1,5,3],
-"class_nebula_1_1_ui_1_1_data_model.html#a8e59da1b1e376014c3ced1c8ff125d1c":[9,0,51,1,5,3],
-"class_nebula_1_1_ui_1_1_data_model.html#ad96afad4efea61e9e0cfbf3433b70072":[8,0,56,1,5,0],
-"class_nebula_1_1_ui_1_1_data_model.html#ad96afad4efea61e9e0cfbf3433b70072":[9,0,51,1,5,0],
-"class_nebula_1_1_ui_1_1_data_model.html#ada1e0f359055c7232ffe3fcbf069cb20":[8,0,56,1,5,7],
-"class_nebula_1_1_ui_1_1_data_model.html#ada1e0f359055c7232ffe3fcbf069cb20":[9,0,51,1,5,7]
+"class_nebula_1_1_ui_1_1_data_model.html#a61f374939857674d977fc9b2bfdfc973":[9,0,51,1,5,5]
 };

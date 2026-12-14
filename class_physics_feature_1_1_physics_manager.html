@@ -156,6 +156,18 @@ Static Private Member Functions</h2></td></tr>
 <tr class="memdesc:ae4f75256a1851f17c506c06aef0161dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialize character component.  <br /></td></tr>
 <tr class="memitem:a4d88673802d10e9ec6dbc4720b2173ef" id="r_a4d88673802d10e9ec6dbc4720b2173ef"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4d88673802d10e9ec6dbc4720b2173ef">OnCharacterDecay</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, PhysicsFeature::Character *)</td></tr>
 <tr class="memdesc:a4d88673802d10e9ec6dbc4720b2173ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">decay callback of the character component  <br /></td></tr>
+<tr class="memitem:af6e015bfc84e61039ab0242ef410537f" id="r_af6e015bfc84e61039ab0242ef410537f"><td class="memTemplParams" colspan="2">template&lt;typename JOINT&gt; </td></tr>
+<tr class="memitem:af6e015bfc84e61039ab0242ef410537f template"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#af6e015bfc84e61039ab0242ef410537f">InitJointComponent</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, JOINT *)</td></tr>
+<tr class="memdesc:af6e015bfc84e61039ab0242ef410537f"><td class="mdescLeft">&#160;</td><td class="mdescRight">init callback of the joint components.  <br /></td></tr>
+<tr class="memitem:adad04475d1aff009f876159e090ac2db" id="r_adad04475d1aff009f876159e090ac2db"><td class="memTemplParams" colspan="2">template&lt;typename JOINT&gt; </td></tr>
+<tr class="memitem:adad04475d1aff009f876159e090ac2db template"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#adad04475d1aff009f876159e090ac2db">OnJointComponentDecay</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, JOINT *)</td></tr>
+<tr class="memdesc:adad04475d1aff009f876159e090ac2db"><td class="mdescLeft">&#160;</td><td class="mdescRight">decay callback of the joint components, which releases the joint the component built  <br /></td></tr>
+<tr class="memitem:ada719fca646113f58d923dcb61c1ef84" id="r_ada719fca646113f58d923dcb61c1ef84"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ada719fca646113f58d923dcb61c1ef84">ReleaseJoint</a> (<a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, uint32_t jointId)</td></tr>
+<tr class="memdesc:ada719fca646113f58d923dcb61c1ef84"><td class="mdescLeft">&#160;</td><td class="mdescRight">releases a joint which was built for the entity.  <br /></td></tr>
+<tr class="memitem:aea2e7387fd25ca58057937f43d4d98f6" id="r_aea2e7387fd25ca58057937f43d4d98f6"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aea2e7387fd25ca58057937f43d4d98f6">MarkJointChanged</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>)</td></tr>
+<tr class="memdesc:aea2e7387fd25ca58057937f43d4d98f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">the joint components of the entity changed.  <br /></td></tr>
+<tr class="memitem:a89f339b8019e6c23b1efd9965133f3c5" id="r_a89f339b8019e6c23b1efd9965133f3c5"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a89f339b8019e6c23b1efd9965133f3c5">OnJointBreak</a> (<a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_physics_1_1_joint_break_event.html">Physics::JointBreakEvent</a> &gt; const &amp;events)</td></tr>
+<tr class="memdesc:a89f339b8019e6c23b1efd9965133f3c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">the joint break callback of the physics scene.  <br /></td></tr>
 <tr class="memitem:a953fc5660c4f1b0ac84db9f2376e569e" id="r_a953fc5660c4f1b0ac84db9f2376e569e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a953fc5660c4f1b0ac84db9f2376e569e">Mark</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, uint32_t pending)</td></tr>
 <tr class="memdesc:a953fc5660c4f1b0ac84db9f2376e569e"><td class="mdescLeft">&#160;</td><td class="mdescRight">queues up work for an entity, see <a class="el" href="namespace_physics_feature.html#af88793e135c380d1c5ef8e4e949ef3df" title="what the physics manager has queued for an entity, mixed together in the pending field of the Physics...">PhysicsPending</a>.  <br /></td></tr>
 <tr class="memitem:a8f0ac14e5a97b45084eedcfc0f82a38b" id="r_a8f0ac14e5a97b45084eedcfc0f82a38b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8f0ac14e5a97b45084eedcfc0f82a38b">MarkShapeChanged</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>)</td></tr>
@@ -504,6 +516,47 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="af6e015bfc84e61039ab0242ef410537f" name="af6e015bfc84e61039ab0242ef410537f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af6e015bfc84e61039ab0242ef410537f">&#9670;&#160;</a></span>InitJointComponent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename JOINT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::InitJointComponent </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">JOINT *</td>          <td class="paramname"><span class="paramname"><em>joint</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>init callback of the joint components. </p>
+<p>A component also starts living when an entity is copied from another world, which is what the editor does when it starts the game.</p>
+<p>A joint is built on the body of the entity, so an entity without a body has a joint component which does nothing until it gets one</p>
+<p>The joint the id names belongs to that world, so a component which starts out here names nothing. </p>
 
 </div>
 </div>
@@ -978,6 +1031,38 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="aea2e7387fd25ca58057937f43d4d98f6" name="aea2e7387fd25ca58057937f43d4d98f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea2e7387fd25ca58057937f43d4d98f6">&#9670;&#160;</a></span>MarkJointChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::MarkJointChanged </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the joint components of the entity changed. </p>
+<p>A joint which broke is only built again once the broken field is cleared, and this has to be called after clearing it </p>
+
+</div>
+</div>
 <a id="a73d177e34910f85b6acce998987c6cfa" name="a73d177e34910f85b6acce998987c6cfa"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a73d177e34910f85b6acce998987c6cfa">&#9670;&#160;</a></span>MarkPoseChanged()</h2>
 
@@ -1273,6 +1358,72 @@ template&lt;typename COMPONENT_TYPE&gt; </div>
 
 </div>
 </div>
+<a id="a89f339b8019e6c23b1efd9965133f3c5" name="a89f339b8019e6c23b1efd9965133f3c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89f339b8019e6c23b1efd9965133f3c5">&#9670;&#160;</a></span>OnJointBreak()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::OnJointBreak </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_physics_1_1_joint_break_event.html">Physics::JointBreakEvent</a> &gt; const &amp;</td>          <td class="paramname"><span class="paramname"><em>events</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the joint break callback of the physics scene. </p>
+<p>The joint is released, the broken field of its component set, and a JointBreakEventMessage sent for the entity </p>
+
+</div>
+</div>
+<a id="adad04475d1aff009f876159e090ac2db" name="adad04475d1aff009f876159e090ac2db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adad04475d1aff009f876159e090ac2db">&#9670;&#160;</a></span>OnJointComponentDecay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename JOINT&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::OnJointComponentDecay </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">JOINT *</td>          <td class="paramname"><span class="paramname"><em>joint</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>decay callback of the joint components, which releases the joint the component built </p>
+
+</div>
+</div>
 <a id="adba194f6298be7f7b6dd2e27941a69a9" name="adba194f6298be7f7b6dd2e27941a69a9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adba194f6298be7f7b6dd2e27941a69a9">&#9670;&#160;</a></span>OnTriggerVolumeDecay()</h2>
 
@@ -1335,6 +1486,38 @@ template&lt;typename COMPONENT_TYPE&gt; </div>
 </div><div class="memdoc">
 
 <p>Rebuilds everything which has been queued since the last frame, and nothing else. </p>
+
+</div>
+</div>
+<a id="ada719fca646113f58d923dcb61c1ef84" name="ada719fca646113f58d923dcb61c1ef84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada719fca646113f58d923dcb61c1ef84">&#9670;&#160;</a></span>ReleaseJoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature::PhysicsManager::ReleaseJoint </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>jointId</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>releases a joint which was built for the entity. </p>
+<p>An id which does not name a joint of the entity is ignored, which is the case for a component copied from another world </p>
 
 </div>
 </div>

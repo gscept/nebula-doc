@@ -45,6 +45,7 @@ var namespace_graphics_feature =
     [ "DeregisterModelEntity", "namespace_graphics_feature.html#a3970d9c01daef3582c895e23b0702add", null ],
     [ "DeregisterParticleEntity", "namespace_graphics_feature.html#aba3335750398cbc438664f5b20ee52b1", null ],
     [ "DeregisterTerrain", "namespace_graphics_feature.html#a115e305d8b9e4bd6c080ac8efbbe5529", null ],
+    [ "FindSkeletonBoneJoint", "namespace_graphics_feature.html#ab64562310784e0e746a38f79c3f42a69", null ],
     [ "ReadTerrainFile", "namespace_graphics_feature.html#abca6cb2ba544ede900f7a55e5da0f797", null ],
     [ "RegisterModelEntity", "namespace_graphics_feature.html#af041d812c3753b9644539c3768eb1c5b", null ],
     [ "RegisterTerrainPathMappings", "namespace_graphics_feature.html#ad4964dc8412e9fb6a77639871f0470ab", null ],

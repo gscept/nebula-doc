@@ -198,6 +198,12 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad1f685245461ce794ff7bfea8589a889"><td class="mdescLeft">&#160;</td><td class="mdescRight">move the clip playing on a track to a time in it in seconds, it plays on from there, a paused one shows the pose at that time.  <br /></td></tr>
 <tr class="memitem:a9c8dda940d8661641b1c5f3ecb943ae0" id="r_a9c8dda940d8661641b1c5f3ecb943ae0"><td class="memItemLeft">static const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_characters_1_1_character_context_1_1_fired_event.html">FiredEvent</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a9c8dda940d8661641b1c5f3ecb943ae0">GetFiredEvents</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
 <tr class="memdesc:a9c8dda940d8661641b1c5f3ecb943ae0"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the events the clips played on the tracks passed in the last update that finished, in the order of the tracks.  <br /></td></tr>
+<tr class="memitem:a3311bab1fc896a6fa8f633d17a604e9b" id="r_a3311bab1fc896a6fa8f633d17a604e9b"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a3311bab1fc896a6fa8f633d17a604e9b">SetJointOverride</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> joint, const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;transform)</td></tr>
+<tr class="memdesc:a3311bab1fc896a6fa8f633d17a604e9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the transform of a joint by its index in the skeleton, it replaces the one the clips give the joint from the next update on, until it's cleared.  <br /></td></tr>
+<tr class="memitem:ad6318b1337c14c6faf17acb6af91ab53" id="r_ad6318b1337c14c6faf17acb6af91ab53"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad6318b1337c14c6faf17acb6af91ab53">ClearJointOverride</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> joint)</td></tr>
+<tr class="memdesc:ad6318b1337c14c6faf17acb6af91ab53"><td class="mdescLeft">&#160;</td><td class="mdescRight">let the clips move a joint set with SetJointOverride again  <br /></td></tr>
+<tr class="memitem:a9e7780fcb568ae0f4a396cda96b37847" id="r_a9e7780fcb568ae0f4a396cda96b37847"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9e7780fcb568ae0f4a396cda96b37847">ClearJointOverrides</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
+<tr class="memdesc:a9e7780fcb568ae0f4a396cda96b37847"><td class="mdescLeft">&#160;</td><td class="mdescRight">let the clips move all joints set with SetJointOverride again  <br /></td></tr>
 <tr class="memitem:afdd5d688933e5e7ce92e22c55e241be0" id="r_afdd5d688933e5e7ce92e22c55e241be0"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afdd5d688933e5e7ce92e22c55e241be0">UpdateAnimations</a> (const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
 <tr class="memdesc:afdd5d688933e5e7ce92e22c55e241be0"><td class="mdescLeft">&#160;</td><td class="mdescRight">runs before frame is updated  <br /></td></tr>
 <tr class="memitem:a98c3e51ac4da5394a05d82e4d60f4619" id="r_a98c3e51ac4da5394a05d82e4d60f4619"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a98c3e51ac4da5394a05d82e4d60f4619">WaitForCharacterJobs</a> (const <a class="el" href="struct_graphics_1_1_frame_context.html">Graphics::FrameContext</a> &amp;ctx)</td></tr>
@@ -242,9 +248,10 @@ Private Types</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="#a9391489899b5ce4a6928e244bcc8599daddeea0899a93a1aecc4bea7ea177b393">PendingFiredEvents</a>
 , <a class="el" href="#a9391489899b5ce4a6928e244bcc8599da69b5e787c74c46ebc978efe0bfd2ee25">JointMasks</a>
+, <a class="el" href="#a9391489899b5ce4a6928e244bcc8599da340cc3e7e6a7a568c53ff123d9e81b8d">UserControlledJointSet</a>
 <br />
  }</td></tr>
-<tr class="memitem:ab2899d21aee71931f8e3df0bf205de43" id="r_ab2899d21aee71931f8e3df0bf205de43"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="struct_characters_1_1_skeleton_id.html">SkeletonId</a>, <a class="el" href="struct_core_animation_1_1_animation_id.html">CoreAnimation::AnimationId</a>, <a class="el" href="#aac59f671d0194b51f3b224ad13c9c0eb">LoadState</a>, <a class="el" href="struct_characters_1_1_character_context_1_1_animation_tracks.html">AnimationTracks</a>, <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_characters_1_1_skeleton_job_joint.html">SkeletonJobJoint</a> &gt;, <a class="el" href="class_core_animation_1_1_anim_sample_buffer.html">CoreAnimation::AnimSampleBuffer</a>, bool, <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a>, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, Resources::ResourceId, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_characters_1_1_character_context_1_1_fired_event.html">FiredEvent</a> &gt;, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_characters_1_1_character_context_1_1_fired_event.html">FiredEvent</a> &gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_animation_1_1_anim_sample_mask.html">CoreAnimation::AnimSampleMask</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab2899d21aee71931f8e3df0bf205de43">CharacterContextAllocator</a></td></tr>
+<tr class="memitem:a8866744f1b82b2a2e5355a1998e54e7e" id="r_a8866744f1b82b2a2e5355a1998e54e7e"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="struct_characters_1_1_skeleton_id.html">SkeletonId</a>, <a class="el" href="struct_core_animation_1_1_animation_id.html">CoreAnimation::AnimationId</a>, <a class="el" href="#aac59f671d0194b51f3b224ad13c9c0eb">LoadState</a>, <a class="el" href="struct_characters_1_1_character_context_1_1_animation_tracks.html">AnimationTracks</a>, <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_characters_1_1_skeleton_job_joint.html">SkeletonJobJoint</a> &gt;, <a class="el" href="class_core_animation_1_1_anim_sample_buffer.html">CoreAnimation::AnimSampleBuffer</a>, bool, <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a>, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, Resources::ResourceId, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_characters_1_1_character_context_1_1_fired_event.html">FiredEvent</a> &gt;, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_characters_1_1_character_context_1_1_fired_event.html">FiredEvent</a> &gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_animation_1_1_anim_sample_mask.html">CoreAnimation::AnimSampleMask</a> &gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; bool &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8866744f1b82b2a2e5355a1998e54e7e">CharacterContextAllocator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -260,7 +267,7 @@ Static Private Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Static Private Attributes</h2></td></tr>
 <tr class="memitem:ae9496d1464044413ee22950ba04486a5" id="r_ae9496d1464044413ee22950ba04486a5"><td class="memItemLeft">static const <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae9496d1464044413ee22950ba04486a5">MaxNumTracks</a> = 16</td></tr>
-<tr class="memitem:ad07008288699f3dc7db1ea0dc56cc541" id="r_ad07008288699f3dc7db1ea0dc56cc541"><td class="memItemLeft">static <a class="el" href="#ab2899d21aee71931f8e3df0bf205de43">CharacterContextAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad07008288699f3dc7db1ea0dc56cc541">characterContextAllocator</a></td></tr>
+<tr class="memitem:ad07008288699f3dc7db1ea0dc56cc541" id="r_ad07008288699f3dc7db1ea0dc56cc541"><td class="memItemLeft">static <a class="el" href="#a8866744f1b82b2a2e5355a1998e54e7e">CharacterContextAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad07008288699f3dc7db1ea0dc56cc541">characterContextAllocator</a></td></tr>
 <tr class="memitem:ab0bc98d532605879aa9d3d3a4651cdf9" id="r_ab0bc98d532605879aa9d3d3a4651cdf9"><td class="memItemLeft">static <a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt; <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a>, <a class="el" href="struct_core_animation_1_1_anim_sample_mask.html">CoreAnimation::AnimSampleMask</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ab0bc98d532605879aa9d3d3a4651cdf9">masks</a></td></tr>
 <tr class="memitem:aec7634dfe7fc07e20d428a60140f4c27" id="r_aec7634dfe7fc07e20d428a60140f4c27"><td class="memItemLeft">static <a class="el" href="class_threading_1_1_event.html">Threading::Event</a>&#160;</td><td class="memItemRight"><a class="el" href="#aec7634dfe7fc07e20d428a60140f4c27">totalCompletionEvent</a></td></tr>
 </table><table class="memberdecls">
@@ -287,8 +294,8 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a07a3787fb69d5d6e5340462ca571dc40 pro_static_methods_class_graphics_1_1_graphics_context template"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="class_graphics_1_1_graphics_context.html#a07a3787fb69d5d6e5340462ca571dc40">InternalDefragment</a> (ID_ALLOCATOR &amp;allocator, <a class="el" href="struct_graphics_1_1_graphics_context_state.html">Graphics::GraphicsContextState</a> &amp;&amp;state)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
-<a id="ab2899d21aee71931f8e3df0bf205de43" name="ab2899d21aee71931f8e3df0bf205de43"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab2899d21aee71931f8e3df0bf205de43">&#9670;&#160;</a></span>CharacterContextAllocator</h2>
+<a id="a8866744f1b82b2a2e5355a1998e54e7e" name="a8866744f1b82b2a2e5355a1998e54e7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8866744f1b82b2a2e5355a1998e54e7e">&#9670;&#160;</a></span>CharacterContextAllocator</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -297,7 +304,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="struct_characters_1_1_skeleton_id.html">SkeletonId</a>, <a class="el" href="struct_core_animation_1_1_animation_id.html">CoreAnimation::AnimationId</a>, <a class="el" href="#aac59f671d0194b51f3b224ad13c9c0eb">LoadState</a>, <a class="el" href="struct_characters_1_1_character_context_1_1_animation_tracks.html">AnimationTracks</a>, <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>&gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>&gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>&gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_characters_1_1_skeleton_job_joint.html">SkeletonJobJoint</a>&gt;, <a class="el" href="class_core_animation_1_1_anim_sample_buffer.html">CoreAnimation::AnimSampleBuffer</a>, bool, <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a>, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, Resources::ResourceId, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_characters_1_1_character_context_1_1_fired_event.html">FiredEvent</a>&gt;, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_characters_1_1_character_context_1_1_fired_event.html">FiredEvent</a>&gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_core_animation_1_1_anim_sample_mask.html">CoreAnimation::AnimSampleMask</a>&gt; &gt; <a class="el" href="#ab2899d21aee71931f8e3df0bf205de43">Characters::CharacterContext::CharacterContextAllocator</a></td>
+          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="struct_characters_1_1_skeleton_id.html">SkeletonId</a>, <a class="el" href="struct_core_animation_1_1_animation_id.html">CoreAnimation::AnimationId</a>, <a class="el" href="#aac59f671d0194b51f3b224ad13c9c0eb">LoadState</a>, <a class="el" href="struct_characters_1_1_character_context_1_1_animation_tracks.html">AnimationTracks</a>, <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a>, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>&gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>&gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>&gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_characters_1_1_skeleton_job_joint.html">SkeletonJobJoint</a>&gt;, <a class="el" href="class_core_animation_1_1_anim_sample_buffer.html">CoreAnimation::AnimSampleBuffer</a>, bool, <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a>, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, Resources::ResourceId, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_characters_1_1_character_context_1_1_fired_event.html">FiredEvent</a>&gt;, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_characters_1_1_character_context_1_1_fired_event.html">FiredEvent</a>&gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;<a class="el" href="struct_core_animation_1_1_anim_sample_mask.html">CoreAnimation::AnimSampleMask</a>&gt;, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt;bool&gt; &gt; <a class="el" href="#a8866744f1b82b2a2e5355a1998e54e7e">Characters::CharacterContext::CharacterContextAllocator</a></td>
         </tr>
       </table>
   </td>
@@ -348,6 +355,7 @@ Additional Inherited Members</h2></td></tr>
 <tr><td class="fieldname"><a id="a9391489899b5ce4a6928e244bcc8599dae28e22671233837de45508404e44e02d" name="a9391489899b5ce4a6928e244bcc8599dae28e22671233837de45508404e44e02d"></a>FiredEvents&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a9391489899b5ce4a6928e244bcc8599daddeea0899a93a1aecc4bea7ea177b393" name="a9391489899b5ce4a6928e244bcc8599daddeea0899a93a1aecc4bea7ea177b393"></a>PendingFiredEvents&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a9391489899b5ce4a6928e244bcc8599da69b5e787c74c46ebc978efe0bfd2ee25" name="a9391489899b5ce4a6928e244bcc8599da69b5e787c74c46ebc978efe0bfd2ee25"></a>JointMasks&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a9391489899b5ce4a6928e244bcc8599da340cc3e7e6a7a568c53ff123d9e81b8d" name="a9391489899b5ce4a6928e244bcc8599da340cc3e7e6a7a568c53ff123d9e81b8d"></a>UserControlledJointSet&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -468,6 +476,64 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>allocate a new slice for this context </p>
+
+</div>
+</div>
+<a id="ad6318b1337c14c6faf17acb6af91ab53" name="ad6318b1337c14c6faf17acb6af91ab53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6318b1337c14c6faf17acb6af91ab53">&#9670;&#160;</a></span>ClearJointOverride()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Characters::CharacterContext::ClearJointOverride </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>joint</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>let the clips move a joint set with SetJointOverride again </p>
+
+</div>
+</div>
+<a id="a9e7780fcb568ae0f4a396cda96b37847" name="a9e7780fcb568ae0f4a396cda96b37847"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e7780fcb568ae0f4a396cda96b37847">&#9670;&#160;</a></span>ClearJointOverrides()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Characters::CharacterContext::ClearJointOverrides </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>let the clips move all joints set with SetJointOverride again </p>
 
 </div>
 </div>
@@ -1206,6 +1272,44 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a3311bab1fc896a6fa8f633d17a604e9b" name="a3311bab1fc896a6fa8f633d17a604e9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3311bab1fc896a6fa8f633d17a604e9b">&#9670;&#160;</a></span>SetJointOverride()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Characters::CharacterContext::SetJointOverride </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>joint</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>transform</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the transform of a joint by its index in the skeleton, it replaces the one the clips give the joint from the next update on, until it's cleared. </p>
+<p>The update's jobs read the transforms between the graphics server's pre and post logic calls, so they're set outside of those, which the game's frame events are.</p>
+<p>The transform is in the character's model space, the space the model's transform takes to the world, the space GetJointTransforms has the joints in: it's the joint's whole transform, scale included, not one relative to its parent joint. The skin follows it through the joint's inverse bind pose, so the joint's transform in the bind pose shows the skin as the model has it. The joints under it that aren't set follow it without its scale, with the pose the clips give them. With no clip playing the joints that aren't set are in the skeleton's idle pose. Returns false if the skeleton isn't loaded yet or has no joint of the index </p>
+
+</div>
+</div>
 <a id="a575a32e320fd01998c9ad9d0c487cce1" name="a575a32e320fd01998c9ad9d0c487cce1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a575a32e320fd01998c9ad9d0c487cce1">&#9670;&#160;</a></span>SetTrackTimeFactor()</h2>
 
@@ -1759,7 +1863,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#ab2899d21aee71931f8e3df0bf205de43">CharacterContext::CharacterContextAllocator</a> Characters::CharacterContext::characterContextAllocator</td>
+          <td class="memname"><a class="el" href="#a8866744f1b82b2a2e5355a1998e54e7e">CharacterContext::CharacterContextAllocator</a> Characters::CharacterContext::characterContextAllocator</td>
         </tr>
       </table>
   </td>

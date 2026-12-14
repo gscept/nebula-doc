@@ -1,5 +1,15 @@
 var NAVTREEINDEX72 =
 {
+"class_net_1_1_tcp_message_codec.html#a23ae2db96248619d17acd38d642a7cbf":[8,0,58,7,4],
+"class_net_1_1_tcp_message_codec.html#a23ae2db96248619d17acd38d642a7cbf":[9,0,53,7,4],
+"class_net_1_1_tcp_message_codec.html#a3c3a7030c14c12d2c04a733c9959f736":[8,0,58,7,13],
+"class_net_1_1_tcp_message_codec.html#a3c3a7030c14c12d2c04a733c9959f736":[9,0,53,7,13],
+"class_net_1_1_tcp_message_codec.html#a4c846567ae482aa59ef5ccc48aab767a":[8,0,58,7,12],
+"class_net_1_1_tcp_message_codec.html#a4c846567ae482aa59ef5ccc48aab767a":[9,0,53,7,12],
+"class_net_1_1_tcp_message_codec.html#a574f476c5f5f59b78259c474f1c03fcf":[8,0,58,7,11],
+"class_net_1_1_tcp_message_codec.html#a574f476c5f5f59b78259c474f1c03fcf":[9,0,53,7,11],
+"class_net_1_1_tcp_message_codec.html#a6cd32072d774775220de120feb6d871b":[8,0,58,7,3],
+"class_net_1_1_tcp_message_codec.html#a6cd32072d774775220de120feb6d871b":[9,0,53,7,3],
 "class_net_1_1_tcp_message_codec.html#a8d980822d9d5d249c4fd26648249b77a":[8,0,58,7,0],
 "class_net_1_1_tcp_message_codec.html#a8d980822d9d5d249c4fd26648249b77a":[9,0,53,7,0],
 "class_net_1_1_tcp_message_codec.html#a8d980822d9d5d249c4fd26648249b77aa2a2aadb37cf2647816f806e4e2845453":[8,0,58,7,0,1],
@@ -18,7 +28,7 @@ var NAVTREEINDEX72 =
 "class_net_1_1_tcp_message_codec.html#ae98d1cca6477f24f992a5399efaadaac":[9,0,53,7,5],
 "class_net_1_1_tcp_message_codec.html#afb5b8046ecef797bd27743135d6cfa1b":[8,0,58,7,10],
 "class_net_1_1_tcp_message_codec.html#afb5b8046ecef797bd27743135d6cfa1b":[9,0,53,7,10],
-"class_net_1_1_tcp_server.html":[9,0,176],
+"class_net_1_1_tcp_server.html":[9,0,177],
 "class_o_s_x_1_1_o_s_x_console_handler.html":[8,0,60,0],
 "class_o_s_x_1_1_o_s_x_console_handler.html":[9,0,54,0],
 "class_o_s_x_1_1_o_s_x_console_handler.html#a114f3aa768289218a1a83303a9a05382":[8,0,60,0,4],
@@ -239,15 +249,5 @@ var NAVTREEINDEX72 =
 "class_o_s_x_1_1_o_s_x_thread.html":[9,0,54,8],
 "class_o_s_x_1_1_o_s_x_thread.html#a03b8997360751668fcc26c4acb3f21e3":[8,0,60,8,14],
 "class_o_s_x_1_1_o_s_x_thread.html#a03b8997360751668fcc26c4acb3f21e3":[9,0,54,8,14],
-"class_o_s_x_1_1_o_s_x_thread.html#a06789ba6499095c21068ccf15e8a0075":[8,0,60,8,10],
-"class_o_s_x_1_1_o_s_x_thread.html#a06789ba6499095c21068ccf15e8a0075":[9,0,54,8,10],
-"class_o_s_x_1_1_o_s_x_thread.html#a123ad3d7f4c3c10d3bdb8e03ebad5c1d":[8,0,60,8,26],
-"class_o_s_x_1_1_o_s_x_thread.html#a123ad3d7f4c3c10d3bdb8e03ebad5c1d":[9,0,54,8,26],
-"class_o_s_x_1_1_o_s_x_thread.html#a173ea3acdfe38f3c6851099618a012f8":[8,0,60,8,13],
-"class_o_s_x_1_1_o_s_x_thread.html#a173ea3acdfe38f3c6851099618a012f8":[9,0,54,8,13],
-"class_o_s_x_1_1_o_s_x_thread.html#a1cd69fa2e72cbbd7046f2b66e6d417e5":[8,0,60,8,9],
-"class_o_s_x_1_1_o_s_x_thread.html#a1cd69fa2e72cbbd7046f2b66e6d417e5":[9,0,54,8,9],
-"class_o_s_x_1_1_o_s_x_thread.html#a3e1a20d22915c679440272e276e1bfcb":[8,0,60,8,15],
-"class_o_s_x_1_1_o_s_x_thread.html#a3e1a20d22915c679440272e276e1bfcb":[9,0,54,8,15],
-"class_o_s_x_1_1_o_s_x_thread.html#a454165852c45091471a96f2b3753e471":[8,0,60,8,17]
+"class_o_s_x_1_1_o_s_x_thread.html#a06789ba6499095c21068ccf15e8a0075":[8,0,60,8,10]
 };

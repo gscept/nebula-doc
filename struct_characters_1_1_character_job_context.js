@@ -17,5 +17,6 @@ var struct_characters_1_1_character_job_context =
     [ "tmpSampleCounts", "struct_characters_1_1_character_job_context.html#a2e24a87ce32ef52ec346cfb41842ccc3", null ],
     [ "tmpSamples", "struct_characters_1_1_character_job_context.html#a16d88f572ed6c125dc186e9f3535ca71", null ],
     [ "tracks", "struct_characters_1_1_character_job_context.html#aaa2622c5f9ee93d408d4f96fab9a2067", null ],
-    [ "userJoints", "struct_characters_1_1_character_job_context.html#a1ca975e2aa05d51909c7ce9db1f66baa", null ]
+    [ "userJoints", "struct_characters_1_1_character_job_context.html#a1ca975e2aa05d51909c7ce9db1f66baa", null ],
+    [ "userJointSets", "struct_characters_1_1_character_job_context.html#afed0900f88d7955cacf3bdd8b8bbd3a0", null ]
 ];

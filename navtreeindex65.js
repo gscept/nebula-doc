@@ -1,5 +1,15 @@
 var NAVTREEINDEX65 =
 {
+"class_nebula_1_1_fault_reporter.html#aa8cc357bf8878ec6f1b08f40a90a91fc":[8,0,56,10,8],
+"class_nebula_1_1_fault_reporter.html#aa8cc357bf8878ec6f1b08f40a90a91fc":[9,0,51,10,8],
+"class_nebula_1_1_fault_reporter.html#abf67ea5ef9bdc823988ab8df409874f4":[8,0,56,10,7],
+"class_nebula_1_1_fault_reporter.html#abf67ea5ef9bdc823988ab8df409874f4":[9,0,51,10,7],
+"class_nebula_1_1_fault_reporter.html#aee96d12459c4cbe775ccf4e72748205e":[8,0,56,10,3],
+"class_nebula_1_1_fault_reporter.html#aee96d12459c4cbe775ccf4e72748205e":[9,0,51,10,3],
+"class_nebula_1_1_game_1_1_action_property.html":[8,0,56,0,0],
+"class_nebula_1_1_game_1_1_action_property.html":[9,0,51,0,0],
+"class_nebula_1_1_game_1_1_action_property.html#a0b338dec9ccf3d00dcd0d55a242f4144":[8,0,56,0,0,0],
+"class_nebula_1_1_game_1_1_action_property.html#a0b338dec9ccf3d00dcd0d55a242f4144":[9,0,51,0,0,0],
 "class_nebula_1_1_game_1_1_action_property.html#a2cd0ea553192fd6b110e06dde1e9abc6":[8,0,56,0,0,2],
 "class_nebula_1_1_game_1_1_action_property.html#a2cd0ea553192fd6b110e06dde1e9abc6":[9,0,51,0,0,2],
 "class_nebula_1_1_game_1_1_action_property.html#a5a0946e39a7e85917cd4585d45e017fd":[8,0,56,0,0,5],
@@ -239,15 +249,5 @@ var NAVTREEINDEX65 =
 "class_nebula_1_1_game_1_1_input.html#ab225b48cddc2f202cf095dd35629eccd":[8,0,56,0,8,4],
 "class_nebula_1_1_game_1_1_input.html#ab225b48cddc2f202cf095dd35629eccd":[9,0,51,0,8,4],
 "class_nebula_1_1_game_1_1_input.html#ab33390ccbc5854e9c790fe780b2ea4f9":[8,0,56,0,8,3],
-"class_nebula_1_1_game_1_1_input.html#ab33390ccbc5854e9c790fe780b2ea4f9":[9,0,51,0,8,3],
-"class_nebula_1_1_game_1_1_input.html#ab7d3657d558182f8362b3ad21c27894c":[8,0,56,0,8,37],
-"class_nebula_1_1_game_1_1_input.html#ab7d3657d558182f8362b3ad21c27894c":[9,0,51,0,8,37],
-"class_nebula_1_1_game_1_1_input.html#ab93c32c91bc3380f0a52a77f6ee6a465":[8,0,56,0,8,6],
-"class_nebula_1_1_game_1_1_input.html#ab93c32c91bc3380f0a52a77f6ee6a465":[9,0,51,0,8,6],
-"class_nebula_1_1_game_1_1_input.html#aba99cdb38715c2333a142f7cdb305944":[8,0,56,0,8,26],
-"class_nebula_1_1_game_1_1_input.html#aba99cdb38715c2333a142f7cdb305944":[9,0,51,0,8,26],
-"class_nebula_1_1_game_1_1_input.html#ac24501e5efb217fa91b068fa2363640e":[8,0,56,0,8,15],
-"class_nebula_1_1_game_1_1_input.html#ac24501e5efb217fa91b068fa2363640e":[9,0,51,0,8,15],
-"class_nebula_1_1_game_1_1_input.html#ac4d2bc73e4ecf94cf469a22f65705f2a":[8,0,56,0,8,27],
-"class_nebula_1_1_game_1_1_input.html#ac4d2bc73e4ecf94cf469a22f65705f2a":[9,0,51,0,8,27]
+"class_nebula_1_1_game_1_1_input.html#ab33390ccbc5854e9c790fe780b2ea4f9":[9,0,51,0,8,3]
 };

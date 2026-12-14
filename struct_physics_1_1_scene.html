@@ -128,8 +128,10 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a2cd35bc848c719179c8503f293d6f71b" id="r_a2cd35bc848c719179c8503f293d6f71b"><td class="memItemLeft"><a class="el" href="namespace_physics.html#ac4be4935a750e3efb636ec09c8724869">UpdateFunctionType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2cd35bc848c719179c8503f293d6f71b">updateFunction</a> = nullptr</td></tr>
 <tr class="memitem:a6d6db96b5d15611c2ebd7b1f5a08b1a5" id="r_a6d6db96b5d15611c2ebd7b1f5a08b1a5"><td class="memItemLeft"><a class="el" href="namespace_physics.html#aec146a67924686f56d93c0b669414d1d">EventCallbackType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6d6db96b5d15611c2ebd7b1f5a08b1a5">eventCallback</a> = nullptr</td></tr>
 <tr class="memitem:a849b8fc6270a999af2f9f3481b33da0b" id="r_a849b8fc6270a999af2f9f3481b33da0b"><td class="memItemLeft"><a class="el" href="namespace_physics.html#adabd905800564dc5d95020894ab7fe8b">TriggerEventCallbackType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a849b8fc6270a999af2f9f3481b33da0b">triggerEventCallback</a> = nullptr</td></tr>
+<tr class="memitem:a7bc5d269af5597683097aeebb3f9d44d" id="r_a7bc5d269af5597683097aeebb3f9d44d"><td class="memItemLeft"><a class="el" href="namespace_physics.html#aab47ba5b5375107d692ab154ee09dd2a">JointBreakCallbackType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7bc5d269af5597683097aeebb3f9d44d">jointBreakCallback</a> = nullptr</td></tr>
 <tr class="memitem:aca66adabfd24d12af7ab75fed252feab" id="r_aca66adabfd24d12af7ab75fed252feab"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_physics_1_1_contact_event.html">Physics::ContactEvent</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aca66adabfd24d12af7ab75fed252feab">eventBuffer</a></td></tr>
 <tr class="memitem:addf751f7b987d9328d54e24c4275652a" id="r_addf751f7b987d9328d54e24c4275652a"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_physics_1_1_trigger_event.html">Physics::TriggerEvent</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#addf751f7b987d9328d54e24c4275652a">triggerEventBuffer</a></td></tr>
+<tr class="memitem:a1a18d11a86895a42e8fe55dca0916a23" id="r_a1a18d11a86895a42e8fe55dca0916a23"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_physics_1_1_joint_break_event.html">Physics::JointBreakEvent</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a1a18d11a86895a42e8fe55dca0916a23">jointBreakBuffer</a></td></tr>
 <tr class="memitem:a65b0a44411f40753eac60ecaa5a463ec" id="r_a65b0a44411f40753eac60ecaa5a463ec"><td class="memItemLeft"><a class="el" href="class_util_1_1_set.html">Util::Set</a>&lt; <a class="el" href="namespace_ids.html#aa0d7db4adc4f444ebea663b861bfcd1c">Ids::Id32</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a65b0a44411f40753eac60ecaa5a463ec">activeActors</a></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
@@ -211,6 +213,34 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">physx::PxFoundation* Physics::Scene::foundation = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1a18d11a86895a42e8fe55dca0916a23" name="a1a18d11a86895a42e8fe55dca0916a23"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a18d11a86895a42e8fe55dca0916a23">&#9670;&#160;</a></span>jointBreakBuffer</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_physics_1_1_joint_break_event.html">Physics::JointBreakEvent</a>&gt; Physics::Scene::jointBreakBuffer</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7bc5d269af5597683097aeebb3f9d44d" name="a7bc5d269af5597683097aeebb3f9d44d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7bc5d269af5597683097aeebb3f9d44d">&#9670;&#160;</a></span>jointBreakCallback</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_physics.html#aab47ba5b5375107d692ab154ee09dd2a">JointBreakCallbackType</a> Physics::Scene::jointBreakCallback = nullptr</td>
         </tr>
       </table>
 </div><div class="memdoc">

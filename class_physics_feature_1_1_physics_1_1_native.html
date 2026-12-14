@@ -145,6 +145,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6a1f46486fb42131e1df8a19ac44c974" id="r_a6a1f46486fb42131e1df8a19ac44c974"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6a1f46486fb42131e1df8a19ac44c974">MoveCharacter</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> characterId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> displacement, float minDist, float timeSinceLastMove)</td></tr>
 <tr class="memitem:afaa157ed891ca9e556860cf8fb762581" id="r_afaa157ed891ca9e556860cf8fb762581"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afaa157ed891ca9e556860cf8fb762581">SetCharacterPosition</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> characterId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> footPosition)</td></tr>
 <tr class="memitem:a8f818f1c7fa5fe5fdc2cbbaab27c3bd2" id="r_a8f818f1c7fa5fe5fdc2cbbaab27c3bd2"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8f818f1c7fa5fe5fdc2cbbaab27c3bd2">SetCharacterHeight</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> characterId, float newHeight)</td></tr>
+<tr class="memitem:aa6c477e303f27953cfc05564ab97dc64" id="r_aa6c477e303f27953cfc05564ab97dc64"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#aa6c477e303f27953cfc05564ab97dc64">IsJointValid</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> jointId)</td></tr>
+<tr class="memitem:a837da39145f63fa943b7715819abe52f" id="r_a837da39145f63fa943b7715819abe52f"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a837da39145f63fa943b7715819abe52f">GetJointAngle</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> jointId)</td></tr>
+<tr class="memitem:aa2927374f62e9fa0c69dcee08ef979af" id="r_aa2927374f62e9fa0c69dcee08ef979af"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa2927374f62e9fa0c69dcee08ef979af">MarkComponentChanged</a> (<a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a> entity, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> componentId)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="abda16cabf3683071c3010ae89f4e71c8" name="abda16cabf3683071c3010ae89f4e71c8"></a>
@@ -389,6 +392,23 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a837da39145f63fa943b7715819abe52f" name="a837da39145f63fa943b7715819abe52f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a837da39145f63fa943b7715819abe52f">&#9670;&#160;</a></span>GetJointAngle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PhysicsFeature.Physics.Native.GetJointAngle </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>jointId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a1a2815c1a9c8555a93353e81d2ea8937" name="a1a2815c1a9c8555a93353e81d2ea8937"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1a2815c1a9c8555a93353e81d2ea8937">&#9670;&#160;</a></span>GetMass()</h2>
 
@@ -474,6 +494,23 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="aa6c477e303f27953cfc05564ab97dc64" name="aa6c477e303f27953cfc05564ab97dc64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6c477e303f27953cfc05564ab97dc64">&#9670;&#160;</a></span>IsJointValid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool PhysicsFeature.Physics.Native.IsJointValid </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>jointId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a0f9d0a5373054303537c4850138b5d30" name="a0f9d0a5373054303537c4850138b5d30"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0f9d0a5373054303537c4850138b5d30">&#9670;&#160;</a></span>IsSleeping()</h2>
 
@@ -485,6 +522,27 @@ Public Member Functions</h2></td></tr>
           <td>(</td>
           <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
           <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa2927374f62e9fa0c69dcee08ef979af" name="aa2927374f62e9fa0c69dcee08ef979af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2927374f62e9fa0c69dcee08ef979af">&#9670;&#160;</a></span>MarkComponentChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.Native.MarkComponentChanged </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a718b4eb2652c286f4d42dc18a8e71a1a">ulong</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>componentId</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

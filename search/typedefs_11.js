@@ -19,10 +19,11 @@ var searchData=
   ['soa_5fstorage_5ft_16',['soa_storage_t',['../namespace_util.html#a01f787dc0b3c6a2afc20330c9297fe5c',1,'Util']]],
   ['soa_5fvalue_5ftype_5ft_17',['soa_value_type_t',['../namespace_util.html#a12a00e2b623e1b61926220f252abd780',1,'Util']]],
   ['socket_18',['SOCKET',['../namespace_posix.html#ae29d6c343123481f15c9a743ad298bf7',1,'Posix']]],
-  ['spotlightallocator_19',['SpotLightAllocator',['../class_lighting_1_1_light_context.html#a8a26739be6c475fcfaae5580e5fa2367',1,'Lighting::LightContext']]],
-  ['stackarray_20',['StackArray',['../namespace_util.html#a87b3071227d8c725c43e4263dd4e91b6',1,'Util']]],
-  ['stagemask_21',['StageMask',['../namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09',1,'Graphics']]],
-  ['stub_22',['Stub',['../struct_jobs2_1_1_lambda.html#aca35d19a0bf0d336bddc2f1449436dab',1,'Jobs2::Lambda']]],
-  ['stubtype_23',['StubType',['../class_util_1_1_delegate_3_01_r_e_t_t_y_p_e_07_a_r_g_t_y_p_e_s_8_8_8_08_4.html#a903223c22b57b9bbf4363c32a785de7f',1,'Util::Delegate&lt; RETTYPE(ARGTYPES...)&gt;']]],
-  ['swapchainallocator_24',['SwapchainAllocator',['../namespace_vulkan.html#ab2af3bc8ec56baf65b724b6d43f3888f',1,'Vulkan']]]
+  ['socket_19',['Socket',['../class_omni_pvd_socket_stream.html#a7438cb9bcea59c3a7249db971cdf7b88',1,'OmniPvdSocketStream']]],
+  ['spotlightallocator_20',['SpotLightAllocator',['../class_lighting_1_1_light_context.html#a8a26739be6c475fcfaae5580e5fa2367',1,'Lighting::LightContext']]],
+  ['stackarray_21',['StackArray',['../namespace_util.html#a87b3071227d8c725c43e4263dd4e91b6',1,'Util']]],
+  ['stagemask_22',['StageMask',['../namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09',1,'Graphics']]],
+  ['stub_23',['Stub',['../struct_jobs2_1_1_lambda.html#aca35d19a0bf0d336bddc2f1449436dab',1,'Jobs2::Lambda']]],
+  ['stubtype_24',['StubType',['../class_util_1_1_delegate_3_01_r_e_t_t_y_p_e_07_a_r_g_t_y_p_e_s_8_8_8_08_4.html#a903223c22b57b9bbf4363c32a785de7f',1,'Util::Delegate&lt; RETTYPE(ARGTYPES...)&gt;']]],
+  ['swapchainallocator_25',['SwapchainAllocator',['../namespace_vulkan.html#ab2af3bc8ec56baf65b724b6d43f3888f',1,'Vulkan']]]
 ];
