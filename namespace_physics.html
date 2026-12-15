@@ -369,7 +369,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a7d4b133f6964b0e8a1d0f25e472ccb8a" id="r_a7d4b133f6964b0e8a1d0f25e472ccb8a"><td class="memItemLeft"><a class="el" href="struct_physics_1_1_material.html">Physics::Material</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a7d4b133f6964b0e8a1d0f25e472ccb8a">GetMaterial</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> idx)</td></tr>
 <tr class="memitem:a9af299c4259dad92ae554d3a2c2a8b79" id="r_a9af299c4259dad92ae554d3a2c2a8b79"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9af299c4259dad92ae554d3a2c2a8b79">SetOnSleepCallback</a> (<a class="el" href="class_util_1_1_delegate.html">Util::Delegate</a>&lt; void(<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> *id, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> num)&gt; const &amp;callback)</td></tr>
 <tr class="memitem:ac9faf5b2dec3610772037a5bff6b639f" id="r_ac9faf5b2dec3610772037a5bff6b639f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac9faf5b2dec3610772037a5bff6b639f">SetOnWakeCallback</a> (<a class="el" href="class_util_1_1_delegate.html">Util::Delegate</a>&lt; void(<a class="el" href="struct_physics_1_1_actor_id.html">ActorId</a> *id, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> num)&gt; const &amp;callback)</td></tr>
-<tr class="memitem:ae2ac4d01d9f2cd314c02e4ddabfa789f" id="r_ae2ac4d01d9f2cd314c02e4ddabfa789f"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae2ac4d01d9f2cd314c02e4ddabfa789f">SetPhysicsMaterial</a> (<a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> name, float staticFriction, float dynamicFriction, float restitution, float density)</td></tr>
+<tr class="memitem:a488a5a44c095b18f8d03480927d32bcf" id="r_a488a5a44c095b18f8d03480927d32bcf"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a488a5a44c095b18f8d03480927d32bcf">SetPhysicsMaterial</a> (<a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> name, float staticFriction, float dynamicFriction, float restitution, float density, Physics::CombineMode frictionCombineMode, Physics::CombineMode restitutionCombineMode, Physics::CombineMode dampingCombineMode)</td></tr>
 <tr class="memitem:ae94c2d0fe8bca1aaa94b979253d03be2" id="r_ae94c2d0fe8bca1aaa94b979253d03be2"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae94c2d0fe8bca1aaa94b979253d03be2">LookupMaterial</a> (<a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> name)</td></tr>
 <tr class="memitem:a3b0738dc40f8ee43d14b350d394ba542" id="r_a3b0738dc40f8ee43d14b350d394ba542"><td class="memItemLeft"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3b0738dc40f8ee43d14b350d394ba542">GetNrMaterials</a> ()</td></tr>
 <tr class="memitem:ad19e742e5717c4534cfe183afe7029d1" id="r_ad19e742e5717c4534cfe183afe7029d1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad19e742e5717c4534cfe183afe7029d1">Step</a> (<a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> delta)</td></tr>
@@ -2473,8 +2473,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="ae2ac4d01d9f2cd314c02e4ddabfa789f" name="ae2ac4d01d9f2cd314c02e4ddabfa789f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae2ac4d01d9f2cd314c02e4ddabfa789f">&#9670;&#160;</a></span>SetPhysicsMaterial()</h2>
+<a id="a488a5a44c095b18f8d03480927d32bcf" name="a488a5a44c095b18f8d03480927d32bcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a488a5a44c095b18f8d03480927d32bcf">&#9670;&#160;</a></span>SetPhysicsMaterial()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2502,7 +2502,22 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>density</em></span>&#160;)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>density</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Physics::CombineMode</td>          <td class="paramname"><span class="paramname"><em>frictionCombineMode</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Physics::CombineMode</td>          <td class="paramname"><span class="paramname"><em>restitutionCombineMode</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Physics::CombineMode</td>          <td class="paramname"><span class="paramname"><em>dampingCombineMode</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

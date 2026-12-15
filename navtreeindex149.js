@@ -1,5 +1,7 @@
 var NAVTREEINDEX149 =
 {
+"struct_g_i_1_1_0fstruct_0e_8state.html#a2db322521cc593f63ca13eb3e5692e95":[8,0,28,0,26],
+"struct_g_i_1_1_0fstruct_0e_8state.html#a2db322521cc593f63ca13eb3e5692e95":[9,0,26,0,26],
 "struct_g_i_1_1_0fstruct_0e_8state.html#a3b431b3134c25460fd38ef8f9e5514a9":[8,0,28,0,20],
 "struct_g_i_1_1_0fstruct_0e_8state.html#a3b431b3134c25460fd38ef8f9e5514a9":[9,0,26,0,20],
 "struct_g_i_1_1_0fstruct_0e_8state.html#a4181840d5f884a67ea78da0934f7e618":[8,0,28,0,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX149 =
 "struct_game_1_1_component_register_info.html#a7e60a51223c2a698274d20fa77d5d4ab":[8,0,26,6,2],
 "struct_game_1_1_component_register_info.html#a7e60a51223c2a698274d20fa77d5d4ab":[9,0,24,5,2],
 "struct_game_1_1_component_register_info.html#af1605ced120af10fc2b91335ca43def0":[8,0,26,6,1],
-"struct_game_1_1_component_register_info.html#af1605ced120af10fc2b91335ca43def0":[9,0,24,5,1],
-"struct_game_1_1_component_serialization_1_1_serializer.html":[8,0,26,7,0],
-"struct_game_1_1_component_serialization_1_1_serializer.html":[9,0,24,6,0]
+"struct_game_1_1_component_register_info.html#af1605ced120af10fc2b91335ca43def0":[9,0,24,5,1]
 };

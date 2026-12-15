@@ -1,5 +1,7 @@
 var NAVTREEINDEX180 =
 {
+"struct_threading_1_1_critical_scope.html#a49c930fee20b9c787f9dfb5a7f86b712":[9,0,73,3,2],
+"struct_threading_1_1_critical_scope.html#aa7fde064c0737ef43ed32ac065b64f22":[8,0,86,3,1],
 "struct_threading_1_1_critical_scope.html#aa7fde064c0737ef43ed32ac065b64f22":[9,0,73,3,1],
 "struct_threading_1_1_critical_scope.html#adec7ef7f39fd610f21214d8d3155a31f":[8,0,86,3,0],
 "struct_threading_1_1_critical_scope.html#adec7ef7f39fd610f21214d8d3155a31f":[9,0,73,3,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX180 =
 "struct_util_1_1_priority_array_1_1_element.html":[8,0,88,42,0],
 "struct_util_1_1_priority_array_1_1_element.html":[9,0,74,42,0],
 "struct_util_1_1_priority_array_1_1_element.html#a518aca4e8c3615d9aadc11961b705024":[8,0,88,42,0,0],
-"struct_util_1_1_priority_array_1_1_element.html#a518aca4e8c3615d9aadc11961b705024":[9,0,74,42,0,0],
-"struct_util_1_1_priority_array_1_1_element.html#a893f6a833b4eab1593cf845eb293870e":[8,0,88,42,0,1],
-"struct_util_1_1_priority_array_1_1_element.html#a893f6a833b4eab1593cf845eb293870e":[9,0,74,42,0,1]
+"struct_util_1_1_priority_array_1_1_element.html#a518aca4e8c3615d9aadc11961b705024":[9,0,74,42,0,0]
 };

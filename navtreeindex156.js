@@ -1,5 +1,7 @@
 var NAVTREEINDEX156 =
 {
+"struct_jobs2_1_1_job_context.html#a58e2207332d17e9412c15dde610859b4":[9,0,37,3,8],
+"struct_jobs2_1_1_job_context.html#a6135b76e50357facc9bd9f1f659b336c":[8,0,40,3,7],
 "struct_jobs2_1_1_job_context.html#a6135b76e50357facc9bd9f1f659b336c":[9,0,37,3,7],
 "struct_jobs2_1_1_job_context.html#a6d49496297221a1e7e752877b532d1b0":[8,0,40,3,3],
 "struct_jobs2_1_1_job_context.html#a6d49496297221a1e7e752877b532d1b0":[9,0,37,3,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX156 =
 "struct_lighting_1_1_0fstruct_0e_8texture_state.html":[9,0,38,3],
 "struct_lighting_1_1_0fstruct_0e_8texture_state.html#a3fdb575534af117f76398bc797bc7bf5":[8,0,41,3,0],
 "struct_lighting_1_1_0fstruct_0e_8texture_state.html#a3fdb575534af117f76398bc797bc7bf5":[9,0,38,3,0],
-"struct_lighting_1_1_0fstruct_0e_8texture_state.html#acc62d30787eda463b1e145497cbe8a35":[8,0,41,3,1],
-"struct_lighting_1_1_0fstruct_0e_8texture_state.html#acc62d30787eda463b1e145497cbe8a35":[9,0,38,3,1],
-"struct_lighting_1_1_light_context_1_1_area_light_setup_info.html":[8,0,41,4,3]
+"struct_lighting_1_1_0fstruct_0e_8texture_state.html#acc62d30787eda463b1e145497cbe8a35":[8,0,41,3,1]
 };

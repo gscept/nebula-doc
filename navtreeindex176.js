@@ -1,5 +1,7 @@
 var NAVTREEINDEX176 =
 {
+"struct_resources_1_1_resource_loader_1_1_resource_init_output.html#a02400af4886bf98a2a2377e7b3558bc5":[8,0,73,2,3,0],
+"struct_resources_1_1_resource_loader_1_1_resource_init_output.html#a02400af4886bf98a2a2377e7b3558bc5":[9,0,65,2,3,0],
 "struct_resources_1_1_resource_loader_1_1_resource_init_output.html#a3627a45b0973ebd3c8065aecfab70ed4":[8,0,73,2,3,1],
 "struct_resources_1_1_resource_loader_1_1_resource_init_output.html#a3627a45b0973ebd3c8065aecfab70ed4":[9,0,65,2,3,1],
 "struct_resources_1_1_resource_loader_1_1_resource_init_output.html#af82832b459a57e4d07aac50abf608cb7":[8,0,73,2,3,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX176 =
 "struct_scripting_1_1_memory_profile_1_1_sample.html#a82ef530058507a398fd842271d46d8ad":[8,0,77,3,0,3],
 "struct_scripting_1_1_memory_profile_1_1_sample.html#a82ef530058507a398fd842271d46d8ad":[9,0,67,3,0,3],
 "struct_scripting_1_1_memory_profile_1_1_sample.html#a8d399597d77c33d5269271a7e0ec4e9c":[8,0,77,3,0,1],
-"struct_scripting_1_1_memory_profile_1_1_sample.html#a8d399597d77c33d5269271a7e0ec4e9c":[9,0,67,3,0,1],
-"struct_scripting_1_1_memory_profile_1_1_sample.html#a98643fdb3029c4c807100c5e853be981":[8,0,77,3,0,8],
-"struct_scripting_1_1_memory_profile_1_1_sample.html#a98643fdb3029c4c807100c5e853be981":[9,0,67,3,0,8]
+"struct_scripting_1_1_memory_profile_1_1_sample.html#a8d399597d77c33d5269271a7e0ec4e9c":[9,0,67,3,0,1]
 };

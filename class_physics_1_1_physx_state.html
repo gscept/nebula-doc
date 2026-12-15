@@ -148,6 +148,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab9fa94e5917d03cdf66e086704e95df3" id="r_ab9fa94e5917d03cdf66e086704e95df3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab9fa94e5917d03cdf66e086704e95df3">onSleep</a> (physx::PxActor **actors, physx::PxU32 count)</td></tr>
 <tr class="memitem:a41ff2426b92a926973e37ea4eceb6db8" id="r_a41ff2426b92a926973e37ea4eceb6db8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a41ff2426b92a926973e37ea4eceb6db8">onContact</a> (const physx::PxContactPairHeader &amp;pairHeader, const physx::PxContactPair *pairs, physx::PxU32 nbPairs)</td></tr>
 <tr class="memitem:a1dcc7c6b0252a147d239a2f10d11b9a0" id="r_a1dcc7c6b0252a147d239a2f10d11b9a0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1dcc7c6b0252a147d239a2f10d11b9a0">onTrigger</a> (physx::PxTriggerPair *pairs, physx::PxU32 count)</td></tr>
+<tr class="memdesc:a1dcc7c6b0252a147d239a2f10d11b9a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">PhysX reports the trigger pairs of one scene at a time, from inside that scene's fetchResults, so every pair belongs to the scene Step is fetching.  <br /></td></tr>
 <tr class="memitem:a1146658a8351e05a52fcd70378588d3b" id="r_a1146658a8351e05a52fcd70378588d3b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1146658a8351e05a52fcd70378588d3b">onAdvance</a> (const physx::PxRigidBody *const *bodyBuffer, const physx::PxTransform *poseBuffer, const physx::PxU32 count)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
@@ -171,6 +172,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:adfee4cac461197182be255b3e07c0c6f" id="r_adfee4cac461197182be255b3e07c0c6f"><td class="memItemLeft"><a class="el" href="namespace_util.html#a87b3071227d8c725c43e4263dd4e91b6">Util::StackArray</a>&lt; <a class="el" href="struct_physics_1_1_material.html">Physics::Material</a>, 16 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#adfee4cac461197182be255b3e07c0c6f">materials</a></td></tr>
 <tr class="memitem:a203be856622c3571c7459216c36866fb" id="r_a203be856622c3571c7459216c36866fb"><td class="memItemLeft"><a class="el" href="namespace_util.html#a87b3071227d8c725c43e4263dd4e91b6">Util::StackArray</a>&lt; <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, 8 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a203be856622c3571c7459216c36866fb">activeSceneIds</a></td></tr>
 <tr class="memitem:a8861987ee59e27870bcc9597f4247545" id="r_a8861987ee59e27870bcc9597f4247545"><td class="memItemLeft"><a class="el" href="namespace_util.html#a87b3071227d8c725c43e4263dd4e91b6">Util::StackArray</a>&lt; <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, 8 &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a8861987ee59e27870bcc9597f4247545">deadSceneIds</a></td></tr>
+<tr class="memitem:aa065e1e46bb2202158068d7288e8743f" id="r_aa065e1e46bb2202158068d7288e8743f"><td class="memItemLeft"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa065e1e46bb2202158068d7288e8743f">fetchingScene</a></td></tr>
+<tr class="memdesc:aa065e1e46bb2202158068d7288e8743f"><td class="mdescLeft">&#160;</td><td class="mdescRight">the scene whose fetchResults is running, PhysX calls the simulation event callbacks from there  <br /></td></tr>
 <tr class="memitem:a0ff13b047898c06b4907c92ed2be0b47" id="r_a0ff13b047898c06b4907c92ed2be0b47"><td class="memItemLeft">physx::PxOverlapHit&#160;</td><td class="memItemRight"><a class="el" href="#a0ff13b047898c06b4907c92ed2be0b47">overlapBuffer</a> [<a class="el" href="physxstate_8h.html#a647664ac6eb12ca4ca9c8d6cab888af9">MAX_SHAPE_OVERLAPS</a>]</td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
@@ -444,6 +447,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>PhysX reports the trigger pairs of one scene at a time, from inside that scene's fetchResults, so every pair belongs to the scene Step is fetching. </p>
+<p>The pair's actors are not asked: a removed shape's actor may be gone with it (a level unloading). </p>
+
 </div>
 </div>
 <a id="ac1cbb05f6cc4df35bda3441256cbf170" name="ac1cbb05f6cc4df35bda3441256cbf170"></a>
@@ -662,6 +668,22 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa065e1e46bb2202158068d7288e8743f" name="aa065e1e46bb2202158068d7288e8743f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa065e1e46bb2202158068d7288e8743f">&#9670;&#160;</a></span>fetchingScene</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> Physics::PhysxState::fetchingScene</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the scene whose fetchResults is running, PhysX calls the simulation event callbacks from there </p>
 
 </div>
 </div>

@@ -1,5 +1,7 @@
 var NAVTREEINDEX77 =
 {
+"class_posix_1_1_posix_cpu.html#a4e43bdafc34fde129fcea1e00506bd55":[8,0,67,2,0],
+"class_posix_1_1_posix_cpu.html#a4e43bdafc34fde129fcea1e00506bd55":[9,0,59,2,0],
 "class_posix_1_1_posix_cpu.html#a78c22da01f07d44c137e34db0ae4b86c":[8,0,67,2,9],
 "class_posix_1_1_posix_cpu.html#a78c22da01f07d44c137e34db0ae4b86c":[9,0,59,2,9],
 "class_posix_1_1_posix_cpu.html#a7f630174cee2067e8e40abdab8bbc152":[8,0,67,2,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX77 =
 "class_posix_1_1_posix_ip_address.html#a6b69e6e71acbad347bc63261effff027":[8,0,67,10,1],
 "class_posix_1_1_posix_ip_address.html#a6b69e6e71acbad347bc63261effff027":[9,0,59,10,1],
 "class_posix_1_1_posix_ip_address.html#a712af2df69d13c5ae4b090512b4deb5d":[8,0,67,10,19],
-"class_posix_1_1_posix_ip_address.html#a712af2df69d13c5ae4b090512b4deb5d":[9,0,59,10,19],
-"class_posix_1_1_posix_ip_address.html#a80c094238705fff851784dfb7155dd08":[8,0,67,10,5],
-"class_posix_1_1_posix_ip_address.html#a80c094238705fff851784dfb7155dd08":[9,0,59,10,5]
+"class_posix_1_1_posix_ip_address.html#a712af2df69d13c5ae4b090512b4deb5d":[9,0,59,10,19]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX142 =
 {
+"struct_core_graphics_1_1_g_p_u_lang_shader_create_info.html#a4db75ded3fb3648ea176cfc9abc1960b":[9,0,12,48,0],
+"struct_core_graphics_1_1_g_p_u_lang_shader_create_info.html#abd02aa075fb20a7bbf8a874a4b026ccc":[8,0,13,49,1],
 "struct_core_graphics_1_1_g_p_u_lang_shader_create_info.html#abd02aa075fb20a7bbf8a874a4b026ccc":[9,0,12,48,1],
 "struct_core_graphics_1_1_gpu_buffer_types_1_1_setup_flags.html":[8,0,13,0,0],
 "struct_core_graphics_1_1_gpu_buffer_types_1_1_setup_flags.html":[9,0,12,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX142 =
 "struct_core_graphics_1_1_mesh_create_info.html#a4313777bc8cae7c79d552e2be135acc2":[9,0,12,63,0],
 "struct_core_graphics_1_1_mesh_create_info.html#a47c36799f3a39450fb2f93e7cffa8312":[8,0,13,64,2],
 "struct_core_graphics_1_1_mesh_create_info.html#a47c36799f3a39450fb2f93e7cffa8312":[9,0,12,63,2],
-"struct_core_graphics_1_1_mesh_create_info.html#a612b6a821f165778b3b28f1d4ea0cb50":[8,0,13,64,1],
-"struct_core_graphics_1_1_mesh_create_info.html#a612b6a821f165778b3b28f1d4ea0cb50":[9,0,12,63,1],
-"struct_core_graphics_1_1_mesh_create_info.html#a6e7fb9bc52d6785dbcefd9f60887b746":[8,0,13,64,6]
+"struct_core_graphics_1_1_mesh_create_info.html#a612b6a821f165778b3b28f1d4ea0cb50":[8,0,13,64,1]
 };

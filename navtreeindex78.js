@@ -1,5 +1,7 @@
 var NAVTREEINDEX78 =
 {
+"class_posix_1_1_posix_ip_address.html#a80c094238705fff851784dfb7155dd08":[8,0,67,10,5],
+"class_posix_1_1_posix_ip_address.html#a80c094238705fff851784dfb7155dd08":[9,0,59,10,5],
 "class_posix_1_1_posix_ip_address.html#a89c73d1958ee6b9b42bc14734626a68f":[8,0,67,10,20],
 "class_posix_1_1_posix_ip_address.html#a89c73d1958ee6b9b42bc14734626a68f":[9,0,59,10,20],
 "class_posix_1_1_posix_ip_address.html#a8d177ad68e3de81325921be2fb72a040":[8,0,67,10,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX78 =
 "class_posix_1_1_posix_socket.html#ac002c7bbb1d9667d13e672bf2523f0d1a83e64a4492e5c957d49323560c48bffa":[8,0,67,16,0,8],
 "class_posix_1_1_posix_socket.html#ac002c7bbb1d9667d13e672bf2523f0d1a83e64a4492e5c957d49323560c48bffa":[9,0,59,16,0,8],
 "class_posix_1_1_posix_socket.html#ac002c7bbb1d9667d13e672bf2523f0d1a8672481445a2cf8748b79bdfd5642f5a":[8,0,67,16,0,22],
-"class_posix_1_1_posix_socket.html#ac002c7bbb1d9667d13e672bf2523f0d1a8672481445a2cf8748b79bdfd5642f5a":[9,0,59,16,0,22],
-"class_posix_1_1_posix_socket.html#ac002c7bbb1d9667d13e672bf2523f0d1a8b9633703caa7faacbcf4099e928df76":[8,0,67,16,0,30],
-"class_posix_1_1_posix_socket.html#ac002c7bbb1d9667d13e672bf2523f0d1a8b9633703caa7faacbcf4099e928df76":[9,0,59,16,0,30]
+"class_posix_1_1_posix_socket.html#ac002c7bbb1d9667d13e672bf2523f0d1a8672481445a2cf8748b79bdfd5642f5a":[9,0,59,16,0,22]
 };

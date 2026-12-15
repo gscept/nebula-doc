@@ -1,5 +1,7 @@
 var NAVTREEINDEX143 =
 {
+"struct_core_graphics_1_1_mesh_create_info.html#a612b6a821f165778b3b28f1d4ea0cb50":[9,0,12,63,1],
+"struct_core_graphics_1_1_mesh_create_info.html#a6e7fb9bc52d6785dbcefd9f60887b746":[8,0,13,64,6],
 "struct_core_graphics_1_1_mesh_create_info.html#a6e7fb9bc52d6785dbcefd9f60887b746":[9,0,12,63,6],
 "struct_core_graphics_1_1_mesh_create_info.html#ad56ac1adeaa020e57b9db6efc0dd87f7":[8,0,13,64,7],
 "struct_core_graphics_1_1_mesh_create_info.html#ad56ac1adeaa020e57b9db6efc0dd87f7":[9,0,12,63,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX143 =
 "struct_core_graphics_1_1_pipeline_ray_tracing_table.html#ace9947c613c7a36e8d885c12e1462d6d":[9,0,12,84,1],
 "struct_core_graphics_1_1_ray_dispatch_table.html":[8,0,13,89],
 "struct_core_graphics_1_1_ray_dispatch_table.html":[9,0,12,88],
-"struct_core_graphics_1_1_ray_dispatch_table.html#a4891d1064dcc9a59a51ef8ca42eccb37":[8,0,13,89,4],
-"struct_core_graphics_1_1_ray_dispatch_table.html#a4891d1064dcc9a59a51ef8ca42eccb37":[9,0,12,88,4],
-"struct_core_graphics_1_1_ray_dispatch_table.html#a4f3937a70bf3c65f39e58343f0da8e23":[8,0,13,89,3]
+"struct_core_graphics_1_1_ray_dispatch_table.html#a4891d1064dcc9a59a51ef8ca42eccb37":[8,0,13,89,4]
 };

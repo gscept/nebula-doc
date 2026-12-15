@@ -1,5 +1,7 @@
 var NAVTREEINDEX124 =
 {
+"namespace_im3d.html#ae2e18e457b477b6ed6efa9db199ab301":[8,0,34,64],
+"namespace_im3d.html#ae48e64628bf35828fe7d438d11530576":[8,0,34,83],
 "namespace_im3d.html#ae5197a424390f99b794feb226d67f69e":[8,0,34,30],
 "namespace_im3d.html#ae5197a424390f99b794feb226d67f69ea002f5b6fb94b71fb8231d315944f275e":[8,0,34,30,0],
 "namespace_im3d.html#ae5197a424390f99b794feb226d67f69ea1e7d168056d8275fa4b0b908a1362ced":[8,0,34,30,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX124 =
 "namespace_math.html#a0ebda5492f457c6c09e312dd645a4a21":[8,0,47,380],
 "namespace_math.html#a139ada89b8c035b3d474b3d77c13ab46":[8,0,47,232],
 "namespace_math.html#a13a8a588954889171fa4737c71752f04":[8,0,47,324],
-"namespace_math.html#a1448640f34330f096cdda3089c9f3a7e":[8,0,47,93],
-"namespace_math.html#a147ea782a66f4079eb02dc80ea4d2e99":[8,0,47,94],
-"namespace_math.html#a149b1a0c5da30db4c59f729b478db844":[8,0,47,362]
+"namespace_math.html#a1448640f34330f096cdda3089c9f3a7e":[8,0,47,93]
 };

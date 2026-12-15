@@ -1,5 +1,7 @@
 var NAVTREEINDEX159 =
 {
+"struct_math_1_1mat4.html#a5f99882d5dcd597fed49cf33372f6eae":[9,0,43,22,29],
+"struct_math_1_1mat4.html#a6ba871960a2373e8111ea64fd27577f3":[8,0,47,22,22],
 "struct_math_1_1mat4.html#a6ba871960a2373e8111ea64fd27577f3":[9,0,43,22,22],
 "struct_math_1_1mat4.html#a700e33e4d80569c05aa441c6aef856e4":[8,0,47,22,31],
 "struct_math_1_1mat4.html#a700e33e4d80569c05aa441c6aef856e4":[9,0,43,22,31],
@@ -247,7 +249,5 @@ var NAVTREEINDEX159 =
 "struct_math_1_1vec2.html#a4b4a363d16ffdcdc316ea7d2c760e62e":[9,0,43,38,18],
 "struct_math_1_1vec2.html#a4c9680b78e4399c103b6b0eddfc1a255":[8,0,47,38,23],
 "struct_math_1_1vec2.html#a4c9680b78e4399c103b6b0eddfc1a255":[9,0,43,38,23],
-"struct_math_1_1vec2.html#a59cae2d21146e5aa359dc0245c74d214":[8,0,47,38,25],
-"struct_math_1_1vec2.html#a59cae2d21146e5aa359dc0245c74d214":[9,0,43,38,25],
-"struct_math_1_1vec2.html#a5c6a64f589a30b9320f69abf6f68d898":[8,0,47,38,21]
+"struct_math_1_1vec2.html#a59cae2d21146e5aa359dc0245c74d214":[8,0,47,38,25]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX157 =
 {
+"struct_lighting_1_1_0fstruct_0e_8texture_state.html#acc62d30787eda463b1e145497cbe8a35":[9,0,38,3,1],
+"struct_lighting_1_1_light_context_1_1_area_light_setup_info.html":[8,0,41,4,3],
 "struct_lighting_1_1_light_context_1_1_area_light_setup_info.html":[9,0,38,4,3],
 "struct_lighting_1_1_light_context_1_1_area_light_setup_info.html#a154a04fd0ebbc6013f7d24887f1f3431":[8,0,41,4,3,0],
 "struct_lighting_1_1_light_context_1_1_area_light_setup_info.html#a154a04fd0ebbc6013f7d24887f1f3431":[9,0,38,4,3,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX157 =
 "struct_materials_1_1_material_buffer.html#a186ed5640551098557cf5a7df9411956":[9,0,40,1,0],
 "struct_materials_1_1_material_buffer.html#a2f6b6b83c0f8c6913154fa0c6a963e8c":[8,0,44,1,4],
 "struct_materials_1_1_material_buffer.html#a2f6b6b83c0f8c6913154fa0c6a963e8c":[9,0,40,1,4],
-"struct_materials_1_1_material_buffer.html#a53d397a36997f72e18d532e1e7e2a24a":[8,0,44,1,6],
-"struct_materials_1_1_material_buffer.html#a53d397a36997f72e18d532e1e7e2a24a":[9,0,40,1,6],
-"struct_materials_1_1_material_buffer.html#a570123a9cfdad08bf20d96c3a6f9ca98":[8,0,44,1,1]
+"struct_materials_1_1_material_buffer.html#a53d397a36997f72e18d532e1e7e2a24a":[8,0,44,1,6]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX105 =
 {
+"class_vulkan_1_1_vk_sub_context_handler.html#a71f4a7762a6d9837d10cbcfd9abbd42c":[9,0,77,42,37],
+"class_vulkan_1_1_vk_sub_context_handler.html#a757b0afd514fab7fd680addc07d257f0":[8,0,91,42,27],
 "class_vulkan_1_1_vk_sub_context_handler.html#a757b0afd514fab7fd680addc07d257f0":[9,0,77,42,27],
 "class_vulkan_1_1_vk_sub_context_handler.html#a78e5dfcf572a3565010c0745b5f24843":[8,0,91,42,31],
 "class_vulkan_1_1_vk_sub_context_handler.html#a78e5dfcf572a3565010c0745b5f24843":[9,0,77,42,31],
@@ -247,7 +249,5 @@ var NAVTREEINDEX105 =
 "class_win32_1_1_win32_display_device.html#a1f461405382c71ae1c4a04b6ff126fad":[9,0,78,6,1],
 "class_win32_1_1_win32_display_device.html#a24083184c850f8c53e568742c68cf0eb":[8,0,92,6,14],
 "class_win32_1_1_win32_display_device.html#a24083184c850f8c53e568742c68cf0eb":[9,0,78,6,14],
-"class_win32_1_1_win32_display_device.html#a287a16159280fc055ea02bdaeda02491":[8,0,92,6,4],
-"class_win32_1_1_win32_display_device.html#a287a16159280fc055ea02bdaeda02491":[9,0,78,6,4],
-"class_win32_1_1_win32_display_device.html#a32d7154d1e9af6f7ffbb0d0fd007afd5":[8,0,92,6,3]
+"class_win32_1_1_win32_display_device.html#a287a16159280fc055ea02bdaeda02491":[8,0,92,6,4]
 };

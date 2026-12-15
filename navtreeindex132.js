@@ -1,5 +1,7 @@
 var NAVTREEINDEX132 =
 {
+"namespace_util.html#a7f22d08ff1e974fc94153df15f4ea8a2":[8,0,88,130],
+"namespace_util.html#a804384bbbdcd9f697e89b2bc86b15fba":[8,0,88,139],
 "namespace_util.html#a811c01affad2fa10d98f73a902289b73":[8,0,88,124],
 "namespace_util.html#a8181ea677b3f2874b3ba54b0dcd0a37d":[8,0,88,87],
 "namespace_util.html#a85738a75813ca34d463fa88bebb5c4b4":[8,0,88,128],
@@ -247,7 +249,5 @@ var NAVTREEINDEX132 =
 "namespace_vulkan.html#a930b6bfeb03e85dd2e9e5ce6a969245d":[8,0,91,202],
 "namespace_vulkan.html#a9560ead2c17ee24b461ca22d37e4c5ae":[8,0,91,224],
 "namespace_vulkan.html#a9791adee63fb8c997686ff68d755204b":[8,0,91,221],
-"namespace_vulkan.html#a996b0fa771ae293144bcffc0912d8e2f":[8,0,91,215],
-"namespace_vulkan.html#a9a0e4946003d188a25bd19b015d6e6cd":[8,0,91,179],
-"namespace_vulkan.html#a9b2ce54bb5ae315624651185d8717d11":[8,0,91,186]
+"namespace_vulkan.html#a996b0fa771ae293144bcffc0912d8e2f":[8,0,91,215]
 };

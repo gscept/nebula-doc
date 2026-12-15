@@ -1,5 +1,7 @@
 var NAVTREEINDEX110 =
 {
+"darwinsysteminfo_8h.html#a00364bea36ff06204eae4d1f1b825836":[10,0,0,3,17,1,2,1],
+"darwinsysteminfo_8h_source.html":[10,0,0,3,17,1,2],
 "darwintimer_8cc.html":[10,0,0,3,19,1,0],
 "darwintimer_8h.html":[10,0,0,3,19,1,1],
 "darwintimer_8h.html#a8209a98a87a7c55d9f118cf450bb4dac":[10,0,0,3,19,1,1,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX110 =
 "dir_784e7a454372ebcf5f550f4608c88955.html":[10,0,0,7,23],
 "dir_78fa18e68da72083c2d2a2968060df43.html":[10,0,0,7,13],
 "dir_7c169f8df77f58a66e45d7cf19b28cb2.html":[10,0,0,3,9],
-"dir_7ce72730e6b9c94a8fd79b6a1165ab77.html":[10,0,0,7,25],
-"dir_7f04cc96a111164d76896d3e5a07e1e7.html":[10,0,0,3,9,1],
-"dir_7f6fce5bd465b88084da407b07c1d731.html":[10,0,0,7,5,4]
+"dir_7ce72730e6b9c94a8fd79b6a1165ab77.html":[10,0,0,7,25]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX108 =
 {
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a1eeab6c54d53f8791a22e79a62bc0784":[8,0,92,19,0,36],
+"class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a1eeab6c54d53f8791a22e79a62bc0784":[9,0,78,19,0,36],
 "class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a2ae497e716b0e58a4b9997029a345971":[8,0,92,19,0,12],
 "class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a2ae497e716b0e58a4b9997029a345971":[9,0,78,19,0,12],
 "class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a2ca90515dc447ee80807b3f10cdcb0e6":[8,0,92,19,0,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX108 =
 "class_win32_1_1_win32_thread.html#ac76c72d2a83d52b5561aafb6669b490e":[9,0,78,23,3],
 "class_win32_1_1_win32_thread.html#adb8b8f36681173cf6a1af0525164f270":[8,0,92,23,21],
 "class_win32_1_1_win32_thread.html#adb8b8f36681173cf6a1af0525164f270":[9,0,78,23,21],
-"class_win32_1_1_win32_thread.html#addf18585d275d8df63bf0a13e798a84b":[8,0,92,23,23],
-"class_win32_1_1_win32_thread.html#addf18585d275d8df63bf0a13e798a84b":[9,0,78,23,23],
-"class_win32_1_1_win32_thread.html#adf654cde404909e33366ed23c01aea9e":[8,0,92,23,25]
+"class_win32_1_1_win32_thread.html#addf18585d275d8df63bf0a13e798a84b":[8,0,92,23,23]
 };

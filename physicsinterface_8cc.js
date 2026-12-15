@@ -19,7 +19,7 @@ var physicsinterface_8cc =
     [ "Physics::SetJointBreakCallback", "namespace_physics.html#a68d14c0ae19a68f83ae34ea06be6d059", null ],
     [ "Physics::SetOnSleepCallback", "namespace_physics.html#a9af299c4259dad92ae554d3a2c2a8b79", null ],
     [ "Physics::SetOnWakeCallback", "namespace_physics.html#ac9faf5b2dec3610772037a5bff6b639f", null ],
-    [ "Physics::SetPhysicsMaterial", "namespace_physics.html#ae2ac4d01d9f2cd314c02e4ddabfa789f", null ],
+    [ "Physics::SetPhysicsMaterial", "namespace_physics.html#a488a5a44c095b18f8d03480927d32bcf", null ],
     [ "Physics::SetTriggerEventCallback", "namespace_physics.html#ac0943223be880323969737a3e5caee48", null ],
     [ "Physics::Setup", "namespace_physics.html#a940b47bed35103b34f9c3652b4c7c53a", null ],
     [ "Physics::ShutDown", "namespace_physics.html#a53923e58ea149e8f8e4466431ff849e5", null ],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX133 =
 {
+"namespace_vulkan.html#a9a0e4946003d188a25bd19b015d6e6cd":[8,0,91,179],
+"namespace_vulkan.html#a9b2ce54bb5ae315624651185d8717d11":[8,0,91,186],
 "namespace_vulkan.html#a9c629666d61d8d87c4364f5b8df2c5dc":[8,0,91,265],
 "namespace_vulkan.html#a9cd8bc061898498a4791a9ae70141e0a":[8,0,91,190],
 "namespace_vulkan.html#a9cdb3bdaef222bdf2e343167a6254f7f":[8,0,91,98],
@@ -247,7 +249,5 @@ var NAVTREEINDEX133 =
 "navmeshbuilder_8h.html":[10,0,0,0,8,7],
 "navmeshbuilder_8h_source.html":[10,0,0,0,8,7],
 "navmeshdocument_8cc.html":[10,0,0,0,9,1,4],
-"navmeshdocument_8h.html":[10,0,0,0,9,1,5],
-"navmeshdocument_8h_source.html":[10,0,0,0,9,1,5],
-"navmeshsources_8cc.html":[10,0,0,0,9,1,6]
+"navmeshdocument_8h.html":[10,0,0,0,9,1,5]
 };

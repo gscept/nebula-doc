@@ -166,7 +166,7 @@ var namespace_physics =
     [ "SetJointBreakCallback", "namespace_physics.html#a68d14c0ae19a68f83ae34ea06be6d059", null ],
     [ "SetOnSleepCallback", "namespace_physics.html#a9af299c4259dad92ae554d3a2c2a8b79", null ],
     [ "SetOnWakeCallback", "namespace_physics.html#ac9faf5b2dec3610772037a5bff6b639f", null ],
-    [ "SetPhysicsMaterial", "namespace_physics.html#ae2ac4d01d9f2cd314c02e4ddabfa789f", null ],
+    [ "SetPhysicsMaterial", "namespace_physics.html#a488a5a44c095b18f8d03480927d32bcf", null ],
     [ "SetTriggerEventCallback", "namespace_physics.html#ac0943223be880323969737a3e5caee48", null ],
     [ "Setup", "namespace_physics.html#a940b47bed35103b34f9c3652b4c7c53a", null ],
     [ "ShapeCast", "namespace_physics.html#adb70b9d38c4c89a2a5f2b61c081029ef", null ],

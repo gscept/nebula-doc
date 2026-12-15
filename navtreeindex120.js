@@ -1,5 +1,7 @@
 var NAVTREEINDEX120 =
 {
+"namespace_core_graphics.html#ae5d17e9014cde640ffa9e824151e1a90a714a0256aeb72a90e7639122436d5837":[8,0,13,171,4],
+"namespace_core_graphics.html#ae5d17e9014cde640ffa9e824151e1a90a82319d4a7302d5ff8c1fbd00d22d0929":[8,0,13,171,6],
 "namespace_core_graphics.html#ae5d17e9014cde640ffa9e824151e1a90abdf7f7baecec8138e4b85f027dfefc31":[8,0,13,171,0],
 "namespace_core_graphics.html#ae5d17e9014cde640ffa9e824151e1a90ac5eb638c1de4cd74c78d1fc1e24acb93":[8,0,13,171,2],
 "namespace_core_graphics.html#ae5d17e9014cde640ffa9e824151e1a90ad94b42030b9785fd754d5c1754961269":[8,0,13,171,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX120 =
 "namespace_dynui.html#a9011ddbfd18d2d20bcfaad553ace1752":[8,0,19,25],
 "namespace_dynui.html#a907a2c62f5ed135270a642cece5b3e71":[8,0,19,29],
 "namespace_dynui.html#a9adf613e484a24170a316f2ea12f0e3a":[8,0,19,23],
-"namespace_dynui.html#ab73700f499af46c350ff9ada9a955c5f":[8,0,19,35],
-"namespace_dynui.html#ab97d79dbbbfc950d973827d8c8ac176e":[8,0,19,33],
-"namespace_dynui.html#abe82df8e32e77f35c1b10a45d122e6cb":[8,0,19,44]
+"namespace_dynui.html#ab73700f499af46c350ff9ada9a955c5f":[8,0,19,35]
 };
