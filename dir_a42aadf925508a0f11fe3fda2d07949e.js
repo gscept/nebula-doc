@@ -4,6 +4,8 @@ var dir_a42aadf925508a0f11fe3fda2d07949e =
     [ "win32", "dir_4b631a347c21c14391093c6ef045e616.html", "dir_4b631a347c21c14391093c6ef045e616" ],
     [ "debugcounter.cc", "debugcounter_8cc.html", "debugcounter_8cc" ],
     [ "debugcounter.h", "debugcounter_8h.html", "debugcounter_8h" ],
+    [ "debugdraw.cc", "debugdraw_8cc.html", "debugdraw_8cc" ],
+    [ "debugdraw.h", "debugdraw_8h.html", "debugdraw_8h" ],
     [ "debugfloat.h", "debugfloat_8h.html", "debugfloat_8h" ],
     [ "debughandler.cc", "debughandler_8cc.html", "debughandler_8cc" ],
     [ "debughandler.h", "debughandler_8h.html", "debughandler_8h" ],

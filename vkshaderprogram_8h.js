@@ -3,7 +3,6 @@ var vkshaderprogram_8h =
     [ "Vulkan::VkShaderProgramSetupInfo", "struct_vulkan_1_1_vk_shader_program_setup_info.html", "struct_vulkan_1_1_vk_shader_program_setup_info" ],
     [ "Vulkan::VkShaderProgramRuntimeInfo", "struct_vulkan_1_1_vk_shader_program_runtime_info.html", "struct_vulkan_1_1_vk_shader_program_runtime_info" ],
     [ "Vulkan::VkProgramReflectionInfo", "struct_vulkan_1_1_vk_program_reflection_info.html", "struct_vulkan_1_1_vk_program_reflection_info" ],
-    [ "Vulkan::ShaderProgramAllocator", "namespace_vulkan.html#a1b8f16d639a12a71560196bc11f1a75a", null ],
     [ "Vulkan::VkShaderProgramCreateShader", "namespace_vulkan.html#a698a51aedd91e34f23dcc5fa2690a23d", null ],
     [ "Vulkan::VkShaderProgramCreateShader", "namespace_vulkan.html#a4e7ae0822cd6bf8d0fb7b462089c929d", null ],
     [ "Vulkan::VkShaderProgramDiscard", "namespace_vulkan.html#a75a830679100749d4440e676389b6e5c", null ],

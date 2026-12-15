@@ -116,8 +116,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_graphics
 
 <p><code>#include &lt;<a class="el" href="cameramanager_8h_source.html">cameramanager.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Handles camera related properties. </p>
-<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2020 Individual contributors, see AUTHORS file </dd></dl>
+<div class="textblock"><p>Picks which camera entity drives which view, and writes its projection and view onto the camera entity the view draws with. </p>
+<p>A view gets the enabled Camera component with the highest priority; a tie keeps the camera that is already driving it, so two cameras with the same priority do not move the view between frames.</p>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2020-2026 Individual contributors, see AUTHORS file </dd></dl>
 </div>
 <p>Inherits <a class="el" href="class_game_1_1_manager.html">Game::Manager</a>.</p>
 <table class="memberdecls">
@@ -132,7 +133,10 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:aa207df71a9f7dc64e2afc32cb978b1a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">called when added to game server  <br /></td></tr>
 <tr class="memitem:a9170798e58a9a28453e33df601da5917" id="r_a9170798e58a9a28453e33df601da5917"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9170798e58a9a28453e33df601da5917">OnDeactivate</a> () override</td></tr>
 <tr class="memdesc:a9170798e58a9a28453e33df601da5917"><td class="mdescLeft">&#160;</td><td class="mdescRight">called when removed from game server  <br /></td></tr>
-<tr class="memitem:aa25c10c020e99bb50c06b62b9f4e78be" id="r_aa25c10c020e99bb50c06b62b9f4e78be"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa25c10c020e99bb50c06b62b9f4e78be">InitUpdateCameraProcessor</a> ()</td></tr>
+<tr class="memitem:ae553480788c6335336af0075d2ad4123" id="r_ae553480788c6335336af0075d2ad4123"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae553480788c6335336af0075d2ad4123">OnFrame</a> () override</td></tr>
+<tr class="memdesc:ae553480788c6335336af0075d2ad4123"><td class="mdescLeft">&#160;</td><td class="mdescRight">called per-frame by the feature  <br /></td></tr>
+<tr class="memitem:abb4d9170e7a1410e2be0d865246d480b" id="r_abb4d9170e7a1410e2be0d865246d480b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abb4d9170e7a1410e2be0d865246d480b">ResolveCamera</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity)</td></tr>
+<tr class="memdesc:abb4d9170e7a1410e2be0d865246d480b"><td class="mdescLeft">&#160;</td><td class="mdescRight">one entity's Camera, against the best the manager has for every view  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
@@ -143,6 +147,8 @@ Static Private Member Functions</h2></td></tr>
 <tr class="memitem:ad195bbb33664381f2ea9030abbbfbd20" id="r_ad195bbb33664381f2ea9030abbbfbd20"><td class="memItemLeft">static <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad195bbb33664381f2ea9030abbbfbd20">GetProjection</a> (<a class="el" href="namespace_graphics_feature.html#a26fd20dda0cc6c82de211f9331bcf323">ViewHandle</a> handle)</td></tr>
 <tr class="memdesc:ad195bbb33664381f2ea9030abbbfbd20"><td class="mdescLeft">&#160;</td><td class="mdescRight">getter for projection matrix  <br /></td></tr>
 <tr class="memitem:aeb2e20bf11395e98f1ba3f3a03397408" id="r_aeb2e20bf11395e98f1ba3f3a03397408"><td class="memItemLeft">static <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>&#160;</td><td class="memItemRight"><a class="el" href="#aeb2e20bf11395e98f1ba3f3a03397408">GetLocalTransform</a> (<a class="el" href="namespace_graphics_feature.html#a26fd20dda0cc6c82de211f9331bcf323">ViewHandle</a> handle)</td></tr>
+<tr class="memitem:aed1a030b460d006562b00c073f84b443" id="r_aed1a030b460d006562b00c073f84b443"><td class="memItemLeft">static <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>&#160;</td><td class="memItemRight"><a class="el" href="#aed1a030b460d006562b00c073f84b443">GetActiveCamera</a> (<a class="el" href="namespace_graphics_feature.html#a26fd20dda0cc6c82de211f9331bcf323">ViewHandle</a> handle)</td></tr>
+<tr class="memdesc:aed1a030b460d006562b00c073f84b443"><td class="mdescLeft">&#160;</td><td class="mdescRight">the game entity whose Camera component drives this view, Invalid when the world has no enabled camera to put on it  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
@@ -210,6 +216,33 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="aed1a030b460d006562b00c073f84b443" name="aed1a030b460d006562b00c073f84b443"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed1a030b460d006562b00c073f84b443">&#9670;&#160;</a></span>GetActiveCamera()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> GraphicsFeature::CameraManager::GetActiveCamera </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespace_graphics_feature.html#a26fd20dda0cc6c82de211f9331bcf323">ViewHandle</a></td>          <td class="paramname"><span class="paramname"><em>handle</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the game entity whose Camera component drives this view, Invalid when the world has no enabled camera to put on it </p>
+
+</div>
+</div>
 <a id="aeb2e20bf11395e98f1ba3f3a03397408" name="aeb2e20bf11395e98f1ba3f3a03397408"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aeb2e20bf11395e98f1ba3f3a03397408">&#9670;&#160;</a></span>GetLocalTransform()</h2>
 
@@ -259,31 +292,6 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>getter for projection matrix </p>
-
-</div>
-</div>
-<a id="aa25c10c020e99bb50c06b62b9f4e78be" name="aa25c10c020e99bb50c06b62b9f4e78be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa25c10c020e99bb50c06b62b9f4e78be">&#9670;&#160;</a></span>InitUpdateCameraProcessor()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void GraphicsFeature::CameraManager::InitUpdateCameraProcessor </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
 
 </div>
 </div>
@@ -372,6 +380,35 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="ae553480788c6335336af0075d2ad4123" name="ae553480788c6335336af0075d2ad4123"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae553480788c6335336af0075d2ad4123">&#9670;&#160;</a></span>OnFrame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::CameraManager::OnFrame </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>called per-frame by the feature </p>
+
+<p>Reimplemented from <a class="el" href="class_game_1_1_manager.html#a648482ce8e6d6999162700129348fde1">Game::Manager</a>.</p>
+
+</div>
+</div>
 <a id="a2c11c8ed2e0f1f61008ed005f0539115" name="a2c11c8ed2e0f1f61008ed005f0539115"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2c11c8ed2e0f1f61008ed005f0539115">&#9670;&#160;</a></span>RegisterView()</h2>
 
@@ -396,6 +433,37 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>register a view </p>
+
+</div>
+</div>
+<a id="abb4d9170e7a1410e2be0d865246d480b" name="abb4d9170e7a1410e2be0d865246d480b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb4d9170e7a1410e2be0d865246d480b">&#9670;&#160;</a></span>ResolveCamera()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::CameraManager::ResolveCamera </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>one entity's Camera, against the best the manager has for every view </p>
 
 </div>
 </div>

@@ -117,8 +117,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_graphics
 <p><code>#include &lt;<a class="el" href="graphicsmanager_8h_source.html">graphicsmanager.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Handles logic for connecting the game layer with the render layer. </p>
-<p>Also handles simple graphics entities such as static models and similar.</p>
-<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2020 Individual contributors, see AUTHORS file </dd></dl>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2020-2026 Individual contributors, see AUTHORS file </dd></dl>
 </div>
 <p>Inherits <a class="el" href="class_game_1_1_manager.html">Game::Manager</a>.</p>
 <table class="memberdecls">
@@ -143,19 +142,36 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:ae909e02297fb55982426721bcc07d540" id="r_ae909e02297fb55982426721bcc07d540"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae909e02297fb55982426721bcc07d540">InitUpdateDDGIVolumeTransformProcessor</a> ()</td></tr>
 <tr class="memitem:a3c9973c6d755fa53a6a6f585739e8a59" id="r_a3c9973c6d755fa53a6a6f585739e8a59"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3c9973c6d755fa53a6a6f585739e8a59">InitUpdateEnvironmentProcessor</a> ()</td></tr>
 <tr class="memdesc:a3c9973c6d755fa53a6a6f585739e8a59"><td class="mdescLeft">&#160;</td><td class="mdescRight">The sun only moves when the entity has been turned, what the editor's environment panel has set stays until then.  <br /></td></tr>
+<tr class="memitem:a2ad277f8010777a10ccf6bc81e0bb82d" id="r_a2ad277f8010777a10ccf6bc81e0bb82d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2ad277f8010777a10ccf6bc81e0bb82d">InitCharacterProcessors</a> ()</td></tr>
+<tr class="memitem:a9281abefe26d0f7008fb5deb0e34b074" id="r_a9281abefe26d0f7008fb5deb0e34b074"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9281abefe26d0f7008fb5deb0e34b074">InitLightSettingsProcessors</a> ()</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-methods" class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
 Static Private Member Functions</h2></td></tr>
-<tr class="memitem:ad3c36ca206ff301c2606fc9a43388735" id="r_ad3c36ca206ff301c2606fc9a43388735"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad3c36ca206ff301c2606fc9a43388735">InitModel</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>, Model *)</td></tr>
-<tr class="memdesc:ad3c36ca206ff301c2606fc9a43388735"><td class="mdescLeft">&#160;</td><td class="mdescRight">called automatically when a model needs to be initialized  <br /></td></tr>
+<tr class="memitem:a7b8f42a012f53f4ad576946d594932bf" id="r_a7b8f42a012f53f4ad576946d594932bf"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7b8f42a012f53f4ad576946d594932bf">InitModel</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, Model *model)</td></tr>
+<tr class="memitem:abecd2887f1c23c9634a56bb9e7a3e742" id="r_abecd2887f1c23c9634a56bb9e7a3e742"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#abecd2887f1c23c9634a56bb9e7a3e742">DecayModel</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, Model *model)</td></tr>
+<tr class="memitem:a2a38433aa4b54641f0f095fdf8ba503b" id="r_a2a38433aa4b54641f0f095fdf8ba503b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a2a38433aa4b54641f0f095fdf8ba503b">InitModelRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, ModelRuntime *runtime)</td></tr>
+<tr class="memitem:a93c241ea53bb8cbf6220fa48ef5631df" id="r_a93c241ea53bb8cbf6220fa48ef5631df"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a93c241ea53bb8cbf6220fa48ef5631df">DecayModelRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, ModelRuntime *runtime)</td></tr>
+<tr class="memitem:a76cba6cbd2087a68311b1de60bcbc18b" id="r_a76cba6cbd2087a68311b1de60bcbc18b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a76cba6cbd2087a68311b1de60bcbc18b">InitAnimator</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, Animator *animator)</td></tr>
+<tr class="memitem:a33692ec418d94a80c49ce0995ca353cb" id="r_a33692ec418d94a80c49ce0995ca353cb"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a33692ec418d94a80c49ce0995ca353cb">DecayAnimator</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, Animator *animator)</td></tr>
+<tr class="memitem:aa291fb25d847615dbe51eb5a70fd6e82" id="r_aa291fb25d847615dbe51eb5a70fd6e82"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa291fb25d847615dbe51eb5a70fd6e82">InitAnimatorRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, AnimatorRuntime *runtime)</td></tr>
+<tr class="memitem:ad59484002efdcd962456a39246b60209" id="r_ad59484002efdcd962456a39246b60209"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad59484002efdcd962456a39246b60209">InitDirectionalLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, DirectionalLight *light)</td></tr>
+<tr class="memitem:a4de28ddae7e157a2cd8c31ae9778317f" id="r_a4de28ddae7e157a2cd8c31ae9778317f"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4de28ddae7e157a2cd8c31ae9778317f">DecayDirectionalLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, DirectionalLight *light)</td></tr>
+<tr class="memitem:a78c9b6e4992e6eeebb41dad254a92d01" id="r_a78c9b6e4992e6eeebb41dad254a92d01"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a78c9b6e4992e6eeebb41dad254a92d01">InitDirectionalLightRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, DirectionalLightRuntime *runtime)</td></tr>
+<tr class="memitem:a6faa2e94b7c715180664353f3c21ddf4" id="r_a6faa2e94b7c715180664353f3c21ddf4"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6faa2e94b7c715180664353f3c21ddf4">DecayDirectionalLightRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, DirectionalLightRuntime *runtime)</td></tr>
+<tr class="memitem:a1b70f80f6866d4496e95a72243ebf274" id="r_a1b70f80f6866d4496e95a72243ebf274"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1b70f80f6866d4496e95a72243ebf274">InitPointLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PointLight *light)</td></tr>
+<tr class="memitem:afcb6ac326db67f8a02aeb9c6f9d75bcb" id="r_afcb6ac326db67f8a02aeb9c6f9d75bcb"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afcb6ac326db67f8a02aeb9c6f9d75bcb">DecayPointLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PointLight *light)</td></tr>
+<tr class="memitem:a837389bb0d065d2a901dde5a3fd0c83c" id="r_a837389bb0d065d2a901dde5a3fd0c83c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a837389bb0d065d2a901dde5a3fd0c83c">InitPointLightRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PointLightRuntime *runtime)</td></tr>
+<tr class="memitem:aece306aff7348866da698891df6ef856" id="r_aece306aff7348866da698891df6ef856"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aece306aff7348866da698891df6ef856">DecayPointLightRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PointLightRuntime *runtime)</td></tr>
+<tr class="memitem:a80aea8847de1eeba1a34666e7c343cc2" id="r_a80aea8847de1eeba1a34666e7c343cc2"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a80aea8847de1eeba1a34666e7c343cc2">InitSpotLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, SpotLight *light)</td></tr>
+<tr class="memitem:a3eb2610d7b876317d695ffc6c98c4ba9" id="r_a3eb2610d7b876317d695ffc6c98c4ba9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3eb2610d7b876317d695ffc6c98c4ba9">DecaySpotLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, SpotLight *light)</td></tr>
+<tr class="memitem:a8425e9c5ad1c6213bb18c23a7af72b5c" id="r_a8425e9c5ad1c6213bb18c23a7af72b5c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8425e9c5ad1c6213bb18c23a7af72b5c">InitSpotLightRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, SpotLightRuntime *runtime)</td></tr>
+<tr class="memitem:a1865696cc11f0a129e1ba9df3bc13a83" id="r_a1865696cc11f0a129e1ba9df3bc13a83"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1865696cc11f0a129e1ba9df3bc13a83">DecaySpotLightRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, SpotLightRuntime *runtime)</td></tr>
+<tr class="memitem:a7e91ceab9abb147a21f6019f0b301181" id="r_a7e91ceab9abb147a21f6019f0b301181"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7e91ceab9abb147a21f6019f0b301181">InitAreaLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, AreaLight *light)</td></tr>
+<tr class="memitem:ab2ae80df6108b2f4298bb3acff785b2f" id="r_ab2ae80df6108b2f4298bb3acff785b2f"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab2ae80df6108b2f4298bb3acff785b2f">DecayAreaLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, AreaLight *light)</td></tr>
+<tr class="memitem:a6bffd55db4afe9f08f6b584d699a60d9" id="r_a6bffd55db4afe9f08f6b584d699a60d9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6bffd55db4afe9f08f6b584d699a60d9">InitAreaLightRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, AreaLightRuntime *runtime)</td></tr>
+<tr class="memitem:a4b4db018a85945f914029d44956db7d0" id="r_a4b4db018a85945f914029d44956db7d0"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a4b4db018a85945f914029d44956db7d0">DecayAreaLightRuntime</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, AreaLightRuntime *runtime)</td></tr>
 <tr class="memitem:af55bf733e84fc2817a98e62a371c7a81" id="r_af55bf733e84fc2817a98e62a371c7a81"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#af55bf733e84fc2817a98e62a371c7a81">InitParticle</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, Particle *particle)</td></tr>
 <tr class="memdesc:af55bf733e84fc2817a98e62a371c7a81"><td class="mdescLeft">&#160;</td><td class="mdescRight">called automatically when a particle effect needs to be initialized  <br /></td></tr>
-<tr class="memitem:a1b70f80f6866d4496e95a72243ebf274" id="r_a1b70f80f6866d4496e95a72243ebf274"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1b70f80f6866d4496e95a72243ebf274">InitPointLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, PointLight *light)</td></tr>
-<tr class="memdesc:a1b70f80f6866d4496e95a72243ebf274"><td class="mdescLeft">&#160;</td><td class="mdescRight">called automatically when a point light needs to be initialized  <br /></td></tr>
-<tr class="memitem:a80aea8847de1eeba1a34666e7c343cc2" id="r_a80aea8847de1eeba1a34666e7c343cc2"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a80aea8847de1eeba1a34666e7c343cc2">InitSpotLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, SpotLight *light)</td></tr>
-<tr class="memdesc:a80aea8847de1eeba1a34666e7c343cc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">called automatically when a spot light needs to be initialized  <br /></td></tr>
-<tr class="memitem:a7e91ceab9abb147a21f6019f0b301181" id="r_a7e91ceab9abb147a21f6019f0b301181"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7e91ceab9abb147a21f6019f0b301181">InitAreaLight</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, AreaLight *light)</td></tr>
-<tr class="memdesc:a7e91ceab9abb147a21f6019f0b301181"><td class="mdescLeft">&#160;</td><td class="mdescRight">called automatically when an area light needs to be initialized  <br /></td></tr>
 <tr class="memitem:afa2505924192bbe650a4c4fe16c90aa7" id="r_afa2505924192bbe650a4c4fe16c90aa7"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afa2505924192bbe650a4c4fe16c90aa7">InitDecal</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, Decal *decal)</td></tr>
 <tr class="memdesc:afa2505924192bbe650a4c4fe16c90aa7"><td class="mdescLeft">&#160;</td><td class="mdescRight">called automatically when a decal needs to be initialized  <br /></td></tr>
 <tr class="memitem:a3575832ff2221d121e6882df08d173e5" id="r_a3575832ff2221d121e6882df08d173e5"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3575832ff2221d121e6882df08d173e5">InitDDGIVolume</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, DDGIVolume *volume)</td></tr>
@@ -220,7 +236,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span><span class="mlabel default">default</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -228,6 +244,312 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a33692ec418d94a80c49ce0995ca353cb" name="a33692ec418d94a80c49ce0995ca353cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33692ec418d94a80c49ce0995ca353cb">&#9670;&#160;</a></span>DecayAnimator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecayAnimator </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Animator *</td>          <td class="paramname"><span class="paramname"><em>animator</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab2ae80df6108b2f4298bb3acff785b2f" name="ab2ae80df6108b2f4298bb3acff785b2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2ae80df6108b2f4298bb3acff785b2f">&#9670;&#160;</a></span>DecayAreaLight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecayAreaLight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AreaLight *</td>          <td class="paramname"><span class="paramname"><em>light</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4b4db018a85945f914029d44956db7d0" name="a4b4db018a85945f914029d44956db7d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b4db018a85945f914029d44956db7d0">&#9670;&#160;</a></span>DecayAreaLightRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecayAreaLightRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AreaLightRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4de28ddae7e157a2cd8c31ae9778317f" name="a4de28ddae7e157a2cd8c31ae9778317f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4de28ddae7e157a2cd8c31ae9778317f">&#9670;&#160;</a></span>DecayDirectionalLight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecayDirectionalLight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DirectionalLight *</td>          <td class="paramname"><span class="paramname"><em>light</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6faa2e94b7c715180664353f3c21ddf4" name="a6faa2e94b7c715180664353f3c21ddf4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6faa2e94b7c715180664353f3c21ddf4">&#9670;&#160;</a></span>DecayDirectionalLightRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecayDirectionalLightRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DirectionalLightRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abecd2887f1c23c9634a56bb9e7a3e742" name="abecd2887f1c23c9634a56bb9e7a3e742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abecd2887f1c23c9634a56bb9e7a3e742">&#9670;&#160;</a></span>DecayModel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecayModel </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Model *</td>          <td class="paramname"><span class="paramname"><em>model</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a93c241ea53bb8cbf6220fa48ef5631df" name="a93c241ea53bb8cbf6220fa48ef5631df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93c241ea53bb8cbf6220fa48ef5631df">&#9670;&#160;</a></span>DecayModelRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecayModelRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ModelRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afcb6ac326db67f8a02aeb9c6f9d75bcb" name="afcb6ac326db67f8a02aeb9c6f9d75bcb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcb6ac326db67f8a02aeb9c6f9d75bcb">&#9670;&#160;</a></span>DecayPointLight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecayPointLight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PointLight *</td>          <td class="paramname"><span class="paramname"><em>light</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aece306aff7348866da698891df6ef856" name="aece306aff7348866da698891df6ef856"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aece306aff7348866da698891df6ef856">&#9670;&#160;</a></span>DecayPointLightRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecayPointLightRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PointLightRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a6bce5d5d93485cded694865a8df6d456" name="a6bce5d5d93485cded694865a8df6d456"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6bce5d5d93485cded694865a8df6d456">&#9670;&#160;</a></span>DecaySkeletonBone()</h2>
 
@@ -264,6 +586,142 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a3eb2610d7b876317d695ffc6c98c4ba9" name="a3eb2610d7b876317d695ffc6c98c4ba9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3eb2610d7b876317d695ffc6c98c4ba9">&#9670;&#160;</a></span>DecaySpotLight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecaySpotLight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SpotLight *</td>          <td class="paramname"><span class="paramname"><em>light</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1865696cc11f0a129e1ba9df3bc13a83" name="a1865696cc11f0a129e1ba9df3bc13a83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1865696cc11f0a129e1ba9df3bc13a83">&#9670;&#160;</a></span>DecaySpotLightRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::DecaySpotLightRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SpotLightRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a76cba6cbd2087a68311b1de60bcbc18b" name="a76cba6cbd2087a68311b1de60bcbc18b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76cba6cbd2087a68311b1de60bcbc18b">&#9670;&#160;</a></span>InitAnimator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitAnimator </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Animator *</td>          <td class="paramname"><span class="paramname"><em>animator</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa291fb25d847615dbe51eb5a70fd6e82" name="aa291fb25d847615dbe51eb5a70fd6e82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa291fb25d847615dbe51eb5a70fd6e82">&#9670;&#160;</a></span>InitAnimatorRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitAnimatorRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AnimatorRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a7e91ceab9abb147a21f6019f0b301181" name="a7e91ceab9abb147a21f6019f0b301181"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7e91ceab9abb147a21f6019f0b301181">&#9670;&#160;</a></span>InitAreaLight()</h2>
 
@@ -296,7 +754,64 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>called automatically when an area light needs to be initialized </p>
+</div>
+</div>
+<a id="a6bffd55db4afe9f08f6b584d699a60d9" name="a6bffd55db4afe9f08f6b584d699a60d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6bffd55db4afe9f08f6b584d699a60d9">&#9670;&#160;</a></span>InitAreaLightRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitAreaLightRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AreaLightRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2ad277f8010777a10ccf6bc81e0bb82d" name="a2ad277f8010777a10ccf6bc81e0bb82d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ad277f8010777a10ccf6bc81e0bb82d">&#9670;&#160;</a></span>InitCharacterProcessors()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitCharacterProcessors </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -372,6 +887,74 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="ad59484002efdcd962456a39246b60209" name="ad59484002efdcd962456a39246b60209"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad59484002efdcd962456a39246b60209">&#9670;&#160;</a></span>InitDirectionalLight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitDirectionalLight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DirectionalLight *</td>          <td class="paramname"><span class="paramname"><em>light</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a78c9b6e4992e6eeebb41dad254a92d01" name="a78c9b6e4992e6eeebb41dad254a92d01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78c9b6e4992e6eeebb41dad254a92d01">&#9670;&#160;</a></span>InitDirectionalLightRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitDirectionalLightRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DirectionalLightRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="af064e9ff3b1b6031ecbb95bf4d8d2a4b" name="af064e9ff3b1b6031ecbb95bf4d8d2a4b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af064e9ff3b1b6031ecbb95bf4d8d2a4b">&#9670;&#160;</a></span>InitEnvironment()</h2>
 
@@ -410,8 +993,33 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="ad3c36ca206ff301c2606fc9a43388735" name="ad3c36ca206ff301c2606fc9a43388735"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad3c36ca206ff301c2606fc9a43388735">&#9670;&#160;</a></span>InitModel()</h2>
+<a id="a9281abefe26d0f7008fb5deb0e34b074" name="a9281abefe26d0f7008fb5deb0e34b074"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9281abefe26d0f7008fb5deb0e34b074">&#9670;&#160;</a></span>InitLightSettingsProcessors()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitLightSettingsProcessors </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7b8f42a012f53f4ad576946d594932bf" name="a7b8f42a012f53f4ad576946d594932bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b8f42a012f53f4ad576946d594932bf">&#9670;&#160;</a></span>InitModel()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -442,7 +1050,39 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>called automatically when a model needs to be initialized </p>
+</div>
+</div>
+<a id="a2a38433aa4b54641f0f095fdf8ba503b" name="a2a38433aa4b54641f0f095fdf8ba503b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a38433aa4b54641f0f095fdf8ba503b">&#9670;&#160;</a></span>InitModelRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitModelRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ModelRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -515,7 +1155,39 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>called automatically when a point light needs to be initialized </p>
+</div>
+</div>
+<a id="a837389bb0d065d2a901dde5a3fd0c83c" name="a837389bb0d065d2a901dde5a3fd0c83c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a837389bb0d065d2a901dde5a3fd0c83c">&#9670;&#160;</a></span>InitPointLightRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitPointLightRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">PointLightRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -551,7 +1223,39 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>called automatically when a spot light needs to be initialized </p>
+</div>
+</div>
+<a id="a8425e9c5ad1c6213bb18c23a7af72b5c" name="a8425e9c5ad1c6213bb18c23a7af72b5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8425e9c5ad1c6213bb18c23a7af72b5c">&#9670;&#160;</a></span>InitSpotLightRuntime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsManager::InitSpotLightRuntime </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a></td>          <td class="paramname"><span class="paramname"><em>entity</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SpotLightRuntime *</td>          <td class="paramname"><span class="paramname"><em>runtime</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -827,6 +1531,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Cleanup all graphics entities. </p>
+<p>A world that is cleaned up never runs its decay buffers, so the render state of every component that made one is taken back here. What a runtime component made, that component gives back </p>
 
 <p>Reimplemented from <a class="el" href="class_game_1_1_manager.html#ae555bcc94f131790faca3d30ccda6fe7">Game::Manager</a>.</p>
 

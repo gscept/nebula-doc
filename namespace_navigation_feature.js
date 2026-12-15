@@ -106,7 +106,6 @@ var namespace_navigation_feature =
     [ "ReloadAreaTable", "namespace_navigation_feature.html#a681245f71b8fdd574ff07e386c2f0b12", null ],
     [ "RemoveDoor", "namespace_navigation_feature.html#a0472c8a7aa86a091a115fb74cbb50482", null ],
     [ "RemoveObstacle", "namespace_navigation_feature.html#a27b14666cb9e9d7de4d2b0fd4b4bb6e1", null ],
-    [ "RenderUI", "namespace_navigation_feature.html#acf8db598e8ae9eb2eefb70e3413a6393", null ],
     [ "RequestTarget", "namespace_navigation_feature.html#a7c445861f4b45dd685a1f3c6e5b256ce", null ],
     [ "SearchExtents", "namespace_navigation_feature.html#a477142ccde3faac794d9aa4b7f055106", null ],
     [ "SearchPath", "namespace_navigation_feature.html#a02c926d8419e14bac9baf67d8c8aaf2c", null ],

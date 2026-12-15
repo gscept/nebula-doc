@@ -116,7 +116,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_im3d_con
 
 <p><code>#include &lt;<a class="el" href="im3dcontext_8h_source.html">im3dcontext.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p><a class="el" href="namespace_nebula.html">Nebula</a> renderer for <a class="el" href="namespace_im3d.html">Im3d</a> gizmos. </p>
+<div class="textblock"><p>The <a class="el" href="namespace_im3d.html">Im3d</a> renderer. </p>
+<p>It answers the debug draw interface (<a class="el" href="namespace_debug.html">Debug</a>::) with <a class="el" href="namespace_im3d.html">Im3d</a> shapes, and it owns what only a renderer has: the canvas the shapes go on, the grid, and the gizmos the editor grabs.</p>
+<p>Filling in the interface happens when the context is created and it is taken back when the context is discarded, so the code that asks for a shape never has to know this renderer exists.</p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2018-2020 Individual contributors, see AUTHORS file </dd></dl>
 </div><hr/>The documentation for this class was generated from the following file:<ul>
 <li>/github/workspace/code/addons/dynui/im3d/<a class="el" href="im3dcontext_8h_source.html">im3dcontext.h</a></li>

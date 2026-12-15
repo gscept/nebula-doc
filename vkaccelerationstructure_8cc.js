@@ -24,8 +24,5 @@ var vkaccelerationstructure_8cc =
     [ "Vulkan::TlasGetVkDevice", "namespace_vulkan.html#a3aa084cc4563e63cb6acefd92aa8d77e", null ],
     [ "Vulkan::TlasGetVkRanges", "namespace_vulkan.html#aa9ef6a49b3945056e3455a037890a83f", null ],
     [ "CoreGraphics::TlasInitBuild", "namespace_core_graphics.html#a26d8382b536e159494138bdf0b55caf7", null ],
-    [ "CoreGraphics::TlasInitUpdate", "namespace_core_graphics.html#af943138a75def7ff9ec67b59fc5c5f2f", null ],
-    [ "Vulkan::blasAllocator", "namespace_vulkan.html#a9791adee63fb8c997686ff68d755204b", null ],
-    [ "Vulkan::blasInstanceAllocator", "namespace_vulkan.html#a10430ac15276221452cb76c27a9d0dd6", null ],
-    [ "Vulkan::tlasAllocator", "namespace_vulkan.html#aceac5c3b80922652cf420c0978ab5220", null ]
+    [ "CoreGraphics::TlasInitUpdate", "namespace_core_graphics.html#af943138a75def7ff9ec67b59fc5c5f2f", null ]
 ];

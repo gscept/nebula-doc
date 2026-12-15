@@ -66,8 +66,8 @@ var searchData=
   ['errorwouldblock_63',['ErrorWouldBlock',['../class_posix_1_1_posix_socket.html#ac002c7bbb1d9667d13e672bf2523f0d1a83e64a4492e5c957d49323560c48bffa',1,'Posix::PosixSocket::ErrorWouldBlock'],['../class_win32_1_1_win32_socket.html#a38cdc743b1e2012fbfc9c05df9b6b8f5a3938b72da6d913a2227b98f296e5aa60',1,'Win32::Win32Socket::ErrorWouldBlock']]],
   ['escape_64',['Escape',['../class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a6c7d4f1d3d883fa2a81d70d0cbd31c40',1,'Input::Key::Escape'],['../namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a013ec032d3460d4be4431c6ab1f8f224',1,'Nebula.Game.Escape']]],
   ['event_65',['Event',['../class_nebula_1_1_game_1_1_action_queue.html#a86b1ede596e9b3ee1304dba5b05cef45aa4ecfc70574394990cf17bd83df499f7',1,'Nebula::Game::ActionQueue']]],
-  ['event_5fdevice_66',['Event_Device',['../namespace_vulkan.html#ad8b06ac923bd66a5a19dd26b0799d9e0a967b0072933ba22994916c0431687208',1,'Vulkan']]],
-  ['event_5finfo_67',['Event_Info',['../namespace_vulkan.html#ad8b06ac923bd66a5a19dd26b0799d9e0a38f30830b593621abbc31901927f002e',1,'Vulkan']]],
+  ['event_5fdevice_66',['Event_Device',['../class_vulkan.html#ad8b06ac923bd66a5a19dd26b0799d9e0a967b0072933ba22994916c0431687208',1,'Vulkan']]],
+  ['event_5finfo_67',['Event_Info',['../class_vulkan.html#ad8b06ac923bd66a5a19dd26b0799d9e0a38f30830b593621abbc31901927f002e',1,'Vulkan']]],
   ['execute_68',['Execute',['../class_input_1_1_key.html#a5d63b7cb4e8f8305039e218c08e06c18a0554bb7a9314945986a07e01bc9ac795',1,'Input::Key::Execute'],['../namespace_nebula_1_1_game.html#a1c07289800ca6b2ab86ee387f9b3bd80a40cd014b7b6251e3a22e6a45a73a64e1',1,'Nebula.Game.Execute']]],
   ['executeinline_69',['ExecuteInline',['../namespace_core_graphics.html#ada94e4a78fc5558dabd3d3bdabc7e799a8a6d3b45f645e2e9a288efec156f270f',1,'CoreGraphics']]],
   ['executerecorded_70',['ExecuteRecorded',['../namespace_core_graphics.html#ada94e4a78fc5558dabd3d3bdabc7e799a33a3e561c60e38be99e56435a7c1d9dc',1,'CoreGraphics']]]

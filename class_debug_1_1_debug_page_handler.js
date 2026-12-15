@@ -11,6 +11,8 @@ var class_debug_1_1_debug_page_handler =
     [ "HandleTimerChartRequest", "class_debug_1_1_debug_page_handler.html#a0b8962fbd88bf783bef2e2fc9ca9596b", null ],
     [ "HandleTimerRequest", "class_debug_1_1_debug_page_handler.html#a6fbd3ba118fbb73748aa0f2bb569ac7c", null ],
     [ "HandleTimerTableSortRequest", "class_debug_1_1_debug_page_handler.html#a8da2932482ffb0da6d0e95c8e6dd2c60", null ],
+    [ "HumanReadableSize", "class_debug_1_1_debug_page_handler.html#a592633a9f23a7f36e429dc8f84473529", null ],
+    [ "WriteScopeProfiler", "class_debug_1_1_debug_page_handler.html#a6bb97aeae8bf33d14e8b53adb7751270", null ],
     [ "counterSortColumns", "class_debug_1_1_debug_page_handler.html#a9f988712981410c6b0f80d0e6554e131", null ],
     [ "timerSortColumns", "class_debug_1_1_debug_page_handler.html#a21075e907de908dc09d5a4d56835bc65", null ]
 ];

@@ -1,22 +1,5 @@
 var vkshader_8cc =
 [
-    [ "Vulkan::ShaderStages", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52b", [
-      [ "Vulkan::VertexShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52ba3fa93367c1469bf17e499769044f10fb", null ],
-      [ "Vulkan::HullShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52ba8084f701294fab1a971d937a0dc80323", null ],
-      [ "Vulkan::DomainShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52ba64202385f32cf5b065408fb36806677c", null ],
-      [ "Vulkan::GeometryShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52bae304b0614e05891079ca7a0f0a002142", null ],
-      [ "Vulkan::PixelShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52baebabd1e4cb4dca842bfbb2e172bd70b3", null ],
-      [ "Vulkan::ComputeShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52baf87fe190228b333e1b7f2bd27ba31668", null ],
-      [ "Vulkan::TaskShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52baf3d0aa6accdd62bca0a3630cae408af4", null ],
-      [ "Vulkan::MeshShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52ba5b1ae32162b19c41b8d0d8b767be7f95", null ],
-      [ "Vulkan::RayGenerationShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52baff838ab70797e5f209e02342f443fef8", null ],
-      [ "Vulkan::RayAnyHitShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52bad487c4b91b47bc274c3df16b0e826d41", null ],
-      [ "Vulkan::RayClosestHitShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52ba1c4741ae673af0a4fdb2a490a2bec349", null ],
-      [ "Vulkan::RayMissShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52baf0a57a7a6f9864ed1c7ced3f97e50495", null ],
-      [ "Vulkan::RayIntersectionShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52ba05d3e8a67c8e33ae2cbbaf328fc87593", null ],
-      [ "Vulkan::CallableShader", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52ba6922439958eb71f78717833d7fa0374c", null ],
-      [ "Vulkan::NumShaders", "namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52bab184a3fe081692db7d23d36179dd666b", null ]
-    ] ],
     [ "CoreGraphics::CreateShader", "namespace_core_graphics.html#aed31fcf4fb389aec44142f1126bfe421", null ],
     [ "CoreGraphics::DeleteShader", "namespace_core_graphics.html#a5680a0c80fafb8c6e935aea92e6af5ed", null ],
     [ "CoreGraphics::DestroyShader", "namespace_core_graphics.html#ab51cbce5faa9017eae977a65d25ac310", null ],
@@ -61,9 +44,5 @@ var vkshader_8cc =
     [ "Vulkan::ShaderVisibilityFromGPULang", "namespace_vulkan.html#a9b2ce54bb5ae315624651185d8717d11", null ],
     [ "Vulkan::UpdateOccupancy", "namespace_vulkan.html#a7da6269b27881ad2c49593cda2922974", null ],
     [ "Vulkan::UpdateValueDescriptorSet", "namespace_vulkan.html#a2b29d7204fbe42e122bdd1370a1cc7b8", null ],
-    [ "Vulkan::VkShaderCreateSignature", "namespace_vulkan.html#a124c6bbd44811cbbb51b6c2c30269bf4", null ],
-    [ "Vulkan::shaderAlloc", "namespace_vulkan.html#af27b9b36ca12e885d7df00e6c1a0e5bc", null ],
-    [ "Vulkan::VkShaderDescriptorSetCache", "namespace_vulkan.html#a9082a05116971436ae8abc11368f9941", null ],
-    [ "Vulkan::VkShaderLayoutCache", "namespace_vulkan.html#a68ba96d8d5a0ef5c777c65e84b9e02e0", null ],
-    [ "Vulkan::VkShaderPipelineCache", "namespace_vulkan.html#ac0aa110716e3b1d8895884f437899107", null ]
+    [ "Vulkan::VkShaderCreateSignature", "namespace_vulkan.html#afda96474bffab186b8333a450a391680", null ]
 ];

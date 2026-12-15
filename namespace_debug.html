@@ -113,7 +113,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_debu
   <div class="headertitle"><div class="title">Debug Namespace Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><dl class="section see"><dt>See also</dt><dd><a class="el" href="struct_debug_1_1_draw_backend.html">Debug::DrawBackend</a> </dd></dl>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file </dd></dl>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:_5Bstruct_5D_2Estate" id="r__5Bstruct_5D_2Estate"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_debug_1_1_0fstruct_0e_8state.html">[struct].state</a></td></tr>
@@ -121,6 +124,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print console output to HTML page.  <a href="class_debug_1_1_console_page_handler.html#details">More...</a><br /></td></tr>
 <tr class="memitem:CorePageHandler" id="r_CorePageHandler"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_core_page_handler.html">CorePageHandler</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provide information about <a class="el" href="namespace_core.html">Core</a> subsystem to debug http server.  <a href="class_debug_1_1_core_page_handler.html#details">More...</a><br /></td></tr>
+<tr class="memitem:CVarPageHandler" id="r_CVarPageHandler"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_c_var_page_handler.html">CVarPageHandler</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_http.html" title="This file was generated with Nebula Trifid&#39;s idlc compiler tool.">Http</a> request handler for the <a class="el" href="struct_core_1_1_c_var.html" title="A console variable.">Core::CVar</a> system.  <a href="class_debug_1_1_c_var_page_handler.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DebugCounter" id="r_DebugCounter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_debug_counter.html">DebugCounter</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A debug counter for counting events.  <a href="class_debug_1_1_debug_counter.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DebugFloat" id="r_DebugFloat"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_debug_float.html">DebugFloat</a></td></tr>
@@ -137,7 +142,10 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A debug timer for measuring time spent in code blocks.  <a href="class_debug_1_1_debug_timer.html#details">More...</a><br /></td></tr>
 <tr class="memitem:DisplayPageHandler" id="r_DisplayPageHandler"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_display_page_handler.html">DisplayPageHandler</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Provide information about the display to the debug http server.  <a href="class_debug_1_1_display_page_handler.html#details">More...</a><br /></td></tr>
+<tr class="memitem:DrawBackend" id="r_DrawBackend"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_debug_1_1_draw_backend.html">DrawBackend</a></td></tr>
 <tr class="memitem:FrameScriptInspector" id="r_FrameScriptInspector"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_frame_script_inspector.html">FrameScriptInspector</a></td></tr>
+<tr class="memitem:GamePageHandler" id="r_GamePageHandler"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_game_page_handler.html">GamePageHandler</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_http.html" title="This file was generated with Nebula Trifid&#39;s idlc compiler tool.">Http</a> request handler for the <a class="el" href="namespace_game.html" title="Game::EditorState.">Game</a> subsystem.  <a href="class_debug_1_1_game_page_handler.html#details">More...</a><br /></td></tr>
 <tr class="memitem:HelloWorldRequestHandler" id="r_HelloWorldRequestHandler"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_hello_world_request_handler.html">HelloWorldRequestHandler</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Most simple HttpRequestHandler possible.  <a href="class_debug_1_1_hello_world_request_handler.html#details">More...</a><br /></td></tr>
 <tr class="memitem:IoPageHandler" id="r_IoPageHandler"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_io_page_handler.html">IoPageHandler</a></td></tr>
@@ -156,15 +164,82 @@ Classes</h2></td></tr>
 <tr class="memitem:ThreadPageHandler" id="r_ThreadPageHandler"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_debug_1_1_thread_page_handler.html">ThreadPageHandler</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Displays info about currently running <a class="el" href="namespace_nebula.html">Nebula</a> threads.  <a href="class_debug_1_1_thread_page_handler.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a8d73ed4f0d265a09d38c1d52c694228d" id="r_a8d73ed4f0d265a09d38c1d52c694228d"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228d">DrawFlag</a> { <br />
+&#160;&#160;<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a> = 0x1
+, <a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da6b343726c82422bceda4f92bcebad7ad">DrawFlag_AlwaysOnTop</a> = 0x2
+, <a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d">DrawFlag_Wireframe</a> = 0x4
+, <a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da4ab6e28be70e6942d060194bc9e8eb1a">DrawFlag_Solid</a> = 0x8
+, <br />
+&#160;&#160;<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da63f97e8d70dff0dc20c6f9d99320a094">DrawFlag_Translucent</a> = 0x10
+<br />
+ }</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a25442ff28e209b27b34f7940f886c469" id="r_a25442ff28e209b27b34f7940f886c469"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a25442ff28e209b27b34f7940f886c469">__ImplementClass</a> (<a class="el" href="class_debug_1_1_game_page_handler.html">Debug::GamePageHandler</a>, 'GMPH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
+<tr class="memitem:a96111c16bdbec80d770a0faa4fd56cbb" id="r_a96111c16bdbec80d770a0faa4fd56cbb"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a96111c16bdbec80d770a0faa4fd56cbb">WritePageHeading</a> (const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">HtmlPageWriter</a> &gt; &amp;writer, const <a class="el" href="class_util_1_1_string.html">String</a> &amp;title, const <a class="el" href="class_util_1_1_string.html">String</a> &amp;worldLink)</td></tr>
+<tr class="memdesc:a96111c16bdbec80d770a0faa4fd56cbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the heading and navigation links every game page starts with.  <br /></td></tr>
+<tr class="memitem:a10021f602ad26fb5e95277e186361895" id="r_a10021f602ad26fb5e95277e186361895"><td class="memItemLeft">static const char *&#160;</td><td class="memItemRight"><a class="el" href="#a10021f602ad26fb5e95277e186361895">ComponentName</a> (<a class="el" href="struct_mem_db_1_1_attribute_id.html">MemDb::AttributeId</a> attr)</td></tr>
+<tr class="memitem:add0098a9b67e42518b8d82897adb92b9" id="r_add0098a9b67e42518b8d82897adb92b9"><td class="memItemLeft">static <a class="el" href="class_util_1_1_string.html">String</a>&#160;</td><td class="memItemRight"><a class="el" href="#add0098a9b67e42518b8d82897adb92b9">WorldHashToString</a> (<a class="el" href="struct_game_1_1_world_hash.html">WorldHash</a> hash)</td></tr>
+<tr class="memitem:a1550b776671f5cefcbed5355ecec4ecc" id="r_a1550b776671f5cefcbed5355ecec4ecc"><td class="memItemLeft">static <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1550b776671f5cefcbed5355ecec4ecc">CountSetBits</a> (const <a class="el" href="class_util_1_1_bit_field.html">Util::BitField</a>&lt; 256 &gt; &amp;bits)</td></tr>
+<tr class="memdesc:a1550b776671f5cefcbed5355ecec4ecc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Counts the set bits of a partition bitfield, skipping whole empty sections.  <br /></td></tr>
+<tr class="memitem:a5e32a2a806a7918a376df3729a2f1a38" id="r_a5e32a2a806a7918a376df3729a2f1a38"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a5e32a2a806a7918a376df3729a2f1a38">WriteInfoRow</a> (const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">HtmlPageWriter</a> &gt; &amp;writer, const <a class="el" href="class_util_1_1_string.html">String</a> &amp;key, const <a class="el" href="class_util_1_1_string.html">String</a> &amp;value)</td></tr>
+<tr class="memdesc:a5e32a2a806a7918a376df3729a2f1a38"><td class="mdescLeft">&#160;</td><td class="mdescRight">A row with two cells, used by the small key value tables.  <br /></td></tr>
+<tr class="memitem:af5b7794dc27d7137f5bdd7f80b4d3c01" id="r_af5b7794dc27d7137f5bdd7f80b4d3c01"><td class="memItemLeft">static <a class="el" href="class_util_1_1_array.html">Array</a>&lt; <a class="el" href="struct_mem_db_1_1_attribute_id.html">MemDb::AttributeId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af5b7794dc27d7137f5bdd7f80b4d3c01">SignatureAttributes</a> (const <a class="el" href="class_mem_db_1_1_table_signature.html">MemDb::TableSignature</a> &amp;signature)</td></tr>
 <tr class="memitem:a2564afb5fa30abbbac69ad40b3aecbb2" id="r_a2564afb5fa30abbbac69ad40b3aecbb2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2564afb5fa30abbbac69ad40b3aecbb2">__ImplementClass</a> (<a class="el" href="class_debug_1_1_core_page_handler.html">Debug::CorePageHandler</a>, 'CPGH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
+<tr class="memitem:aec45382cbd7d6a6b1c6d9429d2014b78" id="r_aec45382cbd7d6a6b1c6d9429d2014b78"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aec45382cbd7d6a6b1c6d9429d2014b78">__ImplementClass</a> (<a class="el" href="class_debug_1_1_c_var_page_handler.html">Debug::CVarPageHandler</a>, 'CVPH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
 <tr class="memitem:acd2aedf9206e42636b3c34dd907e559b" id="r_acd2aedf9206e42636b3c34dd907e559b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#acd2aedf9206e42636b3c34dd907e559b">__ImplementClass</a> (<a class="el" href="class_debug_1_1_string_atom_page_handler.html">Debug::StringAtomPageHandler</a>, 'SAPH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
 <tr class="memitem:a69cbe9d626e6ee67b544f5dafc70db58" id="r_a69cbe9d626e6ee67b544f5dafc70db58"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a69cbe9d626e6ee67b544f5dafc70db58">__ImplementClass</a> (<a class="el" href="class_debug_1_1_debug_counter.html">Debug::DebugCounter</a>, 'DBGC', <a class="el" href="class_core_1_1_ref_counted.html">Core::RefCounted</a>)</td></tr>
+<tr class="memitem:a40d68ba39f7c2ca0e796a16f373c9f21" id="r_a40d68ba39f7c2ca0e796a16f373c9f21"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a40d68ba39f7c2ca0e796a16f373c9f21">SetDrawBackend</a> (const <a class="el" href="struct_debug_1_1_draw_backend.html">DrawBackend</a> &amp;backend)</td></tr>
+<tr class="memdesc:a40d68ba39f7c2ca0e796a16f373c9f21"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> the draw backend for subsequent debug draw calls.  <br /></td></tr>
+<tr class="memitem:a41d9b49cf4a0d0f8e1f25ab2082e4a87" id="r_a41d9b49cf4a0d0f8e1f25ab2082e4a87"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a41d9b49cf4a0d0f8e1f25ab2082e4a87">ClearDrawBackend</a> ()</td></tr>
+<tr class="memdesc:a41d9b49cf4a0d0f8e1f25ab2082e4a87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clear the backend.  <br /></td></tr>
+<tr class="memitem:a02da58a4a7027ad1a7874b9abba85623" id="r_a02da58a4a7027ad1a7874b9abba85623"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a02da58a4a7027ad1a7874b9abba85623">HasDrawBackend</a> ()</td></tr>
+<tr class="memdesc:a02da58a4a7027ad1a7874b9abba85623"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the backend is set.  <br /></td></tr>
+<tr class="memitem:ac4537608ea7cb1e3abff24e17d6ecdf4" id="r_ac4537608ea7cb1e3abff24e17d6ecdf4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac4537608ea7cb1e3abff24e17d6ecdf4">DrawPoint</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;position, float size, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>)</td></tr>
+<tr class="memdesc:ac4537608ea7cb1e3abff24e17d6ecdf4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a point. size is the diameter in pixels.  <br /></td></tr>
+<tr class="memitem:addf8aaa7ad3037c1893bbfba99fea246" id="r_addf8aaa7ad3037c1893bbfba99fea246"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#addf8aaa7ad3037c1893bbfba99fea246">DrawLine</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;from, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;to, float width, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>)</td></tr>
+<tr class="memdesc:addf8aaa7ad3037c1893bbfba99fea246"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a line between two points in the world. width is in pixels.  <br /></td></tr>
+<tr class="memitem:a5232946d7e9c3ec1d24669afc0f47934" id="r_a5232946d7e9c3ec1d24669afc0f47934"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5232946d7e9c3ec1d24669afc0f47934">DrawLine</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;from, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;to, float width, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;colorFrom, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;colorTo, uint32_t flags)</td></tr>
+<tr class="memdesc:a5232946d7e9c3ec1d24669afc0f47934"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a line that changes color from one end to the other.  <br /></td></tr>
+<tr class="memitem:a8eaee042d36e9f834d4b597aba6756c2" id="r_a8eaee042d36e9f834d4b597aba6756c2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8eaee042d36e9f834d4b597aba6756c2">DrawTriangleEdges</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;a, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;b, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;c, float width, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>)</td></tr>
+<tr class="memdesc:a8eaee042d36e9f834d4b597aba6756c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw the edges of a triangle. width is in pixels.  <br /></td></tr>
+<tr class="memitem:afd549d4562eb70ab767e31dcf6315382" id="r_afd549d4562eb70ab767e31dcf6315382"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afd549d4562eb70ab767e31dcf6315382">DrawTriangle</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;a, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;b, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;c, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>|<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da4ab6e28be70e6942d060194bc9e8eb1a">DrawFlag_Solid</a>)</td></tr>
+<tr class="memdesc:afd549d4562eb70ab767e31dcf6315382"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a triangle. DrawFlag_Wireframe draws its edges instead of the face.  <br /></td></tr>
+<tr class="memitem:a9392a8e393fd05564ce495b5c4d6074e" id="r_a9392a8e393fd05564ce495b5c4d6074e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9392a8e393fd05564ce495b5c4d6074e">DrawTriangle</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;a, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;b, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;c, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;colorA, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;colorB, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;colorC, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>|<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da4ab6e28be70e6942d060194bc9e8eb1a">DrawFlag_Solid</a>)</td></tr>
+<tr class="memdesc:a9392a8e393fd05564ce495b5c4d6074e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a triangle whose corners have one color each.  <br /></td></tr>
+<tr class="memitem:abb4472dd432ccc4162a1b455a5fd9216" id="r_abb4472dd432ccc4162a1b455a5fd9216"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abb4472dd432ccc4162a1b455a5fd9216">DrawQuad</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;a, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;b, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;c, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;d, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>, float width=1.0f)</td></tr>
+<tr class="memdesc:abb4472dd432ccc4162a1b455a5fd9216"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a four corner shape.  <br /></td></tr>
+<tr class="memitem:af60e9413fa9231af0a8645fea02e3740" id="r_af60e9413fa9231af0a8645fea02e3740"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af60e9413fa9231af0a8645fea02e3740">DrawLineLoop</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> *points, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> numPoints, float width, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>)</td></tr>
+<tr class="memdesc:af60e9413fa9231af0a8645fea02e3740"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a closed polyline: the points in order, and the last back to the first.  <br /></td></tr>
+<tr class="memitem:a49c1019dd5af03143ae3a850681c9134" id="r_a49c1019dd5af03143ae3a850681c9134"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a49c1019dd5af03143ae3a850681c9134">DrawBox</a> (const <a class="el" href="class_math_1_1bbox.html">Math::bbox</a> &amp;box, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>|<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d">DrawFlag_Wireframe</a>, float width=1.0f)</td></tr>
+<tr class="memdesc:a49c1019dd5af03143ae3a850681c9134"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a box at its own position and size. width is the edge width in pixels.  <br /></td></tr>
+<tr class="memitem:a7e47d5360aba6eda355de52f92f5f88a" id="r_a7e47d5360aba6eda355de52f92f5f88a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7e47d5360aba6eda355de52f92f5f88a">DrawBox</a> (const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;transform, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>|<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d">DrawFlag_Wireframe</a>, float width=1.0f)</td></tr>
+<tr class="memdesc:a7e47d5360aba6eda355de52f92f5f88a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw the unit cube at a transform: the transform's scale is the box's size.  <br /></td></tr>
+<tr class="memitem:a9acda5349f95298c1132760701ce8ad4" id="r_a9acda5349f95298c1132760701ce8ad4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9acda5349f95298c1132760701ce8ad4">DrawOrientedBox</a> (const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;transform, const <a class="el" href="class_math_1_1bbox.html">Math::bbox</a> &amp;box, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>|<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d">DrawFlag_Wireframe</a>, float width=1.0f)</td></tr>
+<tr class="memdesc:a9acda5349f95298c1132760701ce8ad4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a box at a transform, in the space the transform puts. A box that is turned is not axis aligned.  <br /></td></tr>
+<tr class="memitem:a7beb438da6c6fd0919c6744f9d44937a" id="r_a7beb438da6c6fd0919c6744f9d44937a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7beb438da6c6fd0919c6744f9d44937a">DrawCircle</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;center, float radius, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;normal, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, float width, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>, int numSegments=24)</td></tr>
+<tr class="memdesc:a7beb438da6c6fd0919c6744f9d44937a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a ring in a plane. The normal is the plane the ring lies in, and numSegments how many lines it is cut into.  <br /></td></tr>
+<tr class="memitem:af554b68cd66463d08556bfc5cf7a8317" id="r_af554b68cd66463d08556bfc5cf7a8317"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af554b68cd66463d08556bfc5cf7a8317">DrawSphere</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;center, float radius, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>|<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d">DrawFlag_Wireframe</a>, float width=1.0f)</td></tr>
+<tr class="memdesc:af554b68cd66463d08556bfc5cf7a8317"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a sphere around a point. width is the line width of the rings the sphere is drawn as.  <br /></td></tr>
+<tr class="memitem:a03cd76c6aedc70e317ff976d0bec6922" id="r_a03cd76c6aedc70e317ff976d0bec6922"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a03cd76c6aedc70e317ff976d0bec6922">DrawSphere</a> (const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;transform, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>|<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d">DrawFlag_Wireframe</a>, float width=1.0f)</td></tr>
+<tr class="memdesc:a03cd76c6aedc70e317ff976d0bec6922"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw the unit sphere at a transform: the transform's scale is the sphere's size.  <br /></td></tr>
+<tr class="memitem:a74f64e7853b248583f84be22e0735e19" id="r_a74f64e7853b248583f84be22e0735e19"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a74f64e7853b248583f84be22e0735e19">DrawCylinder</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;from, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;to, float radius, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>, int numSegments=16, float width=1.0f)</td></tr>
+<tr class="memdesc:a74f64e7853b248583f84be22e0735e19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a tube from one point to the other. width is the line width in pixels.  <br /></td></tr>
+<tr class="memitem:a08584287fe91c1f9fefd0fd191bc4b5f" id="r_a08584287fe91c1f9fefd0fd191bc4b5f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a08584287fe91c1f9fefd0fd191bc4b5f">DrawCone</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;from, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;to, float radiusFrom, float radiusTo, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>, int numSegments=16, float width=1.0f)</td></tr>
+<tr class="memdesc:a08584287fe91c1f9fefd0fd191bc4b5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a tube that is wider at one end than at the other.  <br /></td></tr>
+<tr class="memitem:a98f0ea6f8939f4ee0358e2dd5d026047" id="r_a98f0ea6f8939f4ee0358e2dd5d026047"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a98f0ea6f8939f4ee0358e2dd5d026047">DrawAxes</a> (const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;transform, float length, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>, float width=2.0f)</td></tr>
+<tr class="memdesc:a98f0ea6f8939f4ee0358e2dd5d026047"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw the three axes of a transform, in the colors the axes always have.  <br /></td></tr>
+<tr class="memitem:ad1da7e4eb7e7c06b51f7c9f8ad09d234" id="r_ad1da7e4eb7e7c06b51f7c9f8ad09d234"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad1da7e4eb7e7c06b51f7c9f8ad09d234">DrawText</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;position, const char *text, float size, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, uint32_t flags=<a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a>)</td></tr>
+<tr class="memdesc:ad1da7e4eb7e7c06b51f7c9f8ad09d234"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a label at a point in the world. size is the text height in pixels.  <br /></td></tr>
 <tr class="memitem:a7010565c0c93ad83ed8a678c934dd8c9" id="r_a7010565c0c93ad83ed8a678c934dd8c9"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7010565c0c93ad83ed8a678c934dd8c9">__ImplementClass</a> (<a class="el" href="class_debug_1_1_debug_handler.html">Debug::DebugHandler</a>, 'DBGH', <a class="el" href="class_interface_1_1_interface_handler_base.html">Interface::InterfaceHandlerBase</a>)</td></tr>
 <tr class="memitem:a351de728e92e88b46a2faa513c08a790" id="r_a351de728e92e88b46a2faa513c08a790"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a351de728e92e88b46a2faa513c08a790">__ImplementClass</a> (<a class="el" href="class_debug_1_1_debug_interface.html">Debug::DebugInterface</a>, 'DBIF', <a class="el" href="class_interface_1_1_interface_base.html">Interface::InterfaceBase</a>)</td></tr>
 <tr class="memitem:a7042fce4c03b2394b58f5fb6d4358ef7" id="r_a7042fce4c03b2394b58f5fb6d4358ef7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7042fce4c03b2394b58f5fb6d4358ef7">__ImplementInterfaceSingleton</a> (<a class="el" href="class_debug_1_1_debug_interface.html">Debug::DebugInterface</a>)</td></tr>
 <tr class="memitem:aeb4506e975e73ad7c03ebf15ce96a7b2" id="r_aeb4506e975e73ad7c03ebf15ce96a7b2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aeb4506e975e73ad7c03ebf15ce96a7b2">__ImplementClass</a> (<a class="el" href="class_debug_1_1_debug_page_handler.html">Debug::DebugPageHandler</a>, 'DBPH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
+<tr class="memitem:aca03527a081b2ffd5ecf78c06b52b3dd" id="r_aca03527a081b2ffd5ecf78c06b52b3dd"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aca03527a081b2ffd5ecf78c06b52b3dd">WriteScopeRow</a> (const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">HtmlPageWriter</a> &gt; &amp;writer, const <a class="el" href="struct_profiling_1_1_profiling_scope.html">Profiling::ProfilingScope</a> &amp;scope, <a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a> frameTime, int depth)</td></tr>
+<tr class="memdesc:aca03527a081b2ffd5ecf78c06b52b3dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes one table row for a profiling scope, then rows for its children.  <br /></td></tr>
 <tr class="memitem:a78813d3d66196bb1920a21d19ed65bb1" id="r_a78813d3d66196bb1920a21d19ed65bb1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a78813d3d66196bb1920a21d19ed65bb1">__ImplementClass</a> (<a class="el" href="class_debug_1_1_debug_server.html">Debug::DebugServer</a>, 'DBGS', <a class="el" href="class_core_1_1_ref_counted.html">Core::RefCounted</a>)</td></tr>
 <tr class="memitem:a48c63c7a25dab666dec6b289b4b157f4" id="r_a48c63c7a25dab666dec6b289b4b157f4"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a48c63c7a25dab666dec6b289b4b157f4">__ImplementInterfaceSingleton</a> (<a class="el" href="class_debug_1_1_debug_server.html">Debug::DebugServer</a>)</td></tr>
 <tr class="memitem:a91176cc168e3607396dbae83fa5e9575" id="r_a91176cc168e3607396dbae83fa5e9575"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a91176cc168e3607396dbae83fa5e9575">__ImplementClass</a> (<a class="el" href="class_debug_1_1_debug_timer.html">Debug::DebugTimer</a>, 'DBGT', <a class="el" href="class_core_1_1_ref_counted.html">Core::RefCounted</a>)</td></tr>
@@ -175,6 +250,12 @@ Functions</h2></td></tr>
 <tr class="memitem:a37ad4e6775141a516fb57535198fb30e" id="r_a37ad4e6775141a516fb57535198fb30e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a37ad4e6775141a516fb57535198fb30e">__ImplementClass</a> (<a class="el" href="class_debug_1_1_memory_page_handler.html">Debug::MemoryPageHandler</a>, 'MPGH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
 <tr class="memitem:a5e10c58d0de8d60862e7fc4dd4a06b0f" id="r_a5e10c58d0de8d60862e7fc4dd4a06b0f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5e10c58d0de8d60862e7fc4dd4a06b0f">__ImplementClass</a> (<a class="el" href="class_debug_1_1_thread_page_handler.html">Debug::ThreadPageHandler</a>, 'TPGH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
 <tr class="memitem:a3c900c4b66c9ffbbd354a91aef278e17" id="r_a3c900c4b66c9ffbbd354a91aef278e17"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3c900c4b66c9ffbbd354a91aef278e17">__ImplementClass</a> (<a class="el" href="class_debug_1_1_display_page_handler.html">Debug::DisplayPageHandler</a>, 'DDPH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
+<tr class="memitem:a3a50b9c154ed2097c32a654705d41af2" id="r_a3a50b9c154ed2097c32a654705d41af2"><td class="memItemLeft">static <a class="el" href="class_core_graphics_1_1_image_file_format.html#a3d6599ecffd28b4c78ccb3aa0a9767c7">ImageFileFormat::Code</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3a50b9c154ed2097c32a654705d41af2">RequestedImageFormat</a> (const <a class="el" href="class_util_1_1_string.html">String</a> &amp;fileFormat)</td></tr>
+<tr class="memdesc:a3a50b9c154ed2097c32a654705d41af2"><td class="mdescLeft">&#160;</td><td class="mdescRight">The image file type to use for a request.  <br /></td></tr>
+<tr class="memitem:a2e6a3468bcc37bc4208e2f625d94499e" id="r_a2e6a3468bcc37bc4208e2f625d94499e"><td class="memItemLeft">static const char *&#160;</td><td class="memItemRight"><a class="el" href="#a2e6a3468bcc37bc4208e2f625d94499e">TextureTypeName</a> (const <a class="el" href="namespace_core_graphics.html#a1ee7114fb950f691d35fddcdf5c40ddc">TextureType</a> type)</td></tr>
+<tr class="memdesc:a2e6a3468bcc37bc4208e2f625d94499e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Short readable name for a texture type, for the resource table.  <br /></td></tr>
+<tr class="memitem:ae912116591e3b569f7f84523ab39f71f" id="r_ae912116591e3b569f7f84523ab39f71f"><td class="memItemLeft">static <a class="el" href="class_util_1_1_array.html">Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ae912116591e3b569f7f84523ab39f71f">GetWindowList</a> ()</td></tr>
+<tr class="memdesc:ae912116591e3b569f7f84523ab39f71f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The windows the graphics layer knows about.  <br /></td></tr>
 <tr class="memitem:a8ff0458204625f1b67bf0993d327128a" id="r_a8ff0458204625f1b67bf0993d327128a"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8ff0458204625f1b67bf0993d327128a">__ImplementClass</a> (<a class="el" href="class_debug_1_1_mesh_page_handler.html">Debug::MeshPageHandler</a>, 'DMSH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
 <tr class="memitem:a59eead21b461f173a96b34438163c4d1" id="r_a59eead21b461f173a96b34438163c4d1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a59eead21b461f173a96b34438163c4d1">__ImplementClass</a> (<a class="el" href="class_debug_1_1_shader_page_handler.html">Debug::ShaderPageHandler</a>, 'SPHL', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
 <tr class="memitem:af0e6d0ec2f51b7567bf8a33af18de68e" id="r_af0e6d0ec2f51b7567bf8a33af18de68e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af0e6d0ec2f51b7567bf8a33af18de68e">__ImplementClass</a> (<a class="el" href="class_debug_1_1_texture_page_handler.html">Debug::TexturePageHandler</a>, 'DTXH', <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>)</td></tr>
@@ -183,15 +264,37 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_debug_1_1_0fstruct_0e_8state.html">struct </a>&#160;</td><td class="memItemRight"><a class="el" href="#a702971b1b98deac5e57cf2a511d1bad6">state</a></td></tr>
 </table>
-<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="af2907715e2794599fb1d322d319de45b" name="af2907715e2794599fb1d322d319de45b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af2907715e2794599fb1d322d319de45b">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[1/18]</span></h2>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a id="a8d73ed4f0d265a09d38c1d52c694228d" name="a8d73ed4f0d265a09d38c1d52c694228d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d73ed4f0d265a09d38c1d52c694228d">&#9670;&#160;</a></span>DrawFlag</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname">enum <a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228d">Debug::DrawFlag</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797" name="a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797"></a>DrawFlag_CheckDepth&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a8d73ed4f0d265a09d38c1d52c694228da6b343726c82422bceda4f92bcebad7ad" name="a8d73ed4f0d265a09d38c1d52c694228da6b343726c82422bceda4f92bcebad7ad"></a>DrawFlag_AlwaysOnTop&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d" name="a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d"></a>DrawFlag_Wireframe&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a8d73ed4f0d265a09d38c1d52c694228da4ab6e28be70e6942d060194bc9e8eb1a" name="a8d73ed4f0d265a09d38c1d52c694228da4ab6e28be70e6942d060194bc9e8eb1a"></a>DrawFlag_Solid&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a8d73ed4f0d265a09d38c1d52c694228da63f97e8d70dff0dc20c6f9d99320a094" name="a8d73ed4f0d265a09d38c1d52c694228da63f97e8d70dff0dc20c6f9d99320a094"></a>DrawFlag_Translucent&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="af2907715e2794599fb1d322d319de45b" name="af2907715e2794599fb1d322d319de45b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2907715e2794599fb1d322d319de45b">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[1/20]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_console_page_handler.html">Debug::ConsolePageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -211,13 +314,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a2564afb5fa30abbbac69ad40b3aecbb2" name="a2564afb5fa30abbbac69ad40b3aecbb2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2564afb5fa30abbbac69ad40b3aecbb2">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[2/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a2564afb5fa30abbbac69ad40b3aecbb2">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[2/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_core_page_handler.html">Debug::CorePageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -236,14 +339,40 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a69cbe9d626e6ee67b544f5dafc70db58" name="a69cbe9d626e6ee67b544f5dafc70db58"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a69cbe9d626e6ee67b544f5dafc70db58">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[3/18]</span></h2>
+<a id="aec45382cbd7d6a6b1c6d9429d2014b78" name="aec45382cbd7d6a6b1c6d9429d2014b78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec45382cbd7d6a6b1c6d9429d2014b78">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[3/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_debug_1_1_c_var_page_handler.html">Debug::CVarPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">'CVPH'</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a69cbe9d626e6ee67b544f5dafc70db58" name="a69cbe9d626e6ee67b544f5dafc70db58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69cbe9d626e6ee67b544f5dafc70db58">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[4/20]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_debug_counter.html">Debug::DebugCounter</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -263,13 +392,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a7010565c0c93ad83ed8a678c934dd8c9" name="a7010565c0c93ad83ed8a678c934dd8c9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7010565c0c93ad83ed8a678c934dd8c9">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[4/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7010565c0c93ad83ed8a678c934dd8c9">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[5/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_debug_handler.html">Debug::DebugHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -289,13 +418,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a351de728e92e88b46a2faa513c08a790" name="a351de728e92e88b46a2faa513c08a790"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a351de728e92e88b46a2faa513c08a790">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[5/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a351de728e92e88b46a2faa513c08a790">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[6/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_debug_interface.html">Debug::DebugInterface</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -315,13 +444,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="aeb4506e975e73ad7c03ebf15ce96a7b2" name="aeb4506e975e73ad7c03ebf15ce96a7b2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aeb4506e975e73ad7c03ebf15ce96a7b2">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[6/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb4506e975e73ad7c03ebf15ce96a7b2">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[7/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_debug_page_handler.html">Debug::DebugPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -341,13 +470,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a78813d3d66196bb1920a21d19ed65bb1" name="a78813d3d66196bb1920a21d19ed65bb1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a78813d3d66196bb1920a21d19ed65bb1">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[7/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a78813d3d66196bb1920a21d19ed65bb1">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[8/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_debug_server.html">Debug::DebugServer</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -367,13 +496,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a91176cc168e3607396dbae83fa5e9575" name="a91176cc168e3607396dbae83fa5e9575"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a91176cc168e3607396dbae83fa5e9575">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[8/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a91176cc168e3607396dbae83fa5e9575">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[9/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_debug_timer.html">Debug::DebugTimer</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -393,13 +522,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a3c900c4b66c9ffbbd354a91aef278e17" name="a3c900c4b66c9ffbbd354a91aef278e17"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3c900c4b66c9ffbbd354a91aef278e17">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[9/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c900c4b66c9ffbbd354a91aef278e17">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[10/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_display_page_handler.html">Debug::DisplayPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -418,14 +547,40 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="ae9b495739ef39714ea689ea2991ba91a" name="ae9b495739ef39714ea689ea2991ba91a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9b495739ef39714ea689ea2991ba91a">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[10/18]</span></h2>
+<a id="a25442ff28e209b27b34f7940f886c469" name="a25442ff28e209b27b34f7940f886c469"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25442ff28e209b27b34f7940f886c469">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[11/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_debug_1_1_game_page_handler.html">Debug::GamePageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">'GMPH'</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae9b495739ef39714ea689ea2991ba91a" name="ae9b495739ef39714ea689ea2991ba91a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9b495739ef39714ea689ea2991ba91a">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[12/20]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_hello_world_request_handler.html">Debug::HelloWorldRequestHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -445,13 +600,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a819c18f4516b0d2c2d9e55a7b0e319e4" name="a819c18f4516b0d2c2d9e55a7b0e319e4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a819c18f4516b0d2c2d9e55a7b0e319e4">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[11/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a819c18f4516b0d2c2d9e55a7b0e319e4">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[13/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_io_page_handler.html">Debug::IoPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -471,13 +626,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a37ad4e6775141a516fb57535198fb30e" name="a37ad4e6775141a516fb57535198fb30e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a37ad4e6775141a516fb57535198fb30e">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[12/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a37ad4e6775141a516fb57535198fb30e">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[14/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_memory_page_handler.html">Debug::MemoryPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -497,13 +652,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a8ff0458204625f1b67bf0993d327128a" name="a8ff0458204625f1b67bf0993d327128a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8ff0458204625f1b67bf0993d327128a">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[13/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ff0458204625f1b67bf0993d327128a">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[15/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_mesh_page_handler.html">Debug::MeshPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -523,13 +678,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a59eead21b461f173a96b34438163c4d1" name="a59eead21b461f173a96b34438163c4d1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a59eead21b461f173a96b34438163c4d1">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[14/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a59eead21b461f173a96b34438163c4d1">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[16/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_shader_page_handler.html">Debug::ShaderPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -549,13 +704,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="acd2aedf9206e42636b3c34dd907e559b" name="acd2aedf9206e42636b3c34dd907e559b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acd2aedf9206e42636b3c34dd907e559b">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[15/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#acd2aedf9206e42636b3c34dd907e559b">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[17/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_string_atom_page_handler.html">Debug::StringAtomPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -575,13 +730,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="ade54c7c9cced8a4dd0a74458eeafc646" name="ade54c7c9cced8a4dd0a74458eeafc646"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ade54c7c9cced8a4dd0a74458eeafc646">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[16/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ade54c7c9cced8a4dd0a74458eeafc646">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[18/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_svg_test_page_handler.html">Debug::SvgTestPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -601,13 +756,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="af0e6d0ec2f51b7567bf8a33af18de68e" name="af0e6d0ec2f51b7567bf8a33af18de68e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af0e6d0ec2f51b7567bf8a33af18de68e">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[17/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af0e6d0ec2f51b7567bf8a33af18de68e">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[19/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_texture_page_handler.html">Debug::TexturePageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -627,13 +782,13 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a id="a5e10c58d0de8d60862e7fc4dd4a06b0f" name="a5e10c58d0de8d60862e7fc4dd4a06b0f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5e10c58d0de8d60862e7fc4dd4a06b0f">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[18/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e10c58d0de8d60862e7fc4dd4a06b0f">&#9670;&#160;</a></span>__ImplementClass() <span class="overload">[20/20]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespace_core.html#a0c671025313676e7d965fe0f944f4e20">Debug::__ImplementClass</a> </td>
+          <td class="memname"><a class="el" href="namespace_game.html#adc455f99cf8a882d882c74003fc0210c">Debug::__ImplementClass</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="class_debug_1_1_thread_page_handler.html">Debug::ThreadPageHandler</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
@@ -683,6 +838,1088 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a41d9b49cf4a0d0f8e1f25ab2082e4a87" name="a41d9b49cf4a0d0f8e1f25ab2082e4a87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41d9b49cf4a0d0f8e1f25ab2082e4a87">&#9670;&#160;</a></span>ClearDrawBackend()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::ClearDrawBackend </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Clear the backend. </p>
+
+</div>
+</div>
+<a id="a10021f602ad26fb5e95277e186361895" name="a10021f602ad26fb5e95277e186361895"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10021f602ad26fb5e95277e186361895">&#9670;&#160;</a></span>ComponentName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * Debug::ComponentName </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_mem_db_1_1_attribute_id.html">MemDb::AttributeId</a></td>          <td class="paramname"><span class="paramname"><em>attr</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1550b776671f5cefcbed5355ecec4ecc" name="a1550b776671f5cefcbed5355ecec4ecc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1550b776671f5cefcbed5355ecec4ecc">&#9670;&#160;</a></span>CountSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> Debug::CountSetBits </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_bit_field.html">Util::BitField</a>&lt; 256 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>bits</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Counts the set bits of a partition bitfield, skipping whole empty sections. </p>
+
+</div>
+</div>
+<a id="a98f0ea6f8939f4ee0358e2dd5d026047" name="a98f0ea6f8939f4ee0358e2dd5d026047"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98f0ea6f8939f4ee0358e2dd5d026047">&#9670;&#160;</a></span>DrawAxes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawAxes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>transform</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>length</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw the three axes of a transform, in the colors the axes always have. </p>
+
+</div>
+</div>
+<a id="a49c1019dd5af03143ae3a850681c9134" name="a49c1019dd5af03143ae3a850681c9134"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49c1019dd5af03143ae3a850681c9134">&#9670;&#160;</a></span>DrawBox() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawBox </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_math_1_1bbox.html">Math::bbox</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>box</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a box at its own position and size. width is the edge width in pixels. </p>
+
+</div>
+</div>
+<a id="a7e47d5360aba6eda355de52f92f5f88a" name="a7e47d5360aba6eda355de52f92f5f88a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e47d5360aba6eda355de52f92f5f88a">&#9670;&#160;</a></span>DrawBox() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawBox </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>transform</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw the unit cube at a transform: the transform's scale is the box's size. </p>
+
+</div>
+</div>
+<a id="a7beb438da6c6fd0919c6744f9d44937a" name="a7beb438da6c6fd0919c6744f9d44937a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7beb438da6c6fd0919c6744f9d44937a">&#9670;&#160;</a></span>DrawCircle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawCircle </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>normal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numSegments</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a ring in a plane. The normal is the plane the ring lies in, and numSegments how many lines it is cut into. </p>
+
+</div>
+</div>
+<a id="a08584287fe91c1f9fefd0fd191bc4b5f" name="a08584287fe91c1f9fefd0fd191bc4b5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08584287fe91c1f9fefd0fd191bc4b5f">&#9670;&#160;</a></span>DrawCone()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawCone </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>from</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>to</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radiusFrom</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radiusTo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numSegments</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a tube that is wider at one end than at the other. </p>
+
+</div>
+</div>
+<a id="a74f64e7853b248583f84be22e0735e19" name="a74f64e7853b248583f84be22e0735e19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74f64e7853b248583f84be22e0735e19">&#9670;&#160;</a></span>DrawCylinder()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawCylinder </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>from</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>to</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numSegments</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a tube from one point to the other. width is the line width in pixels. </p>
+
+</div>
+</div>
+<a id="addf8aaa7ad3037c1893bbfba99fea246" name="addf8aaa7ad3037c1893bbfba99fea246"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addf8aaa7ad3037c1893bbfba99fea246">&#9670;&#160;</a></span>DrawLine() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawLine </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>from</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>to</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a line between two points in the world. width is in pixels. </p>
+
+</div>
+</div>
+<a id="a5232946d7e9c3ec1d24669afc0f47934" name="a5232946d7e9c3ec1d24669afc0f47934"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5232946d7e9c3ec1d24669afc0f47934">&#9670;&#160;</a></span>DrawLine() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawLine </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>from</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>to</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>colorFrom</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>colorTo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a line that changes color from one end to the other. </p>
+
+</div>
+</div>
+<a id="af60e9413fa9231af0a8645fea02e3740" name="af60e9413fa9231af0a8645fea02e3740"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af60e9413fa9231af0a8645fea02e3740">&#9670;&#160;</a></span>DrawLineLoop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawLineLoop </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> *</td>          <td class="paramname"><span class="paramname"><em>points</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a></td>          <td class="paramname"><span class="paramname"><em>numPoints</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a closed polyline: the points in order, and the last back to the first. </p>
+
+</div>
+</div>
+<a id="a9acda5349f95298c1132760701ce8ad4" name="a9acda5349f95298c1132760701ce8ad4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9acda5349f95298c1132760701ce8ad4">&#9670;&#160;</a></span>DrawOrientedBox()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawOrientedBox </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>transform</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_math_1_1bbox.html">Math::bbox</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>box</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a box at a transform, in the space the transform puts. A box that is turned is not axis aligned. </p>
+
+</div>
+</div>
+<a id="ac4537608ea7cb1e3abff24e17d6ecdf4" name="ac4537608ea7cb1e3abff24e17d6ecdf4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4537608ea7cb1e3abff24e17d6ecdf4">&#9670;&#160;</a></span>DrawPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawPoint </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>size</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a point. size is the diameter in pixels. </p>
+
+</div>
+</div>
+<a id="abb4472dd432ccc4162a1b455a5fd9216" name="abb4472dd432ccc4162a1b455a5fd9216"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb4472dd432ccc4162a1b455a5fd9216">&#9670;&#160;</a></span>DrawQuad()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawQuad </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>d</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">DrawFlag_CheckDepth</a></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1.0f</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a four corner shape. </p>
+<p>DrawFlag_Wireframe draws its edges, otherwise it is filled in. width is the edge width in pixels. </p>
+
+</div>
+</div>
+<a id="a03cd76c6aedc70e317ff976d0bec6922" name="a03cd76c6aedc70e317ff976d0bec6922"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03cd76c6aedc70e317ff976d0bec6922">&#9670;&#160;</a></span>DrawSphere() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawSphere </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>transform</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw the unit sphere at a transform: the transform's scale is the sphere's size. </p>
+
+</div>
+</div>
+<a id="af554b68cd66463d08556bfc5cf7a8317" name="af554b68cd66463d08556bfc5cf7a8317"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af554b68cd66463d08556bfc5cf7a8317">&#9670;&#160;</a></span>DrawSphere() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawSphere </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a sphere around a point. width is the line width of the rings the sphere is drawn as. </p>
+
+</div>
+</div>
+<a id="ad1da7e4eb7e7c06b51f7c9f8ad09d234" name="ad1da7e4eb7e7c06b51f7c9f8ad09d234"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1da7e4eb7e7c06b51f7c9f8ad09d234">&#9670;&#160;</a></span>DrawText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawText </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>text</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>size</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a label at a point in the world. size is the text height in pixels. </p>
+
+</div>
+</div>
+<a id="afd549d4562eb70ab767e31dcf6315382" name="afd549d4562eb70ab767e31dcf6315382"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd549d4562eb70ab767e31dcf6315382">&#9670;&#160;</a></span>DrawTriangle() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawTriangle </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a triangle. DrawFlag_Wireframe draws its edges instead of the face. </p>
+
+</div>
+</div>
+<a id="a9392a8e393fd05564ce495b5c4d6074e" name="a9392a8e393fd05564ce495b5c4d6074e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9392a8e393fd05564ce495b5c4d6074e">&#9670;&#160;</a></span>DrawTriangle() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawTriangle </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>colorA</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>colorB</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>colorC</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw a triangle whose corners have one color each. </p>
+
+</div>
+</div>
+<a id="a8eaee042d36e9f834d4b597aba6756c2" name="a8eaee042d36e9f834d4b597aba6756c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8eaee042d36e9f834d4b597aba6756c2">&#9670;&#160;</a></span>DrawTriangleEdges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DrawTriangleEdges </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>c</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>width</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>flags</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Draw the edges of a triangle. width is in pixels. </p>
+
+</div>
+</div>
+<a id="ae912116591e3b569f7f84523ab39f71f" name="ae912116591e3b569f7f84523ab39f71f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae912116591e3b569f7f84523ab39f71f">&#9670;&#160;</a></span>GetWindowList()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> &gt; Debug::GetWindowList </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The windows the graphics layer knows about. </p>
+<p>Windows are created through the graphics device, not through the display device, so the tracked list is what knows about every window, including the extra ones an editor makes. </p>
+
+</div>
+</div>
+<a id="a02da58a4a7027ad1a7874b9abba85623" name="a02da58a4a7027ad1a7874b9abba85623"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02da58a4a7027ad1a7874b9abba85623">&#9670;&#160;</a></span>HasDrawBackend()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Debug::HasDrawBackend </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns true if the backend is set. </p>
+
+</div>
+</div>
+<a id="a3a50b9c154ed2097c32a654705d41af2" name="a3a50b9c154ed2097c32a654705d41af2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a50b9c154ed2097c32a654705d41af2">&#9670;&#160;</a></span>RequestedImageFormat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_core_graphics_1_1_image_file_format.html#a3d6599ecffd28b4c78ccb3aa0a9767c7">ImageFileFormat::Code</a> Debug::RequestedImageFormat </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fileFormat</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The image file type to use for a request. </p>
+<p>Anything that isn't explicitly asked for as jpg falls back to png, since that is what always works. </p>
+
+</div>
+</div>
+<a id="a40d68ba39f7c2ca0e796a16f373c9f21" name="a40d68ba39f7c2ca0e796a16f373c9f21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40d68ba39f7c2ca0e796a16f373c9f21">&#9670;&#160;</a></span>SetDrawBackend()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::SetDrawBackend </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_debug_1_1_draw_backend.html">DrawBackend</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>newBackend</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> the draw backend for subsequent debug draw calls. </p>
+
+</div>
+</div>
+<a id="af5b7794dc27d7137f5bdd7f80b4d3c01" name="af5b7794dc27d7137f5bdd7f80b4d3c01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5b7794dc27d7137f5bdd7f80b4d3c01">&#9670;&#160;</a></span>SignatureAttributes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Array</a>&lt; <a class="el" href="struct_mem_db_1_1_attribute_id.html">MemDb::AttributeId</a> &gt; Debug::SignatureAttributes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_mem_db_1_1_table_signature.html">MemDb::TableSignature</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>signature</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2e6a3468bcc37bc4208e2f625d94499e" name="a2e6a3468bcc37bc4208e2f625d94499e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e6a3468bcc37bc4208e2f625d94499e">&#9670;&#160;</a></span>TextureTypeName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const char * Debug::TextureTypeName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespace_core_graphics.html#a1ee7114fb950f691d35fddcdf5c40ddc">TextureType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Short readable name for a texture type, for the resource table. </p>
+
+</div>
+</div>
+<a id="add0098a9b67e42518b8d82897adb92b9" name="add0098a9b67e42518b8d82897adb92b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add0098a9b67e42518b8d82897adb92b9">&#9670;&#160;</a></span>WorldHashToString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_string.html">String</a> Debug::WorldHashToString </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_game_1_1_world_hash.html">WorldHash</a></td>          <td class="paramname"><span class="paramname"><em>hash</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5e32a2a806a7918a376df3729a2f1a38" name="a5e32a2a806a7918a376df3729a2f1a38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e32a2a806a7918a376df3729a2f1a38">&#9670;&#160;</a></span>WriteInfoRow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::WriteInfoRow </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">HtmlPageWriter</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>writer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A row with two cells, used by the small key value tables. </p>
+
+</div>
+</div>
+<a id="a96111c16bdbec80d770a0faa4fd56cbb" name="a96111c16bdbec80d770a0faa4fd56cbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a96111c16bdbec80d770a0faa4fd56cbb">&#9670;&#160;</a></span>WritePageHeading()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::WritePageHeading </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">HtmlPageWriter</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>writer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>title</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>worldLink</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes the heading and navigation links every game page starts with. </p>
+<p>The worldLink leads back to the world page and is empty on the overview page. </p>
+
+</div>
+</div>
+<a id="aca03527a081b2ffd5ecf78c06b52b3dd" name="aca03527a081b2ffd5ecf78c06b52b3dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca03527a081b2ffd5ecf78c06b52b3dd">&#9670;&#160;</a></span>WriteScopeRow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::WriteScopeRow </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">HtmlPageWriter</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>writer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_profiling_1_1_profiling_scope.html">Profiling::ProfilingScope</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>scope</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespace_timing.html#a8ad3705944b3f8824d642c4424ab3999">Timing::Time</a></td>          <td class="paramname"><span class="paramname"><em>frameTime</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>depth</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Writes one table row for a profiling scope, then rows for its children. </p>
+<p>The scope column is indented to show where the scope sits in the tree. </p>
 
 </div>
 </div>

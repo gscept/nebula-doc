@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_core
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Acceleration structures are used to enable ray tracing on the GPU by dividing the scene into a BVH. </p>
 <p>Window related stuff.</p>
-<p>Implements a <a class="el" href="namespace_vulkan.html" title="Vulkan implementation of GPU acceleration structure.">Vulkan</a> command buffer.</p>
+<p>Implements a <a class="el" href="class_vulkan.html" title="helpers">Vulkan</a> command buffer.</p>
 <p>Vertex layout declares the interface between application and vertex shader.</p>
 <p>A texture view is used on a texture to change the format, mip or layer range used to sample from in a shader.</p>
 <p>Texture related functions.</p>
@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_core
 <p>A pipeline object describes the GPU state required to perform a compute or graphics job.</p>
 <p>A pinned buffer is a type of GPU buffer which handles virtual paging automatically.</p>
 <p>Container type for meshes.</p>
-<p>Implements a mesh loader from stream into <a class="el" href="namespace_vulkan.html" title="Vulkan implementation of GPU acceleration structure.">Vulkan</a>.</p>
+<p>Implements a mesh loader from stream into <a class="el" href="class_vulkan.html" title="helpers">Vulkan</a>.</p>
 <p>Mesh collects vertex and index buffers with primitive groups which can be used to render with.</p>
 <p>The <a class="el" href="namespace_graphics.html" title="Implements the shader server used by Vulkan.">Graphics</a> Device is the engine which drives the graphics abstraction layer.</p>
 <p>Implements a window using <a class="el" href="namespace_g_l_f_w.html">GLFW</a>.</p>
@@ -140,19 +140,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_core
 <dd>
 (C) 2017-2020 Individual contributors, see AUTHORS file</dd>
 <dd>
-(C) 2020 Individual contributors, see AUTHORS file</dd>
+(C) 2020-2026 Individual contributors, see AUTHORS file</dd>
 <dd>
 (C) 2016-2020 Individual contributors, see AUTHORS file</dd>
 <dd>
 (C) 2018-2020 Individual contributors, see AUTHORS file</dd></dl>
-<p>Doubtful this is <a class="el" href="namespace_vulkan.html" title="Vulkan implementation of GPU acceleration structure.">Vulkan</a> specific...</p>
+<p>Doubtful this is <a class="el" href="class_vulkan.html" title="helpers">Vulkan</a> specific...</p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2016-2020 Individual contributors, see AUTHORS file</dd>
 <dd>
 (C) 2022 Individual contributors, see AUTHORS file</dd>
 <dd>
 (C) 2024 Individual contributors, see AUTHORS file</dd>
 <dd>
-(C) 2023 Individual contributors, see AUTHORS file </dd></dl>
+(C) 2023 Individual contributors, see AUTHORS file</dd>
+<dd>
+(C) 2020 Individual contributors, see AUTHORS file </dd></dl>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
@@ -817,6 +819,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:af10db65d1f1d8d279de4c53afb5345bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">get buffer element size, this is the size of a single element, like a vertex or index, and is multiplied with the size  <br /></td></tr>
 <tr class="memitem:ac6e13070751d0091c66e1e389e4dd9f4" id="r_ac6e13070751d0091c66e1e389e4dd9f4"><td class="memItemLeft">const uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#ac6e13070751d0091c66e1e389e4dd9f4">BufferGetByteSize</a> (const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">BufferId</a> id)</td></tr>
 <tr class="memdesc:ac6e13070751d0091c66e1e389e4dd9f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">get buffer total byte size  <br /></td></tr>
+<tr class="memitem:a21a0a8556234f2ea79d2077015dd04ed" id="r_a21a0a8556234f2ea79d2077015dd04ed"><td class="memItemLeft">const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a21a0a8556234f2ea79d2077015dd04ed">BufferGetName</a> (const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">BufferId</a> id)</td></tr>
+<tr class="memdesc:a21a0a8556234f2ea79d2077015dd04ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the name the buffer was created with (empty when it was created without one)  <br /></td></tr>
+<tr class="memitem:afd3bd88e3eb1fbc109597abcbf15b91f" id="r_afd3bd88e3eb1fbc109597abcbf15b91f"><td class="memItemLeft">const <a class="el" href="#a3079209b5f67cbf12c32c1dcaa1e6077">BufferAccessMode</a>&#160;</td><td class="memItemRight"><a class="el" href="#afd3bd88e3eb1fbc109597abcbf15b91f">BufferGetAccessMode</a> (const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">BufferId</a> id)</td></tr>
+<tr class="memdesc:afd3bd88e3eb1fbc109597abcbf15b91f"><td class="mdescLeft">&#160;</td><td class="mdescRight">get how the buffer memory is shared between cpu and gpu  <br /></td></tr>
 <tr class="memitem:a6e645491c00cc78987cec6e82f5e53ff" id="r_a6e645491c00cc78987cec6e82f5e53ff"><td class="memItemLeft">const uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#a6e645491c00cc78987cec6e82f5e53ff">BufferGetUploadMaxSize</a> ()</td></tr>
 <tr class="memdesc:a6e645491c00cc78987cec6e82f5e53ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">get maximum size of upload for BufferUpload  <br /></td></tr>
 <tr class="memitem:a2597e97d2743a4048c9ed303c68b8a08" id="r_a2597e97d2743a4048c9ed303c68b8a08"><td class="memItemLeft">void *&#160;</td><td class="memItemRight"><a class="el" href="#a2597e97d2743a4048c9ed303c68b8a08">BufferMap</a> (const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">BufferId</a> id)</td></tr>
@@ -1636,10 +1642,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:a5245b5a68c7a809b949802524671f703"><td class="mdescLeft">&#160;</td><td class="mdescRight">get components  <br /></td></tr>
 <tr class="memitem:adb6ce533dc0b99418695f9de4be0880f" id="r_adb6ce533dc0b99418695f9de4be0880f"><td class="memItemLeft">const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#adb6ce533dc0b99418695f9de4be0880f">VertexLayoutGetName</a> (const <a class="el" href="struct_core_graphics_1_1_vertex_layout_id.html">VertexLayoutId</a> id)</td></tr>
 <tr class="memdesc:adb6ce533dc0b99418695f9de4be0880f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get name.  <br /></td></tr>
-<tr class="memitem:af40086f6cbed66b10f67403876835ec6" id="r_af40086f6cbed66b10f67403876835ec6"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af40086f6cbed66b10f67403876835ec6">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_blas_instance_id.html">BlasInstanceId</a>, <a class="el" href="namespace_vulkan.html#a10430ac15276221452cb76c27a9d0dd6">Vulkan::blasInstanceAllocator</a>)</td></tr>
-<tr class="memitem:ac62c6ed02087c9f3c3fb2e73b72b11d9" id="r_ac62c6ed02087c9f3c3fb2e73b72b11d9"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac62c6ed02087c9f3c3fb2e73b72b11d9">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_blas_id.html">BlasId</a>, <a class="el" href="namespace_vulkan.html#a9791adee63fb8c997686ff68d755204b">Vulkan::blasAllocator</a>)</td></tr>
-<tr class="memitem:a101f4aa1b87ed06db11fbeb34d58ecdf" id="r_a101f4aa1b87ed06db11fbeb34d58ecdf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a101f4aa1b87ed06db11fbeb34d58ecdf">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_buffer_id.html">BufferId</a>, <a class="el" href="namespace_vulkan.html#a3d15a80259875b607528737d449b2a87">bufferAllocator</a>)</td></tr>
-<tr class="memitem:a2ced2c90d4d30ec3247a5b3066cc1c2d" id="r_a2ced2c90d4d30ec3247a5b3066cc1c2d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2ced2c90d4d30ec3247a5b3066cc1c2d">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CmdBufferId</a>, <a class="el" href="namespace_vulkan.html#afe3d3ddac1aeb7f44ef2469482cdde60">commandBuffers</a>)</td></tr>
+<tr class="memitem:af40086f6cbed66b10f67403876835ec6" id="r_af40086f6cbed66b10f67403876835ec6"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af40086f6cbed66b10f67403876835ec6">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_blas_instance_id.html">BlasInstanceId</a>, Vulkan::blasInstanceAllocator)</td></tr>
+<tr class="memitem:ac62c6ed02087c9f3c3fb2e73b72b11d9" id="r_ac62c6ed02087c9f3c3fb2e73b72b11d9"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac62c6ed02087c9f3c3fb2e73b72b11d9">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_blas_id.html">BlasId</a>, Vulkan::blasAllocator)</td></tr>
+<tr class="memitem:a101f4aa1b87ed06db11fbeb34d58ecdf" id="r_a101f4aa1b87ed06db11fbeb34d58ecdf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a101f4aa1b87ed06db11fbeb34d58ecdf">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_buffer_id.html">BufferId</a>, bufferAllocator)</td></tr>
+<tr class="memitem:a2ced2c90d4d30ec3247a5b3066cc1c2d" id="r_a2ced2c90d4d30ec3247a5b3066cc1c2d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2ced2c90d4d30ec3247a5b3066cc1c2d">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CmdBufferId</a>, commandBuffers)</td></tr>
 <tr class="memitem:a832f0806d510b5041b3a7005fdb59aaf" id="r_a832f0806d510b5041b3a7005fdb59aaf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a832f0806d510b5041b3a7005fdb59aaf">CmdSetIndexBuffer</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CmdBufferId</a> id, const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">CoreGraphics::BufferId</a> &amp;buffer, <a class="el" href="class_core_graphics_1_1_index_type.html#afb3e5ed2f6d4fc5e776edc0efcc0da51">CoreGraphics::IndexType::Code</a> indexSize, <a class="el" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> bufferOffset)</td></tr>
 <tr class="memitem:ae584681ed3425a982879cb7cf7473460" id="r_ae584681ed3425a982879cb7cf7473460"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae584681ed3425a982879cb7cf7473460">CmdPushGraphicsConstants</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CmdBufferId</a> id, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> offset, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> size, const void *data)</td></tr>
 <tr class="memitem:a366b2bcc61c6357c357317c01fb3101b" id="r_a366b2bcc61c6357c357317c01fb3101b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a366b2bcc61c6357c357317c01fb3101b">CmdPushComputeConstants</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CmdBufferId</a> id, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> offset, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> size, const void *data)</td></tr>
@@ -1658,7 +1664,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a8f8f8a51187a21095a52da6dce248fad" id="r_a8f8f8a51187a21095a52da6dce248fad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8f8f8a51187a21095a52da6dce248fad">GetSubpassInfo</a> (const <a class="el" href="struct_vulkan_1_1_vk_pass_load_info.html">VkPassLoadInfo</a> &amp;loadInfo, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; VkSubpassDescription &gt; &amp;outDescs, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; VkSubpassDependency &gt; &amp;outDeps, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; VkAttachmentDescription &gt; &amp;outAttachments, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; uint32_t &gt; &amp;usedAttachmentCounts, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; VkPipelineViewportStateCreateInfo &gt; &amp;outPipelineInfos, uint32_t &amp;numUsedAttachmentsTotal)</td></tr>
 <tr class="memitem:af96c7800e3a4810d9784429db4ca15e8" id="r_af96c7800e3a4810d9784429db4ca15e8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af96c7800e3a4810d9784429db4ca15e8">SetupPass</a> (const <a class="el" href="struct_core_graphics_1_1_pass_id.html">PassId</a> pid)</td></tr>
 <tr class="memitem:ac3cead1ed2eaa58be42920aefaafb2e6" id="r_ac3cead1ed2eaa58be42920aefaafb2e6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac3cead1ed2eaa58be42920aefaafb2e6">PassRenderEnd</a> (<a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf)</td></tr>
-<tr class="memitem:a9ee4c1e20211931b8be818f21356a2a0" id="r_a9ee4c1e20211931b8be818f21356a2a0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9ee4c1e20211931b8be818f21356a2a0">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_resource_table_id.html">ResourceTableId</a>, <a class="el" href="namespace_vulkan.html#a04f5b266d83bd40d29a9d4702397fe3f">Vulkan::resourceTableAllocator</a>)</td></tr>
+<tr class="memitem:a9ee4c1e20211931b8be818f21356a2a0" id="r_a9ee4c1e20211931b8be818f21356a2a0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9ee4c1e20211931b8be818f21356a2a0">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_resource_table_id.html">ResourceTableId</a>, Vulkan::resourceTableAllocator)</td></tr>
 <tr class="memitem:ad1ab9be192071d56c7c12a40c6e4c8b0" id="r_ad1ab9be192071d56c7c12a40c6e4c8b0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad1ab9be192071d56c7c12a40c6e4c8b0">AddBinding</a> (<a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt; uint32_t, VkDescriptorSetLayoutBinding, 128, 128 &gt; &amp;bindings, const VkDescriptorSetLayoutBinding &amp;binding, <a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt; uint32_t, VkDescriptorBindingFlags &gt; &amp;flags)</td></tr>
 <tr class="memitem:a61a6451166a8faa370b0cd2b53827a2a" id="r_a61a6451166a8faa370b0cd2b53827a2a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a61a6451166a8faa370b0cd2b53827a2a">CountDescriptors</a> (<a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt; uint32_t, uint32_t &gt; &amp;counters, const VkDescriptorSetLayoutBinding &amp;binding)</td></tr>
 <tr class="memitem:a3938d995ec46e64e9bbf355a08ff46dd" id="r_a3938d995ec46e64e9bbf355a08ff46dd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3938d995ec46e64e9bbf355a08ff46dd">SetupDescriptorSize</a> (VkDescriptorPoolSize &amp;size, <a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt; uint32_t, uint32_t &gt; &amp;counter, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; VkDescriptorPoolSize &gt; &amp;outSizes)</td></tr>
@@ -1676,11 +1682,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:ad7813c82ce0a6dd041502b7098ed8247"><td class="mdescLeft">&#160;</td><td class="mdescRight">use vulkan sampler create info to create <a class="el" href="namespace_nebula.html">Nebula</a> sampler create info  <br /></td></tr>
 <tr class="memitem:a5680a0c80fafb8c6e935aea92e6af5ed" id="r_a5680a0c80fafb8c6e935aea92e6af5ed"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5680a0c80fafb8c6e935aea92e6af5ed">DeleteShader</a> (const <a class="el" href="struct_core_graphics_1_1_shader_id.html">ShaderId</a> id)</td></tr>
 <tr class="memitem:ab6c0b800ef8452cac45073e44c852e55" id="r_ab6c0b800ef8452cac45073e44c852e55"><td class="memItemLeft">CoreGraphics::ShaderProgramId&#160;</td><td class="memItemRight"><a class="el" href="#ab6c0b800ef8452cac45073e44c852e55">ShaderGetShaderProgram</a> (const <a class="el" href="struct_core_graphics_1_1_shader_id.html">CoreGraphics::ShaderId</a> shaderId, const <a class="el" href="class_core_graphics_1_1_shader_feature.html#ae1e90f29acfde31a95a89f4517a3d897">CoreGraphics::ShaderFeature::Mask</a> mask)</td></tr>
-<tr class="memitem:a6dd00d464c5e422fa60cbcbd43fe196d" id="r_a6dd00d464c5e422fa60cbcbd43fe196d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6dd00d464c5e422fa60cbcbd43fe196d">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_texture_id.html">TextureId</a>, <a class="el" href="namespace_vulkan.html#a19c465c022826df01bb020e63a04c672">textureAllocator</a>)</td></tr>
+<tr class="memitem:a6dd00d464c5e422fa60cbcbd43fe196d" id="r_a6dd00d464c5e422fa60cbcbd43fe196d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6dd00d464c5e422fa60cbcbd43fe196d">_IMPL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_texture_id.html">TextureId</a>, textureAllocator)</td></tr>
 <tr class="memitem:a5ef4a623d97c2a3c08936f5a8973db5c" id="r_a5ef4a623d97c2a3c08936f5a8973db5c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5ef4a623d97c2a3c08936f5a8973db5c">SetupTexture</a> (const <a class="el" href="struct_core_graphics_1_1_texture_id.html">TextureId</a> id)</td></tr>
 <tr class="memitem:a5e38b0756a22c26d8f97b9118849c787" id="r_a5e38b0756a22c26d8f97b9118849c787"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5e38b0756a22c26d8f97b9118849c787">TextureSparseUpdate</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> id, const <a class="el" href="class_math_1_1rectangle.html">Math::rectangle</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt; &amp;region, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> mip, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> layer, const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> source)</td></tr>
 <tr class="memitem:a942e4bf5458de8f1c518f3996e79a6c6" id="r_a942e4bf5458de8f1c518f3996e79a6c6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a942e4bf5458de8f1c518f3996e79a6c6">TextureSparseUpdate</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> id, const <a class="el" href="class_math_1_1rectangle.html">Math::rectangle</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt; &amp;region, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> mip, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> layer, char *buf)</td></tr>
 <tr class="memitem:ac99809c6722630ed7f23ec192b50a817" id="r_ac99809c6722630ed7f23ec192b50a817"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac99809c6722630ed7f23ec192b50a817">TextureSparseUpdate</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> id, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> mip, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> layer, char *buf)</td></tr>
+<tr class="memitem:a71ef028edcdc048ec670d70088bcb566" id="r_a71ef028edcdc048ec670d70088bcb566"><td class="memItemLeft">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a71ef028edcdc048ec670d70088bcb566">WindowGetCreated</a> ()</td></tr>
 <tr class="memitem:a0ae70961dfae5af945fbf24abc5281c4" id="r_a0ae70961dfae5af945fbf24abc5281c4"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec2.html">Math::vec2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0ae70961dfae5af945fbf24abc5281c4">WindowGetContentScale</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id)</td></tr>
 <tr class="memdesc:a0ae70961dfae5af945fbf24abc5281c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">retrieve window content scaling (ratio between current DPI and platform default DPI)  <br /></td></tr>
 </table><table class="memberdecls">
@@ -1756,6 +1763,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ae2885fcdc6f7b720c19f09ebb18ab114" id="r_ae2885fcdc6f7b720c19f09ebb18ab114"><td class="memItemLeft"><a class="el" href="class_threading_1_1_critical_section.html">Threading::CriticalSection</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae2885fcdc6f7b720c19f09ebb18ab114">UploadLock</a></td></tr>
 <tr class="memitem:a45d10678b4504af0d5d858f1c192fce5" id="r_a45d10678b4504af0d5d858f1c192fce5"><td class="memItemLeft"><a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_graphics_1_1_subpass_info.html">SubpassInfo</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a45d10678b4504af0d5d858f1c192fce5">subpassInfos</a></td></tr>
 <tr class="memitem:a7947deb6762810e0051a517c9ccbce45" id="r_a7947deb6762810e0051a517c9ccbce45"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; uint32_t, <a class="el" href="namespace_ids.html#aa0d7db4adc4f444ebea663b861bfcd1c">Ids::Id32</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a7947deb6762810e0051a517c9ccbce45">UniqueSamplerHashes</a></td></tr>
+<tr class="memitem:aa38cd0c6185449d7781a671ae80cfde9" id="r_aa38cd0c6185449d7781a671ae80cfde9"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa38cd0c6185449d7781a671ae80cfde9">TrackedWindows</a></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="aaecf95f10896b6f1cd4274f1d909e918" name="aaecf95f10896b6f1cd4274f1d909e918"></a>
@@ -3423,7 +3431,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespace_vulkan.html#a9791adee63fb8c997686ff68d755204b">Vulkan::blasAllocator</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+          <td class="paramtype">Vulkan::blasAllocator</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3444,7 +3452,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespace_vulkan.html#a10430ac15276221452cb76c27a9d0dd6">Vulkan::blasInstanceAllocator</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+          <td class="paramtype">Vulkan::blasInstanceAllocator</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3465,7 +3473,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespace_vulkan.html#a3d15a80259875b607528737d449b2a87">bufferAllocator</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+          <td class="paramtype">bufferAllocator</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3486,7 +3494,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespace_vulkan.html#afe3d3ddac1aeb7f44ef2469482cdde60">commandBuffers</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+          <td class="paramtype">commandBuffers</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3528,7 +3536,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespace_vulkan.html#a04f5b266d83bd40d29a9d4702397fe3f">Vulkan::resourceTableAllocator</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+          <td class="paramtype">Vulkan::resourceTableAllocator</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -3549,7 +3557,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespace_vulkan.html#a19c465c022826df01bb020e63a04c672">textureAllocator</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+          <td class="paramtype">textureAllocator</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -4198,6 +4206,25 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="afd3bd88e3eb1fbc109597abcbf15b91f" name="afd3bd88e3eb1fbc109597abcbf15b91f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd3bd88e3eb1fbc109597abcbf15b91f">&#9670;&#160;</a></span>BufferGetAccessMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="#a3079209b5f67cbf12c32c1dcaa1e6077">BufferAccessMode</a> CoreGraphics::BufferGetAccessMode </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">BufferId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>get how the buffer memory is shared between cpu and gpu </p>
+
+</div>
+</div>
 <a id="ac6e13070751d0091c66e1e389e4dd9f4" name="ac6e13070751d0091c66e1e389e4dd9f4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac6e13070751d0091c66e1e389e4dd9f4">&#9670;&#160;</a></span>BufferGetByteSize()</h2>
 
@@ -4252,6 +4279,25 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>get buffer element size, this is the size of a single element, like a vertex or index, and is multiplied with the size </p>
+
+</div>
+</div>
+<a id="a21a0a8556234f2ea79d2077015dd04ed" name="a21a0a8556234f2ea79d2077015dd04ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21a0a8556234f2ea79d2077015dd04ed">&#9670;&#160;</a></span>BufferGetName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp; CoreGraphics::BufferGetName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_buffer_id.html">BufferId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>get the name the buffer was created with (empty when it was created without one) </p>
 
 </div>
 </div>
@@ -14257,6 +14303,23 @@ template&lt;&gt; </div>
 
 </div>
 </div>
+<a id="a71ef028edcdc048ec670d70088bcb566" name="a71ef028edcdc048ec670d70088bcb566"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71ef028edcdc048ec670d70088bcb566">&#9670;&#160;</a></span>WindowGetCreated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &gt; &amp; CoreGraphics::WindowGetCreated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ab25bfa0596685b1da1df5f308a4d61cc" name="ab25bfa0596685b1da1df5f308a4d61cc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab25bfa0596685b1da1df5f308a4d61cc">&#9670;&#160;</a></span>WindowGetDisplayMode()</h2>
 
@@ -15612,6 +15675,28 @@ template&lt;&gt; </div>
           <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> CoreGraphics::TimestampPeriod = UINT_MAX</td>
         </tr>
       </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa38cd0c6185449d7781a671ae80cfde9" name="aa38cd0c6185449d7781a671ae80cfde9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa38cd0c6185449d7781a671ae80cfde9">&#9670;&#160;</a></span>TrackedWindows</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a>&gt; CoreGraphics::TrackedWindows</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 </div>

@@ -4,9 +4,11 @@ var vkbuffer_8cc =
     [ "CoreGraphics::BufferCopyWithStaging", "namespace_core_graphics.html#a44dba10f5c95b3f55222189a94e312db", null ],
     [ "CoreGraphics::BufferFill", "namespace_core_graphics.html#af20a09bef40353962f8af187b0ca2a93", null ],
     [ "CoreGraphics::BufferFlush", "namespace_core_graphics.html#a46e838f3c96de7782a5cef64e590adb4", null ],
+    [ "CoreGraphics::BufferGetAccessMode", "namespace_core_graphics.html#afd3bd88e3eb1fbc109597abcbf15b91f", null ],
     [ "CoreGraphics::BufferGetByteSize", "namespace_core_graphics.html#ac6e13070751d0091c66e1e389e4dd9f4", null ],
     [ "CoreGraphics::BufferGetDeviceAddress", "namespace_core_graphics.html#adf8061714da864f6e76b61f80627c14c", null ],
     [ "CoreGraphics::BufferGetElementSize", "namespace_core_graphics.html#af10db65d1f1d8d279de4c53afb5345bd", null ],
+    [ "CoreGraphics::BufferGetName", "namespace_core_graphics.html#a21a0a8556234f2ea79d2077015dd04ed", null ],
     [ "CoreGraphics::BufferGetSize", "namespace_core_graphics.html#a1cd288811461d7a13815fb27b0b090f7", null ],
     [ "CoreGraphics::BufferGetType", "namespace_core_graphics.html#af3ed6b1b3a4ed822a56108c42281cdf7", null ],
     [ "CoreGraphics::BufferGetUploadMaxSize", "namespace_core_graphics.html#a6e645491c00cc78987cec6e82f5e53ff", null ],
@@ -24,7 +26,5 @@ var vkbuffer_8cc =
     [ "CoreGraphics::BufferUpdate", "namespace_core_graphics.html#a645c40019484cc787a072447f65aef17", null ],
     [ "CoreGraphics::BufferUpload", "namespace_core_graphics.html#a01995baeda2315ced5afa2652ef6079f", null ],
     [ "CoreGraphics::CreateBuffer", "namespace_core_graphics.html#a4db4487de9d70ebbdb1ed39e752b5309", null ],
-    [ "CoreGraphics::DestroyBuffer", "namespace_core_graphics.html#ac6e728397762cdbbf468f5f474207357", null ],
-    [ "Vulkan::bufferAllocator", "namespace_vulkan.html#a3d15a80259875b607528737d449b2a87", null ],
-    [ "Vulkan::bufferSparseExtensionAllocator", "namespace_vulkan.html#a9560ead2c17ee24b461ca22d37e4c5ae", null ]
+    [ "CoreGraphics::DestroyBuffer", "namespace_core_graphics.html#ac6e728397762cdbbf468f5f474207357", null ]
 ];

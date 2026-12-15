@@ -10,6 +10,8 @@ var dir_8e0a6479ef4d2ba532242f7a47e99014 =
     [ "vkcommandbuffer.h", "vkcommandbuffer_8h.html", "vkcommandbuffer_8h" ],
     [ "vkcommandbufferthread.cc", "vkcommandbufferthread_8cc.html", "vkcommandbufferthread_8cc" ],
     [ "vkcommandbufferthread.h", "vkcommandbufferthread_8h.html", "vkcommandbufferthread_8h" ],
+    [ "vkdebugcapture.cc", "vkdebugcapture_8cc.html", "vkdebugcapture_8cc" ],
+    [ "vkdebugcapture.h", "vkdebugcapture_8h.html", "vkdebugcapture_8h" ],
     [ "vkdeferredcommand.cc", "vkdeferredcommand_8cc.html", null ],
     [ "vkdeferredcommand.h", "vkdeferredcommand_8h.html", "vkdeferredcommand_8h" ],
     [ "vkdepthstenciltarget.cc", "vkdepthstenciltarget_8cc.html", "vkdepthstenciltarget_8cc" ],

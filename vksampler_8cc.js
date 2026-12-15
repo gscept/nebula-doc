@@ -14,6 +14,5 @@ var vksampler_8cc =
     [ "CoreGraphics::ToVkSamplerAddressMode", "namespace_core_graphics.html#ac5acf5b72c2b3120e52a8a322310b9bb", null ],
     [ "CoreGraphics::ToVkSamplerFilter", "namespace_core_graphics.html#a8faed933fc4d6bef51290d945fd65837", null ],
     [ "CoreGraphics::ToVkSamplerMipMapMode", "namespace_core_graphics.html#a7aee5863739e4a9990a8e7c40143218e", null ],
-    [ "Vulkan::samplerAllocator", "namespace_vulkan.html#a43d1f2fe26b2d38eba1abfb727042050", null ],
     [ "CoreGraphics::UniqueSamplerHashes", "namespace_core_graphics.html#a7947deb6762810e0051a517c9ccbce45", null ]
 ];

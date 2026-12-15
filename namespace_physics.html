@@ -126,7 +126,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_phys
 <p>Cooks geometry descriptions into PhysX meshes.</p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file</dd>
 <dd>
-(C) 2020-2025 Individual contributors, see AUTHORS file</dd></dl>
+(C) 2020-2026 Individual contributors, see AUTHORS file</dd></dl>
 <p>Asset readers which fill the geometry descriptions.</p>
 <dl class="section copyright"><dt>Copyright</dt><dd>(C) 2026 Individual contributors, see AUTHORS file</dd></dl>
 <p>Format agnostic geometry descriptions handed to the physics cooking layer.</p>
@@ -167,7 +167,6 @@ Classes</h2></td></tr>
 <tr class="memitem:ContactEvent" id="r_ContactEvent"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_contact_event.html">ContactEvent</a></td></tr>
 <tr class="memitem:CookedConvex" id="r_CookedConvex"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_cooked_convex.html">CookedConvex</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A cooked convex hull together with the bone it belongs to.  <a href="struct_physics_1_1_cooked_convex.html#details">More...</a><br /></td></tr>
-<tr class="memitem:DebugDrawInterface" id="r_DebugDrawInterface"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_debug_draw_interface.html">DebugDrawInterface</a></td></tr>
 <tr class="memitem:DebugState" id="r_DebugState"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_debug_state.html">DebugState</a></td></tr>
 <tr class="memitem:ErrorCallback" id="r_ErrorCallback"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_physics_1_1_error_callback.html">ErrorCallback</a></td></tr>
 <tr class="memitem:GeometryLoader" id="r_GeometryLoader"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_physics_1_1_geometry_loader.html">GeometryLoader</a></td></tr>
@@ -288,7 +287,6 @@ Functions</h2></td></tr>
 <tr class="memdesc:ae90cfee6726b2ea96d2252f36c3ce9e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cook geometry into a triangle mesh or a convex mesh, depending on the topology.  <br /></td></tr>
 <tr class="memitem:a10a0a79af89838020ce3bc81c8360e82" id="r_a10a0a79af89838020ce3bc81c8360e82"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a10a0a79af89838020ce3bc81c8360e82">CookHeightField</a> (const <a class="el" href="struct_physics_1_1_height_field_input.html">HeightFieldInput</a> &amp;input, float heightRange, float targetSizeX, float targetSizeZ, physx::PxGeometryHolder &amp;out)</td></tr>
 <tr class="memdesc:a10a0a79af89838020ce3bc81c8360e82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cook height field samples into a physx height field.  <br /></td></tr>
-<tr class="memitem:a74f874abae75269e04cb9e2d69087efd" id="r_a74f874abae75269e04cb9e2d69087efd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a74f874abae75269e04cb9e2d69087efd">SetDebugDrawInterface</a> (<a class="el" href="struct_physics_1_1_debug_draw_interface.html">DebugDrawInterface</a> const &amp;drawInterface)</td></tr>
 <tr class="memitem:a618fc67a7de06855288928cea8475c4c" id="r_a618fc67a7de06855288928cea8475c4c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a618fc67a7de06855288928cea8475c4c">UpdateDebugDrawingParameters</a> ()</td></tr>
 <tr class="memitem:a9a0c090f69cd4d143229060fab3a663c" id="r_a9a0c090f69cd4d143229060fab3a663c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9a0c090f69cd4d143229060fab3a663c">EnableDebugDrawing</a> (bool enabled)</td></tr>
 <tr class="memitem:a8057fd9bff1aedbc154d0b04ab63b6e0" id="r_a8057fd9bff1aedbc154d0b04ab63b6e0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8057fd9bff1aedbc154d0b04ab63b6e0">ApplyBounds</a> (PxBounds3 const &amp;box)</td></tr>
@@ -2356,23 +2354,6 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>called once per step for every actor PhysX reported active on that step </p>
-
-</div>
-</div>
-<a id="a74f874abae75269e04cb9e2d69087efd" name="a74f874abae75269e04cb9e2d69087efd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a74f874abae75269e04cb9e2d69087efd">&#9670;&#160;</a></span>SetDebugDrawInterface()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void Physics::SetDebugDrawInterface </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_physics_1_1_debug_draw_interface.html">DebugDrawInterface</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>drawInterface</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
 
 </div>
 </div>

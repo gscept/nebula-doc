@@ -3,6 +3,7 @@ var class_game_1_1_feature_unit =
     [ "~FeatureUnit", "class_game_1_1_feature_unit.html#a89f86552f1483af4be2cd598ccc999c7", null ],
     [ "AttachManager", "class_game_1_1_feature_unit.html#af7993c71d6e16a55d2030c476e805a27", null ],
     [ "GetCmdLineArgs", "class_game_1_1_feature_unit.html#af8e1741c3612ab7ad2c51cb13c8f8a43", null ],
+    [ "GetManagers", "class_game_1_1_feature_unit.html#a7d326f00fa0fdabfa61c979b413100c3", null ],
     [ "IsActive", "class_game_1_1_feature_unit.html#a69800a7653cbaa2ebeb373281874eb29", null ],
     [ "OnActivate", "class_game_1_1_feature_unit.html#a803834c8e7c016ca70bcf047564ed8e1", null ],
     [ "OnAttach", "class_game_1_1_feature_unit.html#a38c927dfe3c44d0c723829b5a81d9cff", null ],

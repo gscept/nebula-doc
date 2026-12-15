@@ -117,21 +117,58 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_graphic
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:afc98bc3ead9bd66298f8fbe555069dac" id="r_afc98bc3ead9bd66298f8fbe555069dac"><td class="memItemLeft"><a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a>&#160;</td><td class="memItemRight"><a class="el" href="#afc98bc3ead9bd66298f8fbe555069dac">gid</a></td></tr>
+<tr class="memdesc:afc98bc3ead9bd66298f8fbe555069dac"><td class="mdescLeft">&#160;</td><td class="mdescRight">the camera entity the view draws with, registered with the camera and observer contexts  <br /></td></tr>
 <tr class="memitem:ad6b2a4c90f5fcc28d4de911e88c2fed0" id="r_ad6b2a4c90f5fcc28d4de911e88c2fed0"><td class="memItemLeft"><a class="el" href="struct_graphics_1_1_view_id.html">Graphics::ViewId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad6b2a4c90f5fcc28d4de911e88c2fed0">view</a></td></tr>
-<tr class="memitem:a45391798daaa2512693a424f3ed44fd8" id="r_a45391798daaa2512693a424f3ed44fd8"><td class="memItemLeft">Camera&#160;</td><td class="memItemRight"><a class="el" href="#a45391798daaa2512693a424f3ed44fd8">currentSettings</a></td></tr>
+<tr class="memitem:a1fd27b8d0265e9c8bb0641af8c499a01" id="r_a1fd27b8d0265e9c8bb0641af8c499a01"><td class="memItemLeft"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1fd27b8d0265e9c8bb0641af8c499a01">entity</a> = <a class="el" href="struct_game_1_1_entity.html#a4b7112bc0fdf8f15441fc62147d13995">Game::Entity::Invalid</a>()</td></tr>
+<tr class="memdesc:a1fd27b8d0265e9c8bb0641af8c499a01"><td class="mdescLeft">&#160;</td><td class="mdescRight">the entity whose camera drove this view last frame, the starting point of the choice  <br /></td></tr>
+<tr class="memitem:a99ad363b05ead4156a342414f644cd11" id="r_a99ad363b05ead4156a342414f644cd11"><td class="memItemLeft"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a>&#160;</td><td class="memItemRight"><a class="el" href="#a99ad363b05ead4156a342414f644cd11">candidate</a> = <a class="el" href="struct_game_1_1_entity.html#a4b7112bc0fdf8f15441fc62147d13995">Game::Entity::Invalid</a>()</td></tr>
+<tr class="memdesc:a99ad363b05ead4156a342414f644cd11"><td class="mdescLeft">&#160;</td><td class="mdescRight">the best camera for this view this frame, seeded with the entity that drove it before  <br /></td></tr>
+<tr class="memitem:a3debf756ff07337e0772651dcfb7eba1" id="r_a3debf756ff07337e0772651dcfb7eba1"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a3debf756ff07337e0772651dcfb7eba1">candidatePriority</a> = 0</td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="a45391798daaa2512693a424f3ed44fd8" name="a45391798daaa2512693a424f3ed44fd8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a45391798daaa2512693a424f3ed44fd8">&#9670;&#160;</a></span>currentSettings</h2>
+<a id="a99ad363b05ead4156a342414f644cd11" name="a99ad363b05ead4156a342414f644cd11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99ad363b05ead4156a342414f644cd11">&#9670;&#160;</a></span>candidate</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">Camera GraphicsFeature::CameraManager::ViewData::currentSettings</td>
+          <td class="memname"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> GraphicsFeature::CameraManager::ViewData::candidate = <a class="el" href="struct_game_1_1_entity.html#a4b7112bc0fdf8f15441fc62147d13995">Game::Entity::Invalid</a>()</td>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>the best camera for this view this frame, seeded with the entity that drove it before </p>
+
+</div>
+</div>
+<a id="a3debf756ff07337e0772651dcfb7eba1" name="a3debf756ff07337e0772651dcfb7eba1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3debf756ff07337e0772651dcfb7eba1">&#9670;&#160;</a></span>candidatePriority</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int GraphicsFeature::CameraManager::ViewData::candidatePriority = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1fd27b8d0265e9c8bb0641af8c499a01" name="a1fd27b8d0265e9c8bb0641af8c499a01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1fd27b8d0265e9c8bb0641af8c499a01">&#9670;&#160;</a></span>entity</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> GraphicsFeature::CameraManager::ViewData::entity = <a class="el" href="struct_game_1_1_entity.html#a4b7112bc0fdf8f15441fc62147d13995">Game::Entity::Invalid</a>()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the entity whose camera drove this view last frame, the starting point of the choice </p>
 
 </div>
 </div>
@@ -146,6 +183,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>the camera entity the view draws with, registered with the camera and observer contexts </p>
 
 </div>
 </div>

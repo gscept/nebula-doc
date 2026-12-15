@@ -10,6 +10,7 @@ var vkpass_8cc =
     [ "CoreGraphics::DestroyPass", "namespace_core_graphics.html#ac8d46dd2e8e34733ab25b03ede3010a2", null ],
     [ "CoreGraphics::DestroyRenderPass", "namespace_core_graphics.html#a57fd6b6c75b5d7d6690558783daf83ea", null ],
     [ "CoreGraphics::GetSubpassInfo", "namespace_core_graphics.html#a8f8f8a51187a21095a52da6dce248fad", null ],
+    [ "Vulkan::passAllocator", "namespace_vulkan.html#a7eeb7b505ae0f3ae25682fabf9a78b75", null ],
     [ "CoreGraphics::PassGetAttachments", "namespace_core_graphics.html#aacbc2032879e687af40a61dc793d5d9e", null ],
     [ "CoreGraphics::PassGetName", "namespace_core_graphics.html#a73d0881e447fb7b9549ac1ee64293fb0", null ],
     [ "CoreGraphics::PassGetNumSubpassAttachments", "namespace_core_graphics.html#a7e5395b21fa5b7f01b54d7d3b41aa19c", null ],
@@ -21,6 +22,7 @@ var vkpass_8cc =
     [ "Vulkan::PassGetVkRenderPass", "namespace_vulkan.html#af079204f5ded45f20bf645c7ef0eec41", null ],
     [ "Vulkan::PassGetVkRenderPassBeginInfo", "namespace_vulkan.html#aca389733d0f7df9ee92188174cc9dab2", null ],
     [ "Vulkan::PassGetVkViewportInfo", "namespace_vulkan.html#a17cee563f3c37da2b3a1613cff57e19c", null ],
+    [ "Vulkan::passRenderAllocator", "namespace_vulkan.html#a598886f1c0e5db7c42ef0e3bb4be60d3", null ],
     [ "CoreGraphics::PassRenderEnd", "namespace_core_graphics.html#ac3cead1ed2eaa58be42920aefaafb2e6", null ],
     [ "CoreGraphics::PassSetRenderTargetParameters", "namespace_core_graphics.html#a865e7621b9fbbf184e772b8c0c95d107", null ],
     [ "CoreGraphics::PassWindowResizeCallback", "namespace_core_graphics.html#a7eb4dafaf07e6885492a4e8b74234419", null ],
@@ -32,7 +34,5 @@ var vkpass_8cc =
     [ "CoreGraphics::SetupPass", "namespace_core_graphics.html#af96c7800e3a4810d9784429db4ca15e8", null ],
     [ "CoreGraphics::VkScissorToRect", "namespace_core_graphics.html#a90eff12089c50198bcda13ad2d20f2c6", null ],
     [ "CoreGraphics::VkViewportToRect", "namespace_core_graphics.html#ae9db646d7c3441bc48e3cb6f7660b675", null ],
-    [ "Vulkan::passAllocator", "namespace_vulkan.html#a7eeb7b505ae0f3ae25682fabf9a78b75", null ],
-    [ "Vulkan::passRenderAllocator", "namespace_vulkan.html#a2c18e6217670a2b727f0ea816f8d3c71", null ],
     [ "CoreGraphics::subpassInfos", "namespace_core_graphics.html#a45d10678b4504af0d5d858f1c192fce5", null ]
 ];

@@ -18,7 +18,5 @@ var vkshaderprogram_8cc =
     [ "Vulkan::VkShaderProgramSetup", "namespace_vulkan.html#a996b0fa771ae293144bcffc0912d8e2f", null ],
     [ "Vulkan::VkShaderProgramSetupAsCompute", "namespace_vulkan.html#ae04d3c64f87a3f01928552040f790c3e", null ],
     [ "Vulkan::VkShaderProgramSetupAsGraphics", "namespace_vulkan.html#a05b4b67b687310f798b4646a2cd5ae61", null ],
-    [ "Vulkan::VkShaderProgramSetupAsRaytracing", "namespace_vulkan.html#aa4eec9ac5e42e3d99d2da603b316a085", null ],
-    [ "Vulkan::shaderProgramAlloc", "namespace_vulkan.html#a3159fe76e9952e8e592a47811df4eb22", null ],
-    [ "Vulkan::UniqueIdCounter", "namespace_vulkan.html#af88a6569d668598bd5bebe68807cdc3c", null ]
+    [ "Vulkan::VkShaderProgramSetupAsRaytracing", "namespace_vulkan.html#aa4eec9ac5e42e3d99d2da603b316a085", null ]
 ];

@@ -117,10 +117,11 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_debug_1_
 <p><code>#include &lt;<a class="el" href="displaypagehandler_8h_source.html">displaypagehandler.h</a>&gt;</code></p>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Provide information about the display to the debug http server. </p>
-<p>The <a class="el" href="class_debug_1_1_display_page_handler.html" title="Provide information about the display to the debug http server.">DisplayPageHandler</a> can also serve a screenshot:</p>
-<p><a href="http://host/display/screenshot?fmt=">http://host/display/screenshot?fmt=</a>[format]</p>
-<p>Where format is one of jpg,bmp,png.</p>
-<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2007 Radon Labs GmbH (C) 2013-2020 Individual contributors, see AUTHORS file </dd></dl>
+<p>The page shows a live screenshot of the main window, every swapchain backbuffer of every window, and the textures and buffers the graphics device currently holds. Images can be looked at as pictures, they are copied out of graphics memory on request.</p>
+<p>Endpoints:</p>
+<p><a href="http://host/display">http://host/display</a> overview page <a href="http://host/display/screenshot?fmt=">http://host/display/screenshot?fmt=</a>[format] screenshot of the main window <a href="http://host/display/framebuffer?window=w&amp;image=i&amp;fmt=">http://host/display/framebuffer?window=w&amp;image=i&amp;fmt=</a>[format] <a href="http://host/display/texture?view=id&amp;mip=n&amp;fmt=">http://host/display/texture?view=id&amp;mip=n&amp;fmt=</a>[format]</p>
+<p>Where format is one of png,jpg.</p>
+<dl class="section copyright"><dt>Copyright</dt><dd>(C) 2007 Radon Labs GmbH (C) 2013-2020 Individual contributors, see AUTHORS file (C) 2026 Individual contributors, see AUTHORS file </dd></dl>
 </div>
 <p>Inherits <a class="el" href="class_http_1_1_http_request_handler.html">Http::HttpRequestHandler</a>.</p>
 <table class="memberdecls">
@@ -172,8 +173,18 @@ Private Member Functions</h2></td></tr>
 <tr class="memitem:ab16491fc309ed611ea6fc2c6b893bf41" id="r_ab16491fc309ed611ea6fc2c6b893bf41"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab16491fc309ed611ea6fc2c6b893bf41">__DeclareClass</a> (<a class="el" href="#aec889174c54f90bdefb87478a50b03f0">DisplayPageHandler</a>)</td></tr>
 <tr class="memitem:acc3b28d77786886ab829b36ce49c3fe9" id="r_acc3b28d77786886ab829b36ce49c3fe9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acc3b28d77786886ab829b36ce49c3fe9">WriteAdapterInfo</a> (<a class="el" href="class_core_graphics_1_1_adapter.html#a3f6dbe4ae484d3bcb64e5db878a1111d">CoreGraphics::Adapter::Code</a> adapter, const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">Http::HtmlPageWriter</a> &gt; &amp;htmlWriter)</td></tr>
 <tr class="memdesc:acc3b28d77786886ab829b36ce49c3fe9"><td class="mdescLeft">&#160;</td><td class="mdescRight">write info about an adapter  <br /></td></tr>
+<tr class="memitem:a575d816644f2018645fb5d70cf9c469a" id="r_a575d816644f2018645fb5d70cf9c469a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a575d816644f2018645fb5d70cf9c469a">WriteWindow</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> window, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> windowIndex, const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">Http::HtmlPageWriter</a> &gt; &amp;htmlWriter)</td></tr>
+<tr class="memdesc:a575d816644f2018645fb5d70cf9c469a"><td class="mdescLeft">&#160;</td><td class="mdescRight">write a window's properties and its swapchain backbuffers, with links to view each one  <br /></td></tr>
+<tr class="memitem:a28cdc2b01b1aded1162d8c40893f0e88" id="r_a28cdc2b01b1aded1162d8c40893f0e88"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a28cdc2b01b1aded1162d8c40893f0e88">WriteTextures</a> (const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">Http::HtmlPageWriter</a> &gt; &amp;htmlWriter)</td></tr>
+<tr class="memdesc:a28cdc2b01b1aded1162d8c40893f0e88"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the list of textures the graphics device holds  <br /></td></tr>
+<tr class="memitem:ad2736568e8cc609c7463ef74c63cbbb5" id="r_ad2736568e8cc609c7463ef74c63cbbb5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad2736568e8cc609c7463ef74c63cbbb5">WriteBuffers</a> (const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">Http::HtmlPageWriter</a> &gt; &amp;htmlWriter)</td></tr>
+<tr class="memdesc:ad2736568e8cc609c7463ef74c63cbbb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">write the list of buffers the graphics device holds  <br /></td></tr>
 <tr class="memitem:ac2e824b83dc7007f01e803fe37bee619" id="r_ac2e824b83dc7007f01e803fe37bee619"><td class="memItemLeft"><a class="el" href="class_http_1_1_http_status.html#aa46049e29842dce69741efaf764afc90">Http::HttpStatus::Code</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac2e824b83dc7007f01e803fe37bee619">WriteScreenshot</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;fileFormat, const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;responseContentStream)</td></tr>
 <tr class="memdesc:ac2e824b83dc7007f01e803fe37bee619"><td class="mdescLeft">&#160;</td><td class="mdescRight">write a screenshot  <br /></td></tr>
+<tr class="memitem:a379c7a5547ffbe5f7a347c273231491f" id="r_a379c7a5547ffbe5f7a347c273231491f"><td class="memItemLeft"><a class="el" href="class_http_1_1_http_status.html#aa46049e29842dce69741efaf764afc90">Http::HttpStatus::Code</a>&#160;</td><td class="memItemRight"><a class="el" href="#a379c7a5547ffbe5f7a347c273231491f">WriteFramebuffer</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;windowIndex, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;imageIndex, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;fileFormat, const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;responseContentStream)</td></tr>
+<tr class="memdesc:a379c7a5547ffbe5f7a347c273231491f"><td class="mdescLeft">&#160;</td><td class="mdescRight">write one swapchain backbuffer as an image  <br /></td></tr>
+<tr class="memitem:a6f072830f9c6b4593317886ce0352318" id="r_a6f072830f9c6b4593317886ce0352318"><td class="memItemLeft"><a class="el" href="class_http_1_1_http_status.html#aa46049e29842dce69741efaf764afc90">Http::HttpStatus::Code</a>&#160;</td><td class="memItemRight"><a class="el" href="#a6f072830f9c6b4593317886ce0352318">WriteTextureImage</a> (const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;textureId, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;mipLevel, const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;fileFormat, const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;responseContentStream)</td></tr>
+<tr class="memdesc:a6f072830f9c6b4593317886ce0352318"><td class="mdescLeft">&#160;</td><td class="mdescRight">write one texture mip as an image  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -308,6 +319,76 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="ad2736568e8cc609c7463ef74c63cbbb5" name="ad2736568e8cc609c7463ef74c63cbbb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2736568e8cc609c7463ef74c63cbbb5">&#9670;&#160;</a></span>WriteBuffers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DisplayPageHandler::WriteBuffers </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">Http::HtmlPageWriter</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>htmlWriter</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>write the list of buffers the graphics device holds </p>
+<p><a class="el" href="class_util_1_1_list.html" title="Implements a doubly linked list.">List</a> every buffer the graphics device has, as name and size information.</p>
+<p>Buffer contents are plain bytes without a picture meaning, so they are not shown. </p>
+
+</div>
+</div>
+<a id="a379c7a5547ffbe5f7a347c273231491f" name="a379c7a5547ffbe5f7a347c273231491f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a379c7a5547ffbe5f7a347c273231491f">&#9670;&#160;</a></span>WriteFramebuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_http_1_1_http_status.html#aa46049e29842dce69741efaf764afc90">HttpStatus::Code</a> Debug::DisplayPageHandler::WriteFramebuffer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>windowIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>imageIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fileFormat</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>responseContentStream</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>write one swapchain backbuffer as an image </p>
+
+</div>
+</div>
 <a id="ac2e824b83dc7007f01e803fe37bee619" name="ac2e824b83dc7007f01e803fe37bee619"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac2e824b83dc7007f01e803fe37bee619">&#9670;&#160;</a></span>WriteScreenshot()</h2>
 
@@ -336,6 +417,114 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>write a screenshot </p>
+
+</div>
+</div>
+<a id="a6f072830f9c6b4593317886ce0352318" name="a6f072830f9c6b4593317886ce0352318"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f072830f9c6b4593317886ce0352318">&#9670;&#160;</a></span>WriteTextureImage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_http_1_1_http_status.html#aa46049e29842dce69741efaf764afc90">HttpStatus::Code</a> Debug::DisplayPageHandler::WriteTextureImage </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>textureId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mipLevel</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string.html">Util::String</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fileFormat</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_i_o_1_1_stream.html">IO::Stream</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>responseContentStream</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>write one texture mip as an image </p>
+
+</div>
+</div>
+<a id="a28cdc2b01b1aded1162d8c40893f0e88" name="a28cdc2b01b1aded1162d8c40893f0e88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28cdc2b01b1aded1162d8c40893f0e88">&#9670;&#160;</a></span>WriteTextures()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DisplayPageHandler::WriteTextures </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">Http::HtmlPageWriter</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>htmlWriter</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>write the list of textures the graphics device holds </p>
+<p><a class="el" href="class_util_1_1_list.html" title="Implements a doubly linked list.">List</a> every texture the graphics device has.</p>
+<p>Most offscreen render targets (framebuffers in older terms) are plain textures in this engine, so this table also covers those. </p>
+
+</div>
+</div>
+<a id="a575d816644f2018645fb5d70cf9c469a" name="a575d816644f2018645fb5d70cf9c469a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a575d816644f2018645fb5d70cf9c469a">&#9670;&#160;</a></span>WriteWindow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Debug::DisplayPageHandler::WriteWindow </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a></td>          <td class="paramname"><span class="paramname"><em>window</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a></td>          <td class="paramname"><span class="paramname"><em>windowIndex</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_ptr.html">Ptr</a>&lt; <a class="el" href="class_http_1_1_html_page_writer.html">Http::HtmlPageWriter</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>htmlWriter</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>write a window's properties and its swapchain backbuffers, with links to view each one </p>
+<p>Window properties, plus a table of its swapchain backbuffers.</p>
+<p>A swapchain rotates through its images, so only the one marked as last presented shows what the monitor can see right now, the others hold older frames. </p>
 
 </div>
 </div>

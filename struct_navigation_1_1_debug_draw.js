@@ -1,5 +1,6 @@
 var struct_navigation_1_1_debug_draw =
 [
+    [ "Vertex", "struct_navigation_1_1_debug_draw_1_1_vertex.html", "struct_navigation_1_1_debug_draw_1_1_vertex" ],
     [ "DebugDraw", "struct_navigation_1_1_debug_draw.html#aa290dbab04e7756367c8e1eece9a1398", null ],
     [ "~DebugDraw", "struct_navigation_1_1_debug_draw.html#a334ab21a7fd3a809a5b785f17dcbd2bb", null ],
     [ "areaToCol", "struct_navigation_1_1_debug_draw.html#ac2e0584bc40cf8880d959ef094cacea6", null ],
@@ -12,6 +13,6 @@ var struct_navigation_1_1_debug_draw =
     [ "vertex", "struct_navigation_1_1_debug_draw.html#a743ec2856d96f41ed951717a8b9a1ce8", null ],
     [ "vertex", "struct_navigation_1_1_debug_draw.html#a20be2abea11736433bdcd1862c87d2d8", null ],
     [ "current", "struct_navigation_1_1_debug_draw.html#affbb6cce9a90c4a13430376fadb91112", null ],
-    [ "flag", "struct_navigation_1_1_debug_draw.html#a70bb747fc8cabe9a7b1d00132ef44d59", null ],
-    [ "points", "struct_navigation_1_1_debug_draw.html#ad92dd33b7de85aefa3d104c89d03263d", null ]
+    [ "flag", "struct_navigation_1_1_debug_draw.html#a58286a03a41efad3524bf1400866e3c9", null ],
+    [ "points", "struct_navigation_1_1_debug_draw.html#aee3bcb05655dbe29a3bee012c65b5dbe", null ]
 ];

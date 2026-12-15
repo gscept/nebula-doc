@@ -101,6 +101,7 @@ var searchData=
   ['curvetype_98',['CurveType',['../class_core_animation_1_1_curve_type.html',1,'CoreAnimation']]],
   ['cvar_99',['CVar',['../struct_core_1_1_c_var.html',1,'Core']]],
   ['cvarcreateinfo_100',['CVarCreateInfo',['../struct_core_1_1_c_var_create_info.html',1,'Core']]],
-  ['cvars_101',['CVars',['../class_nebula_1_1_c_vars.html',1,'Nebula']]],
-  ['cvarvalue_102',['CVarValue',['../struct_core_1_1_c_var_value.html',1,'Core']]]
+  ['cvarpagehandler_101',['CVarPageHandler',['../class_debug_1_1_c_var_page_handler.html',1,'Debug']]],
+  ['cvars_102',['CVars',['../class_nebula_1_1_c_vars.html',1,'Nebula']]],
+  ['cvarvalue_103',['CVarValue',['../struct_core_1_1_c_var_value.html',1,'Core']]]
 ];

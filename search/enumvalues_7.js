@@ -9,7 +9,7 @@ var searchData=
   ['gamepaddevice_6',['GamePadDevice',['../namespace_input.html#ada6ef514ac11ef95fa650c60d7ae07c9af04c01b6947879be611fb6a358672cec',1,'Input']]],
   ['general_7',['General',['../namespace_core_graphics.html#a04d8601e946dc91033eabcbd74df3ff3a0db377921f4ce762c62526131097968f',1,'CoreGraphics']]],
   ['geometry_8',['Geometry',['../class_frame_1_1_frame_batch_type.html#a56e994192b9111c140e30a94285bebb3a879a990a459dd05921bcd27420169d50',1,'Frame::FrameBatchType']]],
-  ['geometryshader_9',['GeometryShader',['../namespace_vulkan.html#a74f966241b06f18d7362ec77fee0a52bae304b0614e05891079ca7a0f0a002142',1,'Vulkan']]],
+  ['geometryshader_9',['GeometryShader',['../class_vulkan.html#a74f966241b06f18d7362ec77fee0a52bae304b0614e05891079ca7a0f0a002142',1,'Vulkan']]],
   ['geometryshaderread_10',['GeometryShaderRead',['../namespace_core_graphics.html#aed8b029205bc57b3c286ddc8021a5147a6a3ab67106b38772202fbf6a53cd0a69',1,'CoreGraphics']]],
   ['geometryshadervisibility_11',['GeometryShaderVisibility',['../namespace_core_graphics.html#a79e2fcd3e595161a663854b90154fcc1a933b895dda759e0edfb669a478ccab8f',1,'CoreGraphics']]],
   ['geometryshaderwrite_12',['GeometryShaderWrite',['../namespace_core_graphics.html#aed8b029205bc57b3c286ddc8021a5147a432e4ed9de64db0c8fa4739660df7c7f',1,'CoreGraphics']]],

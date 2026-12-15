@@ -129,44 +129,6 @@ Namespaces</h2></td></tr>
 <tr class="memitem:Vulkan" id="r_Vulkan"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_vulkan.html">Vulkan</a></td></tr>
 <tr class="memdesc:namespace_vulkan"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_vulkan.html" title="Vulkan implementation of GPU acceleration structure.">Vulkan</a> implementation of GPU acceleration structure. <br /></td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
-Typedefs</h2></td></tr>
-<tr class="memitem:a444e4fb32bdb1047a03cea3af8b82d18" id="r_a444e4fb32bdb1047a03cea3af8b82d18"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0xFFFF, VkDevice, VkDescriptorSet, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>, <a class="el" href="struct_core_graphics_1_1_resource_table_layout_id.html">CoreGraphics::ResourceTableLayoutId</a>, <a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt; uint64_t, <a class="el" href="struct_vulkan_1_1_write_info.html">WriteInfo</a> &gt;, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; VkCopyDescriptorSet, 4 &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespace_vulkan.html#a444e4fb32bdb1047a03cea3af8b82d18">Vulkan::VkResourceTableAllocator</a></td></tr>
-<tr class="memitem:aae9613067c1ef53d433d2924f2d10312" id="r_aae9613067c1ef53d433d2924f2d10312"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; VkDevice, VkDescriptorSetLayout, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; VkDescriptorPoolSize &gt;, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="namespace_util.html#afc8e46504284e2b7fda1b3dc21a510c3">Util::Pair</a>&lt; <a class="el" href="struct_core_graphics_1_1_sampler_id.html">CoreGraphics::SamplerId</a>, uint32_t &gt; &gt;, <a class="el" href="class_util_1_1_hash_table.html">Util::HashTable</a>&lt; uint32_t, bool &gt;, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; VkDescriptorPool &gt;, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespace_vulkan.html#aae9613067c1ef53d433d2924f2d10312">Vulkan::VkResourceTableLayoutAllocator</a></td></tr>
-<tr class="memitem:a7b4355cb3c8b93c731aa6dbe3ed94e4b" id="r_a7b4355cb3c8b93c731aa6dbe3ed94e4b"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; VkDevice, VkPipelineLayout &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespace_vulkan.html#a7b4355cb3c8b93c731aa6dbe3ed94e4b">Vulkan::VkResourcePipelineAllocator</a></td></tr>
-<tr class="memdesc:a7b4355cb3c8b93c731aa6dbe3ed94e4b"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_resources_1_1_resource.html">Resource</a> pipeline.  <br /></td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
-Enumerations</h2></td></tr>
-<tr class="memitem:a3c80e942c4c9c4bf6a0587f0c943db1e" id="r_a3c80e942c4c9c4bf6a0587f0c943db1e"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="namespace_vulkan.html#a3c80e942c4c9c4bf6a0587f0c943db1e">Vulkan::WriteType</a> { <a class="el" href="namespace_vulkan.html#a3c80e942c4c9c4bf6a0587f0c943db1eabe53a0541a6d36f6ecb879fa2c584b08">Vulkan::Image</a>
-, <a class="el" href="namespace_vulkan.html#a3c80e942c4c9c4bf6a0587f0c943db1ea7e62bc342f41c946868f0ea6f0b712d8">Vulkan::Buffer</a>
-, <a class="el" href="namespace_vulkan.html#a3c80e942c4c9c4bf6a0587f0c943db1ea87f4470e128117163f6071e645f404a9">Vulkan::TexelBuffer</a>
-, <a class="el" href="namespace_vulkan.html#a3c80e942c4c9c4bf6a0587f0c943db1ea159b7297adfa3bdbf93deb23251705aa">Vulkan::Tlas</a>
- }</td></tr>
-<tr class="memdesc:a3c80e942c4c9c4bf6a0587f0c943db1e"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_resources_1_1_resource.html">Resource</a> table.  <a href="namespace_vulkan.html#a3c80e942c4c9c4bf6a0587f0c943db1e">More...</a><br /></td></tr>
-<tr class="memitem:ab1d467c16b43f5e660ccf4918478855a" id="r_ab1d467c16b43f5e660ccf4918478855a"><td class="memItemLeft"><a class="el" href="namespace_vulkan.html#ab1d467c16b43f5e660ccf4918478855a">enum </a>&#160;</td><td class="memItemRight">{ <br />
-&#160;&#160;<a class="el" href="namespace_vulkan.html#ab1d467c16b43f5e660ccf4918478855aaa0087534c7be3044f385539fdb25c147">Vulkan::ResourceTable_Device</a>
-, <a class="el" href="namespace_vulkan.html#ab1d467c16b43f5e660ccf4918478855aae2b37bc38aa0431f9f63fe84cdbc663e">Vulkan::ResourceTable_DescriptorSet</a>
-, <a class="el" href="namespace_vulkan.html#ab1d467c16b43f5e660ccf4918478855aa42c244817114a3b71e38a6edab7b22f7">Vulkan::ResourceTable_DescriptorPoolIndex</a>
-, <a class="el" href="namespace_vulkan.html#ab1d467c16b43f5e660ccf4918478855aa936c322c9ff64557c52cd247a30e852c">Vulkan::ResourceTable_Layout</a>
-, <br />
-&#160;&#160;<a class="el" href="namespace_vulkan.html#ab1d467c16b43f5e660ccf4918478855aa6acfb22eec82a5e2da7b374613b81cd1">Vulkan::ResourceTable_WriteInfos</a>
-, <a class="el" href="namespace_vulkan.html#ab1d467c16b43f5e660ccf4918478855aa92e5be15926ea2be64ceb0a455242cce">Vulkan::ResourceTable_Copies</a>
-<br />
- }</td></tr>
-<tr class="memitem:afd26cd54a42dde151ce86c3190d88867" id="r_afd26cd54a42dde151ce86c3190d88867"><td class="memItemLeft"><a class="el" href="namespace_vulkan.html#afd26cd54a42dde151ce86c3190d88867">enum </a>&#160;</td><td class="memItemRight">{ <br />
-&#160;&#160;<a class="el" href="namespace_vulkan.html#afd26cd54a42dde151ce86c3190d88867a38a44d3c33686bef648610c4f0a88b45">Vulkan::ResourceTableLayout_Device</a>
-, <a class="el" href="namespace_vulkan.html#afd26cd54a42dde151ce86c3190d88867abf88a079590846055bc7b490bae28c6b">Vulkan::ResourceTableLayout_SetLayout</a>
-, <a class="el" href="namespace_vulkan.html#afd26cd54a42dde151ce86c3190d88867aec29da221608313a08cd9eea70eb511b">Vulkan::ResourceTableLayout_PoolSizes</a>
-, <a class="el" href="namespace_vulkan.html#afd26cd54a42dde151ce86c3190d88867a29c4f0a5f7f27ddcbfea5307f0a0e108">Vulkan::ResourceTableLayout_Samplers</a>
-, <br />
-&#160;&#160;<a class="el" href="namespace_vulkan.html#afd26cd54a42dde151ce86c3190d88867af4fb2ffabc3ebf2c47af703f27fb463f">Vulkan::ResourceTableLayout_ImmutableSamplerFlags</a>
-, <a class="el" href="namespace_vulkan.html#afd26cd54a42dde151ce86c3190d88867a3b9ace6c517592ba3cd4352b50016a0d">Vulkan::ResourceTableLayout_DescriptorPools</a>
-, <a class="el" href="namespace_vulkan.html#afd26cd54a42dde151ce86c3190d88867ac16a96d845fb324e833d3f2b98fec1c5">Vulkan::ResourceTableLayout_DescriptorPoolFreeItems</a>
-<br />
- }</td></tr>
-<tr class="memdesc:afd26cd54a42dde151ce86c3190d88867"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_resources_1_1_resource.html">Resource</a> table layout.  <a href="namespace_vulkan.html#afd26cd54a42dde151ce86c3190d88867">More...</a><br /></td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:abfe88f9b8133c042f7937fb289487873" id="r_abfe88f9b8133c042f7937fb289487873"><td class="memItemLeft">const VkDescriptorSet &amp;&#160;</td><td class="memItemRight"><a class="el" href="namespace_vulkan.html#abfe88f9b8133c042f7937fb289487873">Vulkan::ResourceTableGetVkDescriptorSet</a> (<a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> id)</td></tr>

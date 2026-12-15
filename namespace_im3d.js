@@ -68,13 +68,6 @@ var namespace_im3d =
       [ "PrimitiveMode_Triangles", "namespace_im3d.html#ab90a913d61061cda22239509a962f0eba263cd4318fc9b93a73375081e9b97feb", null ],
       [ "PrimitiveMode_TriangleStrip", "namespace_im3d.html#ab90a913d61061cda22239509a962f0ebae603b1738b117584559b69fd16ea7af2", null ]
     ] ],
-    [ "RenderFlag", "namespace_im3d.html#ae5197a424390f99b794feb226d67f69e", [
-      [ "CheckDepth", "namespace_im3d.html#ae5197a424390f99b794feb226d67f69ea002f5b6fb94b71fb8231d315944f275e", null ],
-      [ "AlwaysOnTop", "namespace_im3d.html#ae5197a424390f99b794feb226d67f69ea8f0d7fae4f568df18dd383b87155a737", null ],
-      [ "Wireframe", "namespace_im3d.html#ae5197a424390f99b794feb226d67f69ea1e7d168056d8275fa4b0b908a1362ced", null ],
-      [ "Solid", "namespace_im3d.html#ae5197a424390f99b794feb226d67f69ea9228bb27c6bc8cf1536b3286193ae1d8", null ],
-      [ "NumDepthFlags", "namespace_im3d.html#ae5197a424390f99b794feb226d67f69eaeab4ac84284e36812e474c200fda0051", null ]
-    ] ],
     [ "TextFlags", "namespace_im3d.html#ada2331d37b6eb628569fe04c0ae34274", [
       [ "TextFlags_AlignLeft", "namespace_im3d.html#ada2331d37b6eb628569fe04c0ae34274a1ee97f972745d700dce14c58bd2ee993", null ],
       [ "TextFlags_AlignRight", "namespace_im3d.html#ada2331d37b6eb628569fe04c0ae34274a101b79e63b0f5fea5f5590abf871d28c", null ],
@@ -241,6 +234,7 @@ var namespace_im3d =
     [ "PushSize", "namespace_im3d.html#af56fc4540f4bf848bf628a995df475db", null ],
     [ "PushSize", "namespace_im3d.html#a983e1ba53425fd6efdf929b3d677d938", null ],
     [ "Radians", "namespace_im3d.html#a971d64340e9fdd61687c66c2564e1a37", null ],
+    [ "RegisterDebugDraw", "namespace_im3d.html#ae7bfc01f4056dd8fd302c9cc0cb1a710", null ],
     [ "Remap", "namespace_im3d.html#a78a50981f2bb68fa5f0775a590529f6f", null ],
     [ "Rotate", "namespace_im3d.html#a466772bdb649738416c0933f9964145a", null ],
     [ "Rotate", "namespace_im3d.html#acbf76d881d157fb590d4012c5b94c9b8", null ],
@@ -270,6 +264,8 @@ var namespace_im3d =
     [ "Vertex", "namespace_im3d.html#ac139437a6a634d4a0a5e7ff30a20dd49", null ],
     [ "Vertex", "namespace_im3d.html#adf0007bd9d177d1b1ff8863dd16cba87", null ],
     [ "Vertex", "namespace_im3d.html#a245ded75c47a3a2db68990ba913067d1", null ],
+    [ "AlwaysOnTop", "namespace_im3d.html#ad34532628f7e5900a5e0a034f70dc36f", null ],
+    [ "CheckDepth", "namespace_im3d.html#a854bd17808818eb92af56e734c7b0d93", null ],
     [ "Color_Black", "namespace_im3d.html#abd94bfc70f24ba78f6ef2d8acbe358a6", null ],
     [ "Color_Blue", "namespace_im3d.html#a85f6eee3bfb64bfb148f942e78c0ad80", null ],
     [ "Color_Brown", "namespace_im3d.html#a71e30f7d2af8c5797ae98666a606b87a", null ],
@@ -290,5 +286,7 @@ var namespace_im3d =
     [ "Id_Invalid", "namespace_im3d.html#a5f3232b1ee0469a941cf691c391da3bf", null ],
     [ "imState", "namespace_im3d.html#a2c009706a6ebfe2a4080d460530af808", null ],
     [ "Pi", "namespace_im3d.html#aa25fb1cb83a962212822f529b413bdec", null ],
-    [ "TwoPi", "namespace_im3d.html#acb4b534decb2ad35c551b3d2e9536cae", null ]
+    [ "Solid", "namespace_im3d.html#ae5c8b0caef3d6a49d7399298f6912ce0", null ],
+    [ "TwoPi", "namespace_im3d.html#acb4b534decb2ad35c551b3d2e9536cae", null ],
+    [ "Wireframe", "namespace_im3d.html#ab43aba6d212ebe5646c254623ebfb11e", null ]
 ];

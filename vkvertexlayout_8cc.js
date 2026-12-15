@@ -6,7 +6,5 @@ var vkvertexlayout_8cc =
     [ "CoreGraphics::VertexLayoutGetName", "namespace_core_graphics.html#adb6ce533dc0b99418695f9de4be0880f", null ],
     [ "CoreGraphics::VertexLayoutGetSize", "namespace_core_graphics.html#a6d3fb13bc18843e87da031b70558b4a0", null ],
     [ "CoreGraphics::VertexLayoutGetStreamSize", "namespace_core_graphics.html#af359ca2ecf74cbc1bea0777b733e3403", null ],
-    [ "Vulkan::VertexLayoutGetVkBindInfo", "namespace_vulkan.html#a9d7ad23a594f68d635e4e35eeb61125d", null ],
-    [ "Vulkan::vertexLayoutAllocator", "namespace_vulkan.html#aeb96c92a8ff8bcf06569be7d18b15034", null ],
-    [ "Vulkan::vertexSignatureMutex", "namespace_vulkan.html#a0d8b5cbc1ce31c570a0eaba48d0e0f0a", null ]
+    [ "Vulkan::VertexLayoutGetVkBindInfo", "namespace_vulkan.html#a9d7ad23a594f68d635e4e35eeb61125d", null ]
 ];

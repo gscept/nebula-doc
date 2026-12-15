@@ -21,7 +21,7 @@ var searchData=
   ['unindexed_18',['unindexed',['../class_vulkan_1_1_vk_shape_renderer.html#a55ef4237d8cc09ab87f1ea961633aa82',1,'Vulkan::VkShapeRenderer']]],
   ['uniqueelements_19',['uniqueElements',['../class_util_1_1_sparse_table.html#a3ff763ec7709661ca06e5a346df754ad',1,'Util::SparseTable']]],
   ['uniqueid_20',['uniqueId',['../struct_vulkan_1_1_vk_shader_program_runtime_info.html#adc8ca3f405bf80592a557592f711e7e6',1,'Vulkan::VkShaderProgramRuntimeInfo::uniqueId'],['../struct_material_templates_1_1_entry.html#aa3c00c877b99c1c5b4dc1f3041872305',1,'MaterialTemplates::Entry::uniqueId'],['../struct_material_templates_g_p_u_lang_1_1_entry.html#a71516ca7d4503a354b3a9c7a59288016',1,'MaterialTemplatesGPULang::Entry::uniqueId'],['../class_models_1_1_model_node.html#a0ca350f96f2e7d322b808792833ac19d',1,'Models::ModelNode::uniqueId'],['../class_resources_1_1_resource_loader.html#a653b1ed065a38fff8d06aaa365e66ce0',1,'Resources::ResourceLoader::uniqueId']]],
-  ['uniqueidcounter_21',['UniqueIdCounter',['../namespace_vulkan.html#af88a6569d668598bd5bebe68807cdc3c',1,'Vulkan']]],
+  ['uniqueidcounter_21',['UniqueIdCounter',['../class_vulkan.html#af88a6569d668598bd5bebe68807cdc3c',1,'Vulkan']]],
   ['uniquepoolcounter_22',['UniquePoolCounter',['../class_resources_1_1_resource_loader.html#ab1e7a70fb5ecd32262da85c0791d5eec',1,'Resources::ResourceLoader']]],
   ['uniqueresourceid_23',['uniqueResourceId',['../class_resources_1_1_resource_loader.html#a552e2062f374a071ac862f013cb44bda',1,'Resources::ResourceLoader']]],
   ['uniquesamplerhashes_24',['UniqueSamplerHashes',['../namespace_core_graphics.html#a7947deb6762810e0051a517c9ccbce45',1,'CoreGraphics']]],

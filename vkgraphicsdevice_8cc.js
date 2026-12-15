@@ -102,19 +102,6 @@ var vkgraphicsdevice_8cc =
     [ "CoreGraphics::WaitAndClearPendingCommands", "namespace_core_graphics.html#a2da92ab7c30fa81b638c9794f6edd7c1", null ],
     [ "Vulkan::WaitForPresent", "namespace_vulkan.html#af085bb964d6d4e9e378561f2fe614700", null ],
     [ "CoreGraphics::WaitForQueue", "namespace_core_graphics.html#af15d8d3a5eb2fb2f792d3bc5983d963e", null ],
-    [ "Vulkan::delayedDeleteSection", "namespace_vulkan.html#afd75f6ad63b82f363b15909b97c43400", null ],
-    [ "Vulkan::pipelineMutex", "namespace_vulkan.html#a569001130e05e4bbcb30e4bd59bad595", null ],
-    [ "Vulkan::setupLock", "namespace_vulkan.html#a848d3448cc9846d12c0f1e035e9fb263", null ],
-    [ "Vulkan::state", "namespace_vulkan.html#ab9f9ab2495caba15b64d22cbf1c9a383", null ],
-    [ "Vulkan::submitLock", "namespace_vulkan.html#a300a0add096c6dd766a3ad4002107a06", null ],
-    [ "Vulkan::transferLock", "namespace_vulkan.html#ae09e85a3c76a75987429d30340d97757", null ],
     [ "CoreGraphics::UploadLock", "namespace_core_graphics.html#ae2885fcdc6f7b720c19f09ebb18ab114", null ],
-    [ "CoreGraphics::vertexAllocationMutex", "namespace_core_graphics.html#a4c0719f6f8a5bb09fa43bbc0d8cb0392", null ],
-    [ "Vulkan::VkCreateDebugMessenger", "namespace_vulkan.html#aab04a200d15d18716a96aae6f6bacd7f", null ],
-    [ "Vulkan::VkDebugObjectTag", "namespace_vulkan.html#a9c629666d61d8d87c4364f5b8df2c5dc", null ],
-    [ "Vulkan::VkDestroyDebugMessenger", "namespace_vulkan.html#a6b6f88056d93626013ef0d16b83989ca", null ],
-    [ "Vulkan::VkErrorDebugMessageHandle", "namespace_vulkan.html#a79bf021c4d4d8ae56ac9fe9163e95380", null ],
-    [ "Vulkan::VkQueueBeginLabel", "namespace_vulkan.html#ace24a236dceb32ca2108373f4a6b9dfe", null ],
-    [ "Vulkan::VkQueueEndLabel", "namespace_vulkan.html#ac8820489c1d4ddc8aca28742c44ce1fe", null ],
-    [ "Vulkan::VkQueueInsertLabel", "namespace_vulkan.html#a7f0d3546a6fe82c53d358ba9462f3201", null ]
+    [ "CoreGraphics::vertexAllocationMutex", "namespace_core_graphics.html#a4c0719f6f8a5bb09fa43bbc0d8cb0392", null ]
 ];

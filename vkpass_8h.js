@@ -3,8 +3,6 @@ var vkpass_8h =
     [ "Vulkan::VkPassLoadInfo", "struct_vulkan_1_1_vk_pass_load_info.html", "struct_vulkan_1_1_vk_pass_load_info" ],
     [ "Vulkan::VkPassRuntimeInfo", "struct_vulkan_1_1_vk_pass_runtime_info.html", "struct_vulkan_1_1_vk_pass_runtime_info" ],
     [ "Vulkan::RenderPassShaderInterface", "struct_vulkan_1_1_render_pass_shader_interface.html", "struct_vulkan_1_1_render_pass_shader_interface" ],
-    [ "Vulkan::VkPassAllocator", "namespace_vulkan.html#a6510b11c5c340d2013fed7aa9eef18d8", null ],
-    [ "Vulkan::VkPassRenderAllocator", "namespace_vulkan.html#a801ef814eb592ba9ffc1fd0b56bced8b", null ],
     [ "Vulkan::PassGetVkDevice", "namespace_vulkan.html#a672c1eac68d75a34d42003c448a5c2fe", null ],
     [ "Vulkan::PassGetVkFramebuffer", "namespace_vulkan.html#a3043558d6aad3053f182ef054effe602", null ],
     [ "Vulkan::PassGetVkFramebufferInfo", "namespace_vulkan.html#ac9580c2d974260214b73b4cb8a64eb48", null ],

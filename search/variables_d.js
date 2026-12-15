@@ -190,7 +190,7 @@ var searchData=
   ['maxnodeinstances_187',['MaxNodeInstances',['../class_models_1_1_model_context.html#a9691f4236d33ad109c18062bfe714de8',1,'Models::ModelContext']]],
   ['maxnoderanges_188',['MaxNodeRanges',['../class_models_1_1_model_context.html#a63e4a0ddeb86257154eabe47103411ba',1,'Models::ModelContext']]],
   ['maxnumallowedinstances_189',['maxNumAllowedInstances',['../struct_raytracing_1_1_raytracing_setup_settings.html#a369a49735f8c708cf7bdd861ae9e09bf',1,'Raytracing::RaytracingSetupSettings']]],
-  ['maxnumbarriers_190',['MaxNumBarriers',['../namespace_vulkan.html#a06a18e7d5a8a8e8f75495d1cf4b13d54',1,'Vulkan']]],
+  ['maxnumbarriers_190',['MaxNumBarriers',['../class_vulkan.html#a06a18e7d5a8a8e8f75495d1cf4b13d54',1,'Vulkan']]],
   ['maxnumbufferedframes_191',['maxNumBufferedFrames',['../struct_core_graphics_1_1_graphics_device_state.html#a3d6893827a436f593c12cde4f32632a5',1,'CoreGraphics::GraphicsDeviceState']]],
   ['maxnumbuffers_192',['MaxNumBuffers',['../struct_jobs_1_1_job_i_o_data.html#a27d04e3d024681fe500b3b4c19be82a6',1,'Jobs::JobIOData::MaxNumBuffers'],['../struct_jobs_1_1_job_uniform_data.html#a5af05c864c8528352d734e1a5274572a',1,'Jobs::JobUniformData::MaxNumBuffers']]],
   ['maxnumchars_193',['MaxNumChars',['../class_vulkan_1_1_vk_text_renderer.html#a2d649184bdedece033524338f7d62298',1,'Vulkan::VkTextRenderer']]],

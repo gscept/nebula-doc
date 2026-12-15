@@ -3,6 +3,7 @@ var class_game_1_1_component_inspection =
     [ "FieldOverride", "struct_game_1_1_component_inspection_1_1_field_override.html", "struct_game_1_1_component_inspection_1_1_field_override" ],
     [ "DrawFunc", "class_game_1_1_component_inspection.html#a4e6e07dad0073c2999a59a2fcff84020", null ],
     [ "ResourceDrawFunc", "class_game_1_1_component_inspection.html#a5a4320fdd97d421f11cbb1ee0720b7d8", null ],
+    [ "StringifyFunc", "class_game_1_1_component_inspection.html#a82aac9db73ae8c99f9867a02db68796c", null ],
     [ "ComponentInspection", "class_game_1_1_component_inspection.html#a4c5b383d9bc7608822efc2d1ba9060cb", null ],
     [ "~ComponentInspection", "class_game_1_1_component_inspection.html#ae005b42eb31a1560ddc321007d43e51d", null ],
     [ "Destroy", "class_game_1_1_component_inspection.html#ad373c339a280d98bd416afb1c42a6138", null ],
@@ -18,9 +19,11 @@ var class_game_1_1_component_inspection =
     [ "OverrideInspector", "class_game_1_1_component_inspection.html#ae2f5e8ed767302cd6e219d70fb052d32", null ],
     [ "Register", "class_game_1_1_component_inspection.html#a73dd86b561eb448f3c84ea81a792accc", null ],
     [ "SetResourceFieldDrawer", "class_game_1_1_component_inspection.html#a8503f3611c93a4b25a10260e095e7983", null ],
+    [ "StringifyInspector", "class_game_1_1_component_inspection.html#aa159824ba954598ee3759ba46f04c32b", null ],
     [ "debug", "class_game_1_1_component_inspection.html#ab1416e699c065eb72c191acae900a936", null ],
     [ "fieldOverrides", "class_game_1_1_component_inspection.html#aaa13ef5da7c941edbfdc538343028f96", null ],
     [ "inspectors", "class_game_1_1_component_inspection.html#a03ef42949a0409658aa5f4c4ec824761", null ],
     [ "resourceDrawer", "class_game_1_1_component_inspection.html#a96382ef9a4341d7e0480051d5a5672fd", null ],
-    [ "Singleton", "class_game_1_1_component_inspection.html#a8db5466718d46259ceaae90a2e0861d6", null ]
+    [ "Singleton", "class_game_1_1_component_inspection.html#a8db5466718d46259ceaae90a2e0861d6", null ],
+    [ "stringifiers", "class_game_1_1_component_inspection.html#a817f9310f1e372b753ab42f7866f9ae0", null ]
 ];

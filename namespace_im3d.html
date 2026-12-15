@@ -207,15 +207,6 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#a31810e4aabb1b4774c27322d4d899b1ba6308c9d85459dd56cf75bf7a390d703f">GizmoMode_Rotation</a>
 , <a class="el" href="#a31810e4aabb1b4774c27322d4d899b1bae9f061645a6836710546b144b41ea3e8">GizmoMode_Scale</a>
  }</td></tr>
-<tr class="memitem:ae5197a424390f99b794feb226d67f69e" id="r_ae5197a424390f99b794feb226d67f69e"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#ae5197a424390f99b794feb226d67f69e">RenderFlag</a> { <br />
-&#160;&#160;<a class="el" href="#ae5197a424390f99b794feb226d67f69ea002f5b6fb94b71fb8231d315944f275e">CheckDepth</a> = 0x1
-, <a class="el" href="#ae5197a424390f99b794feb226d67f69ea8f0d7fae4f568df18dd383b87155a737">AlwaysOnTop</a> = 0x2
-, <a class="el" href="#ae5197a424390f99b794feb226d67f69ea1e7d168056d8275fa4b0b908a1362ced">Wireframe</a> = 0x4
-, <a class="el" href="#ae5197a424390f99b794feb226d67f69ea9228bb27c6bc8cf1536b3286193ae1d8">Solid</a> = 0x8
-, <br />
-&#160;&#160;<a class="el" href="#ae5197a424390f99b794feb226d67f69eaeab4ac84284e36812e474c200fda0051">NumDepthFlags</a>
-<br />
- }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -408,6 +399,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a8bb9754555d9ae0ec0e8d7efcb56f085 template"><td class="memItemLeft">T&#160;</td><td class="memItemRight"><a class="el" href="#a8bb9754555d9ae0ec0e8d7efcb56f085">Clamp</a> (T _a, T _min, T _max)</td></tr>
 <tr class="memitem:a78a50981f2bb68fa5f0775a590529f6f" id="r_a78a50981f2bb68fa5f0775a590529f6f"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a78a50981f2bb68fa5f0775a590529f6f">Remap</a> (float _x, float _start, float _end)</td></tr>
 <tr class="memitem:aa345ac35f555f55e177959bbaff0ee86" id="r_aa345ac35f555f55e177959bbaff0ee86"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa345ac35f555f55e177959bbaff0ee86">__ImplementPluginContext</a> (<a class="el" href="class_im3d_context.html">Im3dContext</a>)</td></tr>
+<tr class="memitem:ae7bfc01f4056dd8fd302c9cc0cb1a710" id="r_ae7bfc01f4056dd8fd302c9cc0cb1a710"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae7bfc01f4056dd8fd302c9cc0cb1a710">RegisterDebugDraw</a> ()</td></tr>
 <tr class="memitem:a6ae6b73665a5057adb7506c16401257f" id="r_a6ae6b73665a5057adb7506c16401257f"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a6ae6b73665a5057adb7506c16401257f">DrawShapes</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="namespace_core_graphics.html#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> queue, const <a class="el" href="class_math_1_1rectangle.html">Math::rectangle</a>&lt; int &gt; &amp;viewport, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> frame, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> bufferIndex)</td></tr>
 <tr class="memdesc:a6ae6b73665a5057adb7506c16401257f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The shapes for the script instance that draws them.  <br /></td></tr>
 <tr class="memitem:a37e9c2825630bcfd2627a93e6cedc121" id="r_a37e9c2825630bcfd2627a93e6cedc121"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a37e9c2825630bcfd2627a93e6cedc121">CreatePipelines</a> (const <a class="el" href="struct_core_graphics_1_1_render_pass_id.html">CoreGraphics::RenderPassId</a> pass)</td></tr>
@@ -437,6 +429,10 @@ Variables</h2></td></tr>
 <tr class="memitem:acb4b534decb2ad35c551b3d2e9536cae" id="r_acb4b534decb2ad35c551b3d2e9536cae"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="#acb4b534decb2ad35c551b3d2e9536cae">TwoPi</a> = 2.0f * <a class="el" href="#aa25fb1cb83a962212822f529b413bdec">Pi</a></td></tr>
 <tr class="memitem:a63871e7167f24ec765b7aafcd2f1e3bb" id="r_a63871e7167f24ec765b7aafcd2f1e3bb"><td class="memItemLeft">constexpr float&#160;</td><td class="memItemRight"><a class="el" href="#a63871e7167f24ec765b7aafcd2f1e3bb">HalfPi</a> = 0.5f * <a class="el" href="#aa25fb1cb83a962212822f529b413bdec">Pi</a></td></tr>
 <tr class="memitem:a2c009706a6ebfe2a4080d460530af808" id="r_a2c009706a6ebfe2a4080d460530af808"><td class="memItemLeft">static <a class="el" href="struct_im3d_1_1_im3d_state.html">Im3dState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2c009706a6ebfe2a4080d460530af808">imState</a></td></tr>
+<tr class="memitem:a854bd17808818eb92af56e734c7b0d93" id="r_a854bd17808818eb92af56e734c7b0d93"><td class="memItemLeft">static const uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#a854bd17808818eb92af56e734c7b0d93">CheckDepth</a> = <a class="el" href="namespace_debug.html#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">Debug::DrawFlag_CheckDepth</a></td></tr>
+<tr class="memitem:ad34532628f7e5900a5e0a034f70dc36f" id="r_ad34532628f7e5900a5e0a034f70dc36f"><td class="memItemLeft">static const uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ad34532628f7e5900a5e0a034f70dc36f">AlwaysOnTop</a> = <a class="el" href="namespace_debug.html#a8d73ed4f0d265a09d38c1d52c694228da6b343726c82422bceda4f92bcebad7ad">Debug::DrawFlag_AlwaysOnTop</a></td></tr>
+<tr class="memitem:ab43aba6d212ebe5646c254623ebfb11e" id="r_ab43aba6d212ebe5646c254623ebfb11e"><td class="memItemLeft">static const uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ab43aba6d212ebe5646c254623ebfb11e">Wireframe</a> = <a class="el" href="namespace_debug.html#a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d">Debug::DrawFlag_Wireframe</a></td></tr>
+<tr class="memitem:ae5c8b0caef3d6a49d7399298f6912ce0" id="r_ae5c8b0caef3d6a49d7399298f6912ce0"><td class="memItemLeft">static const uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae5c8b0caef3d6a49d7399298f6912ce0">Solid</a> = <a class="el" href="namespace_debug.html#a8d73ed4f0d265a09d38c1d52c694228da4ab6e28be70e6942d060194bc9e8eb1a">Debug::DrawFlag_Solid</a></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="af2b40f72c3a5fb7639b80c7b788d1187" name="af2b40f72c3a5fb7639b80c7b788d1187"></a>
@@ -591,27 +587,6 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="ab90a913d61061cda22239509a962f0eba6a800198bca20ab5dc2c33b017ef118b" name="ab90a913d61061cda22239509a962f0eba6a800198bca20ab5dc2c33b017ef118b"></a>PrimitiveMode_LineLoop&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ab90a913d61061cda22239509a962f0eba263cd4318fc9b93a73375081e9b97feb" name="ab90a913d61061cda22239509a962f0eba263cd4318fc9b93a73375081e9b97feb"></a>PrimitiveMode_Triangles&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ab90a913d61061cda22239509a962f0ebae603b1738b117584559b69fd16ea7af2" name="ab90a913d61061cda22239509a962f0ebae603b1738b117584559b69fd16ea7af2"></a>PrimitiveMode_TriangleStrip&#160;</td><td class="fielddoc"></td></tr>
-</table>
-
-</div>
-</div>
-<a id="ae5197a424390f99b794feb226d67f69e" name="ae5197a424390f99b794feb226d67f69e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae5197a424390f99b794feb226d67f69e">&#9670;&#160;</a></span>RenderFlag</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">enum <a class="el" href="#ae5197a424390f99b794feb226d67f69e">Im3d::RenderFlag</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ae5197a424390f99b794feb226d67f69ea002f5b6fb94b71fb8231d315944f275e" name="ae5197a424390f99b794feb226d67f69ea002f5b6fb94b71fb8231d315944f275e"></a>CheckDepth&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae5197a424390f99b794feb226d67f69ea8f0d7fae4f568df18dd383b87155a737" name="ae5197a424390f99b794feb226d67f69ea8f0d7fae4f568df18dd383b87155a737"></a>AlwaysOnTop&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae5197a424390f99b794feb226d67f69ea1e7d168056d8275fa4b0b908a1362ced" name="ae5197a424390f99b794feb226d67f69ea1e7d168056d8275fa4b0b908a1362ced"></a>Wireframe&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae5197a424390f99b794feb226d67f69ea9228bb27c6bc8cf1536b3286193ae1d8" name="ae5197a424390f99b794feb226d67f69ea9228bb27c6bc8cf1536b3286193ae1d8"></a>Solid&#160;</td><td class="fielddoc"></td></tr>
-<tr><td class="fieldname"><a id="ae5197a424390f99b794feb226d67f69eaeab4ac84284e36812e474c200fda0051" name="ae5197a424390f99b794feb226d67f69eaeab4ac84284e36812e474c200fda0051"></a>NumDepthFlags&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -4948,6 +4923,31 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ae7bfc01f4056dd8fd302c9cc0cb1a710" name="ae7bfc01f4056dd8fd302c9cc0cb1a710"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7bfc01f4056dd8fd302c9cc0cb1a710">&#9670;&#160;</a></span>RegisterDebugDraw()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Im3d::RegisterDebugDraw </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a78a50981f2bb68fa5f0775a590529f6f" name="a78a50981f2bb68fa5f0775a590529f6f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a78a50981f2bb68fa5f0775a590529f6f">&#9670;&#160;</a></span>Remap()</h2>
 
@@ -5730,6 +5730,50 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a id="ad34532628f7e5900a5e0a034f70dc36f" name="ad34532628f7e5900a5e0a034f70dc36f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad34532628f7e5900a5e0a034f70dc36f">&#9670;&#160;</a></span>AlwaysOnTop</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint32_t Im3d::AlwaysOnTop = <a class="el" href="namespace_debug.html#a8d73ed4f0d265a09d38c1d52c694228da6b343726c82422bceda4f92bcebad7ad">Debug::DrawFlag_AlwaysOnTop</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a854bd17808818eb92af56e734c7b0d93" name="a854bd17808818eb92af56e734c7b0d93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a854bd17808818eb92af56e734c7b0d93">&#9670;&#160;</a></span>CheckDepth</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint32_t Im3d::CheckDepth = <a class="el" href="namespace_debug.html#a8d73ed4f0d265a09d38c1d52c694228da536cc6df2ab6e30f5ba2e24c4a9be797">Debug::DrawFlag_CheckDepth</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="abd94bfc70f24ba78f6ef2d8acbe358a6" name="abd94bfc70f24ba78f6ef2d8acbe358a6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abd94bfc70f24ba78f6ef2d8acbe358a6">&#9670;&#160;</a></span>Color_Black</h2>
 
@@ -6170,6 +6214,28 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ae5c8b0caef3d6a49d7399298f6912ce0" name="ae5c8b0caef3d6a49d7399298f6912ce0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5c8b0caef3d6a49d7399298f6912ce0">&#9670;&#160;</a></span>Solid</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint32_t Im3d::Solid = <a class="el" href="namespace_debug.html#a8d73ed4f0d265a09d38c1d52c694228da4ab6e28be70e6942d060194bc9e8eb1a">Debug::DrawFlag_Solid</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="acb4b534decb2ad35c551b3d2e9536cae" name="acb4b534decb2ad35c551b3d2e9536cae"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acb4b534decb2ad35c551b3d2e9536cae">&#9670;&#160;</a></span>TwoPi</h2>
 
@@ -6186,6 +6252,28 @@ template&lt;typename T&gt; </div>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab43aba6d212ebe5646c254623ebfb11e" name="ab43aba6d212ebe5646c254623ebfb11e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab43aba6d212ebe5646c254623ebfb11e">&#9670;&#160;</a></span>Wireframe</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint32_t Im3d::Wireframe = <a class="el" href="namespace_debug.html#a8d73ed4f0d265a09d38c1d52c694228dae4854847509b847155bf7242023f525d">Debug::DrawFlag_Wireframe</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">

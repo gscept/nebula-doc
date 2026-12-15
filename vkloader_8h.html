@@ -125,7 +125,7 @@ Namespaces</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:a2b337b495b8538a07f4009281b9799f7" id="r_a2b337b495b8538a07f4009281b9799f7"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a2b337b495b8538a07f4009281b9799f7">VK_NO_PROTOTYPES</a></td></tr>
-<tr class="memdesc:a2b337b495b8538a07f4009281b9799f7"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_vulkan.html" title="Vulkan implementation of GPU acceleration structure.">Vulkan</a> layer and functions loader, use to bypass having to link to vulkan-1.lib and load the functions directly, gaining some performance.  <br /></td></tr>
+<tr class="memdesc:a2b337b495b8538a07f4009281b9799f7"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_vulkan.html" title="helpers">Vulkan</a> layer and functions loader, use to bypass having to link to vulkan-1.lib and load the functions directly, gaining some performance.  <br /></td></tr>
 <tr class="memitem:af103fb42330bbc3ea0dabc9a98b59d7c" id="r_af103fb42330bbc3ea0dabc9a98b59d7c"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#af103fb42330bbc3ea0dabc9a98b59d7c">_IMP_VK</a>(name)</td></tr>
 <tr class="memitem:af810b57ae63de254ad63b190db19fab7" id="r_af810b57ae63de254ad63b190db19fab7"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#af810b57ae63de254ad63b190db19fab7">_DEC_VK</a>(name)</td></tr>
 <tr class="memitem:a05b9490e9e9799fb773c58591b78df07" id="r_a05b9490e9e9799fb773c58591b78df07"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a05b9490e9e9799fb773c58591b78df07">_DEF_VK</a>(name)</td></tr>
@@ -388,7 +388,7 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p><a class="el" href="namespace_vulkan.html" title="Vulkan implementation of GPU acceleration structure.">Vulkan</a> layer and functions loader, use to bypass having to link to vulkan-1.lib and load the functions directly, gaining some performance. </p>
+<p><a class="el" href="class_vulkan.html" title="helpers">Vulkan</a> layer and functions loader, use to bypass having to link to vulkan-1.lib and load the functions directly, gaining some performance. </p>
 <p>Add a function with _DEC_VK, implement said function in InitInstance using _IMP_VK, and use _DEF_VK outside the namespace in the cc file to define the function.</p>
 <p>Currently only supports a single VkInstance.</p>
 <p>Inspired by volk.</p>

@@ -5,7 +5,7 @@
 		<meta http-equiv="X-UA-Compatible" content="IE=9"/>
 		<meta name="generator" content="Doxygen 1.18.0"/>
 		<meta name="viewport" content="width=device-width, initial-scale=1"/>
-		<title>Nebula: Physics::DebugDrawInterface Struct Reference</title>
+		<title>Nebula: Navigation::DebugDraw::Vertex Struct Reference</title>
 		<link href="tabs.css" rel="stylesheet" type="text/css"/>
 		<script type="text/javascript" src="jquery.js"></script>
 		<script type="text/javascript" src="dynsections.js"></script>
@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', codefold.init);
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_physics_1_1_debug_draw_interface.html','','struct_physics_1_1_debug_draw_interface-members'); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_navigation_1_1_debug_draw_1_1_vertex.html','','struct_navigation_1_1_debug_draw_1_1_vertex-members'); });
 </script>
 <div id="container">
 <div id="doc-content">
@@ -110,55 +110,38 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('struct_physics
 </div>
 
 <div class="header">
-  <div class="headertitle"><div class="title">Physics::DebugDrawInterface Struct Reference</div></div>
+  <div class="headertitle"><div class="title">Navigation::DebugDraw::Vertex Struct Reference</div></div>
 </div><!--header-->
 <div class="contents">
-
-<p><code>#include &lt;<a class="el" href="debugui_8h_source.html">debugui.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a3584a2d239c709ce53184caedbb03f2f" id="r_a3584a2d239c709ce53184caedbb03f2f"><td class="memItemLeft">std::function&lt; void(<a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> point, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color, float size)&gt;&#160;</td><td class="memItemRight"><a class="el" href="#a3584a2d239c709ce53184caedbb03f2f">DrawPoint</a> = nullptr</td></tr>
-<tr class="memitem:ac4695c44424fe3186b1d8ef91dece743" id="r_ac4695c44424fe3186b1d8ef91dece743"><td class="memItemLeft">std::function&lt; void(<a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p0, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p1, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color0, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color1, float lineWidth)&gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac4695c44424fe3186b1d8ef91dece743">DrawLine</a> = nullptr</td></tr>
-<tr class="memitem:ac188f395305edea88971346e16330588" id="r_ac188f395305edea88971346e16330588"><td class="memItemLeft">std::function&lt; void(<a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p0, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p1, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p2, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color0, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color1, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color2, float triLineWidth)&gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac188f395305edea88971346e16330588">DrawTriangle</a> = nullptr</td></tr>
+<tr class="memitem:a94329230f33abc8afd9a307c7ad060f3" id="r_a94329230f33abc8afd9a307c7ad060f3"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a94329230f33abc8afd9a307c7ad060f3">pos</a></td></tr>
+<tr class="memitem:a86310045d81c64b0e82812297b4a71a8" id="r_a86310045d81c64b0e82812297b4a71a8"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a86310045d81c64b0e82812297b4a71a8">color</a></td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
-<a id="ac4695c44424fe3186b1d8ef91dece743" name="ac4695c44424fe3186b1d8ef91dece743"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac4695c44424fe3186b1d8ef91dece743">&#9670;&#160;</a></span>DrawLine</h2>
+<a id="a86310045d81c64b0e82812297b4a71a8" name="a86310045d81c64b0e82812297b4a71a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86310045d81c64b0e82812297b4a71a8">&#9670;&#160;</a></span>color</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::function&lt;void(<a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p0, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p1, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color0, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color1, float lineWidth)&gt; Physics::DebugDrawInterface::DrawLine = nullptr</td>
+          <td class="memname"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> Navigation::DebugDraw::Vertex::color</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="a3584a2d239c709ce53184caedbb03f2f" name="a3584a2d239c709ce53184caedbb03f2f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3584a2d239c709ce53184caedbb03f2f">&#9670;&#160;</a></span>DrawPoint</h2>
+<a id="a94329230f33abc8afd9a307c7ad060f3" name="a94329230f33abc8afd9a307c7ad060f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94329230f33abc8afd9a307c7ad060f3">&#9670;&#160;</a></span>pos</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::function&lt;void(<a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> point, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color, float size)&gt; Physics::DebugDrawInterface::DrawPoint = nullptr</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ac188f395305edea88971346e16330588" name="ac188f395305edea88971346e16330588"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac188f395305edea88971346e16330588">&#9670;&#160;</a></span>DrawTriangle</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::function&lt;void(<a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p0, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p1, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> p2, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color0, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color1, <a class="el" href="class_util_1_1_color.html">Util::Color</a> color2, float triLineWidth)&gt; Physics::DebugDrawInterface::DrawTriangle = nullptr</td>
+          <td class="memname"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> Navigation::DebugDraw::Vertex::pos</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -166,7 +149,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
-<li>/github/workspace/code/physics/physics/<a class="el" href="debugui_8h_source.html">debugui.h</a></li>
+<li>/github/workspace/code/addons/navigationfeature/debug/<a class="el" href="detourdebug_8h_source.html">detourdebug.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -181,7 +164,7 @@ Public Attributes</h2></td></tr>
 <!-- start footer part -->
 		<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
 			<ul>
-				<li class="navelem"><a href="namespace_physics.html">Physics</a></li><li class="navelem"><a href="struct_physics_1_1_debug_draw_interface.html">DebugDrawInterface</a></li>
+				<li class="navelem"><a href="namespace_navigation.html">Navigation</a></li><li class="navelem"><a href="struct_navigation_1_1_debug_draw.html">DebugDraw</a></li><li class="navelem"><a href="struct_navigation_1_1_debug_draw_1_1_vertex.html">Vertex</a></li>
 				<li class="footer">
 					Generated on <span class="datetime"></span> for Nebula. Dark theme by <a href="http://majerle.eu" target="_new">Tilen Majerle</a>. All rights reserved.
 				</li>
