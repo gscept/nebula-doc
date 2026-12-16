@@ -131,6 +131,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:aeb5b414474e6385d75677b16c317cbe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Resolve the assigns of a path ("proj:work/data/tables/game.json") into a local file system path, written to buffer as UTF-8 with a terminating zero.  <br /></td></tr>
 <tr class="memitem:a1ea6c9f9f5a6ea7c6438b52c41662d28" id="r_a1ea6c9f9f5a6ea7c6438b52c41662d28"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1ea6c9f9f5a6ea7c6438b52c41662d28">CVarSetInt</a> (const char *name, int value)</td></tr>
 <tr class="memdesc:a1ea6c9f9f5a6ea7c6438b52c41662d28"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> an integer console variable by name, for example r_debug.  <br /></td></tr>
+<tr class="memitem:a2ac7b8e40dc31b574fe4c37aa3c55a81" id="r_a2ac7b8e40dc31b574fe4c37aa3c55a81"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2ac7b8e40dc31b574fe4c37aa3c55a81">CVarSetFloat</a> (const char *name, float value)</td></tr>
+<tr class="memdesc:a2ac7b8e40dc31b574fe4c37aa3c55a81"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> a float console variable by name.  <br /></td></tr>
 <tr class="memitem:a6db0c0a0dbe61a3b4f3688b58a036084" id="r_a6db0c0a0dbe61a3b4f3688b58a036084"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a6db0c0a0dbe61a3b4f3688b58a036084">CVarGetInt</a> (const char *name, int defaultValue)</td></tr>
 <tr class="memdesc:a6db0c0a0dbe61a3b4f3688b58a036084"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read an integer console variable by name.  <br /></td></tr>
 <tr class="memitem:af5ec68a3ac360a44084d347b5125c8df" id="r_af5ec68a3ac360a44084d347b5125c8df"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#af5ec68a3ac360a44084d347b5125c8df">CVarGetFloat</a> (const char *name, float defaultValue)</td></tr>
@@ -570,6 +572,30 @@ Functions</h2></td></tr>
 
 <p>Read a string console variable by name into buffer as UTF-8 with a terminating zero. </p>
 <p>Returns the length the value needs without the zero, which can be more than the buffer holds; the caller then asks again with a bigger one. Returns 0 if there is no such variable. </p>
+
+</div>
+</div>
+<a id="a2ac7b8e40dc31b574fe4c37aa3c55a81" name="a2ac7b8e40dc31b574fe4c37aa3c55a81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ac7b8e40dc31b574fe4c37aa3c55a81">&#9670;&#160;</a></span>CVarSetFloat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> bool Scripting::Api::CVarSetFloat </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> a float console variable by name. </p>
+<p>Returns false if there is no such variable. </p>
 
 </div>
 </div>

@@ -1,5 +1,13 @@
 var NAVTREEINDEX106 =
 {
+"class_vulkan_1_1_vk_text_renderer.html#a3cf35cec12134203eab0536632c0777e":[8,0,91,46,21],
+"class_vulkan_1_1_vk_text_renderer.html#a3cf35cec12134203eab0536632c0777e":[9,0,77,46,21],
+"class_vulkan_1_1_vk_text_renderer.html#a67dd0dd9c89727517f81255acb555aee":[8,0,91,46,2],
+"class_vulkan_1_1_vk_text_renderer.html#a67dd0dd9c89727517f81255acb555aee":[9,0,77,46,2],
+"class_vulkan_1_1_vk_text_renderer.html#a80abdd6c2bb83798f2debc5e6bbc7cba":[8,0,91,46,16],
+"class_vulkan_1_1_vk_text_renderer.html#a80abdd6c2bb83798f2debc5e6bbc7cba":[9,0,77,46,16],
+"class_vulkan_1_1_vk_text_renderer.html#a8378d5b6a51bb8e8a2c5f9870d58aa0e":[8,0,91,46,12],
+"class_vulkan_1_1_vk_text_renderer.html#a8378d5b6a51bb8e8a2c5f9870d58aa0e":[9,0,77,46,12],
 "class_vulkan_1_1_vk_text_renderer.html#a83a0562bba0ef45745a6eeda7ee99ed9":[8,0,91,46,3],
 "class_vulkan_1_1_vk_text_renderer.html#a83a0562bba0ef45745a6eeda7ee99ed9":[9,0,77,46,3],
 "class_vulkan_1_1_vk_text_renderer.html#a8f321f5bc3d2485be7ebafbe2cd69306":[8,0,91,46,11],
@@ -241,13 +249,5 @@ var NAVTREEINDEX106 =
 "class_win32_1_1_win32_display_device.html#ab29b62676e00df79706e5222259625f3":[8,0,92,6,33],
 "class_win32_1_1_win32_display_device.html#ab29b62676e00df79706e5222259625f3":[9,0,78,6,33],
 "class_win32_1_1_win32_display_device.html#ab69f9b859ca87558c0b1095ad3f1866c":[8,0,92,6,38],
-"class_win32_1_1_win32_display_device.html#ab69f9b859ca87558c0b1095ad3f1866c":[9,0,78,6,38],
-"class_win32_1_1_win32_display_device.html#abb6646b2056650ec33ea38a92d719b86":[8,0,92,6,13],
-"class_win32_1_1_win32_display_device.html#abb6646b2056650ec33ea38a92d719b86":[9,0,78,6,13],
-"class_win32_1_1_win32_display_device.html#abcf94b19f22e2ac79a8b0b9681461c02":[8,0,92,6,10],
-"class_win32_1_1_win32_display_device.html#abcf94b19f22e2ac79a8b0b9681461c02":[9,0,78,6,10],
-"class_win32_1_1_win32_display_device.html#ac15ed98db735b4a59f36f91693530560":[8,0,92,6,31],
-"class_win32_1_1_win32_display_device.html#ac15ed98db735b4a59f36f91693530560":[9,0,78,6,31],
-"class_win32_1_1_win32_display_device.html#aca17ed4aa98ddd39116b88375427ca26":[8,0,92,6,28],
-"class_win32_1_1_win32_display_device.html#aca17ed4aa98ddd39116b88375427ca26":[9,0,78,6,28]
+"class_win32_1_1_win32_display_device.html#ab69f9b859ca87558c0b1095ad3f1866c":[9,0,78,6,38]
 };

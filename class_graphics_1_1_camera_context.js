@@ -1,6 +1,6 @@
 var class_graphics_1_1_camera_context =
 [
-    [ "CameraAllocator", "class_graphics_1_1_camera_context.html#a0cab8057769e883f9fbb0e0dd1fd1485", null ],
+    [ "CameraAllocator", "class_graphics_1_1_camera_context.html#a91231fb391f7f6bd2d65df73e42a45bb", null ],
     [ "CameraContext", "class_graphics_1_1_camera_context.html#a2db88644454b692fcfe33ecb3fcd8b39", null ],
     [ "~CameraContext", "class_graphics_1_1_camera_context.html#a0062d3da85fb7253cac2ad5208917a13", null ],
     [ "__DeclareContext", "class_graphics_1_1_camera_context.html#ab03cf4136df0e57405ba55d9ecc36fb1", null ],

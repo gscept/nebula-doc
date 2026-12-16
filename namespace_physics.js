@@ -143,6 +143,7 @@ var namespace_physics =
     [ "LoadCollisionFilters", "namespace_physics.html#aef5e276eb0788f39099bc2abb3e51484", null ],
     [ "LoadMaterialTable", "namespace_physics.html#ab7ef80ee0552de677b13f2f99451a8a5", null ],
     [ "LookupMaterial", "namespace_physics.html#ae94c2d0fe8bca1aaa94b979253d03be2", null ],
+    [ "MaxScaleAxis", "namespace_physics.html#aea40f6302498526602999ce619e5d5e0", null ],
     [ "OverlapBox", "namespace_physics.html#ae1771b9f3205f8890d5df2b91635095e", null ],
     [ "OverlapShape", "namespace_physics.html#aeb35ea27b579435ee6b36176a6a17a76", null ],
     [ "OverlapSphere", "namespace_physics.html#ae785502e3d621dd781ddfd9f57281740", null ],

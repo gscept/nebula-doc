@@ -37,6 +37,8 @@ var vkgraphicsdevice_8cc =
     [ "CoreGraphics::DelayedDeleteTextureView", "namespace_core_graphics.html#a4e86b82ba9dfa4cd3f3e453ec86966db", null ],
     [ "CoreGraphics::DelayedDeleteTlas", "namespace_core_graphics.html#ab9968336794619b9a0de63f3bce6b11b", null ],
     [ "Vulkan::DelayedDeleteVkBuffer", "namespace_vulkan.html#a0b2d59d816e5a30a49466896c0ff3f6b", null ],
+    [ "Vulkan::DelayedDeleteVkDescriptorPool", "namespace_vulkan.html#ae734baead5a4b0ec4feefe4722af1815", null ],
+    [ "Vulkan::DelayedDeleteVkDescriptorSetLayout", "namespace_vulkan.html#ae781c87b46a62b1b25d94a378ac6e015", null ],
     [ "CoreGraphics::DelayedFreeMemory", "namespace_core_graphics.html#ad0cde60f22ae803f0e981db0e0b29544", null ],
     [ "CoreGraphics::DestroyGraphicsDevice", "namespace_core_graphics.html#aa2984fe71da599f6586fc252a4692ad4", null ],
     [ "Vulkan::DeviceLost", "namespace_vulkan.html#a0ef106fef650c4adf198081dec77934c", null ],

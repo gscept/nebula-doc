@@ -35,6 +35,7 @@ var class_models_1_1_model_context =
     [ "NodeLayoutChanged", "class_models_1_1_model_context.html#a2a1b3d889204732e5ef1094d025ea71b", null ],
     [ "OnRenderDebug", "class_models_1_1_model_context.html#abfb0c3ba82ac51be23c8a70348d37cfa", null ],
     [ "SetAlwaysVisible", "class_models_1_1_model_context.html#aebdd563272d6eac6b2ac8cf9ef5885d3", null ],
+    [ "SetNodeVisible", "class_models_1_1_model_context.html#afea282e5984aacd2f5f73caaa340dc04", null ],
     [ "SetStageMask", "class_models_1_1_model_context.html#aa39d35c50e0d00e464a3e0fcb57dd830", null ],
     [ "SetTransform", "class_models_1_1_model_context.html#a76ed639475f7515b0fee0977522ef370", null ],
     [ "Setup", "class_models_1_1_model_context.html#a5482cab5acba7c8d203391524e20bd7e", null ],

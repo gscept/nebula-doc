@@ -178,13 +178,14 @@ Private Types</h2></td></tr>
 &#160;&#160;<a class="el" href="#a2c969092a7d874104169787dd8c391e0a239e3230a4fda7d141b4b0d8ca8ed872">Camera_Settings</a>
 , <a class="el" href="#a2c969092a7d874104169787dd8c391e0a121d33677353f02e38001a8b2129feb1">Camera_Projection</a>
 , <a class="el" href="#a2c969092a7d874104169787dd8c391e0a2ed379350b56c2b3dac5d406f47062bc">Camera_View</a>
-, <a class="el" href="#a2c969092a7d874104169787dd8c391e0a8fe70faa2cb97ac01af37989f0cf87ce">Camera_ViewProjection</a>
+, <a class="el" href="#a2c969092a7d874104169787dd8c391e0acd60d8ca3664e42d4cc82dbc89a5147f">Camera_ViewPending</a>
 , <br />
-&#160;&#160;<a class="el" href="#a2c969092a7d874104169787dd8c391e0adb2862d5d56631802f6a3721896a9068">Camera_StageMask</a>
+&#160;&#160;<a class="el" href="#a2c969092a7d874104169787dd8c391e0a8fe70faa2cb97ac01af37989f0cf87ce">Camera_ViewProjection</a>
+, <a class="el" href="#a2c969092a7d874104169787dd8c391e0adb2862d5d56631802f6a3721896a9068">Camera_StageMask</a>
 , <a class="el" href="#a2c969092a7d874104169787dd8c391e0acd325fba6d405bc59dcacf39b06aa0f9">Camera_DepthOfField</a>
 <br />
  }</td></tr>
-<tr class="memitem:a0cab8057769e883f9fbb0e0dd1fd1485" id="r_a0cab8057769e883f9fbb0e0dd1fd1485"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="class_graphics_1_1_camera_settings.html">Graphics::CameraSettings</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a>, <a class="el" href="struct_graphics_1_1_depth_of_field.html">Graphics::DepthOfField</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0cab8057769e883f9fbb0e0dd1fd1485">CameraAllocator</a></td></tr>
+<tr class="memitem:a91231fb391f7f6bd2d65df73e42a45bb" id="r_a91231fb391f7f6bd2d65df73e42a45bb"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="class_graphics_1_1_camera_settings.html">Graphics::CameraSettings</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a>, <a class="el" href="struct_graphics_1_1_depth_of_field.html">Graphics::DepthOfField</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a91231fb391f7f6bd2d65df73e42a45bb">CameraAllocator</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
@@ -199,7 +200,7 @@ Static Private Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
 Static Private Attributes</h2></td></tr>
-<tr class="memitem:ac24164f617361d116566eceebda414c4" id="r_ac24164f617361d116566eceebda414c4"><td class="memItemLeft">static <a class="el" href="#a0cab8057769e883f9fbb0e0dd1fd1485">CameraAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac24164f617361d116566eceebda414c4">cameraAllocator</a></td></tr>
+<tr class="memitem:ac24164f617361d116566eceebda414c4" id="r_ac24164f617361d116566eceebda414c4"><td class="memItemLeft">static <a class="el" href="#a91231fb391f7f6bd2d65df73e42a45bb">CameraAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac24164f617361d116566eceebda414c4">cameraAllocator</a></td></tr>
 <tr class="memitem:adcf13236590b2c52caa21c100c4a3343" id="r_adcf13236590b2c52caa21c100c4a3343"><td class="memItemLeft">static <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#adcf13236590b2c52caa21c100c4a3343">LodCameras</a></td></tr>
 <tr class="memitem:a52c45fddec99b96caf3a001783b7acdb" id="r_a52c45fddec99b96caf3a001783b7acdb"><td class="memItemLeft">static <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a52c45fddec99b96caf3a001783b7acdb">lodCamera</a></td></tr>
 </table><table class="memberdecls">
@@ -212,8 +213,8 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a07a3787fb69d5d6e5340462ca571dc40 pro_static_methods_class_graphics_1_1_graphics_context template"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="class_graphics_1_1_graphics_context.html#a07a3787fb69d5d6e5340462ca571dc40">InternalDefragment</a> (ID_ALLOCATOR &amp;allocator, <a class="el" href="struct_graphics_1_1_graphics_context_state.html">Graphics::GraphicsContextState</a> &amp;&amp;state)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
-<a id="a0cab8057769e883f9fbb0e0dd1fd1485" name="a0cab8057769e883f9fbb0e0dd1fd1485"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0cab8057769e883f9fbb0e0dd1fd1485">&#9670;&#160;</a></span>CameraAllocator</h2>
+<a id="a91231fb391f7f6bd2d65df73e42a45bb" name="a91231fb391f7f6bd2d65df73e42a45bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91231fb391f7f6bd2d65df73e42a45bb">&#9670;&#160;</a></span>CameraAllocator</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -222,7 +223,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="class_graphics_1_1_camera_settings.html">Graphics::CameraSettings</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a>, <a class="el" href="struct_graphics_1_1_depth_of_field.html">Graphics::DepthOfField</a> &gt; <a class="el" href="#a0cab8057769e883f9fbb0e0dd1fd1485">Graphics::CameraContext::CameraAllocator</a></td>
+          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="class_graphics_1_1_camera_settings.html">Graphics::CameraSettings</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a>, <a class="el" href="namespace_graphics.html#ac442540a16289a6dd1915a994ba88f09">Graphics::StageMask</a>, <a class="el" href="struct_graphics_1_1_depth_of_field.html">Graphics::DepthOfField</a> &gt; <a class="el" href="#a91231fb391f7f6bd2d65df73e42a45bb">Graphics::CameraContext::CameraAllocator</a></td>
         </tr>
       </table>
   </td>
@@ -258,6 +259,7 @@ Additional Inherited Members</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a2c969092a7d874104169787dd8c391e0a239e3230a4fda7d141b4b0d8ca8ed872" name="a2c969092a7d874104169787dd8c391e0a239e3230a4fda7d141b4b0d8ca8ed872"></a>Camera_Settings&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a2c969092a7d874104169787dd8c391e0a121d33677353f02e38001a8b2129feb1" name="a2c969092a7d874104169787dd8c391e0a121d33677353f02e38001a8b2129feb1"></a>Camera_Projection&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a2c969092a7d874104169787dd8c391e0a2ed379350b56c2b3dac5d406f47062bc" name="a2c969092a7d874104169787dd8c391e0a2ed379350b56c2b3dac5d406f47062bc"></a>Camera_View&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a2c969092a7d874104169787dd8c391e0acd60d8ca3664e42d4cc82dbc89a5147f" name="a2c969092a7d874104169787dd8c391e0acd60d8ca3664e42d4cc82dbc89a5147f"></a>Camera_ViewPending&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a2c969092a7d874104169787dd8c391e0a8fe70faa2cb97ac01af37989f0cf87ce" name="a2c969092a7d874104169787dd8c391e0a8fe70faa2cb97ac01af37989f0cf87ce"></a>Camera_ViewProjection&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a2c969092a7d874104169787dd8c391e0adb2862d5d56631802f6a3721896a9068" name="a2c969092a7d874104169787dd8c391e0adb2862d5d56631802f6a3721896a9068"></a>Camera_StageMask&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a2c969092a7d874104169787dd8c391e0acd325fba6d405bc59dcacf39b06aa0f9" name="a2c969092a7d874104169787dd8c391e0acd325fba6d405bc59dcacf39b06aa0f9"></a>Camera_DepthOfField&#160;</td><td class="fielddoc"></td></tr>
@@ -945,7 +947,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a0cab8057769e883f9fbb0e0dd1fd1485">CameraContext::CameraAllocator</a> Graphics::CameraContext::cameraAllocator</td>
+          <td class="memname"><a class="el" href="#a91231fb391f7f6bd2d65df73e42a45bb">CameraContext::CameraAllocator</a> Graphics::CameraContext::cameraAllocator</td>
         </tr>
       </table>
   </td>

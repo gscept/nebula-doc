@@ -5,5 +5,7 @@ var struct_core_graphics_1_1_monitor =
     [ "height", "struct_core_graphics_1_1_monitor.html#a9230584a7e92abc49deadc2871264196", null ],
     [ "redBits", "struct_core_graphics_1_1_monitor.html#a2f3af123e3c46f64453d21b7f3ca8e91", null ],
     [ "refreshRate", "struct_core_graphics_1_1_monitor.html#a7b8a190293ba1621dfaa035532a7cbf6", null ],
-    [ "width", "struct_core_graphics_1_1_monitor.html#a5c485ce5f951b1b4db887c2ef6e13521", null ]
+    [ "width", "struct_core_graphics_1_1_monitor.html#a5c485ce5f951b1b4db887c2ef6e13521", null ],
+    [ "xpos", "struct_core_graphics_1_1_monitor.html#a8282040aaba7aac38089001d32263281", null ],
+    [ "ypos", "struct_core_graphics_1_1_monitor.html#ac71fd1c4a5a4acd1a697ed0f38b9713b", null ]
 ];

@@ -1,5 +1,13 @@
 var NAVTREEINDEX66 =
 {
+"class_nebula_1_1_game_1_1_entity.html#ab23936b184342c5fca7b81cd2901397d":[8,0,56,0,3,21],
+"class_nebula_1_1_game_1_1_entity.html#ab23936b184342c5fca7b81cd2901397d":[9,0,51,0,3,21],
+"class_nebula_1_1_game_1_1_entity.html#ab277862a51798a5670b2586afce59639":[8,0,56,0,3,22],
+"class_nebula_1_1_game_1_1_entity.html#ab277862a51798a5670b2586afce59639":[9,0,51,0,3,22],
+"class_nebula_1_1_game_1_1_entity.html#ab4739fdcbe98424c2b7a7ed73b33d980":[8,0,56,0,3,32],
+"class_nebula_1_1_game_1_1_entity.html#ab4739fdcbe98424c2b7a7ed73b33d980":[9,0,51,0,3,32],
+"class_nebula_1_1_game_1_1_entity.html#ac0796a076a367bf012b3c26dd4484c8d":[8,0,56,0,3,29],
+"class_nebula_1_1_game_1_1_entity.html#ac0796a076a367bf012b3c26dd4484c8d":[9,0,51,0,3,29],
 "class_nebula_1_1_game_1_1_entity.html#ac5cd0bf4b638a8b8c040e097cd6459f0":[8,0,56,0,3,19],
 "class_nebula_1_1_game_1_1_entity.html#ac5cd0bf4b638a8b8c040e097cd6459f0":[9,0,51,0,3,19],
 "class_nebula_1_1_game_1_1_entity.html#ae56420b2790fedb7614dd01a62ae0236":[8,0,56,0,3,27],
@@ -241,13 +249,5 @@ var NAVTREEINDEX66 =
 "class_nebula_1_1_game_1_1_packed_scene.html#a5d4450c99e02d4f764c83838db5f5b55":[8,0,56,0,14,3],
 "class_nebula_1_1_game_1_1_packed_scene.html#a5d4450c99e02d4f764c83838db5f5b55":[9,0,51,0,14,3],
 "class_nebula_1_1_game_1_1_packed_scene.html#a67568ffef9c34b196de017e7717ed913":[8,0,56,0,14,4],
-"class_nebula_1_1_game_1_1_packed_scene.html#a67568ffef9c34b196de017e7717ed913":[9,0,51,0,14,4],
-"class_nebula_1_1_game_1_1_packed_scene.html#a9e5aedef48b4b95d2d8943f2ead03495":[8,0,56,0,14,1],
-"class_nebula_1_1_game_1_1_packed_scene.html#a9e5aedef48b4b95d2d8943f2ead03495":[9,0,51,0,14,1],
-"class_nebula_1_1_game_1_1_packed_scene.html#ad1e1fa23da2b01b8211ea4e288815e21":[8,0,56,0,14,2],
-"class_nebula_1_1_game_1_1_packed_scene.html#ad1e1fa23da2b01b8211ea4e288815e21":[9,0,51,0,14,2],
-"class_nebula_1_1_game_1_1_packed_scene.html#ad2e4825ec71e213425df025f69b74568":[8,0,56,0,14,0],
-"class_nebula_1_1_game_1_1_packed_scene.html#ad2e4825ec71e213425df025f69b74568":[9,0,51,0,14,0],
-"class_nebula_1_1_game_1_1_property.html":[8,0,56,0,15],
-"class_nebula_1_1_game_1_1_property.html":[9,0,51,0,15]
+"class_nebula_1_1_game_1_1_packed_scene.html#a67568ffef9c34b196de017e7717ed913":[9,0,51,0,14,4]
 };

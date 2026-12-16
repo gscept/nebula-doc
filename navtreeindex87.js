@@ -1,5 +1,13 @@
 var NAVTREEINDEX87 =
 {
+"class_system_1_1_cpu.html#a3b8f60cd659ada1a83e8e5f72c1e6c5daee331803c70b6b81bfad46e812f3fc70":[8,0,82,1,0,0],
+"class_system_1_1_cpu.html#a3b8f60cd659ada1a83e8e5f72c1e6c5daee331803c70b6b81bfad46e812f3fc70":[9,0,70,1,0,0],
+"class_system_1_1_cpu.html#a3b8f60cd659ada1a83e8e5f72c1e6c5dafcd74e1591ff0c3e98020e8166fff6b0":[8,0,82,1,0,16],
+"class_system_1_1_cpu.html#a3b8f60cd659ada1a83e8e5f72c1e6c5dafcd74e1591ff0c3e98020e8166fff6b0":[9,0,70,1,0,16],
+"class_system_1_1_environment.html":[9,0,99],
+"class_system_1_1_library.html":[9,0,135],
+"class_system_1_1_nebula_settings.html":[9,0,145],
+"class_system_1_1_process.html":[9,0,158],
 "class_system_1_1_system_info.html":[9,0,174],
 "class_t_b_u_i_1_1_t_b_u_i_bitmap.html":[8,0,84,1],
 "class_t_b_u_i_1_1_t_b_u_i_bitmap.html":[9,0,71,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX87 =
 "class_terrain_1_1_terrain_context.html#a6dff6803014baab05f2bb7f6a36d2b8e":[9,0,72,16,24],
 "class_terrain_1_1_terrain_context.html#a71a71860c093bd74cb014b5936d52ed6":[8,0,85,16,20],
 "class_terrain_1_1_terrain_context.html#a71a71860c093bd74cb014b5936d52ed6":[9,0,72,16,20],
-"class_terrain_1_1_terrain_context.html#a785a9c05be711e76a56eb157c273c22c":[8,0,85,16,29],
-"class_terrain_1_1_terrain_context.html#a785a9c05be711e76a56eb157c273c22c":[9,0,72,16,29],
-"class_terrain_1_1_terrain_context.html#a787f2f253c563afa977cf122cc55c6da":[8,0,85,16,10],
-"class_terrain_1_1_terrain_context.html#a787f2f253c563afa977cf122cc55c6da":[9,0,72,16,10],
-"class_terrain_1_1_terrain_context.html#a7a5da0f3a9fdc920d6b404954036fe8c":[8,0,85,16,28],
-"class_terrain_1_1_terrain_context.html#a7a5da0f3a9fdc920d6b404954036fe8c":[9,0,72,16,28],
-"class_terrain_1_1_terrain_context.html#a7c22e1d151d62118fce51816290f4274":[8,0,85,16,27],
-"class_terrain_1_1_terrain_context.html#a7c22e1d151d62118fce51816290f4274":[9,0,72,16,27],
-"class_terrain_1_1_terrain_context.html#a8b73c9113604c6f71b59dfb2e42c9d4d":[8,0,85,16,26]
+"class_terrain_1_1_terrain_context.html#a785a9c05be711e76a56eb157c273c22c":[8,0,85,16,29]
 };

@@ -1,5 +1,16 @@
 var NAVTREEINDEX143 =
 {
+"struct_core_graphics_1_1_graphics_device_create_info.html#a3c998cea376b3023d7e892643be9697a":[9,0,12,50,6],
+"struct_core_graphics_1_1_graphics_device_create_info.html#a548d6acb949137ec57d46b47f0026e66":[8,0,13,51,10],
+"struct_core_graphics_1_1_graphics_device_create_info.html#a548d6acb949137ec57d46b47f0026e66":[9,0,12,50,10],
+"struct_core_graphics_1_1_graphics_device_create_info.html#a8a6703bcf6226cb48aca54ab4bb25bdf":[8,0,13,51,2],
+"struct_core_graphics_1_1_graphics_device_create_info.html#a8a6703bcf6226cb48aca54ab4bb25bdf":[9,0,12,50,2],
+"struct_core_graphics_1_1_graphics_device_create_info.html#a9871a8d4fd1c728ed6362a3903912da1":[8,0,13,51,9],
+"struct_core_graphics_1_1_graphics_device_create_info.html#a9871a8d4fd1c728ed6362a3903912da1":[9,0,12,50,9],
+"struct_core_graphics_1_1_graphics_device_create_info.html#a989162f87bb6ce80152a6d6e831909db":[8,0,13,51,7],
+"struct_core_graphics_1_1_graphics_device_create_info.html#a989162f87bb6ce80152a6d6e831909db":[9,0,12,50,7],
+"struct_core_graphics_1_1_graphics_device_create_info.html#abc34acacc476861a0134f8ab87ca1cf6":[8,0,13,51,1],
+"struct_core_graphics_1_1_graphics_device_create_info.html#abc34acacc476861a0134f8ab87ca1cf6":[9,0,12,50,1],
 "struct_core_graphics_1_1_graphics_device_create_info.html#ac1ea737012a49c315347b3883f508f7b":[8,0,13,51,3],
 "struct_core_graphics_1_1_graphics_device_create_info.html#ac1ea737012a49c315347b3883f508f7b":[9,0,12,50,3],
 "struct_core_graphics_1_1_graphics_device_create_info.html#ade35a789b90bb2b12cf326ce855f8786":[8,0,13,51,4],
@@ -238,16 +249,5 @@ var NAVTREEINDEX143 =
 "struct_core_graphics_1_1_mesh_loader_1_1_finished_mesh.html#a27261a4715a0b4fb62b56a94e493c65e":[9,0,12,65,3,1],
 "struct_core_graphics_1_1_mesh_loader_1_1_finished_mesh.html#a2808de2bddc249f153c0d2b73e1d8865":[8,0,13,66,3,3],
 "struct_core_graphics_1_1_mesh_loader_1_1_finished_mesh.html#a2808de2bddc249f153c0d2b73e1d8865":[9,0,12,65,3,3],
-"struct_core_graphics_1_1_mesh_loader_1_1_finished_mesh.html#a87901c519e15d1769e8adc42f5101539":[8,0,13,66,3,0],
-"struct_core_graphics_1_1_mesh_loader_1_1_finished_mesh.html#a87901c519e15d1769e8adc42f5101539":[9,0,12,65,3,0],
-"struct_core_graphics_1_1_mesh_loader_1_1_finished_mesh.html#aa177e53699796737f6b6e0d978a3e39c":[8,0,13,66,3,2],
-"struct_core_graphics_1_1_mesh_loader_1_1_finished_mesh.html#aa177e53699796737f6b6e0d978a3e39c":[9,0,12,65,3,2],
-"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html":[8,0,13,66,1],
-"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html":[9,0,12,65,1],
-"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a18acec3af7a978a899619105ce4f4cbd":[8,0,13,66,1,0],
-"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a18acec3af7a978a899619105ce4f4cbd":[9,0,12,65,1,0],
-"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a2cde4a95722b8d1cccc7c97255bfde02":[8,0,13,66,1,1],
-"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a2cde4a95722b8d1cccc7c97255bfde02":[9,0,12,65,1,1],
-"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a6ec9b6de7f470ed8718375900c5c3065":[8,0,13,66,1,2],
-"struct_core_graphics_1_1_mesh_loader_1_1_mesh_stream_data.html#a6ec9b6de7f470ed8718375900c5c3065":[9,0,12,65,1,2]
+"struct_core_graphics_1_1_mesh_loader_1_1_finished_mesh.html#a87901c519e15d1769e8adc42f5101539":[8,0,13,66,3,0]
 };

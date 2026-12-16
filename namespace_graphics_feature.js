@@ -41,6 +41,7 @@ var namespace_graphics_feature =
     [ "AttachRuntimeComponent", "namespace_graphics_feature.html#ad5746027ffb4ee25c4e762c6e06dea47", null ],
     [ "CharacterResourceFile", "namespace_graphics_feature.html#a926b2b6857bcee40c2e591be54aca75f", null ],
     [ "ClearRuntimeAttachPending", "namespace_graphics_feature.html#a4788c18994ab30d2236306deec66daab", null ],
+    [ "ClearRuntimeAttachPendingWorld", "namespace_graphics_feature.html#aa071051193d8570293054619e7275f5b", null ],
     [ "DefaultTerrainResource", "namespace_graphics_feature.html#a171c860f29e0d33368830d54a2ec3736", null ],
     [ "DeregisterDDGIVolume", "namespace_graphics_feature.html#a7bfbf8b96db0915dac8162075618e327", null ],
     [ "DeregisterDecal", "namespace_graphics_feature.html#ab0bfb40a185d2a59084a4c1ee6635ff5", null ],

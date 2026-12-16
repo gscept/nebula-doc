@@ -120,6 +120,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_nebula_1
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ad7734c4af5fa523a674cd54f90d46bce" id="r_ad7734c4af5fa523a674cd54f90d46bce"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ad7734c4af5fa523a674cd54f90d46bce">SetInt</a> (string name, int value)</td></tr>
 <tr class="memdesc:ad7734c4af5fa523a674cd54f90d46bce"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> an integer console variable. False if there is no such variable.  <br /></td></tr>
+<tr class="memitem:ad46bc282aeec869b19722d08ecfe9ab4" id="r_ad46bc282aeec869b19722d08ecfe9ab4"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#ad46bc282aeec869b19722d08ecfe9ab4">SetFloat</a> (string name, float value)</td></tr>
+<tr class="memdesc:ad46bc282aeec869b19722d08ecfe9ab4"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> a float console variable. False if there is no such variable.  <br /></td></tr>
 <tr class="memitem:a43674d35d85a1324abb5e7a37336f93a" id="r_a43674d35d85a1324abb5e7a37336f93a"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a43674d35d85a1324abb5e7a37336f93a">GetInt</a> (string name, int defaultValue=0)</td></tr>
 <tr class="memdesc:a43674d35d85a1324abb5e7a37336f93a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read an integer console variable. defaultValue if there is no such variable.  <br /></td></tr>
 <tr class="memitem:a8463245d43a574e6a212bf2353a02a1e" id="r_a8463245d43a574e6a212bf2353a02a1e"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a8463245d43a574e6a212bf2353a02a1e">GetFloat</a> (string name, float defaultValue=0)</td></tr>
@@ -130,6 +132,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:a565976d45c048f57ceba4d84f4fd5885" id="r_a565976d45c048f57ceba4d84f4fd5885"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a565976d45c048f57ceba4d84f4fd5885">SetIntNative</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string name, int value)</td></tr>
+<tr class="memitem:a5a4482115174f15720e1b31298eb5026" id="r_a5a4482115174f15720e1b31298eb5026"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a5a4482115174f15720e1b31298eb5026">SetFloatNative</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string name, float value)</td></tr>
 <tr class="memitem:a13371cdd4348eea2d8b83d2edf6e507c" id="r_a13371cdd4348eea2d8b83d2edf6e507c"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a13371cdd4348eea2d8b83d2edf6e507c">GetIntNative</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string name, int defaultValue)</td></tr>
 <tr class="memitem:a82ae5327c5e5681b1e0f3dc7c8208082" id="r_a82ae5327c5e5681b1e0f3dc7c8208082"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a82ae5327c5e5681b1e0f3dc7c8208082">GetFloatNative</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string name, float defaultValue)</td></tr>
 <tr class="memitem:a28e595828fd7bb5877b95512276e246e" id="r_a28e595828fd7bb5877b95512276e246e"><td class="memItemLeft">static int&#160;</td><td class="memItemRight"><a class="el" href="#a28e595828fd7bb5877b95512276e246e">GetStringNative</a> ([MarshalAs(UnmanagedType.LPUTF8Str)] string name, byte[] buffer, int bufferSize)</td></tr>
@@ -305,6 +308,66 @@ Private Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bufferSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad46bc282aeec869b19722d08ecfe9ab4" name="ad46bc282aeec869b19722d08ecfe9ab4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad46bc282aeec869b19722d08ecfe9ab4">&#9670;&#160;</a></span>SetFloat()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.CVars.SetFloat </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> a float console variable. False if there is no such variable. </p>
+
+</div>
+</div>
+<a id="a5a4482115174f15720e1b31298eb5026" name="a5a4482115174f15720e1b31298eb5026"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a4482115174f15720e1b31298eb5026">&#9670;&#160;</a></span>SetFloatNative()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Nebula.CVars.SetFloatNative </td>
+          <td>(</td>
+          <td class="paramtype">[MarshalAs(UnmanagedType.LPUTF8Str)] string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
         </tr>
       </table>
   </td>

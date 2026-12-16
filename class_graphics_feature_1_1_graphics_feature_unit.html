@@ -131,6 +131,8 @@ Private Member Functions</h2></td></tr>
 <tr class="memdesc:a0079bade7c1a9f901d28c54bb17e0ad6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called upon activation of feature unit.  <br /></td></tr>
 <tr class="memitem:a4e5462dd1a8a0e15fbfea38ddb22200f" id="r_a4e5462dd1a8a0e15fbfea38ddb22200f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4e5462dd1a8a0e15fbfea38ddb22200f">OnDeactivate</a> () override</td></tr>
 <tr class="memdesc:a4e5462dd1a8a0e15fbfea38ddb22200f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called upon deactivation of feature unit.  <br /></td></tr>
+<tr class="memitem:a58e80e443e5baa7249cf49624c2456f0" id="r_a58e80e443e5baa7249cf49624c2456f0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a58e80e443e5baa7249cf49624c2456f0">OnBeforeCleanup</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world) override</td></tr>
+<tr class="memdesc:a58e80e443e5baa7249cf49624c2456f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drop the runtime attaches staged in a world that is cleaned up.  <br /></td></tr>
 <tr class="memitem:af821812bf20ebb3fe45521caabebadf9" id="r_af821812bf20ebb3fe45521caabebadf9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af821812bf20ebb3fe45521caabebadf9">OnBeginFrame</a> () override</td></tr>
 <tr class="memdesc:af821812bf20ebb3fe45521caabebadf9"><td class="mdescLeft">&#160;</td><td class="mdescRight">called on begin of frame  <br /></td></tr>
 <tr class="memitem:a79625b66fd8e3b457810346f41b3f8fe" id="r_a79625b66fd8e3b457810346f41b3f8fe"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a79625b66fd8e3b457810346f41b3f8fe">OnBeforeViews</a> () override</td></tr>
@@ -347,6 +349,36 @@ Additional Inherited Members</h2></td></tr>
 <p>called from GameServer::AttachGameFeature() </p>
 
 <p>Reimplemented from <a class="el" href="class_game_1_1_feature_unit.html#a38c927dfe3c44d0c723829b5a81d9cff">Game::FeatureUnit</a>.</p>
+
+</div>
+</div>
+<a id="a58e80e443e5baa7249cf49624c2456f0" name="a58e80e443e5baa7249cf49624c2456f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58e80e443e5baa7249cf49624c2456f0">&#9670;&#160;</a></span>OnBeforeCleanup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::GraphicsFeatureUnit::OnBeforeCleanup </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Drop the runtime attaches staged in a world that is cleaned up. </p>
+<p>Its entity ids come back around, and a pending add answers for the entity it was staged for </p>
+
+<p>Reimplemented from <a class="el" href="class_game_1_1_feature_unit.html#a5134170bf018d64938b838b5cec86ce3">Game::FeatureUnit</a>.</p>
 
 </div>
 </div>

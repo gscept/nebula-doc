@@ -154,6 +154,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a713eb9431fbb467d371cd36aa4d99abe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes the material for the first node in the model.  <br /></td></tr>
 <tr class="memitem:a71307c2c43910f47ebe182e26eeb310e" id="r_a71307c2c43910f47ebe182e26eeb310e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a71307c2c43910f47ebe182e26eeb310e">ChangeMaterial</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> node, const <a class="el" href="struct_materials_1_1_material_id.html">Materials::MaterialId</a> material)</td></tr>
 <tr class="memdesc:a71307c2c43910f47ebe182e26eeb310e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Changes the material for a specific node in the model, use GetNodeIndex to lookup by name.  <br /></td></tr>
+<tr class="memitem:afea282e5984aacd2f5f73caaa340dc04" id="r_afea282e5984aacd2f5f73caaa340dc04"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#afea282e5984aacd2f5f73caaa340dc04">SetNodeVisible</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;name, bool visible)</td></tr>
+<tr class="memdesc:afea282e5984aacd2f5f73caaa340dc04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows or hides a single named node (skin) of a model entity.  <br /></td></tr>
 <tr class="memitem:ab7f882eecb070f9af711ae02ba10f3b0" id="r_ab7f882eecb070f9af711ae02ba10f3b0"><td class="memItemLeft">static const <a class="el" href="struct_models_1_1_model_id.html">Models::ModelId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab7f882eecb070f9af711ae02ba10f3b0">GetModel</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id)</td></tr>
 <tr class="memdesc:ab7f882eecb070f9af711ae02ba10f3b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get model.  <br /></td></tr>
 <tr class="memitem:a76ed639475f7515b0fee0977522ef370" id="r_a76ed639475f7515b0fee0977522ef370"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a76ed639475f7515b0fee0977522ef370">SetTransform</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> id, const <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &amp;transform)</td></tr>
@@ -1212,6 +1214,42 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> all nodes in the model to always be visible. </p>
+
+</div>
+</div>
+<a id="afea282e5984aacd2f5f73caaa340dc04" name="afea282e5984aacd2f5f73caaa340dc04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afea282e5984aacd2f5f73caaa340dc04">&#9670;&#160;</a></span>SetNodeVisible()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Models::ModelContext::SetNodeVisible </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_util_1_1_string_atom.html">Util::StringAtom</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>visible</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Shows or hides a single named node (skin) of a model entity. </p>
 
 </div>
 </div>

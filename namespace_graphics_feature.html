@@ -194,6 +194,8 @@ Functions</h2></td></tr>
 <tr class="memitem:aa49f4d1ffb9fc32af0dd67d95adbe3e0" id="r_aa49f4d1ffb9fc32af0dd67d95adbe3e0"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#aa49f4d1ffb9fc32af0dd67d95adbe3e0">IsRuntimeAttachPending</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a> component)</td></tr>
 <tr class="memitem:a4788c18994ab30d2236306deec66daab" id="r_a4788c18994ab30d2236306deec66daab"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4788c18994ab30d2236306deec66daab">ClearRuntimeAttachPending</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a> runtime)</td></tr>
 <tr class="memdesc:a4788c18994ab30d2236306deec66daab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drop the pending mark of an add when the runtime component it staged initializes.  <br /></td></tr>
+<tr class="memitem:aa071051193d8570293054619e7275f5b" id="r_aa071051193d8570293054619e7275f5b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa071051193d8570293054619e7275f5b">ClearRuntimeAttachPendingWorld</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world)</td></tr>
+<tr class="memdesc:aa071051193d8570293054619e7275f5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drop the pending marks of everything staged in a world, when the world is cleaned up.  <br /></td></tr>
 <tr class="memitem:ad5746027ffb4ee25c4e762c6e06dea47" id="r_ad5746027ffb4ee25c4e762c6e06dea47"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad5746027ffb4ee25c4e762c6e06dea47">AttachRuntimeComponent</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a> runtime)</td></tr>
 <tr class="memdesc:ad5746027ffb4ee25c4e762c6e06dea47"><td class="mdescLeft">&#160;</td><td class="mdescRight">Give the entity the runtime component, once.  <br /></td></tr>
 <tr class="memitem:a17f250f3e33481163947fae20e3b93c1" id="r_a17f250f3e33481163947fae20e3b93c1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a17f250f3e33481163947fae20e3b93c1">DetachRuntimeComponent</a> (<a class="el" href="class_game_1_1_world.html">Game::World</a> *world, <a class="el" href="struct_game_1_1_entity.html">Game::Entity</a> entity, <a class="el" href="namespace_game.html#a0c9c4162a88a58417e2ba2b2762ac0e8">Game::ComponentId</a> runtime)</td></tr>
@@ -456,6 +458,26 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Drop the pending mark of an add when the runtime component it staged initializes. </p>
+
+</div>
+</div>
+<a id="aa071051193d8570293054619e7275f5b" name="aa071051193d8570293054619e7275f5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa071051193d8570293054619e7275f5b">&#9670;&#160;</a></span>ClearRuntimeAttachPendingWorld()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GraphicsFeature::ClearRuntimeAttachPendingWorld </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_game_1_1_world.html">Game::World</a> *</td>          <td class="paramname"><span class="paramname"><em>world</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Drop the pending marks of everything staged in a world, when the world is cleaned up. </p>
+<p>Its entity ids are handed out again, and a pending add that outlives them would answer for the new entity </p>
 
 </div>
 </div>

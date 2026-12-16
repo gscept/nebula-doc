@@ -268,6 +268,8 @@ Functions</h2></td></tr>
 <tr class="memitem:abf4c09aa6c2011f0a2e7a1fc0675579e" id="r_abf4c09aa6c2011f0a2e7a1fc0675579e"><td class="memItemLeft">static uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#abf4c09aa6c2011f0a2e7a1fc0675579e">HashFloat</a> (float value)</td></tr>
 <tr class="memitem:af3e4f97bd30a54c23ff6dcac9b4d0af0" id="r_af3e4f97bd30a54c23ff6dcac9b4d0af0"><td class="memItemLeft">static uint64_t&#160;</td><td class="memItemRight"><a class="el" href="#af3e4f97bd30a54c23ff6dcac9b4d0af0">ColliderGeometryHash</a> (const <a class="el" href="struct_physics_1_1_collider_description.html">ColliderDescription</a> &amp;desc)</td></tr>
 <tr class="memdesc:af3e4f97bd30a54c23ff6dcac9b4d0af0"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_util_1_1_hash.html" title="a generic hash function class based on murmurhash3.">Hash</a> of the parts of a collider description that decide the cooked geometry.  <br /></td></tr>
+<tr class="memitem:aea40f6302498526602999ce619e5d5e0" id="r_aea40f6302498526602999ce619e5d5e0"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#aea40f6302498526602999ce619e5d5e0">MaxScaleAxis</a> (const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;s)</td></tr>
+<tr class="memdesc:aea40f6302498526602999ce619e5d5e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">The largest absolute scale axis.  <br /></td></tr>
 <tr class="memitem:a6201801be025357a4ed55fe6d3fa2fdb" id="r_a6201801be025357a4ed55fe6d3fa2fdb"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a6201801be025357a4ed55fe6d3fa2fdb">BuildGeometry</a> (const <a class="el" href="struct_physics_1_1_collider_description.html">ColliderDescription</a> &amp;desc, PxGeometryHolder &amp;out)</td></tr>
 <tr class="memitem:abc29b9cd4f332900de62f761a9dfa6f9" id="r_abc29b9cd4f332900de62f761a9dfa6f9"><td class="memItemLeft">static PxMaterial *&#160;</td><td class="memItemRight"><a class="el" href="#abc29b9cd4f332900de62f761a9dfa6f9">ResolveShapeMaterial</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> materialId)</td></tr>
 <tr class="memitem:ac0907fc8261b85e8ef6e09da3e30ad51" id="r_ac0907fc8261b85e8ef6e09da3e30ad51"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#ac0907fc8261b85e8ef6e09da3e30ad51">ResolveShapeDensity</a> (<a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> materialId)</td></tr>
@@ -1892,6 +1894,34 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="aea40f6302498526602999ce619e5d5e0" name="aea40f6302498526602999ce619e5d5e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea40f6302498526602999ce619e5d5e0">&#9670;&#160;</a></span>MaxScaleAxis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Physics::MaxScaleAxis </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The largest absolute scale axis. </p>
+<p>A sphere and a capsule have no per-axis scaling in PhysX, so the largest axis carries it, which is the same approximation Bullet's setLocalScaling made. </p>
 
 </div>
 </div>

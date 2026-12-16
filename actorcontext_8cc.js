@@ -13,6 +13,7 @@ var actorcontext_8cc =
     [ "Physics::HashFloat", "namespace_physics.html#abf4c09aa6c2011f0a2e7a1fc0675579e", null ],
     [ "Physics::HashMix", "namespace_physics.html#a6c67d964263a6fa094ce3683aa25b6f3", null ],
     [ "Physics::IsKinematic", "namespace_physics.html#a0bd8df47b3c48d4979fd712e693a3161", null ],
+    [ "Physics::MaxScaleAxis", "namespace_physics.html#aea40f6302498526602999ce619e5d5e0", null ],
     [ "Physics::ResolveShapeDensity", "namespace_physics.html#ac0907fc8261b85e8ef6e09da3e30ad51", null ],
     [ "Physics::ResolveShapeMaterial", "namespace_physics.html#abc29b9cd4f332900de62f761a9dfa6f9", null ]
 ];

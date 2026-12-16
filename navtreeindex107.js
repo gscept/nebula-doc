@@ -1,5 +1,13 @@
 var NAVTREEINDEX107 =
 {
+"class_win32_1_1_win32_display_device.html#abb6646b2056650ec33ea38a92d719b86":[8,0,92,6,13],
+"class_win32_1_1_win32_display_device.html#abb6646b2056650ec33ea38a92d719b86":[9,0,78,6,13],
+"class_win32_1_1_win32_display_device.html#abcf94b19f22e2ac79a8b0b9681461c02":[8,0,92,6,10],
+"class_win32_1_1_win32_display_device.html#abcf94b19f22e2ac79a8b0b9681461c02":[9,0,78,6,10],
+"class_win32_1_1_win32_display_device.html#ac15ed98db735b4a59f36f91693530560":[8,0,92,6,31],
+"class_win32_1_1_win32_display_device.html#ac15ed98db735b4a59f36f91693530560":[9,0,78,6,31],
+"class_win32_1_1_win32_display_device.html#aca17ed4aa98ddd39116b88375427ca26":[8,0,92,6,28],
+"class_win32_1_1_win32_display_device.html#aca17ed4aa98ddd39116b88375427ca26":[9,0,78,6,28],
 "class_win32_1_1_win32_display_device.html#ad06eed418184e86fc1329728fb8ca7e8":[8,0,92,6,5],
 "class_win32_1_1_win32_display_device.html#ad06eed418184e86fc1329728fb8ca7e8":[9,0,78,6,5],
 "class_win32_1_1_win32_display_device.html#ad663f825edfb4648d04622fa1c851454":[8,0,92,6,26],
@@ -241,13 +249,5 @@ var NAVTREEINDEX107 =
 "class_win32_1_1_win32_ip_address.html#a2175e00d3c8d4eb84abb2fb2eb97bfd3":[9,0,78,13,15],
 "class_win32_1_1_win32_ip_address.html#a357beb63ee1f969e07287c483d788ff8":[8,0,92,13,21],
 "class_win32_1_1_win32_ip_address.html#a357beb63ee1f969e07287c483d788ff8":[9,0,78,13,21],
-"class_win32_1_1_win32_ip_address.html#a4b28f81b2d1c066f7261a4b1ec94804d":[8,0,92,13,18],
-"class_win32_1_1_win32_ip_address.html#a4b28f81b2d1c066f7261a4b1ec94804d":[9,0,78,13,18],
-"class_win32_1_1_win32_ip_address.html#a579b5c0c60dcd1507c40dbcbfb30a1a4":[8,0,92,13,10],
-"class_win32_1_1_win32_ip_address.html#a579b5c0c60dcd1507c40dbcbfb30a1a4":[9,0,78,13,10],
-"class_win32_1_1_win32_ip_address.html#a5f9e8e842c53f4061a1f6d23d2eed56e":[8,0,92,13,19],
-"class_win32_1_1_win32_ip_address.html#a5f9e8e842c53f4061a1f6d23d2eed56e":[9,0,78,13,19],
-"class_win32_1_1_win32_ip_address.html#a64f830d7fcaa0c7d1606e89178adbaaf":[8,0,92,13,5],
-"class_win32_1_1_win32_ip_address.html#a64f830d7fcaa0c7d1606e89178adbaaf":[9,0,78,13,5],
-"class_win32_1_1_win32_ip_address.html#a67b7db0ef5b354bc9df8e7a4a1d106ea":[8,0,92,13,1]
+"class_win32_1_1_win32_ip_address.html#a4b28f81b2d1c066f7261a4b1ec94804d":[8,0,92,13,18]
 };

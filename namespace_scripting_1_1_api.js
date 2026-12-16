@@ -20,6 +20,7 @@ var namespace_scripting_1_1_api =
     [ "CVarGetFloat", "namespace_scripting_1_1_api.html#af5ec68a3ac360a44084d347b5125c8df", null ],
     [ "CVarGetInt", "namespace_scripting_1_1_api.html#a6db0c0a0dbe61a3b4f3688b58a036084", null ],
     [ "CVarGetString", "namespace_scripting_1_1_api.html#a8718977fa2d9876aca282549d16dd025", null ],
+    [ "CVarSetFloat", "namespace_scripting_1_1_api.html#a2ac7b8e40dc31b574fe4c37aa3c55a81", null ],
     [ "CVarSetInt", "namespace_scripting_1_1_api.html#a1ea6c9f9f5a6ea7c6438b52c41662d28", null ],
     [ "EntityCreate", "namespace_scripting_1_1_api.html#a0c7801a5998ab8055cfdb50dfce55189", null ],
     [ "EntityDelete", "namespace_scripting_1_1_api.html#ac16123837fd359becab944b61767446b", null ],

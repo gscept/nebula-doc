@@ -1,5 +1,13 @@
 var NAVTREEINDEX65 =
 {
+"class_nebula_1_1_debug.html#ab4a9376c754ae95f3855de889813804f":[8,0,56,7,2],
+"class_nebula_1_1_debug.html#ab4a9376c754ae95f3855de889813804f":[9,0,51,7,2],
+"class_nebula_1_1_debug.html#af35531c88fc12a9404382c490a563fd2":[8,0,56,7,1],
+"class_nebula_1_1_debug.html#af35531c88fc12a9404382c490a563fd2":[9,0,51,7,1],
+"class_nebula_1_1_draw_surface.html":[8,0,56,8],
+"class_nebula_1_1_draw_surface.html":[9,0,51,8],
+"class_nebula_1_1_draw_surface.html#a0cc9dbc672e824b0335498b55f1abded":[8,0,56,8,25],
+"class_nebula_1_1_draw_surface.html#a0cc9dbc672e824b0335498b55f1abded":[9,0,51,8,25],
 "class_nebula_1_1_draw_surface.html#a137b582021a0c1e7eb1b84693fc3fd68":[8,0,56,8,17],
 "class_nebula_1_1_draw_surface.html#a137b582021a0c1e7eb1b84693fc3fd68":[9,0,51,8,17],
 "class_nebula_1_1_draw_surface.html#a17ac2be3cfa038fd992208d623063ee5":[8,0,56,8,27],
@@ -241,13 +249,5 @@ var NAVTREEINDEX65 =
 "class_nebula_1_1_game_1_1_entity.html#aa18b1a8d17ffac7ef97ae51e22b7a8c5":[8,0,56,0,3,3],
 "class_nebula_1_1_game_1_1_entity.html#aa18b1a8d17ffac7ef97ae51e22b7a8c5":[9,0,51,0,3,3],
 "class_nebula_1_1_game_1_1_entity.html#aac8118c95f3e58ec4b7145ac72114ae6":[8,0,56,0,3,14],
-"class_nebula_1_1_game_1_1_entity.html#aac8118c95f3e58ec4b7145ac72114ae6":[9,0,51,0,3,14],
-"class_nebula_1_1_game_1_1_entity.html#ab23936b184342c5fca7b81cd2901397d":[8,0,56,0,3,21],
-"class_nebula_1_1_game_1_1_entity.html#ab23936b184342c5fca7b81cd2901397d":[9,0,51,0,3,21],
-"class_nebula_1_1_game_1_1_entity.html#ab277862a51798a5670b2586afce59639":[8,0,56,0,3,22],
-"class_nebula_1_1_game_1_1_entity.html#ab277862a51798a5670b2586afce59639":[9,0,51,0,3,22],
-"class_nebula_1_1_game_1_1_entity.html#ab4739fdcbe98424c2b7a7ed73b33d980":[8,0,56,0,3,32],
-"class_nebula_1_1_game_1_1_entity.html#ab4739fdcbe98424c2b7a7ed73b33d980":[9,0,51,0,3,32],
-"class_nebula_1_1_game_1_1_entity.html#ac0796a076a367bf012b3c26dd4484c8d":[8,0,56,0,3,29],
-"class_nebula_1_1_game_1_1_entity.html#ac0796a076a367bf012b3c26dd4484c8d":[9,0,51,0,3,29]
+"class_nebula_1_1_game_1_1_entity.html#aac8118c95f3e58ec4b7145ac72114ae6":[9,0,51,0,3,14]
 };

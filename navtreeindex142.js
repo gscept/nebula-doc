@@ -1,5 +1,16 @@
 var NAVTREEINDEX142 =
 {
+"struct_core_graphics_1_1_blas_instance_create_info.html#acb82cf2dcdd1263639749a1c692e1a72":[9,0,12,16,1],
+"struct_core_graphics_1_1_blas_instance_create_info.html#ae36f5cb9285376c91ca44b7d987ebcff":[8,0,13,17,5],
+"struct_core_graphics_1_1_blas_instance_create_info.html#ae36f5cb9285376c91ca44b7d987ebcff":[9,0,12,16,5],
+"struct_core_graphics_1_1_blas_instance_create_info.html#ae4ebf8627928d1919ac7d2f60079bf7b":[8,0,13,17,0],
+"struct_core_graphics_1_1_blas_instance_create_info.html#ae4ebf8627928d1919ac7d2f60079bf7b":[9,0,12,16,0],
+"struct_core_graphics_1_1_blas_instance_id.html":[8,0,13,18],
+"struct_core_graphics_1_1_blas_instance_id.html":[9,0,12,17],
+"struct_core_graphics_1_1_blas_instance_info.html":[8,0,13,19],
+"struct_core_graphics_1_1_blas_instance_info.html":[9,0,12,18],
+"struct_core_graphics_1_1_blas_instance_info.html#a0b856bde4b8129185c896abfa55b2580":[8,0,13,19,0],
+"struct_core_graphics_1_1_blas_instance_info.html#a0b856bde4b8129185c896abfa55b2580":[9,0,12,18,0],
 "struct_core_graphics_1_1_blas_instance_info.html#a6698ba0ffab4dc8bf03e4c8994e44f3d":[8,0,13,19,2],
 "struct_core_graphics_1_1_blas_instance_info.html#a6698ba0ffab4dc8bf03e4c8994e44f3d":[9,0,12,18,2],
 "struct_core_graphics_1_1_blas_instance_info.html#a80ce509c0f5a2b11e6b7f3dbb0c48a2b":[8,0,13,19,1],
@@ -238,16 +249,5 @@ var NAVTREEINDEX142 =
 "struct_core_graphics_1_1_graphics_device_create_info.html#a24a77153b54a3842d866f84317e2144f":[9,0,12,50,5],
 "struct_core_graphics_1_1_graphics_device_create_info.html#a2ef1f2a50c0031a7a0537243be53a9ea":[8,0,13,51,8],
 "struct_core_graphics_1_1_graphics_device_create_info.html#a2ef1f2a50c0031a7a0537243be53a9ea":[9,0,12,50,8],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a3c998cea376b3023d7e892643be9697a":[8,0,13,51,6],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a3c998cea376b3023d7e892643be9697a":[9,0,12,50,6],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a548d6acb949137ec57d46b47f0026e66":[8,0,13,51,10],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a548d6acb949137ec57d46b47f0026e66":[9,0,12,50,10],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a8a6703bcf6226cb48aca54ab4bb25bdf":[8,0,13,51,2],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a8a6703bcf6226cb48aca54ab4bb25bdf":[9,0,12,50,2],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a9871a8d4fd1c728ed6362a3903912da1":[8,0,13,51,9],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a9871a8d4fd1c728ed6362a3903912da1":[9,0,12,50,9],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a989162f87bb6ce80152a6d6e831909db":[8,0,13,51,7],
-"struct_core_graphics_1_1_graphics_device_create_info.html#a989162f87bb6ce80152a6d6e831909db":[9,0,12,50,7],
-"struct_core_graphics_1_1_graphics_device_create_info.html#abc34acacc476861a0134f8ab87ca1cf6":[8,0,13,51,1],
-"struct_core_graphics_1_1_graphics_device_create_info.html#abc34acacc476861a0134f8ab87ca1cf6":[9,0,12,50,1]
+"struct_core_graphics_1_1_graphics_device_create_info.html#a3c998cea376b3023d7e892643be9697a":[8,0,13,51,6]
 };

@@ -10,6 +10,7 @@ var struct_physics_1_1_collider_description =
     [ "primGroup", "struct_physics_1_1_collider_description.html#a05e5914ab715cf14cb41d33f14577ad3", null ],
     [ "reportExit", "struct_physics_1_1_collider_description.html#a7209481e42eb00bceb7305e4031593c1", null ],
     [ "resource", "struct_physics_1_1_collider_description.html#a81897a0319b4827ffb8d089c3dc4374b", null ],
+    [ "scale", "struct_physics_1_1_collider_description.html#a68110f4ba966853bc2521a6653399329", null ],
     [ "sphereRadius", "struct_physics_1_1_collider_description.html#a6af8e3453f07a4536aa50671a77a9f4b", null ],
     [ "targetSizeX", "struct_physics_1_1_collider_description.html#a51fb41163d2d73fadd95776aff389c5e", null ],
     [ "targetSizeY", "struct_physics_1_1_collider_description.html#a011fd4fa7216a24ac6fabd13e302cedb", null ],

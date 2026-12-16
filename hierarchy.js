@@ -278,7 +278,7 @@ var hierarchy =
       [ "Ids::IdAllocator< Math::mat4 >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< Math::vec3, float >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< Volume >", "class_ids_1_1_id_allocator.html", null ],
-      [ "Ids::IdAllocator< Graphics::CameraSettings, Math::mat4, Math::mat4, Math::mat4, Graphics::StageMask, Graphics::DepthOfField >", "class_ids_1_1_id_allocator.html", null ],
+      [ "Ids::IdAllocator< Graphics::CameraSettings, Math::mat4, Math::mat4, Math::mat4, Math::mat4, Graphics::StageMask, Graphics::DepthOfField >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< Shared::ViewConstants::STRUCT, Shared::ShadowViewConstants::STRUCT, CoreGraphics::TextureId, Math::rectangle< int >, Graphics::StageMask, bool(*)(const Math::rectangle< int > &viewport, IndexT frameIndex, IndexT bufferIndex), GraphicsEntityId, bool >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< Graphics::GraphicsEntityId, LightType, Math::vec3, float, bool, float, Ids::Id32, Graphics::StageMask >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< Math::transform44, CoreGraphics::TextureId, std::array< Graphics::GraphicsEntityId, 6 >, std::array< Math::rectangle< int >, 6 >, std::array< Math::mat4, 6 > >", "class_ids_1_1_id_allocator.html", null ],

@@ -1,5 +1,13 @@
 var NAVTREEINDEX114 =
 {
+"functions_rela_s.html":[9,3,8,18],
+"functions_rela_t.html":[9,3,8,19],
+"functions_rela_v.html":[9,3,8,20],
+"functions_rela_w.html":[9,3,8,21],
+"functions_rela_z.html":[9,3,8,22],
+"functions_s.html":[9,3,0,19],
+"functions_t.html":[9,3,0,20],
+"functions_type.html":[9,3,3],
 "functions_u.html":[9,3,0,21],
 "functions_v.html":[9,3,0,22],
 "functions_vars.html":[9,3,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX114 =
 "htmlelement_8cc.html":[10,0,0,3,6,2,0],
 "htmlelement_8h.html":[10,0,0,3,6,2,1],
 "htmlelement_8h.html#a8861891a8b50ecacdf11e10fcfb846c5":[10,0,0,3,6,2,1,1],
-"htmlelement_8h_source.html":[10,0,0,3,6,2,1],
-"htmlpagewriter_8cc.html":[10,0,0,3,6,2,2],
-"htmlpagewriter_8h.html":[10,0,0,3,6,2,3],
-"htmlpagewriter_8h.html#a04253096e8c3b568cb1e86fd65b850af":[10,0,0,3,6,2,3,1],
-"htmlpagewriter_8h_source.html":[10,0,0,3,6,2,3],
-"httpclient_8cc.html":[10,0,0,3,6,7],
-"httpclient_8h.html":[10,0,0,3,6,8],
-"httpclient_8h_source.html":[10,0,0,3,6,8],
-"httpclientregistry_8cc.html":[10,0,0,3,6,9]
+"htmlelement_8h_source.html":[10,0,0,3,6,2,1]
 };
