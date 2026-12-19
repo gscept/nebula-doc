@@ -130,6 +130,11 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:ad2cd6526ad2edaa042be383627878b29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the id is in the actor pool.  <br /></td></tr>
 <tr class="memitem:af133b046c447e8af9ea8c538b14b2027" id="r_af133b046c447e8af9ea8c538b14b2027"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#af133b046c447e8af9ea8c538b14b2027">GetMass</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
 <tr class="memdesc:af133b046c447e8af9ea8c538b14b2027"><td class="mdescLeft">&#160;</td><td class="mdescRight">The mass the body has.  <br /></td></tr>
+<tr class="memitem:aa8bc8fbb6429431f18c6618442615dd1" id="r_aa8bc8fbb6429431f18c6618442615dd1"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#aa8bc8fbb6429431f18c6618442615dd1">GetAngularDamping</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
+<tr class="memdesc:aa8bc8fbb6429431f18c6618442615dd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The live body's angular damping.  <br /></td></tr>
+<tr class="memitem:ad1c06175e7af6e613181df84131b68a9" id="r_ad1c06175e7af6e613181df84131b68a9"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad1c06175e7af6e613181df84131b68a9">SetAngularDamping</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, float damping)</td></tr>
+<tr class="memitem:a1b80d2186e07cda9fd897373f7fdacab" id="r_a1b80d2186e07cda9fd897373f7fdacab"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1b80d2186e07cda9fd897373f7fdacab">SetMass</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, float mass)</td></tr>
+<tr class="memdesc:a1b80d2186e07cda9fd897373f7fdacab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Change a live body's mass, keeping the centre of mass and the inertia the shapes define.  <br /></td></tr>
 <tr class="memitem:a863c5944564e51c50d4b1795f7fc1310" id="r_a863c5944564e51c50d4b1795f7fc1310"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a863c5944564e51c50d4b1795f7fc1310">IsSleeping</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
 <tr class="memitem:a3f9855e287daac3c99bb8bb211b1f6c3" id="r_a3f9855e287daac3c99bb8bb211b1f6c3"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3f9855e287daac3c99bb8bb211b1f6c3">WakeUp</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
 <tr class="memitem:a8f363348bcfda0cf9caa07db90f87689" id="r_a8f363348bcfda0cf9caa07db90f87689"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8f363348bcfda0cf9caa07db90f87689">Sleep</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
@@ -137,6 +142,14 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ad732e0790708e5b21c4f0f9571d6f78c" id="r_ad732e0790708e5b21c4f0f9571d6f78c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ad732e0790708e5b21c4f0f9571d6f78c">SetVelocity</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> velocity)</td></tr>
 <tr class="memitem:ab1319266e9019722d635dda8feaa2c6d" id="r_ab1319266e9019722d635dda8feaa2c6d"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab1319266e9019722d635dda8feaa2c6d">GetAngularVelocity</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
 <tr class="memitem:aa3dffcaeac1574e51cc762243ad281e0" id="r_aa3dffcaeac1574e51cc762243ad281e0"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa3dffcaeac1574e51cc762243ad281e0">SetAngularVelocity</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> angularVelocity)</td></tr>
+<tr class="memitem:a4eafc93360ee236f0d8b562091054f0d" id="r_a4eafc93360ee236f0d8b562091054f0d"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4eafc93360ee236f0d8b562091054f0d">GetCenterOfMass</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
+<tr class="memdesc:a4eafc93360ee236f0d8b562091054f0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the body's mass balances, in world space.  <br /></td></tr>
+<tr class="memitem:ae6e25026282be3013e5297f5c0973aab" id="r_ae6e25026282be3013e5297f5c0973aab"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#ae6e25026282be3013e5297f5c0973aab">GetPointImpulseResponse</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> point, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> direction)</td></tr>
+<tr class="memdesc:ae6e25026282be3013e5297f5c0973aab"><td class="mdescLeft">&#160;</td><td class="mdescRight">The velocity change at a world point from a unit impulse applied at that point along a unit direction: inverse mass plus the angular give-and-take of the lever arm.  <br /></td></tr>
+<tr class="memitem:a817c167fd1df9fd71c9eb8f233355a88" id="r_a817c167fd1df9fd71c9eb8f233355a88"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a817c167fd1df9fd71c9eb8f233355a88">SetActorTransform</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> position, <a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a> orientation)</td></tr>
+<tr class="memdesc:a817c167fd1df9fd71c9eb8f233355a88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Places a dynamic body in the simulation.  <br /></td></tr>
+<tr class="memitem:a0ebe2dc8d1972f931a3ea66d0634733c" id="r_a0ebe2dc8d1972f931a3ea66d0634733c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a0ebe2dc8d1972f931a3ea66d0634733c">SetActorRotation</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a> orientation)</td></tr>
+<tr class="memdesc:a0ebe2dc8d1972f931a3ea66d0634733c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turns a dynamic body without touching its position, for a caller that steers the body's facing every frame - a character turning to look where it looks.  <br /></td></tr>
 <tr class="memitem:a7599fa7e4c70aa84b965460fe8a5d933" id="r_a7599fa7e4c70aa84b965460fe8a5d933"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7599fa7e4c70aa84b965460fe8a5d933">AddForce</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> force)</td></tr>
 <tr class="memdesc:a7599fa7e4c70aa84b965460fe8a5d933"><td class="mdescLeft">&#160;</td><td class="mdescRight">Newtons.  <br /></td></tr>
 <tr class="memitem:a46811bb98c975bffc8782a9f2c05648b" id="r_a46811bb98c975bffc8782a9f2c05648b"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a46811bb98c975bffc8782a9f2c05648b">AddImpulse</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> impulse)</td></tr>
@@ -678,6 +691,34 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="aa8bc8fbb6429431f18c6618442615dd1" name="aa8bc8fbb6429431f18c6618442615dd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8bc8fbb6429431f18c6618442615dd1">&#9670;&#160;</a></span>GetAngularDamping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PhysicsFeature.Physics.GetAngularDamping </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The live body's angular damping. </p>
+<p>A grab raises it to smooth the servo's jitter and gives the authored value back when the prop is released </p>
+
+</div>
+</div>
 <a id="ab1319266e9019722d635dda8feaa2c6d" name="ab1319266e9019722d635dda8feaa2c6d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab1319266e9019722d635dda8feaa2c6d">&#9670;&#160;</a></span>GetAngularVelocity()</h2>
 
@@ -700,6 +741,34 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4eafc93360ee236f0d8b562091054f0d" name="a4eafc93360ee236f0d8b562091054f0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4eafc93360ee236f0d8b562091054f0d">&#9670;&#160;</a></span>GetCenterOfMass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> PhysicsFeature.Physics.GetCenterOfMass </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where the body's mass balances, in world space. </p>
+<p>The simulation turns forces about this point, not about the actor's origin, so a lever arm is measured from here </p>
 
 </div>
 </div>
@@ -811,6 +880,43 @@ Static Private Attributes</h2></td></tr>
 
 <p>The mass the body has. </p>
 <p>This is the mass PhysX resolved, which is not the same as the Rigidbody component's mass: the component defaults to 0 and the mass is then derived from the shape volumes and the material densities. </p>
+
+</div>
+</div>
+<a id="ae6e25026282be3013e5297f5c0973aab" name="ae6e25026282be3013e5297f5c0973aab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6e25026282be3013e5297f5c0973aab">&#9670;&#160;</a></span>GetPointImpulseResponse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PhysicsFeature.Physics.GetPointImpulseResponse </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>point</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>direction</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The velocity change at a world point from a unit impulse applied at that point along a unit direction: inverse mass plus the angular give-and-take of the lever arm. </p>
+<p>A servo that pulls on a point away from the centre of mass sizes its force against this </p>
 
 </div>
 </div>
@@ -1568,6 +1674,104 @@ Static Private Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a0ebe2dc8d1972f931a3ea66d0634733c" name="a0ebe2dc8d1972f931a3ea66d0634733c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ebe2dc8d1972f931a3ea66d0634733c">&#9670;&#160;</a></span>SetActorRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.SetActorRotation </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Turns a dynamic body without touching its position, for a caller that steers the body's facing every frame - a character turning to look where it looks. </p>
+<p>The position stays the simulation's. </p>
+
+</div>
+</div>
+<a id="a817c167fd1df9fd71c9eb8f233355a88" name="a817c167fd1df9fd71c9eb8f233355a88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a817c167fd1df9fd71c9eb8f233355a88">&#9670;&#160;</a></span>SetActorTransform()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.SetActorTransform </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Places a dynamic body in the simulation. </p>
+<p>The feature polls the actor's pose back onto the entity every frame and only pushes entity transforms onto kinematic actors, so writing the entity's own transform does not move a dynamic body. This asks the actor directly. The body keeps its velocity; zero it with SetVelocity when that is not wanted. </p>
+
+</div>
+</div>
+<a id="ad1c06175e7af6e613181df84131b68a9" name="ad1c06175e7af6e613181df84131b68a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1c06175e7af6e613181df84131b68a9">&#9670;&#160;</a></span>SetAngularDamping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.SetAngularDamping </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>damping</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa3dffcaeac1574e51cc762243ad281e0" name="aa3dffcaeac1574e51cc762243ad281e0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa3dffcaeac1574e51cc762243ad281e0">&#9670;&#160;</a></span>SetAngularVelocity()</h2>
 
@@ -1658,6 +1862,38 @@ Static Private Attributes</h2></td></tr>
 
 <p>Move the character to a foot position without checking for collisions. </p>
 <p>This is a teleport, so a character placed inside geometry stays there until the next move. </p>
+
+</div>
+</div>
+<a id="a1b80d2186e07cda9fd897373f7fdacab" name="a1b80d2186e07cda9fd897373f7fdacab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b80d2186e07cda9fd897373f7fdacab">&#9670;&#160;</a></span>SetMass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.SetMass </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>mass</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Change a live body's mass, keeping the centre of mass and the inertia the shapes define. </p>
+<p>A grab caps it at what the player can carry; the release sets the original back </p>
 
 </div>
 </div>

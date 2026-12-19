@@ -118,6 +118,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_physics_
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a69240be271c50fd2313553002c7e5f1a" id="r_a69240be271c50fd2313553002c7e5f1a"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a69240be271c50fd2313553002c7e5f1a">IsActorValid</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
 <tr class="memitem:a1a2815c1a9c8555a93353e81d2ea8937" id="r_a1a2815c1a9c8555a93353e81d2ea8937"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a1a2815c1a9c8555a93353e81d2ea8937">GetMass</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
+<tr class="memitem:a2d64c7a1e75f676a6948499093e64489" id="r_a2d64c7a1e75f676a6948499093e64489"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a2d64c7a1e75f676a6948499093e64489">GetAngularDamping</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
+<tr class="memitem:aaa233ea46f911b4538454451aa495e71" id="r_aaa233ea46f911b4538454451aa495e71"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aaa233ea46f911b4538454451aa495e71">SetAngularDamping</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, float damping)</td></tr>
+<tr class="memitem:a5c49b368432d4edd87ed36e1bf32792f" id="r_a5c49b368432d4edd87ed36e1bf32792f"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a5c49b368432d4edd87ed36e1bf32792f">SetMass</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, float mass)</td></tr>
 <tr class="memitem:a0f9d0a5373054303537c4850138b5d30" id="r_a0f9d0a5373054303537c4850138b5d30"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a0f9d0a5373054303537c4850138b5d30">IsSleeping</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
 <tr class="memitem:aa37e1104e58bb08151ab24a13f855ae7" id="r_aa37e1104e58bb08151ab24a13f855ae7"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#aa37e1104e58bb08151ab24a13f855ae7">WakeUp</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
 <tr class="memitem:a488d923a0e11ba2449fc3f869ab79b63" id="r_a488d923a0e11ba2449fc3f869ab79b63"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a488d923a0e11ba2449fc3f869ab79b63">Sleep</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
@@ -125,6 +128,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae21467bc8142256c45b1accccd73357d" id="r_ae21467bc8142256c45b1accccd73357d"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae21467bc8142256c45b1accccd73357d">SetVelocity</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> velocity)</td></tr>
 <tr class="memitem:aa7cc1e2e0e1cd0e92cb25f5860262b5d" id="r_aa7cc1e2e0e1cd0e92cb25f5860262b5d"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa7cc1e2e0e1cd0e92cb25f5860262b5d">GetAngularVelocity</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
 <tr class="memitem:a9fc6a0617649e3a5586a614d7da61c7f" id="r_a9fc6a0617649e3a5586a614d7da61c7f"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9fc6a0617649e3a5586a614d7da61c7f">SetAngularVelocity</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> angularVelocity)</td></tr>
+<tr class="memitem:a1e9eb1568789fd6ecfc9e1547b60b530" id="r_a1e9eb1568789fd6ecfc9e1547b60b530"><td class="memItemLeft">static <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1e9eb1568789fd6ecfc9e1547b60b530">GetCenterOfMass</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId)</td></tr>
+<tr class="memitem:a2c7f489fbecbaff6cd8ec921e3451631" id="r_a2c7f489fbecbaff6cd8ec921e3451631"><td class="memItemLeft">static float&#160;</td><td class="memItemRight"><a class="el" href="#a2c7f489fbecbaff6cd8ec921e3451631">GetPointImpulseResponse</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> point, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> direction)</td></tr>
+<tr class="memitem:afdd193c157545b83d96b38e49a3710fc" id="r_afdd193c157545b83d96b38e49a3710fc"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afdd193c157545b83d96b38e49a3710fc">SetActorTransform</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> position, <a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a> orientation)</td></tr>
+<tr class="memitem:a9694b15c0b74da7925c143971bfac147" id="r_a9694b15c0b74da7925c143971bfac147"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a9694b15c0b74da7925c143971bfac147">SetActorRotation</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a> orientation)</td></tr>
 <tr class="memitem:abda16cabf3683071c3010ae89f4e71c8" id="r_abda16cabf3683071c3010ae89f4e71c8"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#abda16cabf3683071c3010ae89f4e71c8">AddForce</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> force)</td></tr>
 <tr class="memitem:a326b86e8398064af662f12989bc01e24" id="r_a326b86e8398064af662f12989bc01e24"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a326b86e8398064af662f12989bc01e24">AddImpulse</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> impulse)</td></tr>
 <tr class="memitem:a7b51c4abbf2429aeaeb50192f10fc0bc" id="r_a7b51c4abbf2429aeaeb50192f10fc0bc"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a7b51c4abbf2429aeaeb50192f10fc0bc">AddImpulseAtPoint</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> actorId, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> impulse, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> point)</td></tr>
@@ -341,6 +348,23 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a2d64c7a1e75f676a6948499093e64489" name="a2d64c7a1e75f676a6948499093e64489"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d64c7a1e75f676a6948499093e64489">&#9670;&#160;</a></span>GetAngularDamping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PhysicsFeature.Physics.Native.GetAngularDamping </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa7cc1e2e0e1cd0e92cb25f5860262b5d" name="aa7cc1e2e0e1cd0e92cb25f5860262b5d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa7cc1e2e0e1cd0e92cb25f5860262b5d">&#9670;&#160;</a></span>GetAngularVelocity()</h2>
 
@@ -349,6 +373,23 @@ Public Member Functions</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> PhysicsFeature.Physics.Native.GetAngularVelocity </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1e9eb1568789fd6ecfc9e1547b60b530" name="a1e9eb1568789fd6ecfc9e1547b60b530"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e9eb1568789fd6ecfc9e1547b60b530">&#9670;&#160;</a></span>GetCenterOfMass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> PhysicsFeature.Physics.Native.GetCenterOfMass </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
           <td></td>
@@ -420,6 +461,32 @@ Public Member Functions</h2></td></tr>
           <td>(</td>
           <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
           <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2c7f489fbecbaff6cd8ec921e3451631" name="a2c7f489fbecbaff6cd8ec921e3451631"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c7f489fbecbaff6cd8ec921e3451631">&#9670;&#160;</a></span>GetPointImpulseResponse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float PhysicsFeature.Physics.Native.GetPointImpulseResponse </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>point</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>direction</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -770,6 +837,74 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a9694b15c0b74da7925c143971bfac147" name="a9694b15c0b74da7925c143971bfac147"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9694b15c0b74da7925c143971bfac147">&#9670;&#160;</a></span>SetActorRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.Native.SetActorRotation </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afdd193c157545b83d96b38e49a3710fc" name="afdd193c157545b83d96b38e49a3710fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdd193c157545b83d96b38e49a3710fc">&#9670;&#160;</a></span>SetActorTransform()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.Native.SetActorTransform </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_nebula_1_1_quaternion.html">Quaternion</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aaa233ea46f911b4538454451aa495e71" name="aaa233ea46f911b4538454451aa495e71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa233ea46f911b4538454451aa495e71">&#9670;&#160;</a></span>SetAngularDamping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.Native.SetAngularDamping </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>damping</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a9fc6a0617649e3a5586a614d7da61c7f" name="a9fc6a0617649e3a5586a614d7da61c7f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9fc6a0617649e3a5586a614d7da61c7f">&#9670;&#160;</a></span>SetAngularVelocity()</h2>
 
@@ -827,6 +962,27 @@ Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a></td>          <td class="paramname"><span class="paramname"><em>footPosition</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5c49b368432d4edd87ed36e1bf32792f" name="a5c49b368432d4edd87ed36e1bf32792f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c49b368432d4edd87ed36e1bf32792f">&#9670;&#160;</a></span>SetMass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PhysicsFeature.Physics.Native.SetMass </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>mass</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

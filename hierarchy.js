@@ -902,6 +902,7 @@ var hierarchy =
     [ "Game::InspectorRangedType&lt; Math::vec3 &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vec3_01_4.html", null ],
     [ "Game::InspectorRangedType&lt; Math::vec4 &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vec4_01_4.html", null ],
     [ "Game::InspectorRangedType&lt; Math::vector &gt;", "struct_game_1_1_inspector_ranged_type_3_01_math_1_1vector_01_4.html", null ],
+    [ "Game::InspectorRangedType&lt; std::array&lt; VALUE, NUM_VALUES &gt; &gt;", "struct_game_1_1_inspector_ranged_type_3_01std_1_1array_3_01_v_a_l_u_e_00_01_n_u_m___v_a_l_u_e_s_01_4_01_4.html", null ],
     [ "Game::InspectorRangedType&lt; TYPE &gt;", "struct_game_1_1_inspector_ranged_type_3_01_t_y_p_e_01_4.html", null ],
     [ "InstanceRenderer", "class_instancing_1_1_instance_renderer.html", null ],
     [ "InstanceRendererBase", "class_instancing_1_1_instance_renderer_base.html", null ],

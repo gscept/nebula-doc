@@ -304,96 +304,98 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('jsonreader_8h_
 <div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>            this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#a451f8a03d74b7df0761573c70906091a">SetToNode</a>(attr);</div>
 <div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>        }</div>
 <div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span> </div>
-<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>        <span class="keywordtype">bool</span> validChild = this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#a3e6d30a75b17795dff4bd295ad14e764">SetToFirstChild</a>();</div>
-<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>        <a class="code hl_define" href="debug_8h.html#af07fc1acd3d67e0bcafa5ef5bcba4042">n_assert</a>(validChild);</div>
-<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; N; i++)</div>
-<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>        {</div>
-<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>            this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#a9b9cebd7d7a3e375c6bda9c01866384c">Get&lt;T&gt;</a>(ret[i]);</div>
-<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>            <span class="keywordflow">if</span> (i + 1 &lt; N)</div>
-<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>            {</div>
-<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>                validChild = this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#aaddab2984a0e70291b8034e0f5c63170">SetToNextChild</a>();</div>
-<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>                <a class="code hl_define" href="debug_8h.html#af07fc1acd3d67e0bcafa5ef5bcba4042">n_assert</a>(validChild);</div>
-<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>            }</div>
-<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>        }</div>
-<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>        this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#a0d19fb4def795961f4f1f69e05a09341">SetToParent</a>();</div>
-<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span> </div>
-<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>        <span class="keywordflow">if</span> (attr != <span class="keyword">nullptr</span>)</div>
-<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>        {</div>
-<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>            this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#a0d19fb4def795961f4f1f69e05a09341">SetToParent</a>();</div>
-<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>        }</div>
-<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>    }</div>
-<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>}</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>        <span class="comment">// SetToFirstChild and SetToNextChild only walk children that are themselves objects</span></div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>        <span class="comment">// or arrays, and the entries of an array over numbers are neither. The cursor is</span></div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>        <span class="comment">// moved over the entries by index instead, keeping the same push and pop of the</span></div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>        <span class="comment">// current node the other Get methods expect</span></div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>        this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#a13074d697503a97e51b05d66a02e3dbc">parents</a>.<a class="code hl_function" href="class_util_1_1_stack.html#a1e5c9b130cf7d9fe3b54868da4da031c">Push</a>(this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#acf23cdee1ffc2e040ebd51a8f35d5b8c">curNode</a>);</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>        this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#a9b094fd0f509cb4a7c20fefd7decaa8c">parentIdx</a>.<a class="code hl_function" href="class_util_1_1_stack.html#a1e5c9b130cf7d9fe3b54868da4da031c">Push</a>(this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#aeb2b17023139b8cad293af02905c9e81">childIdx</a>);</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; N; i++)</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>        {</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>            this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#acf23cdee1ffc2e040ebd51a8f35d5b8c">curNode</a> = &amp;this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#a13074d697503a97e51b05d66a02e3dbc">parents</a>.<a class="code hl_function" href="class_util_1_1_stack.html#ac68b0b0a8a8c17c49e51f71d16216f08">Peek</a>()-&gt;get_value_at_index(i);</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>            this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#aeb2b17023139b8cad293af02905c9e81">childIdx</a> = (<a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>)i;</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>            this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#a9b9cebd7d7a3e375c6bda9c01866384c">Get&lt;T&gt;</a>(ret[i]);</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>        }</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>        this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#acf23cdee1ffc2e040ebd51a8f35d5b8c">curNode</a> = this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#a13074d697503a97e51b05d66a02e3dbc">parents</a>.<a class="code hl_function" href="class_util_1_1_stack.html#a21317e760f8db5d983f28dbe3023b949">Pop</a>();</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>        this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#aeb2b17023139b8cad293af02905c9e81">childIdx</a> = this-&gt;<a class="code hl_variable" href="class_i_o_1_1_json_reader.html#a9b094fd0f509cb4a7c20fefd7decaa8c">parentIdx</a>.<a class="code hl_function" href="class_util_1_1_stack.html#a21317e760f8db5d983f28dbe3023b949">Pop</a>();</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span> </div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>        <span class="keywordflow">if</span> (attr != <span class="keyword">nullptr</span>)</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>        {</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>            this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#a0d19fb4def795961f4f1f69e05a09341">SetToParent</a>();</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>        }</div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>    }</div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>}</div>
 </div>
-<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span> </div>
-<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span><span class="comment">//------------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span><span class="keyword">template</span>&lt;<span class="keyword">typename</span> VALUE, <span class="keywordtype">int</span> NUM_CONTROL_POINTS&gt;</div>
-<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span><span class="keyword">inline</span> <span class="keywordtype">void</span></div>
-<div class="foldopen" id="foldopen00275" data-start="{" data-end="}">
-<div class="line"><a id="l00275" name="l00275"></a><span class="lineno"><a class="line" href="class_i_o_1_1_json_reader.html#a8dfe93b5e966aa3852336e8835f894b6">  275</a></span><a class="code hl_function" href="class_i_o_1_1_json_reader.html#a9b9cebd7d7a3e375c6bda9c01866384c">JsonReader::Get</a>(<a class="code hl_class" href="class_math_1_1_bezier_curve.html">Math::BezierCurve&lt;VALUE, NUM_CONTROL_POINTS&gt;</a>&amp; ret, <span class="keyword">const</span> <span class="keywordtype">char</span>* attr)</div>
-<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>{</div>
-<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>    <span class="keyword">const</span> pjson::value_variant* node = this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#aa4c3af6f7b5a0349b02d4c35f2575169">GetChild</a>(attr);</div>
-<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>    <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> == node || !node-&gt;is_array())</div>
-<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    {</div>
-<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    }</div>
-<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span> </div>
-<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>    <span class="keyword">const</span> <a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> num = (<a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>)node-&gt;size() &lt; NUM_CONTROL_POINTS ? (<a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>)node-&gt;size() : NUM_CONTROL_POINTS;</div>
-<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> i = 0; i &lt; num; i++)</div>
-<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>    {</div>
-<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>        <span class="keyword">const</span> pjson::value_variant&amp; at = node-&gt;get_value_at_index(i);</div>
-<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>        VALUE <a class="code hl_struct" href="struct_math_1_1point.html">point</a>;</div>
-<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>        <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (<a class="code hl_variable" href="struct_math_1_1_bezier_num_components.html#a2f18bce38ccc7d8a1874c390bded0cd9">Math::BezierNumComponents&lt;VALUE&gt;::value</a> == 1)</div>
-<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>        {</div>
-<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>            <a class="code hl_struct" href="struct_math_1_1point.html">point</a> = at.as_float();</div>
-<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>        }</div>
-<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>        <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>        {</div>
-<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>            <span class="comment">// the vector types load their numbers through a single aligned read, so the numbers are</span></div>
-<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>            <span class="comment">// gathered into a buffer that is aligned for that read</span></div>
-<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>            <span class="keyword">alignas</span>(16) <span class="keywordtype">float</span> components[4] = { 0.0f, 0.0f, 0.0f, 0.0f };</div>
-<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> c = 0; c &lt; Math::BezierNumComponents&lt;VALUE&gt;::value; c++)</div>
-<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>            {</div>
-<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>                components[c] = at.get_value_at_index(c).as_float();</div>
-<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>            }</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>            <a class="code hl_struct" href="struct_math_1_1point.html">point</a>.<a class="code hl_function" href="struct_math_1_1point.html#a8b405637ddea30b87ed2e75c14ed288b">load</a>(components);</div>
-<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>        }</div>
-<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>        ret.<a class="code hl_function" href="class_math_1_1_bezier_curve.html#ae2187f63333943fbf1a820a9b19f1b30">SetPoint</a>(<a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>(i), <a class="code hl_struct" href="struct_math_1_1point.html">point</a>);</div>
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>    }</div>
-<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>}</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span> </div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span><span class="keyword">template</span>&lt;<span class="keyword">typename</span> VALUE, <span class="keywordtype">int</span> NUM_CONTROL_POINTS&gt;</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span><span class="keyword">inline</span> <span class="keywordtype">void</span></div>
+<div class="foldopen" id="foldopen00277" data-start="{" data-end="}">
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno"><a class="line" href="class_i_o_1_1_json_reader.html#a8dfe93b5e966aa3852336e8835f894b6">  277</a></span><a class="code hl_function" href="class_i_o_1_1_json_reader.html#a9b9cebd7d7a3e375c6bda9c01866384c">JsonReader::Get</a>(<a class="code hl_class" href="class_math_1_1_bezier_curve.html">Math::BezierCurve&lt;VALUE, NUM_CONTROL_POINTS&gt;</a>&amp; ret, <span class="keyword">const</span> <span class="keywordtype">char</span>* attr)</div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>{</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    <span class="keyword">const</span> pjson::value_variant* node = this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#aa4c3af6f7b5a0349b02d4c35f2575169">GetChild</a>(attr);</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>    <span class="keywordflow">if</span> (<span class="keyword">nullptr</span> == node || !node-&gt;is_array())</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    {</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>    }</div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span> </div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>    <span class="keyword">const</span> <a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> num = (<a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>)node-&gt;size() &lt; NUM_CONTROL_POINTS ? (<a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a>)node-&gt;size() : NUM_CONTROL_POINTS;</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="types_8h.html#a869418dc7a0404b6441ebc39c5b4bb37">SizeT</a> i = 0; i &lt; num; i++)</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    {</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>        <span class="keyword">const</span> pjson::value_variant&amp; at = node-&gt;get_value_at_index(i);</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>        VALUE <a class="code hl_struct" href="struct_math_1_1point.html">point</a>;</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>        <span class="keywordflow">if</span> <span class="keyword">constexpr</span> (<a class="code hl_variable" href="struct_math_1_1_bezier_num_components.html#a2f18bce38ccc7d8a1874c390bded0cd9">Math::BezierNumComponents&lt;VALUE&gt;::value</a> == 1)</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>        {</div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>            <a class="code hl_struct" href="struct_math_1_1point.html">point</a> = at.as_float();</div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>        }</div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>        <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>        {</div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>            <span class="comment">// the vector types load their numbers through a single aligned read, so the numbers are</span></div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>            <span class="comment">// gathered into a buffer that is aligned for that read</span></div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>            <span class="keyword">alignas</span>(16) <span class="keywordtype">float</span> components[4] = { 0.0f, 0.0f, 0.0f, 0.0f };</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>            <span class="keywordflow">for</span> (<span class="keywordtype">int</span> c = 0; c &lt; Math::BezierNumComponents&lt;VALUE&gt;::value; c++)</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>            {</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>                components[c] = at.get_value_at_index(c).as_float();</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>            }</div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>            <a class="code hl_struct" href="struct_math_1_1point.html">point</a>.<a class="code hl_function" href="struct_math_1_1point.html#a8b405637ddea30b87ed2e75c14ed288b">load</a>(components);</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>        }</div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>        ret.<a class="code hl_function" href="class_math_1_1_bezier_curve.html#ae2187f63333943fbf1a820a9b19f1b30">SetPoint</a>(<a class="code hl_typedef" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a>(i), <a class="code hl_struct" href="struct_math_1_1point.html">point</a>);</div>
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>    }</div>
+<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>}</div>
 </div>
-<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span> </div>
-<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span><span class="comment">//------------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> N&gt;</div>
-<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span><span class="keyword">inline</span> <span class="keywordtype">void</span></div>
-<div class="foldopen" id="foldopen00312" data-start="{" data-end="}">
-<div class="line"><a id="l00312" name="l00312"></a><span class="lineno"><a class="line" href="class_i_o_1_1_json_reader.html#ae0ec460fe673482d3142fcd478465ce3">  312</a></span><a class="code hl_function" href="class_i_o_1_1_json_reader.html#a9b9cebd7d7a3e375c6bda9c01866384c">JsonReader::Get</a>(<a class="code hl_class" href="class_util_1_1_bit_field.html">Util::BitField&lt;N&gt;</a>&amp; ret, <span class="keyword">const</span> <span class="keywordtype">char</span>* attr)</div>
-<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>{</div>
-<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>    <span class="comment">// the field is a list of the bits which are set, read from the attribute, not the current node</span></div>
-<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>    <a class="code hl_class" href="class_util_1_1_array.html">Util::Array&lt;int&gt;</a> arr;</div>
-<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>    this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#a9b9cebd7d7a3e375c6bda9c01866384c">Get&lt;Util::Array&lt;int&gt;</a>&gt;(arr, attr);</div>
-<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span> </div>
-<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>    <span class="comment">// the list replaces the value, a bit the list leaves out is clear even if the default sets it</span></div>
-<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>    ret = <a class="code hl_class" href="class_util_1_1_bit_field.html">Util::BitField&lt;N&gt;</a>();</div>
-<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> count = arr.<a class="code hl_function" href="class_util_1_1_array.html#ae8fbfc046ebad5c3c5930942d91832f6">Size</a>();</div>
-<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>    <span class="keywordflow">if</span> (count &gt; N)</div>
-<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>    {</div>
-<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>        <a class="code hl_function" href="debug_8cc.html#adcea0c4788e7f721332e6924877c96bf">n_warning</a>(<span class="stringliteral">&quot;JsonReader: attribute &#39;%s&#39; lists %d bits, more than the field&#39;s %d\n&quot;</span>, attr, count, N);</div>
-<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>        count = N;</div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>    }</div>
-<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = 0; i &lt; count; i++)</div>
-<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>    {</div>
-<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>        <span class="keywordflow">if</span> (arr[i] &lt; 0 || arr[i] &gt;= (<span class="keywordtype">int</span>)N)</div>
-<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>        {</div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>            <a class="code hl_function" href="debug_8cc.html#adcea0c4788e7f721332e6924877c96bf">n_warning</a>(<span class="stringliteral">&quot;JsonReader: attribute &#39;%s&#39; lists bit %d, which is outside the field\n&quot;</span>, attr, arr[i]);</div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>        }</div>
-<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>        ret.<a class="code hl_function" href="class_util_1_1_bit_field.html#aa5f5dceaef506ccf8b000f688e389a2f">SetBit</a>(arr[i]);</div>
-<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>    }</div>
-<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>}</div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span> </div>
+<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span><span class="keyword">template</span>&lt;<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> N&gt;</div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span><span class="keyword">inline</span> <span class="keywordtype">void</span></div>
+<div class="foldopen" id="foldopen00314" data-start="{" data-end="}">
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno"><a class="line" href="class_i_o_1_1_json_reader.html#ae0ec460fe673482d3142fcd478465ce3">  314</a></span><a class="code hl_function" href="class_i_o_1_1_json_reader.html#a9b9cebd7d7a3e375c6bda9c01866384c">JsonReader::Get</a>(<a class="code hl_class" href="class_util_1_1_bit_field.html">Util::BitField&lt;N&gt;</a>&amp; ret, <span class="keyword">const</span> <span class="keywordtype">char</span>* attr)</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>{</div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>    <span class="comment">// the field is a list of the bits which are set, read from the attribute, not the current node</span></div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>    <a class="code hl_class" href="class_util_1_1_array.html">Util::Array&lt;int&gt;</a> arr;</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>    this-&gt;<a class="code hl_function" href="class_i_o_1_1_json_reader.html#a9b9cebd7d7a3e375c6bda9c01866384c">Get&lt;Util::Array&lt;int&gt;</a>&gt;(arr, attr);</div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span> </div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>    <span class="comment">// the list replaces the value, a bit the list leaves out is clear even if the default sets it</span></div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>    ret = <a class="code hl_class" href="class_util_1_1_bit_field.html">Util::BitField&lt;N&gt;</a>();</div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>    <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> count = arr.<a class="code hl_function" href="class_util_1_1_array.html#ae8fbfc046ebad5c3c5930942d91832f6">Size</a>();</div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>    <span class="keywordflow">if</span> (count &gt; N)</div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>    {</div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>        <a class="code hl_function" href="debug_8cc.html#adcea0c4788e7f721332e6924877c96bf">n_warning</a>(<span class="stringliteral">&quot;JsonReader: attribute &#39;%s&#39; lists %d bits, more than the field&#39;s %d\n&quot;</span>, attr, count, N);</div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>        count = N;</div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>    }</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>    <span class="keywordflow">for</span> (<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> i = 0; i &lt; count; i++)</div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>    {</div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>        <span class="keywordflow">if</span> (arr[i] &lt; 0 || arr[i] &gt;= (<span class="keywordtype">int</span>)N)</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>        {</div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>            <a class="code hl_function" href="debug_8cc.html#adcea0c4788e7f721332e6924877c96bf">n_warning</a>(<span class="stringliteral">&quot;JsonReader: attribute &#39;%s&#39; lists bit %d, which is outside the field\n&quot;</span>, attr, arr[i]);</div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>        }</div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>        ret.<a class="code hl_function" href="class_util_1_1_bit_field.html#aa5f5dceaef506ccf8b000f688e389a2f">SetBit</a>(arr[i]);</div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>    }</div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>}</div>
 </div>
-<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span> </div>
-<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>} <span class="comment">// namespace IO</span></div>
-<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span><span class="comment">//------------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span> </div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>} <span class="comment">// namespace IO</span></div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span><span class="comment">//------------------------------------------------------------------------------</span></div>
 <div class="ttc" id="aarray_8h_html"><div class="ttname"><a href="array_8h.html">array.h</a></div></div>
 <div class="ttc" id="abezier_8h_html"><div class="ttname"><a href="bezier_8h.html">bezier.h</a></div></div>
 <div class="ttc" id="abitfield_8h_html"><div class="ttname"><a href="bitfield_8h.html">bitfield.h</a></div></div>
@@ -456,6 +458,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('jsonreader_8h_
 <div class="ttc" id="aclass_util_1_1_bit_field_html_aa5f5dceaef506ccf8b000f688e389a2f"><div class="ttname"><a href="class_util_1_1_bit_field.html#aa5f5dceaef506ccf8b000f688e389a2f">Util::BitField::SetBit</a></div><div class="ttdeci">constexpr void SetBit(const uint64_t bitIndex)</div><div class="ttdoc">set a bit by index</div><div class="ttdef"><b>Definition</b> bitfield.h:251</div></div>
 <div class="ttc" id="aclass_util_1_1_four_c_c_html"><div class="ttname"><a href="class_util_1_1_four_c_c.html">Util::FourCC</a></div><div class="ttdoc">A four-character-code is a quasi-human-readable 32-bit-id.</div><div class="ttdef"><b>Definition</b> fourcc.h:19</div></div>
 <div class="ttc" id="aclass_util_1_1_stack_html"><div class="ttname"><a href="class_util_1_1_stack.html">Util::Stack</a></div><div class="ttdoc">Nebula&#39;s stack class (a FILO container).</div><div class="ttdef"><b>Definition</b> stack.h:19</div></div>
+<div class="ttc" id="aclass_util_1_1_stack_html_a1e5c9b130cf7d9fe3b54868da4da031c"><div class="ttname"><a href="class_util_1_1_stack.html#a1e5c9b130cf7d9fe3b54868da4da031c">Util::Stack::Push</a></div><div class="ttdeci">void Push(const TYPE &amp;e)</div><div class="ttdoc">push an element on the stack</div><div class="ttdef"><b>Definition</b> stack.h:169</div></div>
+<div class="ttc" id="aclass_util_1_1_stack_html_a21317e760f8db5d983f28dbe3023b949"><div class="ttname"><a href="class_util_1_1_stack.html#a21317e760f8db5d983f28dbe3023b949">Util::Stack::Pop</a></div><div class="ttdeci">TYPE Pop()</div><div class="ttdoc">get topmost element of stack, remove element</div><div class="ttdef"><b>Definition</b> stack.h:189</div></div>
+<div class="ttc" id="aclass_util_1_1_stack_html_ac68b0b0a8a8c17c49e51f71d16216f08"><div class="ttname"><a href="class_util_1_1_stack.html#ac68b0b0a8a8c17c49e51f71d16216f08">Util::Stack::Peek</a></div><div class="ttdeci">TYPE &amp; Peek() const</div><div class="ttdoc">get reference of topmost element of stack, without removing it</div><div class="ttdef"><b>Definition</b> stack.h:179</div></div>
 <div class="ttc" id="aclass_util_1_1_string_atom_html"><div class="ttname"><a href="class_util_1_1_string_atom.html">Util::StringAtom</a></div><div class="ttdoc">A StringAtom.</div><div class="ttdef"><b>Definition</b> stringatom.h:22</div></div>
 <div class="ttc" id="aclass_util_1_1_string_html"><div class="ttname"><a href="class_util_1_1_string.html">Util::String</a></div><div class="ttdoc">Nebula&#39;s universal string class.</div><div class="ttdef"><b>Definition</b> string.h:50</div></div>
 <div class="ttc" id="aclass_util_1_1_variant_html"><div class="ttname"><a href="class_util_1_1_variant.html">Util::Variant</a></div><div class="ttdoc">An &quot;any type&quot; variable.</div><div class="ttdef"><b>Definition</b> variant.h:32</div></div>

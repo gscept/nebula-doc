@@ -123,6 +123,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a1232dd3c3ab73d58f9411fa19ddf0656" id="r_a1232dd3c3ab73d58f9411fa19ddf0656"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1232dd3c3ab73d58f9411fa19ddf0656">Physics_IsActorValid</a> (uint32_t actorId)</td></tr>
 <tr class="memitem:afecde8650cb9190b6bd1dc6dcad3b0b1" id="r_afecde8650cb9190b6bd1dc6dcad3b0b1"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#afecde8650cb9190b6bd1dc6dcad3b0b1">Physics_GetMass</a> (uint32_t actorId)</td></tr>
 <tr class="memdesc:afecde8650cb9190b6bd1dc6dcad3b0b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The mass the body actually has.  <br /></td></tr>
+<tr class="memitem:a4e7b21fc22d05a93520de1f81148d186" id="r_a4e7b21fc22d05a93520de1f81148d186"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a4e7b21fc22d05a93520de1f81148d186">Physics_GetAngularDamping</a> (uint32_t actorId)</td></tr>
+<tr class="memitem:a6e0252e6f72e2a39c112f8880f9c03d7" id="r_a6e0252e6f72e2a39c112f8880f9c03d7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6e0252e6f72e2a39c112f8880f9c03d7">Physics_SetAngularDamping</a> (uint32_t actorId, float damping)</td></tr>
+<tr class="memitem:affb832e267b0559ae58e097049e7e995" id="r_affb832e267b0559ae58e097049e7e995"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#affb832e267b0559ae58e097049e7e995">Physics_SetMass</a> (uint32_t actorId, float mass)</td></tr>
 <tr class="memitem:a87e78b65ba48f92a250dacf1641f520a" id="r_a87e78b65ba48f92a250dacf1641f520a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a87e78b65ba48f92a250dacf1641f520a">Physics_IsSleeping</a> (uint32_t actorId)</td></tr>
 <tr class="memitem:abee5a67757ff791db1d0c1a169e048b4" id="r_abee5a67757ff791db1d0c1a169e048b4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#abee5a67757ff791db1d0c1a169e048b4">Physics_WakeUp</a> (uint32_t actorId)</td></tr>
 <tr class="memitem:aa05eee01e824cb374d9b60ca9871c3b7" id="r_aa05eee01e824cb374d9b60ca9871c3b7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa05eee01e824cb374d9b60ca9871c3b7">Physics_Sleep</a> (uint32_t actorId)</td></tr>
@@ -130,11 +133,13 @@ Functions</h2></td></tr>
 <tr class="memitem:a8f32799216773914e93d6fe4a4c480d4" id="r_a8f32799216773914e93d6fe4a4c480d4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8f32799216773914e93d6fe4a4c480d4">Physics_SetVelocity</a> (uint32_t actorId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> velocity)</td></tr>
 <tr class="memitem:ab18570c4746e45f852a8fcfa3abf7de0" id="r_ab18570c4746e45f852a8fcfa3abf7de0"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab18570c4746e45f852a8fcfa3abf7de0">Physics_GetAngularVelocity</a> (uint32_t actorId)</td></tr>
 <tr class="memitem:ac0b52b38bbb34010980fa49b6bb24528" id="r_ac0b52b38bbb34010980fa49b6bb24528"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac0b52b38bbb34010980fa49b6bb24528">Physics_SetAngularVelocity</a> (uint32_t actorId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> angularVelocity)</td></tr>
+<tr class="memitem:aa2526a640823afabe63a6f25aec5a078" id="r_aa2526a640823afabe63a6f25aec5a078"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa2526a640823afabe63a6f25aec5a078">Physics_GetCenterOfMass</a> (uint32_t actorId)</td></tr>
+<tr class="memitem:a84f99d2f3c25e1fe8951c89c2040288e" id="r_a84f99d2f3c25e1fe8951c89c2040288e"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a84f99d2f3c25e1fe8951c89c2040288e">Physics_GetPointImpulseResponse</a> (uint32_t actorId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> point, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> direction)</td></tr>
+<tr class="memitem:adda59f474183e45155c7c6ddc48b5161" id="r_adda59f474183e45155c7c6ddc48b5161"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#adda59f474183e45155c7c6ddc48b5161">Physics_SetActorTransform</a> (uint32_t actorId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> position, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation)</td></tr>
+<tr class="memitem:a38e088b807a55a6098ec872d92675082" id="r_a38e088b807a55a6098ec872d92675082"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a38e088b807a55a6098ec872d92675082">Physics_SetActorRotation</a> (uint32_t actorId, <a class="el" href="struct_math_1_1quat.html">Math::quat</a> orientation)</td></tr>
 <tr class="memitem:ac86d2bccb1550986e083e9dd3cad191f" id="r_ac86d2bccb1550986e083e9dd3cad191f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac86d2bccb1550986e083e9dd3cad191f">Physics_AddForce</a> (uint32_t actorId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> force)</td></tr>
-<tr class="memdesc:ac86d2bccb1550986e083e9dd3cad191f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Newtons.  <br /></td></tr>
 <tr class="memitem:a350e51b548389b665a8a2297cf76b944" id="r_a350e51b548389b665a8a2297cf76b944"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a350e51b548389b665a8a2297cf76b944">Physics_AddImpulse</a> (uint32_t actorId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> impulse)</td></tr>
 <tr class="memitem:a566236df8df19667dbf06772257a81c8" id="r_a566236df8df19667dbf06772257a81c8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a566236df8df19667dbf06772257a81c8">Physics_AddImpulseAtPoint</a> (uint32_t actorId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> impulse, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> point)</td></tr>
-<tr class="memdesc:a566236df8df19667dbf06772257a81c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">An impulse at a point also gives the body angular velocity, which is why this goes through the extension rather than the body.  <br /></td></tr>
 <tr class="memitem:af3a0cd58e9cc8338bd590b71d2154894" id="r_af3a0cd58e9cc8338bd590b71d2154894"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af3a0cd58e9cc8338bd590b71d2154894">Physics_AddTorque</a> (uint32_t actorId, <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> torque)</td></tr>
 <tr class="memitem:ae699a797c0a8deb0287a258a56804f6b" id="r_ae699a797c0a8deb0287a258a56804f6b"><td class="memItemLeft">uint32_t&#160;</td><td class="memItemRight"><a class="el" href="#ae699a797c0a8deb0287a258a56804f6b">Physics_GetSceneForWorld</a> (uint32_t worldId)</td></tr>
 <tr class="memitem:a1926d3ecce913fcb18f2c99ff4144b61" id="r_a1926d3ecce913fcb18f2c99ff4144b61"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1926d3ecce913fcb18f2c99ff4144b61">FlushPendingBuilds</a> ()</td></tr>
@@ -347,9 +352,6 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Newtons. </p>
-<p>The mode is what makes a force and an impulse different quantities here: a force is integrated by the step, an impulse is the velocity change the step applies to the body </p>
-
 </div>
 </div>
 <a id="a350e51b548389b665a8a2297cf76b944" name="a350e51b548389b665a8a2297cf76b944"></a>
@@ -396,8 +398,6 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>An impulse at a point also gives the body angular velocity, which is why this goes through the extension rather than the body. </p>
 
 </div>
 </div>
@@ -526,6 +526,23 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a4e7b21fc22d05a93520de1f81148d186" name="a4e7b21fc22d05a93520de1f81148d186"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e7b21fc22d05a93520de1f81148d186">&#9670;&#160;</a></span>Physics_GetAngularDamping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> float PhysicsFeature::ScriptApi::Physics_GetAngularDamping </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ab18570c4746e45f852a8fcfa3abf7de0" name="ab18570c4746e45f852a8fcfa3abf7de0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab18570c4746e45f852a8fcfa3abf7de0">&#9670;&#160;</a></span>Physics_GetAngularVelocity()</h2>
 
@@ -534,6 +551,23 @@ Variables</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> PhysicsFeature::ScriptApi::Physics_GetAngularVelocity </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa2526a640823afabe63a6f25aec5a078" name="aa2526a640823afabe63a6f25aec5a078"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2526a640823afabe63a6f25aec5a078">&#9670;&#160;</a></span>Physics_GetCenterOfMass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> PhysicsFeature::ScriptApi::Physics_GetCenterOfMass </td>
           <td>(</td>
           <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>actorId</em></span></td><td>)</td>
           <td></td>
@@ -613,6 +647,32 @@ Variables</h2></td></tr>
 
 <p>The mass the body actually has. </p>
 <p>The Rigidbody component's mass is 0 when it is derived from the shape volumes and the material densities, so reading the component is not the same as reading the body </p>
+
+</div>
+</div>
+<a id="a84f99d2f3c25e1fe8951c89c2040288e" name="a84f99d2f3c25e1fe8951c89c2040288e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84f99d2f3c25e1fe8951c89c2040288e">&#9670;&#160;</a></span>Physics_GetPointImpulseResponse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> float PhysicsFeature::ScriptApi::Physics_GetPointImpulseResponse </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a></td>          <td class="paramname"><span class="paramname"><em>point</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a></td>          <td class="paramname"><span class="paramname"><em>direction</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -970,6 +1030,74 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a38e088b807a55a6098ec872d92675082" name="a38e088b807a55a6098ec872d92675082"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38e088b807a55a6098ec872d92675082">&#9670;&#160;</a></span>Physics_SetActorRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void PhysicsFeature::ScriptApi::Physics_SetActorRotation </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1quat.html">Math::quat</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="adda59f474183e45155c7c6ddc48b5161" name="adda59f474183e45155c7c6ddc48b5161"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adda59f474183e45155c7c6ddc48b5161">&#9670;&#160;</a></span>Physics_SetActorTransform()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void PhysicsFeature::ScriptApi::Physics_SetActorTransform </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1vec3.html">Math::vec3</a></td>          <td class="paramname"><span class="paramname"><em>position</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_math_1_1quat.html">Math::quat</a></td>          <td class="paramname"><span class="paramname"><em>orientation</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6e0252e6f72e2a39c112f8880f9c03d7" name="a6e0252e6f72e2a39c112f8880f9c03d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e0252e6f72e2a39c112f8880f9c03d7">&#9670;&#160;</a></span>Physics_SetAngularDamping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void PhysicsFeature::ScriptApi::Physics_SetAngularDamping </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>damping</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ac0b52b38bbb34010980fa49b6bb24528" name="ac0b52b38bbb34010980fa49b6bb24528"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac0b52b38bbb34010980fa49b6bb24528">&#9670;&#160;</a></span>Physics_SetAngularVelocity()</h2>
 
@@ -1033,6 +1161,27 @@ Variables</h2></td></tr>
 
 <p>A teleport, which is what PhysX documents this as: it does not check for collisions. </p>
 <p>The position is the foot, which is the same thing the entity's Position component holds </p>
+
+</div>
+</div>
+<a id="affb832e267b0559ae58e097049e7e995" name="affb832e267b0559ae58e097049e7e995"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#affb832e267b0559ae58e097049e7e995">&#9670;&#160;</a></span>Physics_SetMass()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void PhysicsFeature::ScriptApi::Physics_SetMass </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t</td>          <td class="paramname"><span class="paramname"><em>actorId</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>mass</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>

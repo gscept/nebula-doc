@@ -26,6 +26,7 @@ var namespace_dynui =
     [ "AllocateImguiTextureId", "namespace_dynui.html#a9adf613e484a24170a316f2ea12f0e3a", null ],
     [ "DeallocateImguiTextureId", "namespace_dynui.html#a88515096acfde6f986d56eee3ac5d804", null ],
     [ "FocusDetachedWindow", "namespace_dynui.html#a9011ddbfd18d2d20bcfaad553ace1752", null ],
+    [ "GameTakesInput", "namespace_dynui.html#a133397ebde354161af9ebb0741a46f67", null ],
     [ "ImGuiCloseButton", "namespace_dynui.html#a6f9851c6915d6f1d5c42715aa116408c", null ],
     [ "ImguiDrawFunction", "namespace_dynui.html#af663e7515f11c38e5ea69e470a1213e2", null ],
     [ "ImGuiSpinner", "namespace_dynui.html#a71cd5265c6b094f64f39620d73cd8005", null ],
@@ -47,6 +48,7 @@ var namespace_dynui =
     [ "state", "namespace_dynui.html#abe82df8e32e77f35c1b10a45d122e6cb", null ],
     [ "TotalIndicesThisFrame", "namespace_dynui.html#a2ed9d8fd7b2a8b199eb3dc28b926c783", null ],
     [ "TotalVerticesThisFrame", "namespace_dynui.html#af7214e17870013552e35380fe0c6d804", null ],
+    [ "ui_game_takes_input", "namespace_dynui.html#abf76351424d72a3da3abbe39c03e0cd9", null ],
     [ "ui_opacity", "namespace_dynui.html#a3fa97ee624c7d26bdce33d49f656d617", null ],
     [ "VertexBufferOffset", "namespace_dynui.html#a0dccc769769384d27d1bacccb9cd0291", null ],
     [ "VertexOffset", "namespace_dynui.html#a19f881b5efdf1871421860a09b042f8f", null ]
