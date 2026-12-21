@@ -136,6 +136,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a34f9083c7726405998ec64d4ae1d9673"><td class="mdescLeft">&#160;</td><td class="mdescRight">Character callback.  <br /></td></tr>
 <tr class="memitem:a0fdcead0fd38d5851fc99a86403174db" id="r_a0fdcead0fd38d5851fc99a86403174db"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0fdcead0fd38d5851fc99a86403174db">DropFunc</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &amp;id, int path_count, const char *paths[])</td></tr>
 <tr class="memdesc:a0fdcead0fd38d5851fc99a86403174db"><td class="mdescLeft">&#160;</td><td class="mdescRight">File drop callback.  <br /></td></tr>
+<tr class="memitem:a8e7930a8c33ccabbed5668826a166b07" id="r_a8e7930a8c33ccabbed5668826a166b07"><td class="memItemLeft">static <a class="el" href="struct_math_1_1vec2.html">vec2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8e7930a8c33ccabbed5668826a166b07">CursorToPixels</a> (GLFWwindow *wnd, const <a class="el" href="class_core_graphics_1_1_display_mode.html">CoreGraphics::DisplayMode</a> &amp;mode, double x, double y)</td></tr>
+<tr class="memdesc:a8e7930a8c33ccabbed5668826a166b07"><td class="mdescLeft">&#160;</td><td class="mdescRight">A cursor position from <a class="el" href="namespace_g_l_f_w.html">GLFW</a> in the window's display mode, which the swapchain and everything laid out in it (the UI, picking) use.  <br /></td></tr>
 <tr class="memitem:ab08ffea6c3cd316c015445a53b135e50" id="r_ab08ffea6c3cd316c015445a53b135e50"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab08ffea6c3cd316c015445a53b135e50">MouseButtonFunc</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &amp;id, int button, int action, int mods)</td></tr>
 <tr class="memdesc:ab08ffea6c3cd316c015445a53b135e50"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="class_input_1_1_mouse.html" title="An input handler which represents a mouse for polling.">Mouse</a> Button callback.  <br /></td></tr>
 <tr class="memitem:a62f7e8bbaeb43d6dc7f6dbc776af6b25" id="r_a62f7e8bbaeb43d6dc7f6dbc776af6b25"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a62f7e8bbaeb43d6dc7f6dbc776af6b25">MouseFunc</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &amp;id, double xpos, double ypos)</td></tr>
@@ -338,6 +340,48 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>window close func </p>
+
+</div>
+</div>
+<a id="a8e7930a8c33ccabbed5668826a166b07" name="a8e7930a8c33ccabbed5668826a166b07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e7930a8c33ccabbed5668826a166b07">&#9670;&#160;</a></span>CursorToPixels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_math_1_1vec2.html">vec2</a> GLFW::CursorToPixels </td>
+          <td>(</td>
+          <td class="paramtype">GLFWwindow *</td>          <td class="paramname"><span class="paramname"><em>wnd</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_core_graphics_1_1_display_mode.html">CoreGraphics::DisplayMode</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mode</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A cursor position from <a class="el" href="namespace_g_l_f_w.html">GLFW</a> in the window's display mode, which the swapchain and everything laid out in it (the UI, picking) use. </p>
+<p><a class="el" href="namespace_g_l_f_w.html">GLFW</a> gives the cursor in window coordinates. Under X11 those are the display mode's. On Wayland they are logical units, while the display mode is the window's size times the monitor's content scale (2 on a desktop scaled 1.5, which is neither the logical size nor the framebuffer's), and after a resize it is the window's size again </p>
 
 </div>
 </div>

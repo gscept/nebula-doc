@@ -123,8 +123,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a9f444ec7165660c088f1efb28125f51d">maxEyeLuminance</a></td></tr>
 <tr class="memitem:"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a41c9ff5b71cdb32fb9506993e49d3c6f">exposure</a></td></tr>
 <tr class="memitem:"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a62ba6874b58badd8dbccff9c456243ca">filmicToneMapping</a></td></tr>
-<tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec4.html">Math::vec4</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9d84ec96b1a94717f9cc12603e57c47b">fogColor</a></td></tr>
-<tr class="memitem:"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aa02834019283eaaea43a5812a2ea3707">fogDistances</a> [2]</td></tr>
+<tr class="memitem:"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7246c5a8b61dd3d3714869e8cf031f8b">toneMapping</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_graphics_1_1_environment_context_1_1_outline.html">EnvironmentContext::Outline</a>&#160;</td><td class="memItemRight"><a class="el" href="#a412857df8bddb103dfb59ee3329c2385">outline</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft"><a class="el" href="struct_graphics_1_1_environment_context_1_1_distance_fog.html">EnvironmentContext::DistanceFog</a>&#160;</td><td class="memItemRight"><a class="el" href="#a044842c0236fd9420a3b1e0a064af228">fog</a></td></tr>
 <tr class="memitem:"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aa45249c526f546a376fec38e1db63c3b">numGlobalEnvironmentMips</a></td></tr>
 <tr class="memitem:"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aed2cab25981e32f85a8ab7b898b4320c">saturation</a></td></tr>
 <tr class="memitem:"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#ad376eee822884d7083633d45b719f112">fadeValue</a></td></tr>
@@ -233,28 +234,14 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a9d84ec96b1a94717f9cc12603e57c47b" name="a9d84ec96b1a94717f9cc12603e57c47b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9d84ec96b1a94717f9cc12603e57c47b">&#9670;&#160;</a></span>fogColor</h2>
+<a id="a044842c0236fd9420a3b1e0a064af228" name="a044842c0236fd9420a3b1e0a064af228"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a044842c0236fd9420a3b1e0a064af228">&#9670;&#160;</a></span>fog</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">Math::vec4 <a class="el" href="struct_graphics_1_1_0fstruct_0e_8env_state.html">Graphics::[struct].envState</a> fogColor</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="aa02834019283eaaea43a5812a2ea3707" name="aa02834019283eaaea43a5812a2ea3707"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa02834019283eaaea43a5812a2ea3707">&#9670;&#160;</a></span>fogDistances</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float <a class="el" href="struct_graphics_1_1_0fstruct_0e_8env_state.html">Graphics::[struct].envState</a>[2]</td>
+          <td class="memname">EnvironmentContext::DistanceFog <a class="el" href="struct_graphics_1_1_0fstruct_0e_8env_state.html">Graphics::[struct].envState</a> fog</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -283,6 +270,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">int <a class="el" href="struct_graphics_1_1_0fstruct_0e_8env_state.html">Graphics::[struct].envState</a> numGlobalEnvironmentMips</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a412857df8bddb103dfb59ee3329c2385" name="a412857df8bddb103dfb59ee3329c2385"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a412857df8bddb103dfb59ee3329c2385">&#9670;&#160;</a></span>outline</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">EnvironmentContext::Outline <a class="el" href="struct_graphics_1_1_0fstruct_0e_8env_state.html">Graphics::[struct].envState</a> outline</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -367,6 +368,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">Graphics::GraphicsEntityId <a class="el" href="struct_graphics_1_1_0fstruct_0e_8env_state.html">Graphics::[struct].envState</a> sunEntity</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7246c5a8b61dd3d3714869e8cf031f8b" name="a7246c5a8b61dd3d3714869e8cf031f8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7246c5a8b61dd3d3714869e8cf031f8b">&#9670;&#160;</a></span>toneMapping</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="struct_graphics_1_1_0fstruct_0e_8env_state.html">Graphics::[struct].envState</a> toneMapping</td>
         </tr>
       </table>
 </div><div class="memdoc">

@@ -368,7 +368,7 @@ var searchData=
   ['blur_5fsharpness_365',['BLUR_SHARPNESS',['../ssaocontext_8cc.html#a52efc6a76ddea598747f4f70243906ee',1,'ssaocontext.cc']]],
   ['blurconstants_366',['blurConstants',['../struct_fog_1_1_0fstruct_0e_8blur_state.html#a69d75306ee634a7e048d79bade782f84',1,'Fog::[struct].blurState']]],
   ['blurfalloff_367',['blurFalloff',['../struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#ab309ad90c476055966f577f10ed3483d',1,'PostEffects::[struct]AOVariables.ssaoState.vars']]],
-  ['blurshader_368',['blurShader',['../struct_post_effects_1_1_0fstruct_0e_8ssao_state.html#a5874b0825b8507a6110454c4b5aa2e06',1,'PostEffects::[struct].ssaoState::blurShader'],['../struct_fog_1_1_0fstruct_0e_8blur_state.html#a3a5d49146f093f7900c2c7df980f47a8',1,'Fog::[struct].blurState::blurShader']]],
+  ['blurshader_368',['blurShader',['../struct_fog_1_1_0fstruct_0e_8blur_state.html#a3a5d49146f093f7900c2c7df980f47a8',1,'Fog::[struct].blurState::blurShader'],['../struct_post_effects_1_1_0fstruct_0e_8ssao_state.html#a5874b0825b8507a6110454c4b5aa2e06',1,'PostEffects::[struct].ssaoState::blurShader']]],
   ['blurstate_369',['blurState',['../namespace_fog.html#a895f1c12753fab63a2ac06e20f30fab8',1,'Fog']]],
   ['blurtablex_370',['blurTableX',['../struct_post_effects_1_1_0fstruct_0e_8ssao_state.html#a14a53f18a4e1eb92341aa4a65c3e24a3',1,'PostEffects::[struct].ssaoState']]],
   ['blurtabley_371',['blurTableY',['../struct_post_effects_1_1_0fstruct_0e_8ssao_state.html#a8fe224a76caf28e5c8295e7bbb93ab2b',1,'PostEffects::[struct].ssaoState']]],

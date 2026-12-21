@@ -20,5 +20,6 @@ var searchData=
   ['osxthread_17',['OSXThread',['../class_o_s_x_1_1_o_s_x_thread.html',1,'OSX']]],
   ['osxthreadid_18',['OSXThreadId',['../class_o_s_x_1_1_o_s_x_thread_id.html',1,'']]],
   ['osxthreadlocalptr_19',['OSXThreadLocalPtr',['../class_o_s_x_1_1_o_s_x_thread_local_ptr.html',1,'OSX']]],
-  ['overlaphit_20',['OverlapHit',['../struct_physics_1_1_overlap_hit.html',1,'Physics']]]
+  ['outline_20',['Outline',['../struct_graphics_1_1_environment_context_1_1_outline.html',1,'Graphics::EnvironmentContext']]],
+  ['overlaphit_21',['OverlapHit',['../struct_physics_1_1_overlap_hit.html',1,'Physics']]]
 ];

@@ -160,7 +160,7 @@ var searchData=
   ['line_157',['line',['../class_math_1_1line.html',1,'Math::line'],['../struct_profiling_1_1_profiling_scope.html#af2a403e14e7582302d22a5879747881f',1,'Profiling::ProfilingScope::line'],['../class_math_1_1line.html#a1eee68283acc4585f1f0323c0ee89765',1,'Math::line::line()'],['../class_math_1_1line.html#a937471453675d6723e413262751d0e0e',1,'Math::line::line(const point &amp;startPoint, const point &amp;endPoint)'],['../class_math_1_1line.html#a922fdda8a24624ec16fc73d9297c0ac0',1,'Math::line::line(const line &amp;rhs)']]],
   ['line_2ecc_158',['line.cc',['../line_8cc.html',1,'']]],
   ['line_2eh_159',['line.h',['../line_8h.html',1,'']]],
-  ['linear_160',['Linear',['../class_core_animation_1_1_sample_type.html#abc001f369c80baade04b7f8b3aef1c40adcf087416ba56c23dd69ca94c31e914f',1,'CoreAnimation::SampleType']]],
+  ['linear_160',['Linear',['../class_core_animation_1_1_sample_type.html#abc001f369c80baade04b7f8b3aef1c40adcf087416ba56c23dd69ca94c31e914f',1,'CoreAnimation::SampleType::Linear'],['../class_graphics_1_1_environment_context.html#a973574c1383266fe4b3a899217b886e1a32a843da6ea40ab3b17a3421ccdf671b',1,'Graphics::EnvironmentContext::Linear']]],
   ['linear_161',['linear',['../struct_rml_ui_1_1_rml_ui_render_interface_1_1_texture.html#a390484c1b63aca9215fb1319969931cb',1,'RmlUi::RmlUiRenderInterface::Texture']]],
   ['lineardamping_162',['linearDamping',['../struct_physics_1_1_body_description.html#a1e431d959876958c698abbd3099537b7',1,'Physics::BodyDescription']]],
   ['linearfilter_163',['LinearFilter',['../namespace_core_graphics.html#af58ae851ead53eadb0d199bdcb9d4e07af3cc76899e8184b2d6d31c44c7250fcb',1,'CoreGraphics']]],

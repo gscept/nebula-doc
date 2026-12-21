@@ -131,6 +131,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a044c50c50bdfab13b57b8a51fc2c8733" id="r_a044c50c50bdfab13b57b8a51fc2c8733"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a044c50c50bdfab13b57b8a51fc2c8733">WriteCombineTable</a> (const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">CoreGraphics::ResourceTableId</a> table)</td></tr>
 <tr class="memdesc:a044c50c50bdfab13b57b8a51fc2c8733"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes one of the combine tables, with the frame textures of the current size.  <br /></td></tr>
 <tr class="memitem:a2732d47b1759362d55309f5270c0f158" id="r_a2732d47b1759362d55309f5270c0f158"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2732d47b1759362d55309f5270c0f158">CalculateCSMSplits</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> camera, const <a class="el" href="struct_math_1_1vec3.html">Math::vec3</a> lightDirection, const <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; float &gt; &amp;distances, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &gt; &amp;projections, <a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_math_1_1mat4.html">Math::mat4</a> &gt; &amp;viewProjections, const float shadowTileSize, const <a class="el" href="class_math_1_1bbox.html">Math::bbox</a> &amp;shadowRegion)</td></tr>
+<tr class="memitem:ac5248fb846f8d57ccdd1efb9bbd0c1fd" id="r_ac5248fb846f8d57ccdd1efb9bbd0c1fd"><td class="memItemLeft">static <a class="el" href="class_math_1_1bbox.html">Math::bbox</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac5248fb846f8d57ccdd1efb9bbd0c1fd">ShadowSceneBounds</a> ()</td></tr>
+<tr class="memdesc:ac5248fb846f8d57ccdd1efb9bbd0c1fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the models in the scene cover, which the sun's shadow depth is fitted to.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -204,6 +206,34 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac5248fb846f8d57ccdd1efb9bbd0c1fd" name="ac5248fb846f8d57ccdd1efb9bbd0c1fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5248fb846f8d57ccdd1efb9bbd0c1fd">&#9670;&#160;</a></span>ShadowSceneBounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_math_1_1bbox.html">Math::bbox</a> Lighting::ShadowSceneBounds </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>What the models in the scene cover, which the sun's shadow depth is fitted to. </p>
+<p><a class="el" href="namespace_models.html" title="A model resource consists of nodes, each of which inhibit some information read from an ....">Models</a> drawn whatever the view, like the sky box, are left out </p>
 
 </div>
 </div>

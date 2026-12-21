@@ -10,6 +10,7 @@ var namespace_g_l_f_w =
     [ "__ImplementSingleton", "namespace_g_l_f_w.html#ab8a0e70767fba74037a3699a2a53aead", null ],
     [ "CharFunc", "namespace_g_l_f_w.html#a34f9083c7726405998ec64d4ae1d9673", null ],
     [ "CloseFunc", "namespace_g_l_f_w.html#a54e082a773c72e3abb362434d2152183", null ],
+    [ "CursorToPixels", "namespace_g_l_f_w.html#a8e7930a8c33ccabbed5668826a166b07", null ],
     [ "DisableCallbacks", "namespace_g_l_f_w.html#a38b571a5313f2cdef0b29e40ba6ce773", null ],
     [ "DropFunc", "namespace_g_l_f_w.html#a0fdcead0fd38d5851fc99a86403174db", null ],
     [ "EnableCallbacks", "namespace_g_l_f_w.html#a8e9b29acc80df508c9202a0d3b10de5a", null ],

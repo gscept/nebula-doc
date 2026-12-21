@@ -4,6 +4,7 @@ var glfwwindow_8cc =
     [ "GLFW::CloseFunc", "namespace_g_l_f_w.html#a54e082a773c72e3abb362434d2152183", null ],
     [ "CoreGraphics::CreateMainWindow", "namespace_core_graphics.html#a7c7c6321783be3d5d0c8372d79171500", null ],
     [ "CoreGraphics::CreateWindow", "namespace_core_graphics.html#afe20d65b902f713882bfe8f3b8174a96", null ],
+    [ "GLFW::CursorToPixels", "namespace_g_l_f_w.html#a8e7930a8c33ccabbed5668826a166b07", null ],
     [ "CoreGraphics::DestroyWindow", "namespace_core_graphics.html#abfe4dd377f360ff6334c02cdcbb752cb", null ],
     [ "GLFW::DisableCallbacks", "namespace_g_l_f_w.html#a38b571a5313f2cdef0b29e40ba6ce773", null ],
     [ "GLFW::DropFunc", "namespace_g_l_f_w.html#a0fdcead0fd38d5851fc99a86403174db", null ],

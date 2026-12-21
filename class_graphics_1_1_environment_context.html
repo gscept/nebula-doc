@@ -121,6 +121,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('class_graphics
 </div>
 <p>Inherits <a class="el" href="class_graphics_1_1_graphics_context.html">Graphics::GraphicsContext</a>.</p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:Outline" id="r_Outline"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_graphics_1_1_environment_context_1_1_outline.html">Outline</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">an outline where the depth steps, drawn into the light before the exposure  <a href="struct_graphics_1_1_environment_context_1_1_outline.html#details">More...</a><br /></td></tr>
+<tr class="memitem:DistanceFog" id="r_DistanceFog"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_graphics_1_1_environment_context_1_1_distance_fog.html">DistanceFog</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a973574c1383266fe4b3a899217b886e1" id="r_a973574c1383266fe4b3a899217b886e1"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a973574c1383266fe4b3a899217b886e1">FogMode</a> { <a class="el" href="#a973574c1383266fe4b3a899217b886e1a6adf97f83acf6453d4a6a4b1070f3754">None</a> = 0
+, <a class="el" href="#a973574c1383266fe4b3a899217b886e1a32a843da6ea40ab3b17a3421ccdf671b">Linear</a> = 1
+, <a class="el" href="#a973574c1383266fe4b3a899217b886e1ac1e19c09f700938f0ff7f1fd4722a3ac">Exponential</a> = 2
+, <a class="el" href="#a973574c1383266fe4b3a899217b886e1a738e25e1007f53fdb96ffb042a0eb909">Exponential2</a> = 3
+ }</td></tr>
+<tr class="memdesc:a973574c1383266fe4b3a899217b886e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">a distance fog, blended into the light by view depth before the exposure, like a forward shader's fog.  <a href="#a973574c1383266fe4b3a899217b886e1">More...</a><br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a20f6cbbfa31548e7bc58503b33030ed2" id="r_a20f6cbbfa31548e7bc58503b33030ed2"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a20f6cbbfa31548e7bc58503b33030ed2">Create</a> (const <a class="el" href="struct_graphics_1_1_graphics_entity_id.html">Graphics::GraphicsEntityId</a> sun)</td></tr>
@@ -159,6 +174,18 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:af15acec9d143c8a402adf030c60da31e"><td class="mdescLeft">&#160;</td><td class="mdescRight">tone map with a filmic curve per channel, which burns bright colours to white, rather than compressing the luminance  <br /></td></tr>
 <tr class="memitem:a8f514035947d8670a91191c47bd58cb6" id="r_a8f514035947d8670a91191c47bd58cb6"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a8f514035947d8670a91191c47bd58cb6">GetFilmicToneMapping</a> ()</td></tr>
 <tr class="memdesc:a8f514035947d8670a91191c47bd58cb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">whether the tone mapping is filmic  <br /></td></tr>
+<tr class="memitem:ae10c69cfd899c9deea5ca8bc687f6bad" id="r_ae10c69cfd899c9deea5ca8bc687f6bad"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ae10c69cfd899c9deea5ca8bc687f6bad">SetToneMapping</a> (const bool toneMapping)</td></tr>
+<tr class="memdesc:ae10c69cfd899c9deea5ca8bc687f6bad"><td class="mdescLeft">&#160;</td><td class="mdescRight">set whether bright light is tone mapped into the display's range.  <br /></td></tr>
+<tr class="memitem:aa048cd4904097c8e5b122ce1da1f198e" id="r_aa048cd4904097c8e5b122ce1da1f198e"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#aa048cd4904097c8e5b122ce1da1f198e">GetToneMapping</a> ()</td></tr>
+<tr class="memdesc:aa048cd4904097c8e5b122ce1da1f198e"><td class="mdescLeft">&#160;</td><td class="mdescRight">whether the light is tone mapped  <br /></td></tr>
+<tr class="memitem:afb1d3a88436b60434686ed0c954d762e" id="r_afb1d3a88436b60434686ed0c954d762e"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#afb1d3a88436b60434686ed0c954d762e">SetOutline</a> (const <a class="el" href="struct_graphics_1_1_environment_context_1_1_outline.html">Outline</a> &amp;outline)</td></tr>
+<tr class="memdesc:afb1d3a88436b60434686ed0c954d762e"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the outline  <br /></td></tr>
+<tr class="memitem:a89f0eb2b3390491a818c9616a1a32fec" id="r_a89f0eb2b3390491a818c9616a1a32fec"><td class="memItemLeft">static const <a class="el" href="struct_graphics_1_1_environment_context_1_1_outline.html">Outline</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a89f0eb2b3390491a818c9616a1a32fec">GetOutline</a> ()</td></tr>
+<tr class="memdesc:a89f0eb2b3390491a818c9616a1a32fec"><td class="mdescLeft">&#160;</td><td class="mdescRight">the outline  <br /></td></tr>
+<tr class="memitem:abb58ca0c46b740679fe916e2562bc81c" id="r_abb58ca0c46b740679fe916e2562bc81c"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#abb58ca0c46b740679fe916e2562bc81c">SetDistanceFog</a> (const <a class="el" href="struct_graphics_1_1_environment_context_1_1_distance_fog.html">DistanceFog</a> &amp;fog)</td></tr>
+<tr class="memdesc:abb58ca0c46b740679fe916e2562bc81c"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the distance fog  <br /></td></tr>
+<tr class="memitem:a03ddbbd2609dc1107f4b8cf710fb2f15" id="r_a03ddbbd2609dc1107f4b8cf710fb2f15"><td class="memItemLeft">static const <a class="el" href="struct_graphics_1_1_environment_context_1_1_distance_fog.html">DistanceFog</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a03ddbbd2609dc1107f4b8cf710fb2f15">GetDistanceFog</a> ()</td></tr>
+<tr class="memdesc:a03ddbbd2609dc1107f4b8cf710fb2f15"><td class="mdescLeft">&#160;</td><td class="mdescRight">the distance fog  <br /></td></tr>
 <tr class="memitem:a20c9b3d0f13fa03b0f29dd82326beb26" id="r_a20c9b3d0f13fa03b0f29dd82326beb26"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a20c9b3d0f13fa03b0f29dd82326beb26">SetNumEnvironmentMips</a> (const int mips)</td></tr>
 <tr class="memdesc:a20c9b3d0f13fa03b0f29dd82326beb26"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the number of global environment mips  <br /></td></tr>
 </table><table class="memberdecls">
@@ -179,6 +206,41 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a07a3787fb69d5d6e5340462ca571dc40 pro_static_methods_class_graphics_1_1_graphics_context" id="r_a07a3787fb69d5d6e5340462ca571dc40"><td class="memTemplParams" colspan="2">template&lt;class ID_ALLOCATOR&gt; </td></tr>
 <tr class="memitem:a07a3787fb69d5d6e5340462ca571dc40 pro_static_methods_class_graphics_1_1_graphics_context template"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="class_graphics_1_1_graphics_context.html#a07a3787fb69d5d6e5340462ca571dc40">InternalDefragment</a> (ID_ALLOCATOR &amp;allocator, <a class="el" href="struct_graphics_1_1_graphics_context_state.html">Graphics::GraphicsContextState</a> &amp;&amp;state)</td></tr>
 </table>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
+<a id="a973574c1383266fe4b3a899217b886e1" name="a973574c1383266fe4b3a899217b886e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a973574c1383266fe4b3a899217b886e1">&#9670;&#160;</a></span>FogMode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a973574c1383266fe4b3a899217b886e1">Graphics::EnvironmentContext::FogMode</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>a distance fog, blended into the light by view depth before the exposure, like a forward shader's fog. </p>
+<p>Simpler than the volumetric height fog: one color, no light of its own </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a973574c1383266fe4b3a899217b886e1a6adf97f83acf6453d4a6a4b1070f3754" name="a973574c1383266fe4b3a899217b886e1a6adf97f83acf6453d4a6a4b1070f3754"></a>None&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a973574c1383266fe4b3a899217b886e1a32a843da6ea40ab3b17a3421ccdf671b" name="a973574c1383266fe4b3a899217b886e1a32a843da6ea40ab3b17a3421ccdf671b"></a>Linear&#160;</td><td class="fielddoc"><p>from start, none, to end, full </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a973574c1383266fe4b3a899217b886e1ac1e19c09f700938f0ff7f1fd4722a3ac" name="a973574c1383266fe4b3a899217b886e1ac1e19c09f700938f0ff7f1fd4722a3ac"></a>Exponential&#160;</td><td class="fielddoc"><p>exp(-density * depth) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a973574c1383266fe4b3a899217b886e1a738e25e1007f53fdb96ffb042a0eb909" name="a973574c1383266fe4b3a899217b886e1a738e25e1007f53fdb96ffb042a0eb909"></a>Exponential2&#160;</td><td class="fielddoc"><p>exp(-(density * depth)^2) </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="ae8a38309ad4e1b0a7106cf666b888a65" name="ae8a38309ad4e1b0a7106cf666b888a65"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae8a38309ad4e1b0a7106cf666b888a65">&#9670;&#160;</a></span>__DeclarePluginContext()</h2>
@@ -286,6 +348,33 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a03ddbbd2609dc1107f4b8cf710fb2f15" name="a03ddbbd2609dc1107f4b8cf710fb2f15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03ddbbd2609dc1107f4b8cf710fb2f15">&#9670;&#160;</a></span>GetDistanceFog()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_graphics_1_1_environment_context_1_1_distance_fog.html">EnvironmentContext::DistanceFog</a> &amp; Graphics::EnvironmentContext::GetDistanceFog </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the distance fog </p>
+
+</div>
+</div>
 <a id="aa70599a5d7edf3f5871fe1c9220bc987" name="aa70599a5d7edf3f5871fe1c9220bc987"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa70599a5d7edf3f5871fe1c9220bc987">&#9670;&#160;</a></span>GetExposure()</h2>
 
@@ -367,6 +456,33 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a89f0eb2b3390491a818c9616a1a32fec" name="a89f0eb2b3390491a818c9616a1a32fec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89f0eb2b3390491a818c9616a1a32fec">&#9670;&#160;</a></span>GetOutline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_graphics_1_1_environment_context_1_1_outline.html">EnvironmentContext::Outline</a> &amp; Graphics::EnvironmentContext::GetOutline </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the outline </p>
+
+</div>
+</div>
 <a id="a4bb5ae1190798d6cd7759958d2ae9050" name="a4bb5ae1190798d6cd7759958d2ae9050"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4bb5ae1190798d6cd7759958d2ae9050">&#9670;&#160;</a></span>GetSkyLight()</h2>
 
@@ -391,6 +507,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>current scale of the ambient light </p>
+
+</div>
+</div>
+<a id="aa048cd4904097c8e5b122ce1da1f198e" name="aa048cd4904097c8e5b122ce1da1f198e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa048cd4904097c8e5b122ce1da1f198e">&#9670;&#160;</a></span>GetToneMapping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Graphics::EnvironmentContext::GetToneMapping </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>whether the light is tone mapped </p>
 
 </div>
 </div>
@@ -499,6 +642,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p><a class="el" href="class_util_1_1_set.html" title="A collection of unique values with quick lookup.">Set</a> intensity of bloom effect. </p>
+
+</div>
+</div>
+<a id="abb58ca0c46b740679fe916e2562bc81c" name="abb58ca0c46b740679fe916e2562bc81c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb58ca0c46b740679fe916e2562bc81c">&#9670;&#160;</a></span>SetDistanceFog()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Graphics::EnvironmentContext::SetDistanceFog </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_environment_context_1_1_distance_fog.html">DistanceFog</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>fog</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the distance fog </p>
 
 </div>
 </div>
@@ -668,6 +838,33 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="afb1d3a88436b60434686ed0c954d762e" name="afb1d3a88436b60434686ed0c954d762e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb1d3a88436b60434686ed0c954d762e">&#9670;&#160;</a></span>SetOutline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Graphics::EnvironmentContext::SetOutline </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_graphics_1_1_environment_context_1_1_outline.html">Outline</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>outline</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set the outline </p>
+
+</div>
+</div>
 <a id="a76e54a7d813847ed981b0cf04ec3188a" name="a76e54a7d813847ed981b0cf04ec3188a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a76e54a7d813847ed981b0cf04ec3188a">&#9670;&#160;</a></span>SetSkyboxMaterial()</h2>
 
@@ -719,6 +916,34 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>set the scale of the ambient light and reflections from the sky, there are none by default </p>
+
+</div>
+</div>
+<a id="ae10c69cfd899c9deea5ca8bc687f6bad" name="ae10c69cfd899c9deea5ca8bc687f6bad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae10c69cfd899c9deea5ca8bc687f6bad">&#9670;&#160;</a></span>SetToneMapping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Graphics::EnvironmentContext::SetToneMapping </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>toneMapping</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>set whether bright light is tone mapped into the display's range. </p>
+<p>Without, the exposed colour is clipped at 1, as a renderer without a tone mapper (Unity's URP with it off) shows it </p>
 
 </div>
 </div>

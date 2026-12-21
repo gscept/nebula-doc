@@ -14394,7 +14394,7 @@ template&lt;&gt; </div>
 
 <p>A cursor event is relative to where its window was when the event happened. </p>
 <p>Get the cursor position on the screen, read now rather than from an event.</p>
-<p>Added to where the window is now, it is off by however far the window moved since, which for a window ImGui moves under the cursor is every frame. The cursor and the window are both read here, at the same time </p>
+<p>Added to where the window is now, it is off by however far the window moved since, which for a window ImGui moves under the cursor is every frame. The cursor and the window are both read here, at the same time. The cursor is in the window's display mode, like the window's size (see CursorToPixels). Wayland reports no window position (it is 0), and under X11 the two scales are the same </p>
 
 </div>
 </div>

@@ -41,7 +41,7 @@ var searchData=
   ['lightprobes_38',['LightProbes',['../class_frame_1_1_frame_batch_type.html#a56e994192b9111c140e30a94285bebb3a85ee2241bd987d81228dbe6bd88624a4',1,'Frame::FrameBatchType']]],
   ['lights_39',['Lights',['../class_frame_1_1_frame_batch_type.html#a56e994192b9111c140e30a94285bebb3aa6be8524c6ba4a7eb0746e373c34bf51',1,'Frame::FrameBatchType']]],
   ['line_40',['Line',['../class_physics_1_1_visual_debugger_1_1_timed_draw_data.html#abb0df7ed14a71c6500469da952a3a5f9ae413a93b682008681c88ba8983ba7539',1,'Physics::VisualDebugger::TimedDrawData']]],
-  ['linear_41',['Linear',['../class_core_animation_1_1_sample_type.html#abc001f369c80baade04b7f8b3aef1c40adcf087416ba56c23dd69ca94c31e914f',1,'CoreAnimation::SampleType']]],
+  ['linear_41',['Linear',['../class_core_animation_1_1_sample_type.html#abc001f369c80baade04b7f8b3aef1c40adcf087416ba56c23dd69ca94c31e914f',1,'CoreAnimation::SampleType::Linear'],['../class_graphics_1_1_environment_context.html#a973574c1383266fe4b3a899217b886e1a32a843da6ea40ab3b17a3421ccdf671b',1,'Graphics::EnvironmentContext::Linear']]],
   ['linearfilter_42',['LinearFilter',['../namespace_core_graphics.html#af58ae851ead53eadb0d199bdcb9d4e07af3cc76899e8184b2d6d31c44c7250fcb',1,'CoreGraphics']]],
   ['linearmipmode_43',['LinearMipMode',['../namespace_core_graphics.html#a73b93d326e114bbc8216744dfff973b3a48ec42edfe6dddd83c03b8a0a18f21b6',1,'CoreGraphics']]],
   ['linelist_44',['LineList',['../class_core_graphics_1_1_primitive_topology.html#a1aab21ba463f8fb76b8a8b7ef51c09dba87e54ca92e2ff1b5715223ad4f4e9936',1,'CoreGraphics::PrimitiveTopology']]],
