@@ -1,5 +1,13 @@
 var NAVTREEINDEX107 =
 {
+"class_win32_1_1_win32_critical_section.html#a78c26873173918c3125e6567d14795b8":[8,0,92,5,2],
+"class_win32_1_1_win32_critical_section.html#a78c26873173918c3125e6567d14795b8":[9,0,78,5,2],
+"class_win32_1_1_win32_display_device.html":[8,0,92,6],
+"class_win32_1_1_win32_display_device.html":[9,0,78,6],
+"class_win32_1_1_win32_display_device.html#a1d28c9b1039f0c43e10f698fa5022bfd":[8,0,92,6,21],
+"class_win32_1_1_win32_display_device.html#a1d28c9b1039f0c43e10f698fa5022bfd":[9,0,78,6,21],
+"class_win32_1_1_win32_display_device.html#a1f461405382c71ae1c4a04b6ff126fad":[8,0,92,6,1],
+"class_win32_1_1_win32_display_device.html#a1f461405382c71ae1c4a04b6ff126fad":[9,0,78,6,1],
 "class_win32_1_1_win32_display_device.html#a24083184c850f8c53e568742c68cf0eb":[8,0,92,6,14],
 "class_win32_1_1_win32_display_device.html#a24083184c850f8c53e568742c68cf0eb":[9,0,78,6,14],
 "class_win32_1_1_win32_display_device.html#a287a16159280fc055ea02bdaeda02491":[8,0,92,6,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX107 =
 "class_win32_1_1_win32_guid.html#a6b9abd6c7369e24b3a6b494cb5129d38":[8,0,92,11,9],
 "class_win32_1_1_win32_guid.html#a6b9abd6c7369e24b3a6b494cb5129d38":[9,0,78,11,9],
 "class_win32_1_1_win32_guid.html#a7eb6e13f23feeaf332e983a8ce24f64a":[8,0,92,11,16],
-"class_win32_1_1_win32_guid.html#a7eb6e13f23feeaf332e983a8ce24f64a":[9,0,78,11,16],
-"class_win32_1_1_win32_guid.html#a91ef6e01e0d53a95bd476027f16b2150":[8,0,92,11,17],
-"class_win32_1_1_win32_guid.html#a91ef6e01e0d53a95bd476027f16b2150":[9,0,78,11,17],
-"class_win32_1_1_win32_guid.html#a9c560d8c1881dbc3971d05a214e562cd":[8,0,92,11,12],
-"class_win32_1_1_win32_guid.html#a9c560d8c1881dbc3971d05a214e562cd":[9,0,78,11,12],
-"class_win32_1_1_win32_guid.html#aa5d3acbfaca6a06a4cd9c544b573a7d1":[8,0,92,11,14],
-"class_win32_1_1_win32_guid.html#aa5d3acbfaca6a06a4cd9c544b573a7d1":[9,0,78,11,14],
-"class_win32_1_1_win32_guid.html#aab4c681fa017ecc7e70832dda446b266":[8,0,92,11,1],
-"class_win32_1_1_win32_guid.html#aab4c681fa017ecc7e70832dda446b266":[9,0,78,11,1]
+"class_win32_1_1_win32_guid.html#a7eb6e13f23feeaf332e983a8ce24f64a":[9,0,78,11,16]
 };

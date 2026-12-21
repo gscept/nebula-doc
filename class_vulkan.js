@@ -12,7 +12,7 @@ var class_vulkan =
     [ "VkBlasInstanceAllocator", "class_vulkan.html#a6fc76130c06245b8b94bb2a9cd2e044c", null ],
     [ "VkBufferAllocator", "class_vulkan.html#a093f0889a85045ab986534dcce975fc4", null ],
     [ "VkBufferSparseExtensionAllocator", "class_vulkan.html#a0a06b9869425a09447d8fe8402097db7", null ],
-    [ "VkCommandBufferAllocator", "class_vulkan.html#a57701d5ed070d6ccf53f09937d698cb4", null ],
+    [ "VkCommandBufferAllocator", "class_vulkan.html#a9c4a70d964c3493f0e182cd98f72b5c4", null ],
     [ "VkCommandBufferPoolAllocator", "class_vulkan.html#a6cf4ca3f529aa960bc3975e645606e01", null ],
     [ "VkEventAllocator", "class_vulkan.html#a51da7dde0a3a1b7eb845fbe1204f9be8", null ],
     [ "VkFenceAllocator", "class_vulkan.html#a3a17520378c094c967e2ffe6579c1e83", null ],

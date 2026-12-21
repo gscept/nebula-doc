@@ -123,8 +123,8 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a38ed550ec9dd6890d09bab5987c20657" id="r_a38ed550ec9dd6890d09bab5987c20657"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a38ed550ec9dd6890d09bab5987c20657">LoadClip</a> (string path)</td></tr>
-<tr class="memdesc:a38ed550ec9dd6890d09bab5987c20657"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a clip once, later calls return the same id. InvalidClip if it doesn't load.  <br /></td></tr>
+<tr class="memitem:a3339794951eac702d359a05580767c3c" id="r_a3339794951eac702d359a05580767c3c"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3339794951eac702d359a05580767c3c">LoadClip</a> (string path, bool stream=false)</td></tr>
+<tr class="memdesc:a3339794951eac702d359a05580767c3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a clip once, later calls return the same id.  <br /></td></tr>
 <tr class="memitem:a05760cf460e6702893c472bf98c9956c" id="r_a05760cf460e6702893c472bf98c9956c"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a05760cf460e6702893c472bf98c9956c">Play</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> clip, float volume=1.0f, float pan=0.0f, bool loop=false)</td></tr>
 <tr class="memdesc:a05760cf460e6702893c472bf98c9956c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plays a clip without position (music, UI); pan from -1 (left) to 1 (right).  <br /></td></tr>
 <tr class="memitem:a3ec66165ba06d50a276424e9825af0e3" id="r_a3ec66165ba06d50a276424e9825af0e3"><td class="memItemLeft">static <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3ec66165ba06d50a276424e9825af0e3">PlayAt</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> clip, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> position, float volume=1.0f, float minDistance=1.0f, float maxDistance=100.0f, bool loop=false)</td></tr>
@@ -133,6 +133,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a6e365fc5481a9bd390e4f10118931d45" id="r_a6e365fc5481a9bd390e4f10118931d45"><td class="memItemLeft">static bool&#160;</td><td class="memItemRight"><a class="el" href="#a6e365fc5481a9bd390e4f10118931d45">IsPlaying</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> instance)</td></tr>
 <tr class="memitem:a052158cfe636ab1fb9cddd1dfa51c7f5" id="r_a052158cfe636ab1fb9cddd1dfa51c7f5"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a052158cfe636ab1fb9cddd1dfa51c7f5">SetPosition</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> instance, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> position)</td></tr>
 <tr class="memitem:ab8eb2be3a57ab3e8bff29f4e7bcc9641" id="r_ab8eb2be3a57ab3e8bff29f4e7bcc9641"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#ab8eb2be3a57ab3e8bff29f4e7bcc9641">SetVolume</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> instance, float volume)</td></tr>
+<tr class="memitem:a3b0d1d10aa1dcc149d43871b6cd7b2c3" id="r_a3b0d1d10aa1dcc149d43871b6cd7b2c3"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a3b0d1d10aa1dcc149d43871b6cd7b2c3">SetPitch</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> instance, float pitch)</td></tr>
+<tr class="memdesc:a3b0d1d10aa1dcc149d43871b6cd7b2c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The speed an instance plays at and with it its pitch: 1 is as recorded, 2 an octave up. Has to be above 0.  <br /></td></tr>
 <tr class="memitem:a8f3c4f827874de58d315ed8d281092f8" id="r_a8f3c4f827874de58d315ed8d281092f8"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a8f3c4f827874de58d315ed8d281092f8">SetListener</a> (<a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> position, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> forward, <a class="el" href="struct_nebula_1_1_vector3.html">Vector3</a> up)</td></tr>
 <tr class="memdesc:a8f3c4f827874de58d315ed8d281092f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Places the listener, usually at the camera: where it is, the way it faces, its up.  <br /></td></tr>
 <tr class="memitem:a1020db7361babda6e8d29488f9648f4a" id="r_a1020db7361babda6e8d29488f9648f4a"><td class="memItemLeft">static void&#160;</td><td class="memItemRight"><a class="el" href="#a1020db7361babda6e8d29488f9648f4a">SetGlobalVolume</a> (float volume)</td></tr>
@@ -168,8 +170,8 @@ Static Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a38ed550ec9dd6890d09bab5987c20657" name="a38ed550ec9dd6890d09bab5987c20657"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a38ed550ec9dd6890d09bab5987c20657">&#9670;&#160;</a></span>LoadClip()</h2>
+<a id="a3339794951eac702d359a05580767c3c" name="a3339794951eac702d359a05580767c3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3339794951eac702d359a05580767c3c">&#9670;&#160;</a></span>LoadClip()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -180,8 +182,12 @@ Static Public Attributes</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> AudioFeature.Audio.LoadClip </td>
           <td>(</td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -191,7 +197,8 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Loads a clip once, later calls return the same id. InvalidClip if it doesn't load. </p>
+<p>Loads a clip once, later calls return the same id. </p>
+<p>InvalidClip if it doesn't load. A streamed clip stays on disk and is decoded while it plays, for music; the others are decoded into memory here. </p>
 
 </div>
 </div>
@@ -347,6 +354,37 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Places the listener, usually at the camera: where it is, the way it faces, its up. </p>
+
+</div>
+</div>
+<a id="a3b0d1d10aa1dcc149d43871b6cd7b2c3" name="a3b0d1d10aa1dcc149d43871b6cd7b2c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b0d1d10aa1dcc149d43871b6cd7b2c3">&#9670;&#160;</a></span>SetPitch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AudioFeature.Audio.SetPitch </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>instance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>pitch</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The speed an instance plays at and with it its pitch: 1 is as recorded, 2 an octave up. Has to be above 0. </p>
 
 </div>
 </div>

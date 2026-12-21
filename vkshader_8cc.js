@@ -3,6 +3,7 @@ var vkshader_8cc =
     [ "CoreGraphics::CreateShader", "namespace_core_graphics.html#aed31fcf4fb389aec44142f1126bfe421", null ],
     [ "CoreGraphics::DeleteShader", "namespace_core_graphics.html#a5680a0c80fafb8c6e935aea92e6af5ed", null ],
     [ "CoreGraphics::DestroyShader", "namespace_core_graphics.html#ab51cbce5faa9017eae977a65d25ac310", null ],
+    [ "CoreGraphics::ReloadShader", "namespace_core_graphics.html#aa7d27dcb8260f337ab1deebf3eddf9df", null ],
     [ "Vulkan::SamplerAddressModeFromGPULang", "namespace_vulkan.html#a6d085857072e1926c9600ff11df331e6", null ],
     [ "Vulkan::SamplerBorderModeFromGPULang", "namespace_vulkan.html#a5c03fd368ad982347a3d7f0ab061b86d", null ],
     [ "Vulkan::SamplerCompareOpFromGPULang", "namespace_vulkan.html#a1009dce15882ef9f2f96ee6859159b38", null ],

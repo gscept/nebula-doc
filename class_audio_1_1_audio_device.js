@@ -23,9 +23,10 @@ var class_audio_1_1_audio_device =
     [ "Close", "class_audio_1_1_audio_device.html#aa73d31eedd53e67a2232efc9d83f19de", null ],
     [ "CreateAudioEmitter", "class_audio_1_1_audio_device.html#a4d312aecd77b1bd02050314906688091", null ],
     [ "DestroyAudioEmitter", "class_audio_1_1_audio_device.html#a410b4de7cff92285c94b05f64008ccb4", null ],
+    [ "FindOrLoadClip", "class_audio_1_1_audio_device.html#a553f53b7c5cffb211c9518349c01f7ae", null ],
     [ "FreeClip", "class_audio_1_1_audio_device.html#a1a3026b80d60765cde3164a3cc0767bd", null ],
     [ "IsValid", "class_audio_1_1_audio_device.html#a7002e195d2fb49a43601740e1e97f159", null ],
-    [ "LoadClip", "class_audio_1_1_audio_device.html#a3296e93229cbbfec37936767ba596163", null ],
+    [ "LoadClip", "class_audio_1_1_audio_device.html#a4b5a242cff72de020bcd1ae1d57d0845", null ],
     [ "OnFrame", "class_audio_1_1_audio_device.html#a032cd44c5e331a84fb11cd691a7a0583", null ],
     [ "Open", "class_audio_1_1_audio_device.html#aff0df7d9bd15ac730b7d490fd679111a", null ],
     [ "Play", "class_audio_1_1_audio_device.html#abcbf33821920780404448f83306f599e", null ],
@@ -40,6 +41,7 @@ var class_audio_1_1_audio_device =
     [ "SetMaxDistance", "class_audio_1_1_audio_device.html#a894a27190485c74823fe5ab935a3a427", null ],
     [ "SetMinDistance", "class_audio_1_1_audio_device.html#a362a53e028bc3504768b2d87ae3e6243", null ],
     [ "SetPan", "class_audio_1_1_audio_device.html#a7a7968cc2f39a1f1b3858b56ef081ea4", null ],
+    [ "SetPitch", "class_audio_1_1_audio_device.html#a5e5c54dd44e9811d8b4243dd2e2898c4", null ],
     [ "SetPosition", "class_audio_1_1_audio_device.html#a5f75336c54b9804934ca2329fed32cbe", null ],
     [ "SetSpatialize", "class_audio_1_1_audio_device.html#a58a0b971ef538c32ee8b2ff2856c91e9", null ],
     [ "SetSpeedOfSound", "class_audio_1_1_audio_device.html#ab86009361df0dd0a24dc915eac7ac166", null ],
@@ -53,5 +55,5 @@ var class_audio_1_1_audio_device =
     [ "clipMap", "class_audio_1_1_audio_device.html#a5a0275e5dc0b00890a6d682aed047d16", null ],
     [ "emitterAllocator", "class_audio_1_1_audio_device.html#a224520a0ee63ec0eb961e71da1c28492", null ],
     [ "listener", "class_audio_1_1_audio_device.html#a78776092a5f3bb984ffc35323123cc02", null ],
-    [ "wavs", "class_audio_1_1_audio_device.html#a97a40aa45487a7493b4922353030ce54", null ]
+    [ "wavs", "class_audio_1_1_audio_device.html#ac9794a957602865024fc4dbfd58b7799", null ]
 ];

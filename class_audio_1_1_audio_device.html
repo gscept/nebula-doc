@@ -138,8 +138,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aa73d31eedd53e67a2232efc9d83f19de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shutdown the audio engine.  <br /></td></tr>
 <tr class="memitem:a032cd44c5e331a84fb11cd691a7a0583" id="r_a032cd44c5e331a84fb11cd691a7a0583"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a032cd44c5e331a84fb11cd691a7a0583">OnFrame</a> ()</td></tr>
 <tr class="memdesc:a032cd44c5e331a84fb11cd691a7a0583"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called per frame to update spatial positions.  <br /></td></tr>
-<tr class="memitem:a3296e93229cbbfec37936767ba596163" id="r_a3296e93229cbbfec37936767ba596163"><td class="memItemLeft"><a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3296e93229cbbfec37936767ba596163">LoadClip</a> (<a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> const &amp;name)</td></tr>
-<tr class="memdesc:a3296e93229cbbfec37936767ba596163"><td class="mdescLeft">&#160;</td><td class="mdescRight">Load a soundfile into memory.  <br /></td></tr>
+<tr class="memitem:a4b5a242cff72de020bcd1ae1d57d0845" id="r_a4b5a242cff72de020bcd1ae1d57d0845"><td class="memItemLeft"><a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4b5a242cff72de020bcd1ae1d57d0845">LoadClip</a> (<a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> const &amp;name, bool stream=false)</td></tr>
+<tr class="memdesc:a4b5a242cff72de020bcd1ae1d57d0845"><td class="mdescLeft">&#160;</td><td class="mdescRight">Load a soundfile into memory, or keep it on disk and decode it while it plays (stream, for music). A clip that is loaded already stays as it was loaded first.  <br /></td></tr>
 <tr class="memitem:a1ffb68e5566ff4df30a55220d78440f9" id="r_a1ffb68e5566ff4df30a55220d78440f9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1ffb68e5566ff4df30a55220d78440f9">UnloadClip</a> (<a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> const id)</td></tr>
 <tr class="memdesc:a1ffb68e5566ff4df30a55220d78440f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unload a soundfile.  <br /></td></tr>
 <tr class="memitem:a1a3026b80d60765cde3164a3cc0767bd" id="r_a1a3026b80d60765cde3164a3cc0767bd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1a3026b80d60765cde3164a3cc0767bd">FreeClip</a> (<a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> const id)</td></tr>
@@ -156,6 +156,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7002e195d2fb49a43601740e1e97f159"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check if an instance is valid.  <br /></td></tr>
 <tr class="memitem:a4bb2654761f83fce69c3537fef8e7327" id="r_a4bb2654761f83fce69c3537fef8e7327"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4bb2654761f83fce69c3537fef8e7327">SetVolume</a> (<a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a> id, float volume)</td></tr>
 <tr class="memdesc:a4bb2654761f83fce69c3537fef8e7327"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the volume of a playing instance.  <br /></td></tr>
+<tr class="memitem:a5e5c54dd44e9811d8b4243dd2e2898c4" id="r_a5e5c54dd44e9811d8b4243dd2e2898c4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5e5c54dd44e9811d8b4243dd2e2898c4">SetPitch</a> (<a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a> id, float pitch)</td></tr>
+<tr class="memdesc:a5e5c54dd44e9811d8b4243dd2e2898c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the speed a playing instance is played at, and with it its pitch (1 is as recorded, has to be above 0).  <br /></td></tr>
 <tr class="memitem:aae3c69744808721999cef22cb6036a12" id="r_aae3c69744808721999cef22cb6036a12"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aae3c69744808721999cef22cb6036a12">SetAttenuation</a> (<a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a> id, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> model, float rolloff)</td></tr>
 <tr class="memdesc:aae3c69744808721999cef22cb6036a12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set how a playing spatial instance fades with distance between its min and max distance (the AttenuationModel values: 0 none, 1 inverse, 2 linear, 3 exponential).  <br /></td></tr>
 <tr class="memitem:a2fff8515ba197a60c894343af37f3ba0" id="r_a2fff8515ba197a60c894343af37f3ba0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a2fff8515ba197a60c894343af37f3ba0">SetGlobalVolume</a> (float volume)</td></tr>
@@ -242,12 +244,14 @@ Private Types</h2></td></tr>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:a9461bac9f2ceadfc3a055d7c7bb9da8e" id="r_a9461bac9f2ceadfc3a055d7c7bb9da8e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9461bac9f2ceadfc3a055d7c7bb9da8e">__DeclareClass</a> (<a class="el" href="#a8a179128df1ab8b8c9f7e40422f3a301">AudioDevice</a>)</td></tr>
 <tr class="memitem:a679003405fa8cb81a2baff3769952192" id="r_a679003405fa8cb81a2baff3769952192"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a679003405fa8cb81a2baff3769952192">__DeclareSingleton</a> (<a class="el" href="#a8a179128df1ab8b8c9f7e40422f3a301">AudioDevice</a>)</td></tr>
+<tr class="memitem:a553f53b7c5cffb211c9518349c01f7ae" id="r_a553f53b7c5cffb211c9518349c01f7ae"><td class="memItemLeft"><a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a553f53b7c5cffb211c9518349c01f7ae">FindOrLoadClip</a> (<a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> const &amp;name, bool stream)</td></tr>
+<tr class="memdesc:a553f53b7c5cffb211c9518349c01f7ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find a clip by name or load it, its reference count is left to the caller. Invalid if it doesn't load.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a224520a0ee63ec0eb961e71da1c28492" id="r_a224520a0ee63ec0eb961e71da1c28492"><td class="memItemLeft"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; <a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a>, <a class="el" href="struct_math_1_1point.html">Math::point</a>, <a class="el" href="struct_math_1_1vector.html">Math::vector</a>, float, float, float, float, bool, float &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a224520a0ee63ec0eb961e71da1c28492">emitterAllocator</a></td></tr>
-<tr class="memitem:a97a40aa45487a7493b4922353030ce54" id="r_a97a40aa45487a7493b4922353030ce54"><td class="memItemLeft"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; SoLoud::Wav *, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a97a40aa45487a7493b4922353030ce54">wavs</a></td></tr>
-<tr class="memdesc:a97a40aa45487a7493b4922353030ce54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Contains all wavs that are currently loaded.  <br /></td></tr>
+<tr class="memitem:ac9794a957602865024fc4dbfd58b7799" id="r_ac9794a957602865024fc4dbfd58b7799"><td class="memItemLeft"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; SoLoud::AudioSource *, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ac9794a957602865024fc4dbfd58b7799">wavs</a></td></tr>
+<tr class="memdesc:ac9794a957602865024fc4dbfd58b7799"><td class="mdescLeft">&#160;</td><td class="mdescRight">Contains all wavs that are currently loaded, a SoLoud::Wav or, for a streamed one, a SoLoud::WavStream.  <br /></td></tr>
 <tr class="memitem:a5a0275e5dc0b00890a6d682aed047d16" id="r_a5a0275e5dc0b00890a6d682aed047d16"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; <a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a>, <a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a5a0275e5dc0b00890a6d682aed047d16">clipMap</a></td></tr>
 <tr class="memdesc:a5a0275e5dc0b00890a6d682aed047d16"><td class="mdescLeft">&#160;</td><td class="mdescRight">resource -&gt; clipid table  <br /></td></tr>
 <tr class="memitem:a78776092a5f3bb984ffc35323123cc02" id="r_a78776092a5f3bb984ffc35323123cc02"><td class="memItemLeft">struct <a class="el" href="struct_audio_1_1_audio_device_1_1_listener.html">Audio::AudioDevice::Listener</a>&#160;</td><td class="memItemRight"><a class="el" href="#a78776092a5f3bb984ffc35323123cc02">listener</a></td></tr>
@@ -464,6 +468,37 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a553f53b7c5cffb211c9518349c01f7ae" name="a553f53b7c5cffb211c9518349c01f7ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a553f53b7c5cffb211c9518349c01f7ae">&#9670;&#160;</a></span>FindOrLoadClip()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> Audio::AudioDevice::FindOrLoadClip </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Find a clip by name or load it, its reference count is left to the caller. Invalid if it doesn't load. </p>
+
+</div>
+</div>
 <a id="a1a3026b80d60765cde3164a3cc0767bd" name="a1a3026b80d60765cde3164a3cc0767bd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1a3026b80d60765cde3164a3cc0767bd">&#9670;&#160;</a></span>FreeClip()</h2>
 
@@ -503,8 +538,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a3296e93229cbbfec37936767ba596163" name="a3296e93229cbbfec37936767ba596163"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3296e93229cbbfec37936767ba596163">&#9670;&#160;</a></span>LoadClip()</h2>
+<a id="a4b5a242cff72de020bcd1ae1d57d0845" name="a4b5a242cff72de020bcd1ae1d57d0845"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b5a242cff72de020bcd1ae1d57d0845">&#9670;&#160;</a></span>LoadClip()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -512,13 +547,17 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="struct_audio_1_1_clip_id.html">ClipId</a> Audio::AudioDevice::LoadClip </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="namespace_resources.html#a913868da5a35b82db9988805bd5bcaf0">Resources::ResourceName</a> const &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Load a soundfile into memory. </p>
+<p>Load a soundfile into memory, or keep it on disk and decode it while it plays (stream, for music). A clip that is loaded already stays as it was loaded first. </p>
 
 </div>
 </div>
@@ -870,6 +909,29 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a5e5c54dd44e9811d8b4243dd2e2898c4" name="a5e5c54dd44e9811d8b4243dd2e2898c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e5c54dd44e9811d8b4243dd2e2898c4">&#9670;&#160;</a></span>SetPitch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Audio::AudioDevice::SetPitch </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_audio_1_1_clip_instance_id.html">ClipInstanceId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>pitch</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set the speed a playing instance is played at, and with it its pitch (1 is as recorded, has to be above 0). </p>
+
+</div>
+</div>
 <a id="a5f75336c54b9804934ca2329fed32cbe" name="a5f75336c54b9804934ca2329fed32cbe"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5f75336c54b9804934ca2329fed32cbe">&#9670;&#160;</a></span>SetPosition()</h2>
 
@@ -1153,8 +1215,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="a97a40aa45487a7493b4922353030ce54" name="a97a40aa45487a7493b4922353030ce54"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a97a40aa45487a7493b4922353030ce54">&#9670;&#160;</a></span>wavs</h2>
+<a id="ac9794a957602865024fc4dbfd58b7799" name="ac9794a957602865024fc4dbfd58b7799"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9794a957602865024fc4dbfd58b7799">&#9670;&#160;</a></span>wavs</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1163,7 +1225,7 @@ Additional Inherited Members</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt;SoLoud::Wav*, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&gt; Audio::AudioDevice::wavs</td>
+          <td class="memname"><a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt;SoLoud::AudioSource*, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&gt; Audio::AudioDevice::wavs</td>
         </tr>
       </table>
   </td>
@@ -1173,7 +1235,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Contains all wavs that are currently loaded. </p>
+<p>Contains all wavs that are currently loaded, a SoLoud::Wav or, for a streamed one, a SoLoud::WavStream. </p>
 <p>refcount will automatically unload wav if it is no longer in use by any emitters </p>
 
 </div>

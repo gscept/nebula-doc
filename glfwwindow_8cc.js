@@ -21,6 +21,7 @@ var glfwwindow_8cc =
     [ "GLFW::ScrollFunc", "namespace_g_l_f_w.html#a14b95e4501b7be157d41b65dda1f85fa", null ],
     [ "CoreGraphics::WindowApplyFullscreen", "namespace_core_graphics.html#aeb674964e13f878674f4e90683e78479", null ],
     [ "CoreGraphics::WindowGetAAQuality", "namespace_core_graphics.html#ade53d77ba021265f7f7a73498c0fe4ec", null ],
+    [ "CoreGraphics::WindowGetCreated", "namespace_core_graphics.html#a71ef028edcdc048ec670d70088bcb566", null ],
     [ "CoreGraphics::WindowGetDisplayMode", "namespace_core_graphics.html#ab25bfa0596685b1da1df5f308a4d61cc", null ],
     [ "CoreGraphics::WindowGetIcon", "namespace_core_graphics.html#adc3f7f215d22e8850cebf00a3b7961e3", null ],
     [ "CoreGraphics::WindowGetPosition", "namespace_core_graphics.html#ac0da24be00ef19cb89a6342ce14a8c90", null ],
@@ -51,5 +52,6 @@ var glfwwindow_8cc =
     [ "CoreGraphics::glfwWindowAllocator", "namespace_core_graphics.html#a3e635b47ada97adfd1af0873058ae47d", null ],
     [ "CoreGraphics::MainWindow", "namespace_core_graphics.html#ab2ee0495caab263b48d0f8181b1ea2eb", null ],
     [ "GLFW::PendingFocusLoss", "namespace_g_l_f_w.html#ab04b285007143935ffe303a28d794216", null ],
+    [ "CoreGraphics::TrackedWindows", "namespace_core_graphics.html#afee8f9119c1d7536529f5704e75ead11", null ],
     [ "CoreGraphics::UpdatingWindow", "namespace_core_graphics.html#a9668b1ad08dc172b27e8015818035a46", null ]
 ];

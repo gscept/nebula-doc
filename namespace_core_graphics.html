@@ -1057,6 +1057,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:a991624b03b4f61cce15956b31718d8f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">wait for fence  <br /></td></tr>
 <tr class="memitem:a4872ed5afd70aad1548364a35491550b" id="r_a4872ed5afd70aad1548364a35491550b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4872ed5afd70aad1548364a35491550b">FenceWaitAndReset</a> (const <a class="el" href="struct_core_graphics_1_1_fence_id.html">FenceId</a> id, const uint64_t time)</td></tr>
 <tr class="memdesc:a4872ed5afd70aad1548364a35491550b"><td class="mdescLeft">&#160;</td><td class="mdescRight">wait for fence and reset  <br /></td></tr>
+<tr class="memitem:a71ef028edcdc048ec670d70088bcb566" id="r_a71ef028edcdc048ec670d70088bcb566"><td class="memItemLeft">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a71ef028edcdc048ec670d70088bcb566">WindowGetCreated</a> ()</td></tr>
 <tr class="memitem:a7c7c6321783be3d5d0c8372d79171500" id="r_a7c7c6321783be3d5d0c8372d79171500"><td class="memItemLeft">const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7c7c6321783be3d5d0c8372d79171500">CreateMainWindow</a> (const <a class="el" href="struct_core_graphics_1_1_window_create_info.html">WindowCreateInfo</a> &amp;info)</td></tr>
 <tr class="memdesc:a7c7c6321783be3d5d0c8372d79171500"><td class="mdescLeft">&#160;</td><td class="mdescRight">create the main window  <br /></td></tr>
 <tr class="memitem:afe20d65b902f713882bfe8f3b8174a96" id="r_afe20d65b902f713882bfe8f3b8174a96"><td class="memItemLeft">const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a>&#160;</td><td class="memItemRight"><a class="el" href="#afe20d65b902f713882bfe8f3b8174a96">CreateWindow</a> (const <a class="el" href="struct_core_graphics_1_1_window_create_info.html">WindowCreateInfo</a> &amp;info)</td></tr>
@@ -1151,8 +1152,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a929e886c69678230ebe9ea15d1fec0ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Release lock on handover command buffer.  <br /></td></tr>
 <tr class="memitem:ae4059994b4d15c8258da9ef2b3482eea" id="r_ae4059994b4d15c8258da9ef2b3482eea"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae4059994b4d15c8258da9ef2b3482eea">PollSubmissionIndex</a> (const <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> queue, uint64_t index)</td></tr>
 <tr class="memdesc:ae4059994b4d15c8258da9ef2b3482eea"><td class="mdescLeft">&#160;</td><td class="mdescRight">Poll a submission for completion.  <br /></td></tr>
-<tr class="memitem:aa97aae90061f09bd425189780a8c6487" id="r_aa97aae90061f09bd425189780a8c6487"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_submission_wait_event.html">SubmissionWaitEvent</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa97aae90061f09bd425189780a8c6487">SubmitCommandBuffers</a> (const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a>, 8 &gt; &amp;cmds, <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> type, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_submission_wait_event.html">CoreGraphics::SubmissionWaitEvent</a>, 8 &gt; waitEvents=nullptr)</td></tr>
-<tr class="memdesc:aa97aae90061f09bd425189780a8c6487"><td class="mdescLeft">&#160;</td><td class="mdescRight">Submit a command buffer, but doesn't necessarily execute it immediately.  <br /></td></tr>
+<tr class="memitem:ad6e9d8623cf9438b590f10c3cfadcadc" id="r_ad6e9d8623cf9438b590f10c3cfadcadc"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_submission_wait_event.html">SubmissionWaitEvent</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad6e9d8623cf9438b590f10c3cfadcadc">SubmitCommandBuffers</a> (const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a>, 8 &gt; &amp;cmds, <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> type, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_submission_wait_event.html">CoreGraphics::SubmissionWaitEvent</a>, 8 &gt; waitEvents=nullptr, const char *name=nullptr)</td></tr>
+<tr class="memdesc:ad6e9d8623cf9438b590f10c3cfadcadc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Submit a command buffer, but doesn't necessarily execute it immediately.  <br /></td></tr>
 <tr class="memitem:a7836dac6a1e91f3b75493d0dc27bf96c" id="r_a7836dac6a1e91f3b75493d0dc27bf96c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7836dac6a1e91f3b75493d0dc27bf96c">SubmitCommandBufferImmediate</a> (<a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> type, <a class="el" href="struct_core_graphics_1_1_fence_id.html">CoreGraphics::FenceId</a> event=CoreGraphics::InvalidFenceId)</td></tr>
 <tr class="memdesc:a7836dac6a1e91f3b75493d0dc27bf96c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Submits a command buffer immediately.  <br /></td></tr>
 <tr class="memitem:a24a69e09d952540ac22a9fb324e8448a" id="r_a24a69e09d952540ac22a9fb324e8448a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a24a69e09d952540ac22a9fb324e8448a">SubmitImmediateCommandBuffers</a> ()</td></tr>
@@ -1275,6 +1276,11 @@ Functions</h2></td></tr>
 <tr class="memdesc:a1dc8e53abc0d8787adee7bdb96c1509c"><td class="mdescLeft">&#160;</td><td class="mdescRight">get the render as wireframe flag  <br /></td></tr>
 <tr class="memitem:ae6379e41dbee3a93be1c65e43ba15014" id="r_ae6379e41dbee3a93be1c65e43ba15014"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae6379e41dbee3a93be1c65e43ba15014">SetRenderWireframe</a> (bool b)</td></tr>
 <tr class="memdesc:ae6379e41dbee3a93be1c65e43ba15014"><td class="mdescLeft">&#160;</td><td class="mdescRight">set the render as wireframe flag  <br /></td></tr>
+<tr class="memitem:a13d8cbdb616a00f76ee620b8bbbbe5e3" id="r_a13d8cbdb616a00f76ee620b8bbbbe5e3"><td class="memTemplParams" colspan="2">template&lt;typename OBJECT_ID_TYPE&gt; </td></tr>
+<tr class="memitem:a13d8cbdb616a00f76ee620b8bbbbe5e3 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a13d8cbdb616a00f76ee620b8bbbbe5e3">ObjectSetName</a> (const OBJECT_ID_TYPE id, const char *name)</td></tr>
+<tr class="memitem:a5b3628dec5bd4d70897d19609558b29e" id="r_a5b3628dec5bd4d70897d19609558b29e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5b3628dec5bd4d70897d19609558b29e">QueueBeginMarker</a> (const <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> queue, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, const char *name)</td></tr>
+<tr class="memitem:acb40dfb02a6e7faed31b1c1d231f6923" id="r_acb40dfb02a6e7faed31b1c1d231f6923"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acb40dfb02a6e7faed31b1c1d231f6923">QueueEndMarker</a> (const <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> queue)</td></tr>
+<tr class="memitem:ab8415c4aafae8a14fefda87a0ca598eb" id="r_ab8415c4aafae8a14fefda87a0ca598eb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab8415c4aafae8a14fefda87a0ca598eb">QueueInsertMarker</a> (const <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> queue, const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;color, const char *name)</td></tr>
 <tr class="memitem:a47397b2a0555ea511abdd5134ed25b7e" id="r_a47397b2a0555ea511abdd5134ed25b7e"><td class="memTemplParams" colspan="2">template&lt;class TYPE&gt; </td></tr>
 <tr class="memitem:a47397b2a0555ea511abdd5134ed25b7e template"><td class="memItemLeft"><a class="el" href="#a1677e6a7eb61ba86c79b1cfe128894ba">ConstantBufferOffset</a>&#160;</td><td class="memItemRight"><a class="el" href="#a47397b2a0555ea511abdd5134ed25b7e">SetConstants</a> (const TYPE &amp;data, <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> queue)</td></tr>
 <tr class="memdesc:a47397b2a0555ea511abdd5134ed25b7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocate range of memory and set data, return offset (thread safe).  <br /></td></tr>
@@ -1459,6 +1465,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:aed31fcf4fb389aec44142f1126bfe421"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create new shader.  <br /></td></tr>
 <tr class="memitem:ab51cbce5faa9017eae977a65d25ac310" id="r_ab51cbce5faa9017eae977a65d25ac310"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab51cbce5faa9017eae977a65d25ac310">DestroyShader</a> (const <a class="el" href="struct_core_graphics_1_1_shader_id.html">ShaderId</a> id)</td></tr>
 <tr class="memdesc:ab51cbce5faa9017eae977a65d25ac310"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroy shader.  <br /></td></tr>
+<tr class="memitem:aa7d27dcb8260f337ab1deebf3eddf9df" id="r_aa7d27dcb8260f337ab1deebf3eddf9df"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#aa7d27dcb8260f337ab1deebf3eddf9df">ReloadShader</a> (const <a class="el" href="struct_core_graphics_1_1_shader_id.html">ShaderId</a> id, const <a class="el" href="struct_core_graphics_1_1_g_p_u_lang_shader_create_info.html">GPULangShaderCreateInfo</a> &amp;info)</td></tr>
+<tr class="memdesc:aa7d27dcb8260f337ab1deebf3eddf9df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reload shader in place, keeps the old one if the new one can't be used.  <br /></td></tr>
 <tr class="memitem:a1acbcca02497b8fb8034da337c56318d" id="r_a1acbcca02497b8fb8034da337c56318d"><td class="memItemLeft">const <a class="el" href="struct_core_graphics_1_1_resource_table_id.html">ResourceTableId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1acbcca02497b8fb8034da337c56318d">ShaderCreateResourceTable</a> (const <a class="el" href="struct_core_graphics_1_1_shader_id.html">ShaderId</a> id, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> group, const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> overallocationSize=1, const char *name=nullptr)</td></tr>
 <tr class="memdesc:a1acbcca02497b8fb8034da337c56318d"><td class="mdescLeft">&#160;</td><td class="mdescRight">create resource table from shader  <br /></td></tr>
 <tr class="memitem:ac1b59014e5838e6e7c0ba5b23875a8a8" id="r_ac1b59014e5838e6e7c0ba5b23875a8a8"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_resource_table_set.html">ResourceTableSet</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac1b59014e5838e6e7c0ba5b23875a8a8">ShaderCreateResourceTableSet</a> (const <a class="el" href="struct_core_graphics_1_1_shader_id.html">ShaderId</a> id, const <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> group, const <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> overallocationSize=1, const char *name=nullptr)</td></tr>
@@ -1552,7 +1560,6 @@ Functions</h2></td></tr>
 <tr class="memdesc:a29eed11488946eeb12f6d80a230476db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update texture from data buffer, returns true if there is enough upload heap space.  <br /></td></tr>
 <tr class="memitem:aff15dbed1186ff3c92dabda92361aa78" id="r_aff15dbed1186ff3c92dabda92361aa78"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_texture_create_info_adjusted.html">TextureCreateInfoAdjusted</a>&#160;</td><td class="memItemRight"><a class="el" href="#aff15dbed1186ff3c92dabda92361aa78">TextureGetAdjustedInfo</a> (const <a class="el" href="struct_core_graphics_1_1_texture_create_info.html">TextureCreateInfo</a> &amp;info)</td></tr>
 <tr class="memdesc:aff15dbed1186ff3c92dabda92361aa78"><td class="mdescLeft">&#160;</td><td class="mdescRight">helper function to setup RenderTextureInfo, already implemented  <br /></td></tr>
-<tr class="memitem:ada5dcc6d982eac048400aa1ecb0b8e01" id="r_ada5dcc6d982eac048400aa1ecb0b8e01"><td class="memItemLeft">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ada5dcc6d982eac048400aa1ecb0b8e01">TextureGetCreated</a> ()</td></tr>
 <tr class="memitem:aeefb6ced01944c2f39442433cbe6876c" id="r_aeefb6ced01944c2f39442433cbe6876c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aeefb6ced01944c2f39442433cbe6876c">_DECL_ACQUIRE_RELEASE</a> (<a class="el" href="struct_core_graphics_1_1_texture_id.html">TextureId</a>)</td></tr>
 <tr class="memitem:af0ea79a9d9ca8359605cd7a6b75756b8" id="r_af0ea79a9d9ca8359605cd7a6b75756b8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af0ea79a9d9ca8359605cd7a6b75756b8">__ImplementEnumBitOperators</a> (<a class="el" href="#a65f17fdc4f0fe0d1e874946cf6c153f1">CoreGraphics::TextureUsage</a>)</td></tr>
 <tr class="memitem:afd701776510676d10ed7784f494fdc98" id="r_afd701776510676d10ed7784f494fdc98"><td class="memItemLeft">const <a class="el" href="struct_core_graphics_1_1_texture_id.html">TextureId</a>&#160;</td><td class="memItemRight"><a class="el" href="#afd701776510676d10ed7784f494fdc98">CreateTexture</a> (const <a class="el" href="struct_core_graphics_1_1_texture_create_info.html">TextureCreateInfo</a> &amp;info)</td></tr>
@@ -1687,7 +1694,6 @@ Functions</h2></td></tr>
 <tr class="memitem:a5e38b0756a22c26d8f97b9118849c787" id="r_a5e38b0756a22c26d8f97b9118849c787"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5e38b0756a22c26d8f97b9118849c787">TextureSparseUpdate</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> id, const <a class="el" href="class_math_1_1rectangle.html">Math::rectangle</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt; &amp;region, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> mip, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> layer, const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> source)</td></tr>
 <tr class="memitem:a942e4bf5458de8f1c518f3996e79a6c6" id="r_a942e4bf5458de8f1c518f3996e79a6c6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a942e4bf5458de8f1c518f3996e79a6c6">TextureSparseUpdate</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> id, const <a class="el" href="class_math_1_1rectangle.html">Math::rectangle</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt; &amp;region, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> mip, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> layer, char *buf)</td></tr>
 <tr class="memitem:ac99809c6722630ed7f23ec192b50a817" id="r_ac99809c6722630ed7f23ec192b50a817"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ac99809c6722630ed7f23ec192b50a817">TextureSparseUpdate</a> (const <a class="el" href="struct_core_graphics_1_1_cmd_buffer_id.html">CoreGraphics::CmdBufferId</a> cmdBuf, const <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> id, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> mip, <a class="el" href="types_8h.html#ad119735112d40fd29a3017de944ccc98">IndexT</a> layer, char *buf)</td></tr>
-<tr class="memitem:a71ef028edcdc048ec670d70088bcb566" id="r_a71ef028edcdc048ec670d70088bcb566"><td class="memItemLeft">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a71ef028edcdc048ec670d70088bcb566">WindowGetCreated</a> ()</td></tr>
 <tr class="memitem:a0ae70961dfae5af945fbf24abc5281c4" id="r_a0ae70961dfae5af945fbf24abc5281c4"><td class="memItemLeft"><a class="el" href="struct_math_1_1vec2.html">Math::vec2</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0ae70961dfae5af945fbf24abc5281c4">WindowGetContentScale</a> (const <a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a> id)</td></tr>
 <tr class="memdesc:a0ae70961dfae5af945fbf24abc5281c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">retrieve window content scaling (ratio between current DPI and platform default DPI)  <br /></td></tr>
 </table><table class="memberdecls">
@@ -1698,6 +1704,7 @@ Variables</h2></td></tr>
 <tr class="memitem:a85a85266c0e92332f47d7b1909f37d6a" id="r_a85a85266c0e92332f47d7b1909f37d6a"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a85a85266c0e92332f47d7b1909f37d6a">FocusWindow</a> = CoreGraphics::InvalidWindowId</td></tr>
 <tr class="memitem:ab2ee0495caab263b48d0f8181b1ea2eb" id="r_ab2ee0495caab263b48d0f8181b1ea2eb"><td class="memItemLeft"><a class="el" href="struct_core_graphics_1_1_window_id.html">WindowId</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab2ee0495caab263b48d0f8181b1ea2eb">MainWindow</a> = CoreGraphics::InvalidWindowId</td></tr>
 <tr class="memitem:a3e635b47ada97adfd1af0873058ae47d" id="r_a3e635b47ada97adfd1af0873058ae47d"><td class="memItemLeft"><a class="el" href="#aadc6c36b1f35c425f5a5a90c260d1d57">GLFWWindowAllocatorType</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3e635b47ada97adfd1af0873058ae47d">glfwWindowAllocator</a> (0x00FFFFFF)</td></tr>
+<tr class="memitem:afee8f9119c1d7536529f5704e75ead11" id="r_afee8f9119c1d7536529f5704e75ead11"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#afee8f9119c1d7536529f5704e75ead11">TrackedWindows</a></td></tr>
 <tr class="memitem:ac75a1a6d3974d62c75e205d6cd9e97b2" id="r_ac75a1a6d3974d62c75e205d6cd9e97b2"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac75a1a6d3974d62c75e205d6cd9e97b2">RayTracingSupported</a> = false</td></tr>
 <tr class="memitem:a5192b5c0fb3de02b79e2bc19c5890f05" id="r_a5192b5c0fb3de02b79e2bc19c5890f05"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5192b5c0fb3de02b79e2bc19c5890f05">DynamicVertexInputSupported</a> = false</td></tr>
 <tr class="memitem:a389e003e78b6e840ca1c2349d6d6fc1f" id="r_a389e003e78b6e840ca1c2349d6d6fc1f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a389e003e78b6e840ca1c2349d6d6fc1f">VariableRateShadingSupported</a> = false</td></tr>
@@ -1763,7 +1770,6 @@ Variables</h2></td></tr>
 <tr class="memitem:ae2885fcdc6f7b720c19f09ebb18ab114" id="r_ae2885fcdc6f7b720c19f09ebb18ab114"><td class="memItemLeft"><a class="el" href="class_threading_1_1_critical_section.html">Threading::CriticalSection</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae2885fcdc6f7b720c19f09ebb18ab114">UploadLock</a></td></tr>
 <tr class="memitem:a45d10678b4504af0d5d858f1c192fce5" id="r_a45d10678b4504af0d5d858f1c192fce5"><td class="memItemLeft"><a class="el" href="class_util_1_1_fixed_array.html">Util::FixedArray</a>&lt; <a class="el" href="struct_core_graphics_1_1_subpass_info.html">SubpassInfo</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a45d10678b4504af0d5d858f1c192fce5">subpassInfos</a></td></tr>
 <tr class="memitem:a7947deb6762810e0051a517c9ccbce45" id="r_a7947deb6762810e0051a517c9ccbce45"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; uint32_t, <a class="el" href="namespace_ids.html#aa0d7db4adc4f444ebea663b861bfcd1c">Ids::Id32</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a7947deb6762810e0051a517c9ccbce45">UniqueSamplerHashes</a></td></tr>
-<tr class="memitem:aa38cd0c6185449d7781a671ae80cfde9" id="r_aa38cd0c6185449d7781a671ae80cfde9"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa38cd0c6185449d7781a671ae80cfde9">TrackedWindows</a></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="aaecf95f10896b6f1cd4274f1d909e918" name="aaecf95f10896b6f1cd4274f1d909e918"></a>
@@ -10304,6 +10310,37 @@ template&lt;class TYPE&gt; </div>
 
 </div>
 </div>
+<a id="a13d8cbdb616a00f76ee620b8bbbbe5e3" name="a13d8cbdb616a00f76ee620b8bbbbe5e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13d8cbdb616a00f76ee620b8bbbbe5e3">&#9670;&#160;</a></span>ObjectSetName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OBJECT_ID_TYPE&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CoreGraphics::ObjectSetName </td>
+          <td>(</td>
+          <td class="paramtype">const OBJECT_ID_TYPE</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aab46d9ea7b367825953e18154a8b1e44" name="aab46d9ea7b367825953e18154a8b1e44"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aab46d9ea7b367825953e18154a8b1e44">&#9670;&#160;</a></span>ParseMarkersAndTime()</h2>
 
@@ -10542,6 +10579,99 @@ template&lt;class TYPE&gt; </div>
 
 </div>
 </div>
+<a id="a5b3628dec5bd4d70897d19609558b29e" name="a5b3628dec5bd4d70897d19609558b29e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b3628dec5bd4d70897d19609558b29e">&#9670;&#160;</a></span>QueueBeginMarker()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CoreGraphics::QueueBeginMarker </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a></td>          <td class="paramname"><span class="paramname"><em>queue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acb40dfb02a6e7faed31b1c1d231f6923" name="acb40dfb02a6e7faed31b1c1d231f6923"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb40dfb02a6e7faed31b1c1d231f6923">&#9670;&#160;</a></span>QueueEndMarker()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CoreGraphics::QueueEndMarker </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a></td>          <td class="paramname"><span class="paramname"><em>queue</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab8415c4aafae8a14fefda87a0ca598eb" name="ab8415c4aafae8a14fefda87a0ca598eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8415c4aafae8a14fefda87a0ca598eb">&#9670;&#160;</a></span>QueueInsertMarker()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CoreGraphics::QueueInsertMarker </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a></td>          <td class="paramname"><span class="paramname"><em>queue</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_math_1_1vec4.html">Math::vec4</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>color</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a534908a5c8340dbbbc8b4beda3f7761c" name="a534908a5c8340dbbbc8b4beda3f7761c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a534908a5c8340dbbbc8b4beda3f7761c">&#9670;&#160;</a></span>QueueNameFromQueueType()</h2>
 
@@ -10612,6 +10742,29 @@ template&lt;class TYPE&gt; </div>
 </div><div class="memdoc">
 
 <p>Recreate the texture, reusing an existing ID. </p>
+
+</div>
+</div>
+<a id="aa7d27dcb8260f337ab1deebf3eddf9df" name="aa7d27dcb8260f337ab1deebf3eddf9df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7d27dcb8260f337ab1deebf3eddf9df">&#9670;&#160;</a></span>ReloadShader()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool CoreGraphics::ReloadShader </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_shader_id.html">ShaderId</a></td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_core_graphics_1_1_g_p_u_lang_shader_create_info.html">GPULangShaderCreateInfo</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>info</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reload shader in place, keeps the old one if the new one can't be used. </p>
 
 </div>
 </div>
@@ -12418,8 +12571,8 @@ template&lt;class TYPE&gt; </div>
 
 </div>
 </div>
-<a id="aa97aae90061f09bd425189780a8c6487" name="aa97aae90061f09bd425189780a8c6487"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa97aae90061f09bd425189780a8c6487">&#9670;&#160;</a></span>SubmitCommandBuffers()</h2>
+<a id="ad6e9d8623cf9438b590f10c3cfadcadc" name="ad6e9d8623cf9438b590f10c3cfadcadc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6e9d8623cf9438b590f10c3cfadcadc">&#9670;&#160;</a></span>SubmitCommandBuffers()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -12437,7 +12590,12 @@ template&lt;class TYPE&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_submission_wait_event.html">CoreGraphics::SubmissionWaitEvent</a>, 8 &gt;</td>          <td class="paramname"><span class="paramname"><em>waitEvents</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_submission_wait_event.html">CoreGraphics::SubmissionWaitEvent</a>, 8 &gt;</td>          <td class="paramname"><span class="paramname"><em>waitEvents</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -12765,23 +12923,6 @@ template&lt;class TYPE&gt; </div>
 </div><div class="memdoc">
 
 <p>get bindless texture handle </p>
-
-</div>
-</div>
-<a id="ada5dcc6d982eac048400aa1ecb0b8e01" name="ada5dcc6d982eac048400aa1ecb0b8e01"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada5dcc6d982eac048400aa1ecb0b8e01">&#9670;&#160;</a></span>TextureGetCreated()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">const <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_texture_id.html">CoreGraphics::TextureId</a> &gt; &amp; CoreGraphics::TextureGetCreated </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
 
 </div>
 </div>
@@ -15679,24 +15820,16 @@ template&lt;&gt; </div>
 
 </div>
 </div>
-<a id="aa38cd0c6185449d7781a671ae80cfde9" name="aa38cd0c6185449d7781a671ae80cfde9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa38cd0c6185449d7781a671ae80cfde9">&#9670;&#160;</a></span>TrackedWindows</h2>
+<a id="afee8f9119c1d7536529f5704e75ead11" name="afee8f9119c1d7536529f5704e75ead11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afee8f9119c1d7536529f5704e75ead11">&#9670;&#160;</a></span>TrackedWindows</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt;<a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a>&gt; CoreGraphics::TrackedWindows</td>
+          <td class="memname"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_core_graphics_1_1_window_id.html">CoreGraphics::WindowId</a> &gt; CoreGraphics::TrackedWindows</td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel extern">extern</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>

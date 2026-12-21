@@ -12,7 +12,7 @@ var searchData=
   ['vkblasinstanceallocator_9',['VkBlasInstanceAllocator',['../class_vulkan.html#a6fc76130c06245b8b94bb2a9cd2e044c',1,'Vulkan']]],
   ['vkbufferallocator_10',['VkBufferAllocator',['../class_vulkan.html#a093f0889a85045ab986534dcce975fc4',1,'Vulkan']]],
   ['vkbuffersparseextensionallocator_11',['VkBufferSparseExtensionAllocator',['../class_vulkan.html#a0a06b9869425a09447d8fe8402097db7',1,'Vulkan']]],
-  ['vkcommandbufferallocator_12',['VkCommandBufferAllocator',['../class_vulkan.html#a57701d5ed070d6ccf53f09937d698cb4',1,'Vulkan']]],
+  ['vkcommandbufferallocator_12',['VkCommandBufferAllocator',['../class_vulkan.html#a9c4a70d964c3493f0e182cd98f72b5c4',1,'Vulkan']]],
   ['vkcommandbufferpoolallocator_13',['VkCommandBufferPoolAllocator',['../class_vulkan.html#a6cf4ca3f529aa960bc3975e645606e01',1,'Vulkan']]],
   ['vkeventallocator_14',['VkEventAllocator',['../class_vulkan.html#a51da7dde0a3a1b7eb845fbe1204f9be8',1,'Vulkan']]],
   ['vkfenceallocator_15',['VkFenceAllocator',['../class_vulkan.html#a3a17520378c094c967e2ffe6579c1e83',1,'Vulkan']]],

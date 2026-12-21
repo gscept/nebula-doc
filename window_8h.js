@@ -33,6 +33,5 @@ var window_8h =
     [ "CoreGraphics::WindowSetMousePassThrough", "namespace_core_graphics.html#a226e67b7fc4627c06928cf45cbf3f2ff", null ],
     [ "CoreGraphics::WindowSetTitle", "namespace_core_graphics.html#aa878d56d4c7c6d41ae09ddc3c597c1b8", null ],
     [ "CoreGraphics::WindowShow", "namespace_core_graphics.html#a6f423372e78269f3dc414255b5ff6b0a", null ],
-    [ "CoreGraphics::WindowTakeFocus", "namespace_core_graphics.html#aa87a65d8e0a8942dc9d3cc243ec6f64e", null ],
-    [ "CoreGraphics::TrackedWindows", "namespace_core_graphics.html#aa38cd0c6185449d7781a671ae80cfde9", null ]
+    [ "CoreGraphics::WindowTakeFocus", "namespace_core_graphics.html#aa87a65d8e0a8942dc9d3cc243ec6f64e", null ]
 ];

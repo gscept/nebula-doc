@@ -1,5 +1,13 @@
 var NAVTREEINDEX13 =
 {
+"class_base_1_1_text_renderer_base.html#a48ac7fd4bbf2b59d4342216f96599e69":[8,0,5,13,0],
+"class_base_1_1_text_renderer_base.html#a48ac7fd4bbf2b59d4342216f96599e69":[9,0,5,13,0],
+"class_base_1_1_text_renderer_base.html#a607e17ff83273b14ef94ab6049a1b1c9":[8,0,5,13,10],
+"class_base_1_1_text_renderer_base.html#a607e17ff83273b14ef94ab6049a1b1c9":[9,0,5,13,10],
+"class_base_1_1_text_renderer_base.html#a9670b71c4c465794483d4834d29d7b61":[8,0,5,13,8],
+"class_base_1_1_text_renderer_base.html#a9670b71c4c465794483d4834d29d7b61":[9,0,5,13,8],
+"class_base_1_1_text_renderer_base.html#a9740dd1103c2496e91fad29c68759a62":[8,0,5,13,7],
+"class_base_1_1_text_renderer_base.html#a9740dd1103c2496e91fad29c68759a62":[9,0,5,13,7],
 "class_base_1_1_text_renderer_base.html#abe020c17f1ae7a2f67848f1ddde77a42":[8,0,5,13,1],
 "class_base_1_1_text_renderer_base.html#abe020c17f1ae7a2f67848f1ddde77a42":[9,0,5,13,1],
 "class_base_1_1_text_renderer_base.html#ad602f9957ccbe4868f402c3f0d5ff642":[8,0,5,13,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX13 =
 "class_characters_1_1_character_context.html#a9c8dda940d8661641b1c5f3ecb943ae0":[8,0,7,0,17],
 "class_characters_1_1_character_context.html#a9c8dda940d8661641b1c5f3ecb943ae0":[9,0,7,0,17],
 "class_characters_1_1_character_context.html#a9e7780fcb568ae0f4a396cda96b37847":[8,0,7,0,10],
-"class_characters_1_1_character_context.html#a9e7780fcb568ae0f4a396cda96b37847":[9,0,7,0,10],
-"class_characters_1_1_character_context.html#aa74e38fe8676fcc89b4050bf663d38d1":[8,0,7,0,39],
-"class_characters_1_1_character_context.html#aa74e38fe8676fcc89b4050bf663d38d1":[9,0,7,0,39],
-"class_characters_1_1_character_context.html#aa7d119f47a5b1e3afe12d73b8ed48201":[8,0,7,0,50],
-"class_characters_1_1_character_context.html#aa7d119f47a5b1e3afe12d73b8ed48201":[9,0,7,0,50],
-"class_characters_1_1_character_context.html#aa9e6a0a192c466338824a497b08c05ad":[8,0,7,0,5],
-"class_characters_1_1_character_context.html#aa9e6a0a192c466338824a497b08c05ad":[9,0,7,0,5],
-"class_characters_1_1_character_context.html#aaa0eec313a206eb7414bf4a34acdb1f0":[8,0,7,0,38],
-"class_characters_1_1_character_context.html#aaa0eec313a206eb7414bf4a34acdb1f0":[9,0,7,0,38]
+"class_characters_1_1_character_context.html#a9e7780fcb568ae0f4a396cda96b37847":[9,0,7,0,10]
 };

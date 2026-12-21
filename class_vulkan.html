@@ -170,6 +170,8 @@ Public Types</h2></td></tr>
 , <a class="el" href="#a311ba1eaf7da53ee3eaa5cdbcf3041cba2544753b4051304c0b845da034e6832f">CmdBuffer_PendingViewports</a>
 , <a class="el" href="#a311ba1eaf7da53ee3eaa5cdbcf3041cbabd2486199db0727d422313d4ba95e5c5">CmdBuffer_PendingScissors</a>
 , <a class="el" href="#a311ba1eaf7da53ee3eaa5cdbcf3041cba9f044ebe58b6a17645d9b5f46216aa91">CmdBuffer_Usage</a>
+, <br />
+&#160;&#160;<a class="el" href="#a311ba1eaf7da53ee3eaa5cdbcf3041cba61d19cd7899477258054ee97ab5a816f">CmdBuffer_Query</a>
 <br />
  }</td></tr>
 <tr class="memitem:ad8b06ac923bd66a5a19dd26b0799d9e0" id="r_ad8b06ac923bd66a5a19dd26b0799d9e0"><td class="memItemLeft"><a class="el" href="#ad8b06ac923bd66a5a19dd26b0799d9e0">enum </a>&#160;</td><td class="memItemRight">{ <a class="el" href="#ad8b06ac923bd66a5a19dd26b0799d9e0a967b0072933ba22994916c0431687208">Event_Device</a>
@@ -317,7 +319,7 @@ Public Types</h2></td></tr>
 <tr class="memitem:a093f0889a85045ab986534dcce975fc4" id="r_a093f0889a85045ab986534dcce975fc4"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0xFFFF, VkBufferLoadInfo, VkBufferRuntimeInfo, VkBufferMapInfo &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a093f0889a85045ab986534dcce975fc4">VkBufferAllocator</a></td></tr>
 <tr class="memitem:a0a06b9869425a09447d8fe8402097db7" id="r_a0a06b9869425a09447d8fe8402097db7"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0xFF, BufferSparsePageTable, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; VkSparseMemoryBind &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a0a06b9869425a09447d8fe8402097db7">VkBufferSparseExtensionAllocator</a></td></tr>
 <tr class="memitem:a6cf4ca3f529aa960bc3975e645606e01" id="r_a6cf4ca3f529aa960bc3975e645606e01"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; VkDevice, VkCommandPool &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6cf4ca3f529aa960bc3975e645606e01">VkCommandBufferPoolAllocator</a></td></tr>
-<tr class="memitem:a57701d5ed070d6ccf53f09937d698cb4" id="r_a57701d5ed070d6ccf53f09937d698cb4"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0x1000, VkDevice, VkCommandBuffer, VkCommandPool, <a class="el" href="namespace_core_graphics.html#a7c36fb4add6954deba60317251ca5c41">CoreGraphics::CmdPipelineBuildBits</a>, <a class="el" href="struct_vulkan_1_1_vk_pipeline_bundle.html">VkPipelineBundle</a>, <a class="el" href="struct_vulkan_1_1_viewport_bundle.html">ViewportBundle</a>, <a class="el" href="struct_vulkan_1_1_scissor_bundle.html">ScissorBundle</a>, <a class="el" href="namespace_core_graphics.html#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a57701d5ed070d6ccf53f09937d698cb4">VkCommandBufferAllocator</a></td></tr>
+<tr class="memitem:a9c4a70d964c3493f0e182cd98f72b5c4" id="r_a9c4a70d964c3493f0e182cd98f72b5c4"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0x1000, VkDevice, VkCommandBuffer, VkCommandPool, <a class="el" href="namespace_core_graphics.html#a7c36fb4add6954deba60317251ca5c41">CoreGraphics::CmdPipelineBuildBits</a>, <a class="el" href="struct_vulkan_1_1_vk_pipeline_bundle.html">VkPipelineBundle</a>, <a class="el" href="struct_vulkan_1_1_viewport_bundle.html">ViewportBundle</a>, <a class="el" href="struct_vulkan_1_1_scissor_bundle.html">ScissorBundle</a>, <a class="el" href="namespace_core_graphics.html#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a>, <a class="el" href="struct_vulkan_1_1_query_bundle.html">QueryBundle</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a9c4a70d964c3493f0e182cd98f72b5c4">VkCommandBufferAllocator</a></td></tr>
 <tr class="memitem:a51da7dde0a3a1b7eb845fbe1204f9be8" id="r_a51da7dde0a3a1b7eb845fbe1204f9be8"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; VkDevice, VkEventInfo &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a51da7dde0a3a1b7eb845fbe1204f9be8">VkEventAllocator</a></td></tr>
 <tr class="memitem:a3a17520378c094c967e2ffe6579c1e83" id="r_a3a17520378c094c967e2ffe6579c1e83"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; VkDevice, VkFenceInfo &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a3a17520378c094c967e2ffe6579c1e83">VkFenceAllocator</a></td></tr>
 <tr class="memitem:a6510b11c5c340d2013fed7aa9eef18d8" id="r_a6510b11c5c340d2013fed7aa9eef18d8"><td class="memItemLeft">typedef <a class="el" href="class_ids_1_1_id_allocator.html">Ids::IdAllocator</a>&lt; VkPassLoadInfo, VkPassRuntimeInfo, VkRenderPassBeginInfo, <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; uint32_t &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a6510b11c5c340d2013fed7aa9eef18d8">VkPassAllocator</a></td></tr>
@@ -352,7 +354,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ad66e94d857f03b86035654cfb150bbcb" id="r_ad66e94d857f03b86035654cfb150bbcb"><td class="memItemLeft"><a class="el" href="#a63f58197766862dfdada97c3cd4094d3">VkBarrierAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad66e94d857f03b86035654cfb150bbcb">barrierAllocator</a></td></tr>
 <tr class="memitem:a3d15a80259875b607528737d449b2a87" id="r_a3d15a80259875b607528737d449b2a87"><td class="memItemLeft"><a class="el" href="#a093f0889a85045ab986534dcce975fc4">VkBufferAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3d15a80259875b607528737d449b2a87">bufferAllocator</a></td></tr>
 <tr class="memitem:a9560ead2c17ee24b461ca22d37e4c5ae" id="r_a9560ead2c17ee24b461ca22d37e4c5ae"><td class="memItemLeft"><a class="el" href="#a0a06b9869425a09447d8fe8402097db7">VkBufferSparseExtensionAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9560ead2c17ee24b461ca22d37e4c5ae">bufferSparseExtensionAllocator</a></td></tr>
-<tr class="memitem:afe3d3ddac1aeb7f44ef2469482cdde60" id="r_afe3d3ddac1aeb7f44ef2469482cdde60"><td class="memItemLeft"><a class="el" href="#a57701d5ed070d6ccf53f09937d698cb4">VkCommandBufferAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#afe3d3ddac1aeb7f44ef2469482cdde60">commandBuffers</a></td></tr>
+<tr class="memitem:afe3d3ddac1aeb7f44ef2469482cdde60" id="r_afe3d3ddac1aeb7f44ef2469482cdde60"><td class="memItemLeft"><a class="el" href="#a9c4a70d964c3493f0e182cd98f72b5c4">VkCommandBufferAllocator</a>&#160;</td><td class="memItemRight"><a class="el" href="#afe3d3ddac1aeb7f44ef2469482cdde60">commandBuffers</a></td></tr>
 <tr class="memitem:a0cc9677d592393abbbe0f701c0b835d1" id="r_a0cc9677d592393abbbe0f701c0b835d1"><td class="memItemLeft"><a class="el" href="class_threading_1_1_critical_section.html">Threading::CriticalSection</a>&#160;</td><td class="memItemRight"><a class="el" href="#a0cc9677d592393abbbe0f701c0b835d1">commandBufferCritSect</a></td></tr>
 <tr class="memitem:afaba6c843293bfa275b7a15d88a70d91" id="r_afaba6c843293bfa275b7a15d88a70d91"><td class="memItemLeft">PFN_vkCmdBeginDebugUtilsLabelEXT&#160;</td><td class="memItemRight"><a class="el" href="#afaba6c843293bfa275b7a15d88a70d91">VkCmdDebugMarkerBegin</a> = nullptr</td></tr>
 <tr class="memitem:a00b75aaf7901ece30870a650f4a1fd26" id="r_a00b75aaf7901ece30870a650f4a1fd26"><td class="memItemLeft">PFN_vkCmdEndDebugUtilsLabelEXT&#160;</td><td class="memItemRight"><a class="el" href="#a00b75aaf7901ece30870a650f4a1fd26">VkCmdDebugMarkerEnd</a> = nullptr</td></tr>
@@ -574,14 +576,14 @@ Static Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a57701d5ed070d6ccf53f09937d698cb4" name="a57701d5ed070d6ccf53f09937d698cb4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a57701d5ed070d6ccf53f09937d698cb4">&#9670;&#160;</a></span>VkCommandBufferAllocator</h2>
+<a id="a9c4a70d964c3493f0e182cd98f72b5c4" name="a9c4a70d964c3493f0e182cd98f72b5c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c4a70d964c3493f0e182cd98f72b5c4">&#9670;&#160;</a></span>VkCommandBufferAllocator</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0x1000 , VkDevice , VkCommandBuffer , VkCommandPool , <a class="el" href="namespace_core_graphics.html#a7c36fb4add6954deba60317251ca5c41">CoreGraphics::CmdPipelineBuildBits</a> , <a class="el" href="struct_vulkan_1_1_vk_pipeline_bundle.html">VkPipelineBundle</a> , <a class="el" href="struct_vulkan_1_1_viewport_bundle.html">ViewportBundle</a> , <a class="el" href="struct_vulkan_1_1_scissor_bundle.html">ScissorBundle</a> , <a class="el" href="namespace_core_graphics.html#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a>&gt; Vulkan::VkCommandBufferAllocator</td>
+          <td class="memname">typedef <a class="el" href="class_ids_1_1_id_allocator_safe.html">Ids::IdAllocatorSafe</a>&lt; 0x1000 , VkDevice , VkCommandBuffer , VkCommandPool , <a class="el" href="namespace_core_graphics.html#a7c36fb4add6954deba60317251ca5c41">CoreGraphics::CmdPipelineBuildBits</a> , <a class="el" href="struct_vulkan_1_1_vk_pipeline_bundle.html">VkPipelineBundle</a> , <a class="el" href="struct_vulkan_1_1_viewport_bundle.html">ViewportBundle</a> , <a class="el" href="struct_vulkan_1_1_scissor_bundle.html">ScissorBundle</a> , <a class="el" href="namespace_core_graphics.html#a53780de3ee1c11ad2e8b1032aa4a12d9">CoreGraphics::QueueType</a> , <a class="el" href="struct_vulkan_1_1_query_bundle.html">QueryBundle</a>&gt; Vulkan::VkCommandBufferAllocator</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1179,6 +1181,7 @@ Static Public Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="a311ba1eaf7da53ee3eaa5cdbcf3041cba2544753b4051304c0b845da034e6832f" name="a311ba1eaf7da53ee3eaa5cdbcf3041cba2544753b4051304c0b845da034e6832f"></a>CmdBuffer_PendingViewports&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a311ba1eaf7da53ee3eaa5cdbcf3041cbabd2486199db0727d422313d4ba95e5c5" name="a311ba1eaf7da53ee3eaa5cdbcf3041cbabd2486199db0727d422313d4ba95e5c5"></a>CmdBuffer_PendingScissors&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a311ba1eaf7da53ee3eaa5cdbcf3041cba9f044ebe58b6a17645d9b5f46216aa91" name="a311ba1eaf7da53ee3eaa5cdbcf3041cba9f044ebe58b6a17645d9b5f46216aa91"></a>CmdBuffer_Usage&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a311ba1eaf7da53ee3eaa5cdbcf3041cba61d19cd7899477258054ee97ab5a816f" name="a311ba1eaf7da53ee3eaa5cdbcf3041cba61d19cd7899477258054ee97ab5a816f"></a>CmdBuffer_Query&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
@@ -1478,7 +1481,7 @@ Static Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#a57701d5ed070d6ccf53f09937d698cb4">VkCommandBufferAllocator</a> Vulkan::commandBuffers</td>
+          <td class="memname"><a class="el" href="#a9c4a70d964c3493f0e182cd98f72b5c4">VkCommandBufferAllocator</a> Vulkan::commandBuffers</td>
         </tr>
       </table>
 </div><div class="memdoc">

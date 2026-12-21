@@ -136,6 +136,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:af5d8c323f109351be60dffcdee9a7e75" id="r_af5d8c323f109351be60dffcdee9a7e75"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#af5d8c323f109351be60dffcdee9a7e75">numTextures</a></td></tr>
 <tr class="memitem:a02ec3a95719b6a731ad34eed546af475" id="r_a02ec3a95719b6a731ad34eed546af475"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; const char *, const <a class="el" href="struct_material_templates_g_p_u_lang_1_1_material_template_value.html">MaterialTemplateValue</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a02ec3a95719b6a731ad34eed546af475">values</a></td></tr>
 <tr class="memitem:ad01afba1816d4fbbacdd7bd120882fb2" id="r_ad01afba1816d4fbbacdd7bd120882fb2"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; const char *, const <a class="el" href="struct_material_templates_g_p_u_lang_1_1_material_template_texture.html">MaterialTemplateTexture</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ad01afba1816d4fbbacdd7bd120882fb2">textures</a></td></tr>
+<tr class="memitem:ad67a32f44ddaedc5b66cb93f4b04bd34" id="r_ad67a32f44ddaedc5b66cb93f4b04bd34"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>, const <a class="el" href="struct_material_templates_g_p_u_lang_1_1_material_template_value.html">MaterialTemplateValue</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#ad67a32f44ddaedc5b66cb93f4b04bd34">valuesByHash</a></td></tr>
+<tr class="memitem:a35a9f770dda7511e8e5e850b8aef0770" id="r_a35a9f770dda7511e8e5e850b8aef0770"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>, const <a class="el" href="struct_material_templates_g_p_u_lang_1_1_material_template_texture.html">MaterialTemplateTexture</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a35a9f770dda7511e8e5e850b8aef0770">texturesByHash</a></td></tr>
 <tr class="memitem:a93ca0565fc4c0d942b6d92bbda65b86f" id="r_a93ca0565fc4c0d942b6d92bbda65b86f"><td class="memItemLeft"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; MaterialTemplatesGPULang::BatchGroup, <a class="el" href="struct_material_templates_g_p_u_lang_1_1_entry_1_1_pass.html">Pass</a> * &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a93ca0565fc4c0d942b6d92bbda65b86f">passes</a></td></tr>
 <tr class="memitem:a595ed39bdb41a8a2461935c8cc4233da" id="r_a595ed39bdb41a8a2461935c8cc4233da"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="struct_materials_1_1_shader_config_batch_texture.html">Materials::ShaderConfigBatchTexture</a> * &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a595ed39bdb41a8a2461935c8cc4233da">texturesPerBatch</a></td></tr>
 <tr class="memitem:aa98b54a58834613b4f83a03b2dd34bbe" id="r_aa98b54a58834613b4f83a03b2dd34bbe"><td class="memItemLeft"><a class="el" href="class_util_1_1_array.html">Util::Array</a>&lt; <a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt; <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>, <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> &gt; &gt;&#160;</td><td class="memItemRight"><a class="el" href="#aa98b54a58834613b4f83a03b2dd34bbe">textureBatchLookup</a></td></tr>
@@ -293,6 +295,20 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a35a9f770dda7511e8e5e850b8aef0770" name="a35a9f770dda7511e8e5e850b8aef0770"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35a9f770dda7511e8e5e850b8aef0770">&#9670;&#160;</a></span>texturesByHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt;<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>, const <a class="el" href="struct_material_templates_g_p_u_lang_1_1_material_template_texture.html">MaterialTemplateTexture</a>*&gt; MaterialTemplatesGPULang::Entry::texturesByHash</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a595ed39bdb41a8a2461935c8cc4233da" name="a595ed39bdb41a8a2461935c8cc4233da"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a595ed39bdb41a8a2461935c8cc4233da">&#9670;&#160;</a></span>texturesPerBatch</h2>
 
@@ -329,6 +345,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt;const char*, const <a class="el" href="struct_material_templates_g_p_u_lang_1_1_material_template_value.html">MaterialTemplateValue</a>*&gt; MaterialTemplatesGPULang::Entry::values</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad67a32f44ddaedc5b66cb93f4b04bd34" name="ad67a32f44ddaedc5b66cb93f4b04bd34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad67a32f44ddaedc5b66cb93f4b04bd34">&#9670;&#160;</a></span>valuesByHash</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_util_1_1_dictionary.html">Util::Dictionary</a>&lt;<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>, const <a class="el" href="struct_material_templates_g_p_u_lang_1_1_material_template_value.html">MaterialTemplateValue</a>*&gt; MaterialTemplatesGPULang::Entry::valuesByHash</td>
         </tr>
       </table>
 </div><div class="memdoc">

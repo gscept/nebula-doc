@@ -1,5 +1,13 @@
 var NAVTREEINDEX98 =
 {
+"class_util_1_1_ring_buffer.html#a38a7bfec9db64fd13260c5ebfc60484a":[9,0,74,48,3],
+"class_util_1_1_ring_buffer.html#a68152b2d934de6687b7efc54b7a17bc6":[8,0,88,48,18],
+"class_util_1_1_ring_buffer.html#a68152b2d934de6687b7efc54b7a17bc6":[9,0,74,48,18],
+"class_util_1_1_ring_buffer.html#a6f5f6df2059f70e1ba46b62ecffde867":[8,0,88,48,7],
+"class_util_1_1_ring_buffer.html#a6f5f6df2059f70e1ba46b62ecffde867":[9,0,74,48,7],
+"class_util_1_1_ring_buffer.html#a763408326ccfa795902268a48aeaf11c":[8,0,88,48,12],
+"class_util_1_1_ring_buffer.html#a763408326ccfa795902268a48aeaf11c":[9,0,74,48,12],
+"class_util_1_1_ring_buffer.html#aa28daccf449317b0911b12b8894f4ebe":[8,0,88,48,15],
 "class_util_1_1_ring_buffer.html#aa28daccf449317b0911b12b8894f4ebe":[9,0,74,48,15],
 "class_util_1_1_ring_buffer.html#aa2f83ef86e14e8272b7d4c9d394c6dda":[8,0,88,48,26],
 "class_util_1_1_ring_buffer.html#aa2f83ef86e14e8272b7d4c9d394c6dda":[9,0,74,48,26],
@@ -241,13 +249,5 @@ var NAVTREEINDEX98 =
 "class_util_1_1_string.html#a0dfc29c00cdf985ed6df8624f56a1b31":[9,0,74,69,174],
 "class_util_1_1_string.html#a0e4775b6580e73a66dce3719f12775b0":[8,0,88,69,117],
 "class_util_1_1_string.html#a0e4775b6580e73a66dce3719f12775b0":[9,0,74,69,117],
-"class_util_1_1_string.html#a1092de2fbae6b83133a71e75f192eaa4":[8,0,88,69,170],
-"class_util_1_1_string.html#a1092de2fbae6b83133a71e75f192eaa4":[9,0,74,69,170],
-"class_util_1_1_string.html#a11dcfa33f929f4d72b1e3790a267f465":[8,0,88,69,64],
-"class_util_1_1_string.html#a11dcfa33f929f4d72b1e3790a267f465":[9,0,74,69,64],
-"class_util_1_1_string.html#a12c2aebc6c2d367c190af92d27c83c01":[8,0,88,69,91],
-"class_util_1_1_string.html#a12c2aebc6c2d367c190af92d27c83c01":[9,0,74,69,91],
-"class_util_1_1_string.html#a15e9b9271c00f2f1448214ca9d5e3c96":[8,0,88,69,78],
-"class_util_1_1_string.html#a15e9b9271c00f2f1448214ca9d5e3c96":[9,0,74,69,78],
-"class_util_1_1_string.html#a1864009a0752544a969609348b5bdd4c":[8,0,88,69,50]
+"class_util_1_1_string.html#a1092de2fbae6b83133a71e75f192eaa4":[8,0,88,69,170]
 };

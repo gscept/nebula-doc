@@ -56,7 +56,7 @@ var searchData=
   ['watchflags_53',['WatchFlags',['../namespace_i_o.html#afb5f907a10c3c222da7b652646d8d739',1,'IO']]],
   ['wav_54',['WAV',['../class_audio_1_1_audio_device.html#a71264728de9301ee6559fb3b640b1d0eaf7a2e7d4b8da0605dbd98649e113359e',1,'Audio::AudioDevice']]],
   ['wavallocator_55',['WavAllocator',['../class_audio_1_1_audio_device.html#a71264728de9301ee6559fb3b640b1d0e',1,'Audio::AudioDevice']]],
-  ['wavs_56',['wavs',['../class_audio_1_1_audio_device.html#a97a40aa45487a7493b4922353030ce54',1,'Audio::AudioDevice']]],
+  ['wavs_56',['wavs',['../class_audio_1_1_audio_device.html#ac9794a957602865024fc4dbfd58b7799',1,'Audio::AudioDevice']]],
   ['wdtorelativepath_57',['wdToRelativePath',['../struct_i_o_1_1_file_watcher_platform.html#a8c2a025904d0435dfae908251abc8e0d',1,'IO::FileWatcherPlatform']]],
   ['weakptr_58',['WeakPtr',['../class_weak_ptr.html',1,'WeakPtr&lt; TYPE &gt;'],['../class_weak_ptr.html#ad3b807f75df5eafbb06e22e5079636de',1,'WeakPtr::WeakPtr()'],['../class_weak_ptr.html#a22ddf40dc7afa3be863f4311506ae7c0',1,'WeakPtr::WeakPtr(TYPE *p)'],['../class_weak_ptr.html#a7047ebc71db8aedbfd396785d7fedfc3',1,'WeakPtr::WeakPtr(const Ptr&lt; TYPE &gt; &amp;p)'],['../class_weak_ptr.html#ae894f8dc6ff61adf49d99913df2e8f50',1,'WeakPtr::WeakPtr(const WeakPtr&lt; TYPE &gt; &amp;p)']]],
   ['weakptr_2eh_59',['weakptr.h',['../weakptr_8h.html',1,'']]],

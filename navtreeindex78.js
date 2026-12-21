@@ -1,5 +1,13 @@
 var NAVTREEINDEX78 =
 {
+"class_posix_1_1_posix_f_s_wrapper.html#a69bdceac968f576a2210c56545c61701":[8,0,67,7,7],
+"class_posix_1_1_posix_f_s_wrapper.html#a69bdceac968f576a2210c56545c61701":[9,0,59,7,7],
+"class_posix_1_1_posix_f_s_wrapper.html#a6a95c690c524f3a21ed72e0b5adc93aa":[8,0,67,7,20],
+"class_posix_1_1_posix_f_s_wrapper.html#a6a95c690c524f3a21ed72e0b5adc93aa":[9,0,59,7,20],
+"class_posix_1_1_posix_f_s_wrapper.html#a7d04cdf6f2598873b1f042d5b953e6db":[8,0,67,7,6],
+"class_posix_1_1_posix_f_s_wrapper.html#a7d04cdf6f2598873b1f042d5b953e6db":[9,0,59,7,6],
+"class_posix_1_1_posix_f_s_wrapper.html#a920e230a0bde0c3a6e1de5b59c3db8d6":[8,0,67,7,13],
+"class_posix_1_1_posix_f_s_wrapper.html#a920e230a0bde0c3a6e1de5b59c3db8d6":[9,0,59,7,13],
 "class_posix_1_1_posix_f_s_wrapper.html#a93d9ca54b5168e4db0c0b5d263ec9ab2":[8,0,67,7,1],
 "class_posix_1_1_posix_f_s_wrapper.html#a93d9ca54b5168e4db0c0b5d263ec9ab2":[9,0,59,7,1],
 "class_posix_1_1_posix_f_s_wrapper.html#a956ba1966309555a34d85f62d202781f":[8,0,67,7,8],
@@ -241,13 +249,5 @@ var NAVTREEINDEX78 =
 "class_posix_1_1_posix_settings.html#ad90529e403de22c58e168cb232776b97":[8,0,67,15,1],
 "class_posix_1_1_posix_settings.html#ad90529e403de22c58e168cb232776b97":[9,0,59,15,1],
 "class_posix_1_1_posix_settings.html#af96d7a14b262fa24f1aedbe0cc9ef84c":[8,0,67,15,2],
-"class_posix_1_1_posix_settings.html#af96d7a14b262fa24f1aedbe0cc9ef84c":[9,0,59,15,2],
-"class_posix_1_1_posix_socket.html":[8,0,67,16],
-"class_posix_1_1_posix_socket.html":[9,0,59,16],
-"class_posix_1_1_posix_socket.html#a00823a9eb821cf461fe1009433f12042":[8,0,67,16,11],
-"class_posix_1_1_posix_socket.html#a00823a9eb821cf461fe1009433f12042":[9,0,59,16,11],
-"class_posix_1_1_posix_socket.html#a00de6efc095e713cd087b1eb2325c809":[8,0,67,16,22],
-"class_posix_1_1_posix_socket.html#a00de6efc095e713cd087b1eb2325c809":[9,0,59,16,22],
-"class_posix_1_1_posix_socket.html#a057402fd3e581b27038a74e099b2c639":[8,0,67,16,25],
-"class_posix_1_1_posix_socket.html#a057402fd3e581b27038a74e099b2c639":[9,0,59,16,25]
+"class_posix_1_1_posix_settings.html#af96d7a14b262fa24f1aedbe0cc9ef84c":[9,0,59,15,2]
 };

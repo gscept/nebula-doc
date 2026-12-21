@@ -6,6 +6,7 @@ var struct_i_o_1_1_0fstruct_0e_8state =
     [ "assignCriticalSection", "struct_i_o_1_1_0fstruct_0e_8state.html#a0e3f5d2aa3a4902e8ed3923cedacf220", null ],
     [ "assignRegistry", "struct_i_o_1_1_0fstruct_0e_8state.html#a9a0ac4d54aed14a4b726acfd2016ce57", null ],
     [ "httpClientRegistry", "struct_i_o_1_1_0fstruct_0e_8state.html#a2f203970aa0e124fc61275a65a3de53d", null ],
+    [ "preferLocalFiles", "struct_i_o_1_1_0fstruct_0e_8state.html#a6a903803ae14fda278dd71869be08c67", null ],
     [ "schemeCriticalSection", "struct_i_o_1_1_0fstruct_0e_8state.html#aed92e263c5304aa5bcadfd12eb87289b", null ],
     [ "schemeRegistry", "struct_i_o_1_1_0fstruct_0e_8state.html#aee48f23b1071e301fd9515bb57b17d52", null ],
     [ "StandardArchivesMounted", "struct_i_o_1_1_0fstruct_0e_8state.html#a010ca33843133ef41f4ae62a3ac06b48", null ],

@@ -1,5 +1,13 @@
 var NAVTREEINDEX56 =
 {
+"class_math_1_1bbox.html#a255b2566bfd6d47fc7d0d21aaf4a7830":[9,0,43,1,8],
+"class_math_1_1bbox.html#a26409054066cacec95818bcce0d114e8":[8,0,47,1,5],
+"class_math_1_1bbox.html#a26409054066cacec95818bcce0d114e8":[9,0,43,1,5],
+"class_math_1_1bbox.html#a2926add369cc14ac4e1984e1216b5acb":[8,0,47,1,6],
+"class_math_1_1bbox.html#a2926add369cc14ac4e1984e1216b5acb":[9,0,43,1,6],
+"class_math_1_1bbox.html#a3a68cdb8b89b927a40c9b90d3cd017d3":[8,0,47,1,17],
+"class_math_1_1bbox.html#a3a68cdb8b89b927a40c9b90d3cd017d3":[9,0,43,1,17],
+"class_math_1_1bbox.html#a563b90ae8add6fe013bce3050e4bc423":[8,0,47,1,7],
 "class_math_1_1bbox.html#a563b90ae8add6fe013bce3050e4bc423":[9,0,43,1,7],
 "class_math_1_1bbox.html#a6fbb10c4f36984a1ad7062590cc31c34":[8,0,47,1,0],
 "class_math_1_1bbox.html#a6fbb10c4f36984a1ad7062590cc31c34":[9,0,43,1,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX56 =
 "class_math_1_1rectangle.html#abc72719ae59cce8edac3075b71899db9":[9,0,43,31,10],
 "class_math_1_1rectangle.html#ac441db5329a6d52c45de068b057c8445":[8,0,47,31,1],
 "class_math_1_1rectangle.html#ac441db5329a6d52c45de068b057c8445":[9,0,43,31,1],
-"class_math_1_1rectangle.html#ad44f9f14dbf4b71ec7bac468913e65b1":[8,0,47,31,8],
-"class_math_1_1rectangle.html#ad44f9f14dbf4b71ec7bac468913e65b1":[9,0,43,31,8],
-"class_math_1_1rectangle.html#ae5a95d3d2e828d6444e5f88b1607ba64":[8,0,47,31,9],
-"class_math_1_1rectangle.html#ae5a95d3d2e828d6444e5f88b1607ba64":[9,0,43,31,9],
-"class_math_1_1sphere.html":[8,0,47,32],
-"class_math_1_1sphere.html":[9,0,43,32],
-"class_math_1_1sphere.html#a0b357858bd10ca26bd7ae6379627eb5b":[8,0,47,32,7],
-"class_math_1_1sphere.html#a0b357858bd10ca26bd7ae6379627eb5b":[9,0,43,32,7],
-"class_math_1_1sphere.html#a17338f6e6b73f2a0909a31c7cb443116":[8,0,47,32,1]
+"class_math_1_1rectangle.html#ad44f9f14dbf4b71ec7bac468913e65b1":[8,0,47,31,8]
 };

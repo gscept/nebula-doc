@@ -298,7 +298,7 @@ var hierarchy =
       [ "Ids::IdAllocator< bool, Graphics::GraphicsEntityId, VisibilityEntityType, Graphics::StageMask, VisibilityResultArray, VisibilityDrawList, Memory::ArenaAllocator< 1024 >, Util::FixedArray< uint64_t > >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< Graphics::GraphicsEntityId, uint32_t >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< Audio::ClipId, Math::point, Math::vector, float, float, float, float, bool, float >", "class_ids_1_1_id_allocator.html", null ],
-      [ "Ids::IdAllocator< SoLoud::Wav *, uint >", "class_ids_1_1_id_allocator.html", null ],
+      [ "Ids::IdAllocator< SoLoud::AudioSource *, uint >", "class_ids_1_1_id_allocator.html", null ],
       [ "Ids::IdAllocator< TYPES >", "class_ids_1_1_id_allocator.html", null ]
     ] ],
     [ "Util::ArrayAllocatorSafe&lt; MAX_ALLOCS, TYPES &gt;", "class_util_1_1_array_allocator_safe.html", null ],
@@ -310,7 +310,7 @@ var hierarchy =
       [ "Ids::IdAllocatorSafe< 0xFFF, VkDevice, SceneSetup, VkAccelerationStructureKHR, CoreGraphics::BufferId, CoreGraphics::BufferId, CoreGraphics::BufferId, VkDeviceAddress, VkDeviceAddress >", "class_ids_1_1_id_allocator_safe.html", null ],
       [ "Ids::IdAllocatorSafe< 0xFFFF, VkBufferLoadInfo, VkBufferRuntimeInfo, VkBufferMapInfo >", "class_ids_1_1_id_allocator_safe.html", null ],
       [ "Ids::IdAllocatorSafe< 0xFF, BufferSparsePageTable, Util::Array< VkSparseMemoryBind > >", "class_ids_1_1_id_allocator_safe.html", null ],
-      [ "Ids::IdAllocatorSafe< 0x1000, VkDevice, VkCommandBuffer, VkCommandPool, CoreGraphics::CmdPipelineBuildBits, VkPipelineBundle, ViewportBundle, ScissorBundle, CoreGraphics::QueueType >", "class_ids_1_1_id_allocator_safe.html", null ],
+      [ "Ids::IdAllocatorSafe< 0x1000, VkDevice, VkCommandBuffer, VkCommandPool, CoreGraphics::CmdPipelineBuildBits, VkPipelineBundle, ViewportBundle, ScissorBundle, CoreGraphics::QueueType, QueryBundle >", "class_ids_1_1_id_allocator_safe.html", null ],
       [ "Ids::IdAllocatorSafe< 0xFFFF, VkDevice, VkDescriptorSet, IndexT, CoreGraphics::ResourceTableLayoutId, Util::HashTable< uint64_t, WriteInfo >, Util::Array< VkCopyDescriptorSet, 4 > >", "class_ids_1_1_id_allocator_safe.html", null ],
       [ "Ids::IdAllocatorSafe< 0xFFFF, VkTextureRuntimeInfo, VkTextureLoadInfo, VkTextureMappingInfo >", "class_ids_1_1_id_allocator_safe.html", null ],
       [ "Ids::IdAllocatorSafe< 0xFFFF, CoreGraphics::TextureViewId, IndexT >", "class_ids_1_1_id_allocator_safe.html", null ],

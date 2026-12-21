@@ -2,7 +2,6 @@ var texture_8cc =
 [
     [ "CoreGraphics::TextureGenerateMipmaps", "namespace_core_graphics.html#a216650c21c270adf9da585fe6306b5de", null ],
     [ "CoreGraphics::TextureGetAdjustedInfo", "namespace_core_graphics.html#aff15dbed1186ff3c92dabda92361aa78", null ],
-    [ "CoreGraphics::TextureGetCreated", "namespace_core_graphics.html#ada5dcc6d982eac048400aa1ecb0b8e01", null ],
     [ "CoreGraphics::TextureUpdate", "namespace_core_graphics.html#a29eed11488946eeb12f6d80a230476db", null ],
     [ "CoreGraphics::Black2D", "namespace_core_graphics.html#a5314e024a73c578ffd7f6c7c09e8a78a", null ],
     [ "CoreGraphics::Blue2D", "namespace_core_graphics.html#a64e2a01dabd55c8ed509f9f152761124", null ],

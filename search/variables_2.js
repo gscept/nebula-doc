@@ -118,7 +118,7 @@ var searchData=
   ['blueoffset_115',['blueOffset',['../struct_core_graphics_1_1_image_load_info.html#a24183676fe43e4c10f35085a746d51d0',1,'CoreGraphics::ImageLoadInfo']]],
   ['blurconstants_116',['blurConstants',['../struct_fog_1_1_0fstruct_0e_8blur_state.html#a69d75306ee634a7e048d79bade782f84',1,'Fog::[struct].blurState']]],
   ['blurfalloff_117',['blurFalloff',['../struct_post_effects_1_1_0fstruct_0e_a_o_variables_8ssao_state_8vars.html#ab309ad90c476055966f577f10ed3483d',1,'PostEffects::[struct]AOVariables.ssaoState.vars']]],
-  ['blurshader_118',['blurShader',['../struct_fog_1_1_0fstruct_0e_8blur_state.html#a3a5d49146f093f7900c2c7df980f47a8',1,'Fog::[struct].blurState::blurShader'],['../struct_post_effects_1_1_0fstruct_0e_8ssao_state.html#a5874b0825b8507a6110454c4b5aa2e06',1,'PostEffects::[struct].ssaoState::blurShader']]],
+  ['blurshader_118',['blurShader',['../struct_post_effects_1_1_0fstruct_0e_8ssao_state.html#a5874b0825b8507a6110454c4b5aa2e06',1,'PostEffects::[struct].ssaoState::blurShader'],['../struct_fog_1_1_0fstruct_0e_8blur_state.html#a3a5d49146f093f7900c2c7df980f47a8',1,'Fog::[struct].blurState::blurShader']]],
   ['blurstate_119',['blurState',['../namespace_fog.html#a895f1c12753fab63a2ac06e20f30fab8',1,'Fog']]],
   ['blurtablex_120',['blurTableX',['../struct_post_effects_1_1_0fstruct_0e_8ssao_state.html#a14a53f18a4e1eb92341aa4a65c3e24a3',1,'PostEffects::[struct].ssaoState']]],
   ['blurtabley_121',['blurTableY',['../struct_post_effects_1_1_0fstruct_0e_8ssao_state.html#a8fe224a76caf28e5c8295e7bbb93ab2b',1,'PostEffects::[struct].ssaoState']]],

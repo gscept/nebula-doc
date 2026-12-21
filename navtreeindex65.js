@@ -1,5 +1,13 @@
 var NAVTREEINDEX65 =
 {
+"class_nebula_1_1_c_vars.html#a28e595828fd7bb5877b95512276e246e":[8,0,56,6,5],
+"class_nebula_1_1_c_vars.html#a28e595828fd7bb5877b95512276e246e":[9,0,51,6,5],
+"class_nebula_1_1_c_vars.html#a43674d35d85a1324abb5e7a37336f93a":[8,0,56,6,2],
+"class_nebula_1_1_c_vars.html#a43674d35d85a1324abb5e7a37336f93a":[9,0,51,6,2],
+"class_nebula_1_1_c_vars.html#a565976d45c048f57ceba4d84f4fd5885":[8,0,56,6,9],
+"class_nebula_1_1_c_vars.html#a565976d45c048f57ceba4d84f4fd5885":[9,0,51,6,9],
+"class_nebula_1_1_c_vars.html#a5a4482115174f15720e1b31298eb5026":[8,0,56,6,7],
+"class_nebula_1_1_c_vars.html#a5a4482115174f15720e1b31298eb5026":[9,0,51,6,7],
 "class_nebula_1_1_c_vars.html#a82ae5327c5e5681b1e0f3dc7c8208082":[8,0,56,6,1],
 "class_nebula_1_1_c_vars.html#a82ae5327c5e5681b1e0f3dc7c8208082":[9,0,51,6,1],
 "class_nebula_1_1_c_vars.html#a8463245d43a574e6a212bf2353a02a1e":[8,0,56,6,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX65 =
 "class_nebula_1_1_game_1_1_entity.html#a520ea8f183e98218415f0259f07139a7":[8,0,56,0,3,6],
 "class_nebula_1_1_game_1_1_entity.html#a520ea8f183e98218415f0259f07139a7":[9,0,51,0,3,6],
 "class_nebula_1_1_game_1_1_entity.html#a55a98c549af2f16354b0e457d3e00d73":[8,0,56,0,3,12],
-"class_nebula_1_1_game_1_1_entity.html#a55a98c549af2f16354b0e457d3e00d73":[9,0,51,0,3,12],
-"class_nebula_1_1_game_1_1_entity.html#a565d73f88734839c4e78d5bd430a2ee4":[8,0,56,0,3,23],
-"class_nebula_1_1_game_1_1_entity.html#a565d73f88734839c4e78d5bd430a2ee4":[9,0,51,0,3,23],
-"class_nebula_1_1_game_1_1_entity.html#a57536aca47a92c871ef75df39924b77e":[8,0,56,0,3,0],
-"class_nebula_1_1_game_1_1_entity.html#a57536aca47a92c871ef75df39924b77e":[9,0,51,0,3,0],
-"class_nebula_1_1_game_1_1_entity.html#a5a122330c7aec7f360e6eedbf444caf8":[8,0,56,0,3,30],
-"class_nebula_1_1_game_1_1_entity.html#a5a122330c7aec7f360e6eedbf444caf8":[9,0,51,0,3,30],
-"class_nebula_1_1_game_1_1_entity.html#a5b048766499a623f8865c5d6a9af2429":[8,0,56,0,3,28],
-"class_nebula_1_1_game_1_1_entity.html#a5b048766499a623f8865c5d6a9af2429":[9,0,51,0,3,28]
+"class_nebula_1_1_game_1_1_entity.html#a55a98c549af2f16354b0e457d3e00d73":[9,0,51,0,3,12]
 };

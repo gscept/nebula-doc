@@ -1,5 +1,13 @@
 var NAVTREEINDEX68 =
 {
+"class_nebula_1_1_game_1_1_world.html#a718fd24a0402152c3cd468009f15a59d":[8,0,56,0,24,25],
+"class_nebula_1_1_game_1_1_world.html#a718fd24a0402152c3cd468009f15a59d":[9,0,51,0,24,25],
+"class_nebula_1_1_game_1_1_world.html#a72a38eba9c916bfe59f8fe677938bfee":[8,0,56,0,24,1],
+"class_nebula_1_1_game_1_1_world.html#a72a38eba9c916bfe59f8fe677938bfee":[9,0,51,0,24,1],
+"class_nebula_1_1_game_1_1_world.html#a85cf519013d3501722338c9b20860133":[8,0,56,0,24,7],
+"class_nebula_1_1_game_1_1_world.html#a85cf519013d3501722338c9b20860133":[9,0,51,0,24,7],
+"class_nebula_1_1_game_1_1_world.html#a8755ad668ad1c4aa55640cbc86cbd460":[8,0,56,0,24,28],
+"class_nebula_1_1_game_1_1_world.html#a8755ad668ad1c4aa55640cbc86cbd460":[9,0,51,0,24,28],
 "class_nebula_1_1_game_1_1_world.html#a9341b3e66202578ee7aa12e02ef477c4":[8,0,56,0,24,0],
 "class_nebula_1_1_game_1_1_world.html#a9341b3e66202578ee7aa12e02ef477c4":[9,0,51,0,24,0],
 "class_nebula_1_1_game_1_1_world.html#a9ce49f76c79ca581dd951e4c10940ad0":[8,0,56,0,24,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX68 =
 "class_nebula_1_1_hot_reload_state.html#a9bccd0c7121e3ee617ceb371a23ae2b8":[8,0,56,15,47],
 "class_nebula_1_1_hot_reload_state.html#a9bccd0c7121e3ee617ceb371a23ae2b8":[9,0,51,15,47],
 "class_nebula_1_1_hot_reload_state.html#a9c9d7628dc82db56e6771463bdb1d496":[8,0,56,15,12],
-"class_nebula_1_1_hot_reload_state.html#a9c9d7628dc82db56e6771463bdb1d496":[9,0,51,15,12],
-"class_nebula_1_1_hot_reload_state.html#aa4a8bc8f9c9d2270fabcedeb6803120f":[8,0,56,15,22],
-"class_nebula_1_1_hot_reload_state.html#aa4a8bc8f9c9d2270fabcedeb6803120f":[9,0,51,15,22],
-"class_nebula_1_1_hot_reload_state.html#aa73fc62f31d4b1d4c66db11907add3b2":[8,0,56,15,11],
-"class_nebula_1_1_hot_reload_state.html#aa73fc62f31d4b1d4c66db11907add3b2":[9,0,51,15,11],
-"class_nebula_1_1_hot_reload_state.html#aab3a3048c717445de2dae986ac583fcf":[8,0,56,15,53],
-"class_nebula_1_1_hot_reload_state.html#aab3a3048c717445de2dae986ac583fcf":[9,0,51,15,53],
-"class_nebula_1_1_hot_reload_state.html#ab8aefbbd76f2871f87355418ff019118":[8,0,56,15,49],
-"class_nebula_1_1_hot_reload_state.html#ab8aefbbd76f2871f87355418ff019118":[9,0,51,15,49]
+"class_nebula_1_1_hot_reload_state.html#a9c9d7628dc82db56e6771463bdb1d496":[9,0,51,15,12]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX40 =
 {
+"class_http_1_1_http_client_registry.html#a1c45192a61c5d3e92d0121761f5c0cf3":[8,0,32,5,1],
+"class_http_1_1_http_client_registry.html#a1c45192a61c5d3e92d0121761f5c0cf3":[9,0,30,5,1],
+"class_http_1_1_http_client_registry.html#a343c2dc0be48f2abcb0f5b6b86b4e666":[8,0,32,5,10],
+"class_http_1_1_http_client_registry.html#a343c2dc0be48f2abcb0f5b6b86b4e666":[9,0,30,5,10],
+"class_http_1_1_http_client_registry.html#a3f230789d526ffb3efe78e7e2776c39c":[8,0,32,5,9],
+"class_http_1_1_http_client_registry.html#a3f230789d526ffb3efe78e7e2776c39c":[9,0,30,5,9],
+"class_http_1_1_http_client_registry.html#a46010161d261de1c9e0f3bb698a8dcc5":[8,0,32,5,8],
+"class_http_1_1_http_client_registry.html#a46010161d261de1c9e0f3bb698a8dcc5":[9,0,30,5,8],
 "class_http_1_1_http_client_registry.html#a6da8ac5ebd4345225cddb871a097634d":[8,0,32,5,13],
 "class_http_1_1_http_client_registry.html#a6da8ac5ebd4345225cddb871a097634d":[9,0,30,5,13],
 "class_http_1_1_http_client_registry.html#a7dfdf9bbbc9f8e47a71a63ab2be6386a":[8,0,32,5,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX40 =
 "class_http_1_1_http_response_writer.html":[8,0,32,15],
 "class_http_1_1_http_response_writer.html":[9,0,30,15],
 "class_http_1_1_http_response_writer.html#a76a043502297501af4bff1acc4fc5c7e":[8,0,32,15,5],
-"class_http_1_1_http_response_writer.html#a76a043502297501af4bff1acc4fc5c7e":[9,0,30,15,5],
-"class_http_1_1_http_response_writer.html#a83779f5378b376ff9e15b1f98545a445":[8,0,32,15,3],
-"class_http_1_1_http_response_writer.html#a83779f5378b376ff9e15b1f98545a445":[9,0,30,15,3],
-"class_http_1_1_http_response_writer.html#aa9ea06186d37f470caef88a657736bb5":[8,0,32,15,0],
-"class_http_1_1_http_response_writer.html#aa9ea06186d37f470caef88a657736bb5":[9,0,30,15,0],
-"class_http_1_1_http_response_writer.html#ab06bc5cafecbc8953f443fc50d951616":[8,0,32,15,2],
-"class_http_1_1_http_response_writer.html#ab06bc5cafecbc8953f443fc50d951616":[9,0,30,15,2],
-"class_http_1_1_http_response_writer.html#ab550193d803b76b8c2374bd560e1ac6a":[8,0,32,15,4],
-"class_http_1_1_http_response_writer.html#ab550193d803b76b8c2374bd560e1ac6a":[9,0,30,15,4]
+"class_http_1_1_http_response_writer.html#a76a043502297501af4bff1acc4fc5c7e":[9,0,30,15,5]
 };

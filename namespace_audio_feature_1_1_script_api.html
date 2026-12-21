@@ -116,8 +116,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespace_audi
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a3e2273aea66d136dd613a996fae5ddef" id="r_a3e2273aea66d136dd613a996fae5ddef"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a3e2273aea66d136dd613a996fae5ddef">Audio_LoadClip</a> (const char *path)</td></tr>
-<tr class="memdesc:a3e2273aea66d136dd613a996fae5ddef"><td class="mdescLeft">&#160;</td><td class="mdescRight">load a clip once (later calls return the same id), returns 0xFFFFFFFF if it doesn't load  <br /></td></tr>
+<tr class="memitem:aa685f03e585777da87d48d43d1544cec" id="r_aa685f03e585777da87d48d43d1544cec"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa685f03e585777da87d48d43d1544cec">Audio_LoadClip</a> (const char *path, bool stream)</td></tr>
+<tr class="memdesc:aa685f03e585777da87d48d43d1544cec"><td class="mdescLeft">&#160;</td><td class="mdescRight">load a clip once (later calls return the same id), or stream it from disk while it plays, returns 0xFFFFFFFF if it doesn't load  <br /></td></tr>
 <tr class="memitem:a53765fa852a95fb8012e23cbf372f2f5" id="r_a53765fa852a95fb8012e23cbf372f2f5"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a53765fa852a95fb8012e23cbf372f2f5">Audio_Play</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> clip, float volume, float pan, bool loop)</td></tr>
 <tr class="memdesc:a53765fa852a95fb8012e23cbf372f2f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">play a clip without position, pan -1 (left) to 1 (right), returns the instance  <br /></td></tr>
 <tr class="memitem:a87aabf7d4aae640b97314ac41694a11b" id="r_a87aabf7d4aae640b97314ac41694a11b"><td class="memItemLeft"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a>&#160;</td><td class="memItemRight"><a class="el" href="#a87aabf7d4aae640b97314ac41694a11b">Audio_PlaySpatial</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> clip, float volume, float x, float y, float z, float minDistance, float maxDistance, bool loop)</td></tr>
@@ -130,6 +130,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a7d7b5d8aac4fd0b3621bc25f92aad858"><td class="mdescLeft">&#160;</td><td class="mdescRight">move a spatial instance  <br /></td></tr>
 <tr class="memitem:a3edab6379803706556b5116fdc1f335a" id="r_a3edab6379803706556b5116fdc1f335a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3edab6379803706556b5116fdc1f335a">Audio_SetVolume</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> instance, float volume)</td></tr>
 <tr class="memdesc:a3edab6379803706556b5116fdc1f335a"><td class="mdescLeft">&#160;</td><td class="mdescRight">change an instance's volume  <br /></td></tr>
+<tr class="memitem:a974f46500d14481ef9c54b30d4309ffc" id="r_a974f46500d14481ef9c54b30d4309ffc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a974f46500d14481ef9c54b30d4309ffc">Audio_SetPitch</a> (<a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> instance, float pitch)</td></tr>
+<tr class="memdesc:a974f46500d14481ef9c54b30d4309ffc"><td class="mdescLeft">&#160;</td><td class="mdescRight">change the speed an instance plays at and with it its pitch, 1 is as recorded  <br /></td></tr>
 <tr class="memitem:a97970b5cd32e13a2dc6267fd3d9417ab" id="r_a97970b5cd32e13a2dc6267fd3d9417ab"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a97970b5cd32e13a2dc6267fd3d9417ab">Audio_SetListener</a> (float x, float y, float z, float forwardX, float forwardY, float forwardZ, float upX, float upY, float upZ)</td></tr>
 <tr class="memdesc:a97970b5cd32e13a2dc6267fd3d9417ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">SetListenerTransform takes a camera like transform: it faces along -z.  <br /></td></tr>
 <tr class="memitem:a639b45c8b7fa8d0e258fc01aa860c85e" id="r_a639b45c8b7fa8d0e258fc01aa860c85e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a639b45c8b7fa8d0e258fc01aa860c85e">Audio_SetGlobalVolume</a> (float volume)</td></tr>
@@ -155,8 +157,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a3e2273aea66d136dd613a996fae5ddef" name="a3e2273aea66d136dd613a996fae5ddef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3e2273aea66d136dd613a996fae5ddef">&#9670;&#160;</a></span>Audio_LoadClip()</h2>
+<a id="aa685f03e585777da87d48d43d1544cec" name="aa685f03e585777da87d48d43d1544cec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa685f03e585777da87d48d43d1544cec">&#9670;&#160;</a></span>Audio_LoadClip()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -164,13 +166,17 @@ Functions</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> <a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a> AudioFeature::ScriptApi::Audio_LoadClip </td>
           <td>(</td>
-          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>stream</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>load a clip once (later calls return the same id), returns 0xFFFFFFFF if it doesn't load </p>
+<p>load a clip once (later calls return the same id), or stream it from disk while it plays, returns 0xFFFFFFFF if it doesn't load </p>
 
 </div>
 </div>
@@ -335,6 +341,29 @@ Functions</h2></td></tr>
 
 <p>SetListenerTransform takes a camera like transform: it faces along -z. </p>
 <p>place the listener (usually the camera): its position, the direction it faces and its up </p>
+
+</div>
+</div>
+<a id="a974f46500d14481ef9c54b30d4309ffc" name="a974f46500d14481ef9c54b30d4309ffc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a974f46500d14481ef9c54b30d4309ffc">&#9670;&#160;</a></span>Audio_SetPitch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="nsconfig_8h.html#ab5bbd4f827236b0a685fcd0d673d4157">NEBULA_EXPORT</a> void AudioFeature::ScriptApi::Audio_SetPitch </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#a91ad9478d81a7aaf2593e8d9c3d06a14">uint</a></td>          <td class="paramname"><span class="paramname"><em>instance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>pitch</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>change the speed an instance plays at and with it its pitch, 1 is as recorded </p>
 
 </div>
 </div>
